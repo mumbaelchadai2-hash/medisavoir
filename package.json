@@ -11,5 +11,11 @@
     "next": "15.5.29",
     "react": "19.1.2",
     "react-dom": "19.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
   }
 }
