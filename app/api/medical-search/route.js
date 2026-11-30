@@ -1,24 +1,26 @@
 
-function cleanHtml(value = "") {
+function decodeEntities(value = "") {
   return value
-    .replace(/<[^>]*>/g, " ")
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
     .replace(/&amp;/g, "&")
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")
     .replace(/&quot;/g, '"')
-    .replace(/&#39;|&apos;/g, "'")
-    .replace(/&#(\d+);/g, (_, code) =>
-      String.fromCodePoint(Number(code))
+    .replace(/&apos;|&#39;/g, "'")
+    .replace(/&#(\d+);/g, (_, n) =>
+      String.fromCodePoint(Number(n))
     )
-    .replace(/\s+/g, " ")
-    .trim();
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) =>
+      String.fromCodePoint(parseInt(n, 16))
+    );
 }
 
-function getAttribute(text, name) {
-  const match = text.match(
-    new RegExp(`${name}="([^"]*)"`)
-  );
-  return match ? cleanHtml(match[1]) : "";
+function cleanText(value = "") {
+  return decodeEntities(value)
+    .replace(/<[^>]*>/g, " ")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/\s+/g, " ")
+    .trim();
 }
 
 export async function GET(request) {
@@ -51,49 +53,68 @@ export async function GET(request) {
     });
 
     if (!response.ok) {
-      throw new Error("La source documentaire est momentanément indisponible.");
+      throw new Error("Source médicale indisponible.");
     }
 
     const xml = await response.text();
+
     const documents = [
-      ...xml.matchAll(/<document\b([^>]*)>([\s\S]*?)<\/document>/g)
+      ...xml.matchAll(
+        /<document\b[^>]*>([\s\S]*?)<\/document>/g
+      )
     ];
 
-    const results = documents.map((document) => {
-      const attributes = document[1];
-      const body = document[2];
-
+    const results = documents.map(match => {
       const fields = {};
-      for (const item of body.matchAll(
-        /<content name="([^"]+)">([\s\S]*?)<\/content>/g
-      )) {
-        const key = item[1];
-        const value = cleanHtml(item[2]);
 
-        if (!fields[key]) fields[key] = [];
-        fields[key].push(value);
+      for (const item of match[1].matchAll(
+        /<content\b[^>]*name="([^"]+)"[^>]*>([\s\S]*?)<\/content>/g
+      )) {
+        const name = item[1];
+        const value = cleanText(item[2]);
+
+        if (!fields[name]) fields[name] = [];
+        fields[name].push(value);
       }
+
+      const rawUrl = fields.url?.[0] || "";
+
+      let safeUrl = "";
+      try {
+        const parsed = new URL(rawUrl);
+        if (parsed.protocol === "https:") {
+          safeUrl = parsed.toString();
+        }
+      } catch {}
 
       return {
         title: fields.title?.[0] || "Sujet médical",
-        summary: fields.FullSummary?.[0] || fields.snippet?.[0] || "",
+        summary:
+          fields.FullSummary?.[0] ||
+          fields.snippet?.[0] ||
+          "",
         synonyms: fields.altTitle || [],
-        categories: fields.groupName || [],
-        source: fields.organizationName?.[0] || "National Library of Medicine",
-        url: getAttribute(attributes, "url")
+        source:
+          fields.organizationName?.[0] ||
+          "MedlinePlus",
+        url: safeUrl
       };
-    });
+    }).filter(item => item.title);
 
     return Response.json({
       query,
-      source: "MedlinePlus – National Library of Medicine",
+      source: "MedlinePlus",
       language: language === "healthTopicsSpanish" ? "es" : "en",
       count: results.length,
       results
     });
+
   } catch (error) {
     return Response.json(
-      { error: "Impossible d'effectuer la recherche médicale pour le moment." },
+      {
+        error:
+          "La recherche documentaire est momentanément indisponible."
+      },
       { status: 502 }
     );
   }
