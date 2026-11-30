@@ -1,0 +1,21 @@
+{
+  "id": "/",
+  "name": "MediSavoir - Éducation à la santé",
+  "short_name": "MediSavoir",
+  "description": "Comprendre sa santé. Préserver sa vie.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f8fa",
+  "theme_color": "#102b46",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
