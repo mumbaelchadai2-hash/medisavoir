@@ -1,210 +1,564 @@
 
 "use client";
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
 
-const categories = [
-  { id: "corps", name: "Corps humain", icon: "🫀", desc: "Comprendre l'anatomie et le fonctionnement du corps." },
-  { id: "maladies", name: "Maladies", icon: "🩺", desc: "Explorer les maladies et leurs caractéristiques." },
-  { id: "prevention", name: "Prévention", icon: "🛡️", desc: "Préserver sa santé et réduire les risques." },
-  { id: "nutrition", name: "Nutrition", icon: "🥗", desc: "Comprendre les aliments et les besoins nutritionnels." },
-  { id: "naturelle", name: "Médecine naturelle", icon: "🌿", desc: "Étudier les plantes, leurs usages et leurs risques." },
-  { id: "assistant", name: "Assistant santé", icon: "💬", desc: "Obtenir des explications éducatives sur la santé." }
-];
-
-const articles = [
+const sections = [
   {
-    id: 1, category: "maladies", title: "Cancer", type: "Maladie",
-    summary: "Ensemble de maladies caractérisées par la multiplication incontrôlée de cellules anormales.",
-    sections: [
-      ["Définition", "Le cancer désigne un ensemble de maladies dans lesquelles certaines cellules se multiplient de manière incontrôlée. Elles peuvent envahir les tissus voisins et, dans certains cas, se propager à distance par le sang ou le système lymphatique."],
-      ["Mécanismes biologiques", "Le développement d'un cancer implique des modifications du matériel génétique et des mécanismes qui régulent la croissance, la réparation et la mort des cellules. Ces modifications peuvent toucher plusieurs gènes et s'accumuler au cours du temps."],
-      ["Types", "Il existe de nombreux cancers. Les grandes familles comprennent les carcinomes, les sarcomes, les leucémies, les lymphomes et les myélomes. Chaque famille comporte plusieurs formes distinctes."],
-      ["Facteurs de risque", "Le tabac, certains agents infectieux, l'alcool, les rayonnements ultraviolets, certaines expositions professionnelles, l'âge et des prédispositions génétiques peuvent augmenter le risque. Les facteurs varient selon le cancer."],
-      ["Manifestations", "Les signes dépendent de l'organe concerné. Une masse inhabituelle, un saignement inexpliqué, une perte de poids involontaire, une fatigue persistante ou une modification durable des habitudes corporelles peuvent nécessiter une évaluation médicale. Ces signes ne signifient pas nécessairement un cancer."],
-      ["Diagnostic", "L'évaluation peut associer examen clinique, imagerie, analyses biologiques et prélèvement de tissu. L'analyse anatomopathologique joue souvent un rôle essentiel pour identifier la nature de la tumeur."],
-      ["Traitements", "Selon le type et le stade, les traitements peuvent comprendre chirurgie, radiothérapie, chimiothérapie, hormonothérapie, thérapies ciblées et immunothérapie. Le choix relève d'une équipe médicale spécialisée."],
-      ["Prévention", "La réduction du tabagisme, la vaccination contre certains virus, la protection solaire, la limitation de l'alcool et la participation aux dépistages recommandés peuvent réduire certains risques."],
-      ["Important", "Il n'existe pas un traitement unique pour tous les cancers. Aucune plante ou préparation naturelle ne doit être présentée comme un remède contre le cancer."]
-    ],
-    sources: "Organisation mondiale de la Santé (OMS) ; National Cancer Institute (NCI)."
+    id: "body",
+    name: "Corps humain",
+    icon: "🫀",
+    description: "Comprendre le fonctionnement du corps et de ses organes."
   },
   {
-    id: 2, category: "maladies", title: "Paludisme", type: "Maladie infectieuse",
-    summary: "Maladie parasitaire transmise principalement par la piqûre de moustiques Anopheles infectés.",
-    sections: [
-      ["Définition", "Le paludisme est une maladie provoquée par des parasites du genre Plasmodium. Il constitue un problème majeur de santé publique dans de nombreuses régions tropicales."],
-      ["Transmission", "La transmission se produit principalement lorsqu'un moustique Anopheles femelle infecté pique une personne. Le paludisme ne se transmet généralement pas par les contacts ordinaires entre personnes."],
-      ["Symptômes", "La fièvre, les frissons, les maux de tête, les douleurs musculaires, la fatigue, les nausées et les vomissements sont fréquents. Les manifestations peuvent apparaître après une période d'incubation variable."],
-      ["Diagnostic", "La confirmation repose notamment sur la recherche du parasite dans le sang par microscopie ou par test de diagnostic rapide."],
-      ["Complications", "Le paludisme grave peut provoquer une atteinte cérébrale, une anémie sévère, une insuffisance rénale, des difficultés respiratoires et d'autres complications potentiellement mortelles."],
-      ["Traitement", "Le traitement dépend de l'espèce de parasite, de la gravité, de la région et des recommandations sanitaires. Les combinaisons thérapeutiques à base d'artémisinine sont utilisées pour de nombreuses formes de paludisme à P. falciparum."],
-      ["Prévention", "Les moustiquaires imprégnées, les mesures de lutte antivectorielle, les répulsifs adaptés, la prévention du paludisme chez les voyageurs et la vaccination dans les contextes où elle est recommandée contribuent à la protection."]
-    ],
-    sources: "Organisation mondiale de la Santé (OMS)."
+    id: "diseases",
+    name: "Maladies",
+    icon: "🔬",
+    description: "Rechercher et comprendre les maladies et leurs manifestations."
   },
   {
-    id: 3, category: "maladies", title: "Diabète", type: "Maladie métabolique",
-    summary: "Groupe de maladies caractérisées par une élévation durable du glucose dans le sang.",
-    sections: [
-      ["Définition", "Le diabète est une maladie chronique liée à une production insuffisante d'insuline, à une mauvaise utilisation de cette hormone par l'organisme, ou aux deux."],
-      ["Principaux types", "Le diabète de type 1 implique généralement une destruction auto-immune des cellules qui produisent l'insuline. Le type 2 associe notamment résistance à l'insuline et insuffisance progressive de sa production. Il existe aussi le diabète gestationnel et d'autres formes spécifiques."],
-      ["Manifestations", "Soif excessive, urines fréquentes, fatigue, vision trouble et perte de poids inexpliquée peuvent apparaître. Certaines personnes présentent peu de symptômes."],
-      ["Diagnostic", "Le diagnostic repose sur des examens sanguins tels que la glycémie et l'hémoglobine glyquée, selon des critères médicaux établis."],
-      ["Complications", "Un diabète insuffisamment contrôlé peut endommager les yeux, les reins, les nerfs, le cœur et les vaisseaux sanguins."],
-      ["Prise en charge", "Elle peut associer alimentation adaptée, activité physique, suivi médical, médicaments et insuline selon le type de diabète et la situation de la personne."],
-      ["Prévention", "Certaines habitudes de vie peuvent réduire le risque de diabète de type 2. Le diabète de type 1 ne dispose pas actuellement d'une méthode de prévention générale établie."]
-    ],
-    sources: "Organisation mondiale de la Santé (OMS) ; International Diabetes Federation."
+    id: "prevention",
+    name: "Prévention",
+    icon: "🛡️",
+    description: "Apprendre à protéger sa santé et prévenir les maladies."
   },
   {
-    id: 4, category: "corps", title: "Le cœur", type: "Organe",
-    summary: "Organe musculaire qui assure la circulation du sang dans l'organisme.",
-    sections: [
-      ["Anatomie", "Le cœur comporte quatre cavités : deux oreillettes et deux ventricules. Des valves orientent le sang dans le bon sens."],
-      ["Fonction", "Le côté droit envoie le sang vers les poumons pour les échanges gazeux. Le côté gauche propulse le sang oxygéné vers les organes."],
-      ["Activité électrique", "Un système spécialisé produit et conduit les impulsions électriques qui coordonnent les contractions cardiaques."],
-      ["Santé cardiovasculaire", "L'hypertension, le tabagisme, le diabète et certains troubles lipidiques peuvent augmenter le risque de maladie cardiovasculaire."]
-    ],
-    sources: "Manuels de physiologie humaine ; Organisation mondiale de la Santé."
+    id: "nutrition",
+    name: "Nutrition",
+    icon: "🥗",
+    description: "Découvrir les aliments, les nutriments et leurs rôles."
   },
   {
-    id: 5, category: "prevention", title: "La vaccination", type: "Prévention",
-    summary: "Méthode de prévention qui entraîne le système immunitaire à reconnaître certains agents infectieux.",
-    sections: [
-      ["Principe", "Les vaccins exposent le système immunitaire à un antigène ou à une instruction permettant de le produire, afin de préparer une réponse immunitaire."],
-      ["Protection", "La vaccination réduit le risque de certaines infections et de leurs complications. La protection varie selon le vaccin et la maladie."],
-      ["Sécurité", "Les vaccins font l'objet d'évaluations et d'une surveillance de leur sécurité. Des réactions temporaires peuvent survenir."]
-    ],
-    sources: "Organisation mondiale de la Santé (OMS)."
+    id: "natural",
+    name: "Médecine naturelle",
+    icon: "🌿",
+    description: "Étudier les plantes, leurs usages et les preuves scientifiques."
   },
   {
-    id: 6, category: "nutrition", title: "Les protéines", type: "Nutrition",
-    summary: "Nutriments indispensables à la construction et au renouvellement des tissus et à de nombreuses fonctions biologiques.",
-    sections: [
-      ["Composition", "Les protéines sont constituées de chaînes d'acides aminés. Certains acides aminés doivent être apportés par l'alimentation."],
-      ["Fonctions", "Elles participent à la structure des tissus, aux enzymes, aux hormones, au transport de substances et à la défense immunitaire."],
-      ["Sources alimentaires", "On trouve des protéines dans les œufs, les produits laitiers, les poissons, les viandes, les légumineuses, les noix et certaines céréales."]
-    ],
-    sources: "Organisation mondiale de la Santé ; références de nutrition humaine."
-  },
-  {
-    id: 7, category: "naturelle", title: "Le gingembre", type: "Plante",
-    summary: "Plante utilisée dans l'alimentation et dans différentes traditions médicinales.",
-    sections: [
-      ["Présentation", "Le gingembre, Zingiber officinale, est une plante dont le rhizome est utilisé comme aliment, épice et préparation traditionnelle."],
-      ["Recherche scientifique", "Des recherches ont étudié certains effets du gingembre, notamment sur les nausées. Le niveau de preuve et les résultats dépendent de l'indication et de la préparation."],
-      ["Précautions", "Le gingembre peut provoquer des troubles digestifs chez certaines personnes et peut présenter des interactions avec certains médicaments. Demander conseil à un professionnel de santé en cas de traitement ou de maladie."]
-    ],
-    sources: "Publications scientifiques sur Zingiber officinale ; National Center for Complementary and Integrative Health."
+    id: "assistant",
+    name: "Assistant santé",
+    icon: "💬",
+    description: "Un espace de questions et d'informations éducatives."
   }
 ];
 
+const bodySystems = [
+  ["Système cardiovasculaire", "Cœur, sang et vaisseaux sanguins"],
+  ["Système respiratoire", "Poumons et voies respiratoires"],
+  ["Système digestif", "Bouche, estomac, intestins et digestion"],
+  ["Système nerveux", "Cerveau, moelle épinière et nerfs"],
+  ["Système urinaire", "Reins, uretères et vessie"],
+  ["Système endocrinien", "Glandes et hormones"],
+  ["Système musculaire", "Muscles et mouvements"],
+  ["Système squelettique", "Os, articulations et cartilage"],
+  ["Système immunitaire", "Défenses naturelles de l'organisme"],
+  ["Système reproducteur", "Organes et fonctions reproductives"],
+  ["Peau et système tégumentaire", "Peau, cheveux et ongles"],
+  ["Organes des sens", "Vue, audition, odorat, goût et toucher"]
+];
+
+const starterTopics = {
+  prevention: [
+    "Vaccination et immunisation",
+    "Hygiène et prévention des infections",
+    "Dépistage et examens préventifs",
+    "Santé maternelle et infantile",
+    "Prévention des maladies chroniques",
+    "Santé sexuelle et reproductive"
+  ],
+  nutrition: [
+    "Protéines",
+    "Glucides",
+    "Lipides",
+    "Vitamines",
+    "Minéraux",
+    "Eau et hydratation",
+    "Fibres alimentaires",
+    "Carences nutritionnelles"
+  ],
+  natural: [
+    "Plantes médicinales",
+    "Gingembre",
+    "Ail",
+    "Curcuma",
+    "Menthe",
+    "Moringa",
+    "Précautions et interactions"
+  ]
+};
+
 export default function Home() {
-  const [activeCategory, setActiveCategory] = useState("accueil");
-  const [search, setSearch] = useState("");
-  const [selectedArticle, setSelectedArticle] = useState(null);
+  const [active, setActive] = useState("home");
+  const [query, setQuery] = useState("");
+  const [language, setLanguage] = useState("en");
+  const [results, setResults] = useState([]);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
+  const [searched, setSearched] = useState(false);
 
-  const results = useMemo(() => {
-    const q = search.trim().toLowerCase();
-    return articles.filter(a =>
-      (!q || (a.title + " " + a.summary + " " + a.type + " " +
-      a.sections.map(s => s.join(" ")).join(" ")).toLowerCase().includes(q)) &&
-      (activeCategory === "accueil" || a.category === activeCategory)
-    );
-  }, [search, activeCategory]);
+  async function searchMedical(event) {
+    event.preventDefault();
 
-  const currentCategory = categories.find(c => c.id === activeCategory);
+    if (query.trim().length < 2) {
+      setError("Veuillez saisir au moins deux caractères.");
+      return;
+    }
+
+    setLoading(true);
+    setError("");
+    setResults([]);
+    setSearched(true);
+    setActive("search");
+
+    try {
+      const response = await fetch(
+        `/api/medical-search?q=${encodeURIComponent(query.trim())}&lang=${language}`
+      );
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(data.error || "Recherche indisponible.");
+      }
+
+      setResults(data.results || []);
+    } catch (err) {
+      setError(err.message || "Une erreur est survenue.");
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  function goHome() {
+    setActive("home");
+    setError("");
+  }
+
+  function openSection(id) {
+    setActive(id);
+    setError("");
+  }
+
+  const currentSection = sections.find(item => item.id === active);
 
   return (
-    <main style={{ minHeight: "100vh", background: "#f3f7fa", color: "#122c45", fontFamily: "Arial, sans-serif" }}>
-      <header style={{ background: "#102b46", color: "white", padding: "25px 18px 30px" }}>
-        <div style={{ maxWidth: 1050, margin: "auto" }}>
-          <div style={{ color: "#58d6bd", fontWeight: "bold", letterSpacing: 2, fontSize: 12 }}>ENCYCLOPÉDIE INTERNATIONALE DE LA SANTÉ</div>
-          <h1 style={{ fontSize: 34, margin: "12px 0 5px" }}>MediSavoir</h1>
-          <p style={{ color: "#d9e7ef", margin: "0 0 20px", fontSize: 15 }}>Comprendre sa santé. Préserver sa vie.</p>
-          <p style={{ lineHeight: 1.6, maxWidth: 650, color: "#e6eff5" }}>
-            Une bibliothèque de connaissances pour comprendre le corps humain,
-            découvrir les maladies et apprendre à préserver sa santé.
-          </p>
-          <div style={{ background: "white", borderRadius: 12, padding: 5, display: "flex", marginTop: 22 }}>
-            <input
-              value={search}
-              onChange={e => { setSearch(e.target.value); setSelectedArticle(null); }}
-              placeholder="Rechercher une maladie, un organe, un sujet..."
-              style={{ flex: 1, minWidth: 0, border: 0, outline: 0, padding: 12, fontSize: 14, color: "#122c45" }}
-            />
-            <button onClick={() => setActiveCategory("accueil")} style={{ background: "#13a98d", color: "white", border: 0, borderRadius: 9, padding: "0 15px", fontWeight: "bold" }}>Chercher</button>
+    <main style={{
+      minHeight: "100vh",
+      background: "#f3f8fa",
+      color: "#15334b",
+      fontFamily: "Arial, sans-serif"
+    }}>
+
+      <header style={{
+        background: "#102b46",
+        color: "white",
+        padding: "22px 18px"
+      }}>
+        <div style={{
+          maxWidth: "1050px",
+          margin: "auto"
+        }}>
+          <div
+            onClick={goHome}
+            style={{
+              fontSize: "27px",
+              fontWeight: "bold",
+              color: "#ffffff",
+              cursor: "pointer"
+            }}
+          >
+            Medi<span style={{ color: "#50d3bd" }}>Savoir</span>
           </div>
+
+          <p style={{
+            margin: "7px 0 18px",
+            color: "#d5e5ed"
+          }}>
+            Comprendre sa santé. Préserver sa vie.
+          </p>
+
+          <form onSubmit={searchMedical}>
+            <div style={{
+              display: "flex",
+              gap: "8px",
+              flexWrap: "wrap"
+            }}>
+              <input
+                value={query}
+                onChange={e => setQuery(e.target.value)}
+                placeholder="Rechercher une maladie ou un sujet médical..."
+                aria-label="Recherche médicale"
+                style={{
+                  flex: "1 1 220px",
+                  minWidth: 0,
+                  padding: "14px",
+                  borderRadius: "8px",
+                  border: "none",
+                  fontSize: "15px"
+                }}
+              />
+
+              <button type="submit" disabled={loading} style={{
+                padding: "14px 20px",
+                borderRadius: "8px",
+                border: "none",
+                background: "#50d3bd",
+                color: "#102b46",
+                fontWeight: "bold",
+                cursor: "pointer"
+              }}>
+                {loading ? "Recherche..." : "Rechercher"}
+              </button>
+            </div>
+          </form>
         </div>
       </header>
 
-      <div style={{ maxWidth: 1050, margin: "auto", padding: "22px 16px" }}>
-        <section>
-          <h2 style={{ fontSize: 21 }}>Explorer les rubriques</h2>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(145px,1fr))", gap: 10 }}>
-            {categories.map(c => (
-              <button key={c.id} onClick={() => { setActiveCategory(c.id); setSelectedArticle(null); }}
-                style={{ textAlign: "left", background: activeCategory === c.id ? "#d8f3ed" : "white", border: activeCategory === c.id ? "2px solid #13a98d" : "1px solid #dce6ec", borderRadius: 13, padding: 14, color: "#122c45" }}>
-                <div style={{ fontSize: 25 }}>{c.icon}</div>
-                <strong style={{ display: "block", margin: "8px 0 5px" }}>{c.name}</strong>
-                <span style={{ fontSize: 12, lineHeight: 1.4, color: "#52697b" }}>{c.desc}</span>
-              </button>
-            ))}
-          </div>
-        </section>
+      <nav style={{
+        background: "white",
+        borderBottom: "1px solid #dce7eb",
+        padding: "12px 16px"
+      }}>
+        <div style={{
+          maxWidth: "1050px",
+          margin: "auto",
+          display: "flex",
+          gap: "18px",
+          flexWrap: "wrap"
+        }}>
+          <button onClick={goHome} style={navStyle(active === "home")}>
+            Accueil
+          </button>
 
-        <section style={{ marginTop: 30 }}>
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
-            <div>
-              <h2 style={{ fontSize: 21, marginBottom: 5 }}>{selectedArticle ? selectedArticle.title : currentCategory ? currentCategory.name : search ? "Résultats de recherche" : "Bibliothèque de connaissances"}</h2>
-              <p style={{ color: "#627789", fontSize: 13, marginTop: 0 }}>{selectedArticle ? selectedArticle.type : results.length + " contenu(s) disponible(s) dans ce premier catalogue"}</p>
-            </div>
-            {selectedArticle && <button onClick={() => setSelectedArticle(null)} style={{ border: 0, background: "#dce9ef", borderRadius: 8, padding: "10px 14px", color: "#122c45" }}>← Retour</button>}
-          </div>
+          {sections.map(section => (
+            <button
+              key={section.id}
+              onClick={() => openSection(section.id)}
+              style={navStyle(active === section.id)}
+            >
+              {section.name}
+            </button>
+          ))}
+        </div>
+      </nav>
 
-          {selectedArticle ? (
-            <article style={{ background: "white", borderRadius: 14, padding: 20, border: "1px solid #dce6ec" }}>
-              <p style={{ color: "#52697b", lineHeight: 1.7 }}>{selectedArticle.summary}</p>
-              {selectedArticle.sections.map((s, i) => (
-                <section key={i} style={{ borderTop: "1px solid #e6edf1", paddingTop: 13, marginTop: 13 }}>
-                  <h3 style={{ color: "#087d70", fontSize: 17 }}>{s[0]}</h3>
-                  <p style={{ lineHeight: 1.8, fontSize: 15 }}>{s[1]}</p>
-                </section>
-              ))}
-              <div style={{ background: "#eef5f7", borderRadius: 10, padding: 13, marginTop: 20, fontSize: 13, lineHeight: 1.6 }}>
-                <strong>Références indicatives</strong><br />{selectedArticle.sources}
-              </div>
-            </article>
-          ) : (
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(230px,1fr))", gap: 13 }}>
-              {results.map(a => (
-                <button key={a.id} onClick={() => setSelectedArticle(a)} style={{ textAlign: "left", background: "white", border: "1px solid #dce6ec", borderRadius: 13, padding: 17, color: "#122c45" }}>
-                  <span style={{ color: "#078a79", fontSize: 11, fontWeight: "bold", textTransform: "uppercase" }}>{a.type}</span>
-                  <h3 style={{ margin: "9px 0", fontSize: 18 }}>{a.title}</h3>
-                  <p style={{ fontSize: 13, lineHeight: 1.6, color: "#52697b" }}>{a.summary}</p>
-                  <span style={{ color: "#078a79", fontWeight: "bold", fontSize: 13 }}>Consulter la fiche →</span>
+      <div style={{
+        maxWidth: "1050px",
+        margin: "auto",
+        padding: "25px 16px 50px"
+      }}>
+
+        {active === "home" && (
+          <>
+            <section style={{
+              background: "#e0f3ef",
+              padding: "25px",
+              borderRadius: "14px",
+              marginBottom: "28px"
+            }}>
+              <h1 style={{
+                fontSize: "27px",
+                marginTop: 0
+              }}>
+                Bienvenue sur MediSavoir
+              </h1>
+
+              <p style={{ lineHeight: 1.8 }}>
+                Une plateforme d'éducation à la santé pour
+                comprendre le corps humain, rechercher des
+                informations médicales et découvrir les
+                connaissances scientifiques.
+              </p>
+            </section>
+
+            <h2>Explorer les connaissances médicales</h2>
+
+            <div style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))",
+              gap: "15px"
+            }}>
+              {sections.map(section => (
+                <button
+                  key={section.id}
+                  onClick={() => openSection(section.id)}
+                  style={{
+                    textAlign: "left",
+                    background: "white",
+                    border: "1px solid #dce7eb",
+                    borderRadius: "12px",
+                    padding: "21px",
+                    cursor: "pointer",
+                    color: "#15334b"
+                  }}
+                >
+                  <div style={{ fontSize: "29px" }}>
+                    {section.icon}
+                  </div>
+
+                  <h3>{section.name}</h3>
+
+                  <p style={{
+                    lineHeight: 1.6,
+                    color: "#607783"
+                  }}>
+                    {section.description}
+                  </p>
+
+                  <span style={{
+                    color: "#087e83",
+                    fontWeight: "bold"
+                  }}>
+                    Explorer →
+                  </span>
                 </button>
               ))}
-              {results.length === 0 && <p style={{ background: "white", padding: 18, borderRadius: 12, lineHeight: 1.6 }}>Aucun contenu correspondant dans le catalogue actuel. La maladie ou le sujet peut exister même s'il n'a pas encore été ajouté à la bibliothèque MediSavoir.</p>}
             </div>
-          )}
-        </section>
 
-        <section style={{ marginTop: 28, background: "#e3f3ef", padding: 18, borderRadius: 13 }}>
-          <strong>Une plateforme en développement continu</strong>
-          <p style={{ fontSize: 13, lineHeight: 1.7, marginBottom: 0 }}>
-            Ce catalogue est une première base de démonstration, et non une encyclopédie exhaustive.
-            Les contenus médicaux doivent être enrichis, vérifiés et validés par des professionnels de santé.
+            <section style={{
+              marginTop: "30px",
+              padding: "22px",
+              background: "white",
+              borderRadius: "12px"
+            }}>
+              <h2>Recherche médicale</h2>
+              <p>
+                Saisissez directement le nom d'une maladie,
+                même si elle ne figure pas parmi les sujets
+                présentés sur l'accueil.
+              </p>
+              <p style={{ color: "#607783" }}>
+                Exemples : cancer, Ebola, paludisme,
+                diabète, tuberculose.
+              </p>
+            </section>
+          </>
+        )}
+
+        {active === "body" && (
+          <>
+            <h1>Le corps humain</h1>
+            <p style={{ lineHeight: 1.7 }}>
+              Découvrez l'organisation et le fonctionnement
+              normal des organes et des systèmes du corps humain.
+            </p>
+
+            <div style={gridStyle}>
+              {bodySystems.map((item, index) => (
+                <article key={item[0]} style={cardStyle}>
+                  <h3>{index + 1}. {item[0]}</h3>
+                  <p>{item[1]}</p>
+                </article>
+              ))}
+            </div>
+          </>
+        )}
+
+        {active === "diseases" && (
+          <>
+            <h1>Encyclopédie des maladies</h1>
+            <p style={{ lineHeight: 1.7 }}>
+              Recherchez une maladie par son nom dans les
+              ressources documentaires connectées à MediSavoir.
+            </p>
+
+            <form onSubmit={searchMedical}>
+              <input
+                value={query}
+                onChange={e => setQuery(e.target.value)}
+                placeholder="Nom de la maladie..."
+                style={inputStyle}
+              />
+              <button type="submit" style={buttonStyle}>
+                Rechercher une maladie
+              </button>
+            </form>
+          </>
+        )}
+
+        {["prevention", "nutrition", "natural"].includes(active) && (
+          <>
+            <h1>{currentSection.name}</h1>
+            <p style={{ lineHeight: 1.7 }}>
+              {currentSection.description}
+            </p>
+
+            <div style={gridStyle}>
+              {starterTopics[active].map((topic, index) => (
+                <article key={topic} style={cardStyle}>
+                  <h3>{index + 1}. {topic}</h3>
+                  <p>
+                    Sujet prévu pour la documentation et
+                    l'enrichissement progressif de MediSavoir.
+                  </p>
+                </article>
+              ))}
+            </div>
+          </>
+        )}
+
+        {active === "assistant" && (
+          <>
+            <h1>Assistant santé</h1>
+            <section style={cardStyle}>
+              <h3>Espace éducatif</h3>
+              <p>
+                Cet espace est prévu pour répondre aux questions
+                générales sur la santé à partir de sources fiables.
+              </p>
+              <p>
+                L'assistant conversationnel n'est pas encore
+                connecté. En attendant, utilisez la recherche
+                documentaire de MediSavoir.
+              </p>
+              <button
+                onClick={() => openSection("diseases")}
+                style={buttonStyle}
+              >
+                Consulter l'encyclopédie
+              </button>
+            </section>
+          </>
+        )}
+
+        {active === "search" && (
+          <>
+            <h1>Résultats documentaires</h1>
+
+            <p>
+              Recherche : <strong>{query}</strong>
+            </p>
+
+            <div style={{ marginBottom: "18px" }}>
+              <label htmlFor="language">Langue des documents : </label>
+              <select
+                id="language"
+                value={language}
+                onChange={e => setLanguage(e.target.value)}
+                style={{ padding: "9px", borderRadius: "7px" }}
+              >
+                <option value="en">Anglais</option>
+                <option value="es">Espagnol</option>
+              </select>
+              <button
+                onClick={searchMedical}
+                style={{ ...buttonStyle, marginLeft: "8px" }}
+              >
+                Actualiser
+              </button>
+            </div>
+
+            {loading && <p>Recherche dans les ressources médicales...</p>}
+
+            {error && (
+              <p role="alert" style={{ color: "#b42318" }}>
+                {error}
+              </p>
+            )}
+
+            {!loading && searched && !error && results.length === 0 && (
+              <p>
+                Aucun résultat trouvé dans cette source.
+                Cela ne signifie pas que la maladie ou le sujet
+                n'existe pas.
+              </p>
+            )}
+
+            {results.map((item, index) => (
+              <article key={`${item.url}-${index}`} style={{
+                ...cardStyle,
+                marginBottom: "15px"
+              }}>
+                <h3>{item.title}</h3>
+                <p style={{ lineHeight: 1.7 }}>{item.summary}</p>
+
+                {item.synonyms?.length > 0 && (
+                  <p>
+                    Autres appellations : {item.synonyms.join(", ")}
+                  </p>
+                )}
+
+                <p style={{ color: "#607783", fontSize: "13px" }}>
+                  Source : {item.source}
+                </p>
+
+                {item.url && (
+                  <a
+                    href={item.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      color: "#087e83",
+                      fontWeight: "bold"
+                    }}
+                  >
+                    Lire la documentation originale →
+                  </a>
+                )}
+              </article>
+            ))}
+          </>
+        )}
+
+        <footer style={{
+          marginTop: "35px",
+          padding: "20px",
+          background: "#e5eff2",
+          borderRadius: "12px",
+          lineHeight: 1.7,
+          fontSize: "13px"
+        }}>
+          <strong>MediSavoir — Comprendre sa santé. Préserver sa vie.</strong>
+          <p>
+            Plateforme d'éducation à la santé. Les informations
+            ne remplacent pas une consultation médicale,
+            un diagnostic ou un traitement professionnel.
           </p>
-        </section>
+        </footer>
       </div>
-
-      <footer style={{ background: "#102b46", color: "#dce8ef", padding: 22, textAlign: "center", fontSize: 12, lineHeight: 1.7 }}>
-        <strong style={{ color: "white" }}>MediSavoir</strong><br />
-        Comprendre sa santé. Préserver sa vie.<br />
-        Informations éducatives — ne remplacent pas une consultation médicale.
-      </footer>
     </main>
   );
 }
+
+function navStyle(selected) {
+  return {
+    border: "none",
+    background: selected ? "#e0f3ef" : "transparent",
+    color: selected ? "#087e83" : "#15334b",
+    padding: "8px 4px",
+    fontWeight: selected ? "bold" : "normal",
+    cursor: "pointer"
+  };
+}
+
+const gridStyle = {
+  display: "grid",
+  gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+  gap: "14px"
+};
+
+const cardStyle = {
+  background: "white",
+  border: "1px solid #dce7eb",
+  borderRadius: "12px",
+  padding: "20px"
+};
+
+const inputStyle = {
+  width: "100%",
+  padding: "14px",
+  border: "1px solid #cbd9df",
+  borderRadius: "8px",
+  marginBottom: "12px",
+  fontSize: "16px"
+};
+
+const buttonStyle = {
+  padding: "13px 17px",
+  border: "none",
+  borderRadius: "8px",
+  background: "#087e83",
+  color: "white",
+  fontWeight: "bold",
+  cursor: "pointer"
+};
