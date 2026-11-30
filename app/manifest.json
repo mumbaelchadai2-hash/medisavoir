@@ -1,4 +1,3 @@
-
 {
   "id": "/",
   "name": "MediSavoir - Éducation à la santé",
@@ -11,11 +10,6 @@
   "orientation": "portrait",
   "background_color": "#f3f8fa",
   "theme_color": "#102b46",
-  "categories": [
-    "health",
-    "education",
-    "medical"
-  ],
   "icons": [
     {
       "src": "/icon.svg",
