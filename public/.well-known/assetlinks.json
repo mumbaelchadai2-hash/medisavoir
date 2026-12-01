@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.medisavoir_seven.twa",
+      "sha256_cert_fingerprints": [
+        "6F:6F:3F:BF:4B:2E:3D:C6:A3:52:DF:3A:A9:68:0F:E5:E7:46:BA:1B:68:07:C3:07:6A:C5:CC:65:2D:CA:39:F8"
+      ]
+    }
+  }
+]
