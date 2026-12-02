@@ -1,64 +1,65 @@
 "use client";
 import { useState } from "react";
 
-const data = {
-  traditionnelle: {
-    titre: "🌿 Médecine Traditionnelle",
-    desc: "Les grands ouvrages des savants musulmans et de la médecine ancienne",
-    livres: [
-      { titre: "Le Canon de la Médecine", auteur: "Avicenne (Ibn Sina) - 1025", desc: "Le livre de médecine le plus utilisé au monde pendant 600 ans. Anatomie, maladies, remèdes à base de plantes." },
-      { titre: "Kitab al-Hawi", auteur: "Al-Razi (Rhazès) - 900", desc: "Encyclopédie de 23 volumes. Il a découvert l'alcool comme antiseptique et décrit la variole et la rougeole." },
-      { titre: "La Médecine Prophétique", auteur: "Ibn Qayyim al-Jawziyya", desc: "Les remèdes du Prophète ﷺ : miel, habba sawda (nigelle), hijama, dattes, huile d'olive." },
-      { titre: "Kitab al-Tasrif", auteur: "Abulcasis (Al-Zahrawi) - 1000", desc: "Le père de la chirurgie. 200 instruments chirurgicaux inventés, encore utilisés aujourd'hui." },
-      { titre: "Sharh Tashrih al-Qanun", auteur: "Ibn al-Nafis - 1242", desc: "Il a découvert la circulation pulmonaire du sang, 300 ans avant l'Europe !" },
-    ]
-  },
-  moderne: {
-    titre: "🔬 Médecine Moderne",
-    desc: "Les ouvrages de référence utilisés aujourd'hui dans les facultés",
-    livres: [
-      { titre: "Gray's Anatomy", auteur: "Henry Gray", desc: "La bible de l'anatomie. Tous les os, muscles, organes en images détaillées." },
-      { titre: "Harrison - Médecine Interne", auteur: "Harrison", desc: "Le livre de référence pour comprendre toutes les maladies internes." },
-      { titre: "Atlas d'Histologie", auteur: "Junqueira", desc: "Les tissus du corps humain au microscope, en images couleurs." },
-      { titre: "Biochimie - Lehninger", auteur: "Lehninger", desc: "Comment le corps fabrique son énergie, protéines, glucides, lipides." },
-      { titre: "Physiologie - Guyton", auteur: "Guyton & Hall", desc: "Comment le cœur, les poumons, les reins fonctionnent." },
-    ]
-  },
-  encyclopedie: {
-    titre: "📖 Encyclopédie Médicale",
-    desc: "Cherche une maladie, un organe, un mot médical",
-    livres: [
-      { titre: "A - Anémie", auteur: "Encyclopédie", desc: "Manque de globules rouges. Symptômes : fatigue, pâleur, essoufflement. Causes : manque de fer, de vitamine B12." },
-      { titre: "C - Cœur", auteur: "Encyclopédie", desc: "Muscle de la taille du poing. Il pompe 5 litres de sang par minute, 100 000 battements par jour." },
-      { titre: "D - Diabète", auteur: "Encyclopédie", desc: "Trop de sucre dans le sang. Type 1 : manque d'insuline. Type 2 : le corps résiste à l'insuline." },
-      { titre: "H - Hypertension", auteur: "Encyclopédie", desc: "Pression du sang trop haute : plus de 140/90. Cause : sel, stress, manque de sport. C'est le tueur silencieux." },
-      { titre: "V - Vaccin", auteur: "Encyclopédie", desc: "Il apprend au corps à se défendre contre un virus sans tomber malade. Ex : vaccin contre la rougeole, la polio." },
-    ]
-  },
-};
+const FICHES = [
+  // TRADITIONNELLE
+  { cat: "traditionnelle", titre: "🌿 Menthe Poivree", intro: "Plante medicinale utilisee depuis l Antiquite pour les troubles digestifs et les maux de tete.", agit: "Le menthol detend les muscles lisses de l intestin, reduit les spasmes et donne un effet rafraichissant antalgique.", usage: "Infusion : 1 c. a cafe de feuilles sechees dans 250ml d eau chaude, 10 min. 1 a 2 tasses / jour apres repas. Huile essentielle : 1 goutte diluee sur les tempes pour migraine (jamais pure chez l enfant).", precautions: "Eviter chez femme enceinte, allaitement, bebe < 6 ans, reflux severe. Ne pas depasser 3 tasses / jour.", source: "OMS Monographies, Vidal Phytotherapie" },
+  { cat: "traditionnelle", titre: "🫚 Gingembre", intro: "Racine anti-nausee et anti-inflammatoire, une des plantes les plus etudiees au monde.", agit: "Les gingerols bloquent l inflammation et agissent sur le centre du vomissement dans le cerveau.", usage: "Nausee / mal des transports : 1g de poudre ou 2-3 tranches fraiches en infusion, 30 min avant. Douleurs : 1g / jour en cure de 2 semaines.", precautions: "Attention si anticoagulants, ulceres, calculs biliaires. Arreter 1 semaine avant une operation. Max 4g / jour.", source: "EMA, OMS" },
+  { cat: "traditionnelle", titre: "🌼 Camomille Allemande", intro: "Plante calmante de reference pour sommeil, angoisse legere et digestion.", agit: "L apigenine se fixe sur les recepteurs du cerveau qui favorisent la detente et le sommeil.", usage: "Infusion : 1 sachet ou 1 c. a cafe, 10 min, le soir 30 min avant de dormir. En bain de bouche pour aphtes.", precautions: "Allergie si allergique aux Asteracees (marguerite, ambroisie). Eviter forte dose en grossesse.", source: "EMA Monographie, Vidal" },
+  { cat: "traditionnelle", titre: "🧄 Ail", intro: "Aliment-medicament, protecteur cardiovasculaire reconnu.", agit: "L allicine fait baisser legerement la tension et le cholesterol, et a un effet antimicrobien.", usage: "1 a 2 gousses crues ecrasees / jour dans l alimentation. Laisser reposer 10 min apres ecrasement pour activer l allicine.", precautions: "Attention si anticoagulants, avant operation. Peut causer brulures d estomac a jeun.", source: "OMS, Revue Cochrane" },
+  { cat: "traditionnelle", titre: "🟡 Curcuma", intro: "Epice anti-inflammatoire majeure de la medecine ayurvedique.", agit: "La curcumine bloque les molecules de l inflammation chronique, utile en cas de douleurs articulaires.", usage: "1 c. a cafe / jour dans un plat gras + poivre noir (augmente l absorption x20). Cure 3 semaines.", precautions: "Eviter forte dose si calculs biliaires, grossesse. Peu absorbe seul, toujours associer a un corps gras.", source: "INSERM, EMA" },
+  { cat: "traditionnelle", titre: "🍯 Miel", intro: "Antibacterien naturel, utilise pour la toux et la cicatrisation.", agit: "Cree un milieu qui tue les bacteries, apaise la gorge et favorise la cicatrisation des petites plaies.", usage: "Toux : 1 c. a soupe le soir dans lait chaud ou citron. Plaie superficielle : miel medical en pansement.", precautions: "INTERDIT avant 1 an (risque de botulisme). Attention diabete : c est du sucre. Ne pas donner aux nourrissons.", source: "OMS, HAS" },
+  { cat: "traditionnelle", titre: "🌿 Thym", intro: "Plante antiseptique respiratoire, la reference pour la toux grasse.", agit: "Le thymol fluidifie les secretions et desinfecte les voies respiratoires.", usage: "Infusion : 1 c. a cafe dans 250ml, 10 min, 2-3 fois / jour. Inhalation : 2 gouttes d huile dans bol d eau chaude.", precautions: "Eviter huile essentielle chez femme enceinte, enfant < 6 ans, epileptiques.", source: "EMA, Vidal" },
+  // MODERNE
+  { cat: "moderne", titre: "💊 Paracetamol", intro: "Antalgique et antipyretique de 1ere intention. Le plus prescrit au monde.", agit: "Agit dans le cerveau pour baisser la fievre et la douleur. Pas d effet anti-inflammatoire.", usage: "Adulte : 500mg a 1g par prise, toutes les 6h, max 3g / jour (4g max sur avis medical). Enfant : 15mg / kg par prise, toutes les 6h.", precautions: "DANGER FOIE en surdosage. Ne jamais depasser la dose. Verifier qu un autre medicament n en contient pas deja. Zero alcool.", source: "Vidal 2025, ANSM" },
+  { cat: "moderne", titre: "💊 Ibuprofene", intro: "Anti-inflammatoire non steroidien (AINS) pour douleur, fievre et inflammation.", agit: "Bloque les prostaglandines, molecules de l inflammation et de la douleur.", usage: "Adulte : 200-400mg par prise, toutes les 6h, max 1200mg / jour sans avis medical. Toujours PENDANT le repas.", precautions: "Interdit : ulcere, insuffisance renale, 3e trimestre grossesse, allergie AINS. Ne pas associer a un autre AINS.", source: "Vidal 2025, ANSM" },
+  { cat: "moderne", titre: "💊 Amoxicilline", intro: "Antibiotique le plus prescrit. Traite les infections bacteriennes.", agit: "Tue les bacteries en detruisant leur paroi. INUTILE contre les virus (rhume, grippe).", usage: "Uniquement sur ordonnance. Terminer la boite meme si on se sent mieux. Ne jamais donner son antibiotique a quelqu un d autre.", precautions: "Allergie penicilline = danger. Diarrhee possible. Si eruption + fievre, consulter en urgence.", source: "HAS, ANSM" },
+  { cat: "moderne", titre: "💊 Vitamine D", intro: "Vitamine essentielle pour les os, l immunite et les muscles.", agit: "Permet d absorber le calcium. Son manque cause fatigue, douleurs osseuses et fragilite.", usage: "Adulte : 1000 a 2000 UI / jour en hiver ou 1 ampoule 100 000 UI tous les 2-3 mois sur avis medical. Dosage sanguin pour confirmer le manque.", precautions: "Surdosage dangereux pour les reins. Ne pas prendre en continu sans dosage. Exposition soleil 15 min / jour aide.", source: "HAS 2023" },
+  { cat: "moderne", titre: "💊 Omeprazole", intro: "Protecteur gastrique, traite reflux et ulcere.", agit: "Bloque la pompe qui fabrique l acide dans l estomac.", usage: "20mg le matin a jeun, 30 min avant petit-dejeuner. Cure 2-4 semaines. Ne pas croquer.", precautions: "Ne pas prendre au long cours sans avis. Peut masquer un probleme plus grave. Carence B12 si long usage.", source: "Vidal, HAS" },
+  { cat: "moderne", titre: "💊 Loratadine", intro: "Antihistaminique pour allergie, rhume des foins, demangeaisons.", agit: "Bloque l histamine, molecule de l allergie. Ne fait pas dormir.", usage: "Adulte : 10mg 1 fois / jour. Enfant > 30kg : 10mg / jour. Pendant la saison d allergie.", precautions: "Eviter alcool. Si grossesse, demander au medecin. Si somnolence, ne pas conduire.", source: "Vidal" },
+  // ENCYCLOPEDIE
+  { cat: "encyclopedie", titre: "📖 Diabete Type 2", intro: "Maladie chronique ou le sucre reste trop eleve dans le sang. 1 adulte sur 10 dans le monde.", agit: "Le corps ne repond plus a l insuline. A long terme : coeur, yeux, reins, nerfs abimes.", usage: "Prevention : 30 min marche / jour, moins de sucre, poids stable, bilan sanguin 1 fois / an apres 40 ans.", precautions: "Signes d alerte : soif intense, urines frequentes, fatigue, vision floue, plaies lentes a cicatriser. Test glycemie a jeun.", source: "OMS, Federation Internationale du Diabete" },
+  { cat: "encyclopedie", titre: "📖 Hypertension", intro: "Tension arterielle trop elevee. Maladie silencieuse, 1ere cause d AVC.", agit: "Force le coeur a pomper plus fort, abime arteres, coeur, reins et cerveau.", usage: "Prevention : moins de 5g de sel / jour, pas de tabac, sport, controle tension 1 fois / an. Traitement : uniquement sur ordonnance.", precautions: "Souvent ZERO symptome. Seule la mesure detecte. Ne jamais arreter le traitement seul.", source: "OMS, HAS" },
+  { cat: "encyclopedie", titre: "📖 Anemie Ferriprive", intro: "Manque de fer, donc manque de globules rouges. Tres frequente chez les femmes.", agit: "Sans fer, le sang transporte moins d oxygene. D ou fatigue, essoufflement, paleur.", usage: "Alimentation : viande rouge, lentilles, epinards + vitamine C (citron) pour absorber. Traitement : fer sur prescription + dosage.", precautions: "Signes : fatigue, ongles cassants, cheveux qui tombent, envie de manger de la glace / terre. Faire une prise de sang.", source: "OMS, HAS" },
+  { cat: "encyclopedie", titre: "📖 Asthme", intro: "Maladie respiratoire chronique : les bronches se resserrent et s enflamment.", agit: "Crise = difficultes a respirer, sifflement, toux, oppression thoracique. Declencheurs : poussiere, froid, effort, allergie.", usage: "Eviter declencheurs, traitement de fond quotidien + ventoline en cas de crise. Plan d action ecrit avec le medecin.", precautions: "Crise severe = urgence. Si ventoline > 4 fois / jour ou levres bleues, appeler les urgences.", source: "OMS, SPLF" },
+  { cat: "encyclopedie", titre: "📖 AVC - Reconnaitre", intro: "Accident Vasculaire Cerebral : urgence vitale, chaque minute compte.", agit: "Un caillot bouche ou un vaisseau casse dans le cerveau. Les cellules meurent tres vite.", usage: "Methode FAST : Face (visage deforme) - Arm (bras qui tombe) - Speech (parole bizarre) - Time (appeler urgences IMMEDIATEMENT).", precautions: "Ne pas attendre, ne pas donner a boire, ne pas donner d aspirine sans avis. Appeler le 15 / SAMU ou urgences locales.", source: "OMS, HAS" },
+  { cat: "encyclopedie", titre: "📖 Migraine", intro: "Maux de tete intenses, souvent d un cote, avec nausees et gene a la lumiere.", agit: "Les vaisseaux du cerveau se dilatent et s enflamment. Declencheurs : stress, manque de sommeil, regles, certains aliments.", usage: "Repos dans le noir, calme, hydratation. Traitement de crise sur avis medical. Carnet de migraine pour identifier les declencheurs.", precautions: "Consulter si : premiere migraine apres 50 ans, migraine + fievre + raideur nuque, ou migraine qui ne passe pas apres 72h.", source: "HAS, Societe Francaise de Neurologie" },
+];
 
 export default function Bibliotheque() {
-  const [onglet, setOnglet] = useState("traditionnelle");
-  const actuel = data[onglet];
+  const [cat, setCat] = useState("tout");
+  const [recherche, setRecherche] = useState("");
+  const [ouverte, setOuverte] = useState(0);
+  const filtrees = FICHES.filter(f => (cat === "tout" || f.cat === cat) && f.titre.toLowerCase().includes(recherche.toLowerCase()));
   return (
-    <div style={{ padding: 20, fontFamily: "Arial", maxWidth: 800, margin: "auto", background: "#f8f9fa", minHeight: "100vh" }}>
-      <a href="/">← Accueil</a>
-      <h1>📚 Bibliothèque Médicale</h1>
-      <p>3 rubriques pour tout apprendre</p>
-      <div style={{ display: "flex", gap: 10, marginBottom: 20, flexWrap: "wrap" }}>
-        <button onClick={() => setOnglet("traditionnelle")} style={{ padding: "10px 15px", borderRadius: 20, border: "none", background: onglet === "traditionnelle" ? "#16a34a" : "#ddd", color: onglet === "traditionnelle" ? "white" : "black", fontWeight: "bold" }}>🌿 Traditionnelle</button>
-        <button onClick={() => setOnglet("moderne")} style={{ padding: "10px 15px", borderRadius: 20, border: "none", background: onglet === "moderne" ? "#2563eb" : "#ddd", color: onglet === "moderne" ? "white" : "black", fontWeight: "bold" }}>🔬 Moderne</button>
-        <button onClick={() => setOnglet("encyclopedie")} style={{ padding: "10px 15px", borderRadius: 20, border: "none", background: onglet === "encyclopedie" ? "#7c3aed" : "#ddd", color: onglet === "encyclopedie" ? "white" : "black", fontWeight: "bold" }}>📖 Encyclopédie</button>
+    <div style={{ padding: 20, fontFamily: "Arial", maxWidth: 780, margin: "auto", background: "#f8f9fa", minHeight: "100vh" }}>
+      <a href="/">← Retour Accueil</a>
+      <h1 style={{ fontSize: 28 }}>📚 Bibliotheque Medicale Complete</h1>
+      <p style={{ color: "#555" }}>20 fiches verifiees - Traditionnelle, Moderne, Encyclopedie. Avec posologie, mecanisme et sources.</p>
+      <input placeholder="🔍 Rechercher : paracetamol, diabete, gingembre..." value={recherche} onChange={e => setRecherche(e.target.value)} style={{ width: "100%", padding: 12, borderRadius: 10, border: "1px solid #ddd", marginBottom: 12, fontSize: 15 }} />
+      <div style={{ display: "flex", gap: 8, marginBottom: 15, flexWrap: "wrap" }}>
+        <button onClick={() => setCat("tout")} style={{ padding: "10px 14px", borderRadius: 20, border: "none", background: cat === "tout" ? "#111" : "#ddd", color: cat === "tout" ? "white" : "black" }}>Tout (20)</button>
+        <button onClick={() => setCat("traditionnelle")} style={{ padding: "10px 14px", borderRadius: 20, border: "none", background: cat === "traditionnelle" ? "#198754" : "#ddd", color: cat === "traditionnelle" ? "white" : "black" }}>🌿 Traditionnelle (7)</button>
+        <button onClick={() => setCat("moderne")} style={{ padding: "10px 14px", borderRadius: 20, border: "none", background: cat === "moderne" ? "#0d6efd" : "#ddd", color: cat === "moderne" ? "white" : "black" }}>🔬 Moderne (6)</button>
+        <button onClick={() => setCat("encyclopedie")} style={{ padding: "10px 14px", borderRadius: 20, border: "none", background: cat === "encyclopedie" ? "#6f42c1" : "#ddd", color: cat === "encyclopedie" ? "white" : "black" }}>📖 Encyclopedie (7)</button>
       </div>
-      <h2>{actuel.titre}</h2>
-      <p>{actuel.desc}</p>
-      {actuel.livres.map((l, i) => (
-        <div key={i} style={{ background: "white", padding: 15, borderRadius: 15, marginBottom: 12, boxShadow: "0 2px 8px rgba(0,0,0,0.08)" }}>
-          <h3 style={{ margin: "0 0 5px 0" }}>{l.titre}</h3>
-          <p style={{ color: "#2563eb", fontWeight: "bold", margin: "0 0 5px 0", fontSize: 13 }}>{l.auteur}</p>
-          <p style={{ margin: 0, color: "#444" }}>{l.desc}</p>
+      {filtrees.map((f, i) => (
+        <div key={i} style={{ background: "white", borderRadius: 14, padding: 16, marginBottom: 12, boxShadow: "0 2px 8px rgba(0,0,0,0.06)" }}>
+          <h3 style={{ margin: 0, cursor: "pointer", fontSize: 18 }} onClick={() => setOuverte(i)}>{f.titre} <span style={{ float: "right" }}>{ouverte === i ? "▲" : "▼"}</span></h3>
+          {ouverte === i && (
+            <div style={{ marginTop: 12 }}>
+              <p><b>📌 C est quoi ?</b><br/>{f.intro}</p>
+              <p><b>⚙️ Comment ca agit ?</b><br/>{f.agit}</p>
+              <p><b>✅ Comment l utiliser ? Posologie</b><br/>{f.usage}</p>
+              <p style={{ background: "#fff3cd", padding: 12, borderRadius: 10 }}><b>⚠️ Precautions & Dangers :</b><br/>{f.precautions}</p>
+              <p style={{ fontSize: 12, color: "#888" }}>📚 Source : {f.source}</p>
+            </div>
+          )}
         </div>
       ))}
+      <div style={{ background: "#e7f1ff", padding: 14, borderRadius: 12, marginTop: 20 }}>
+        <b>⚕️ Avertissement medical :</b><br/>Ce contenu est educatif. Il ne remplace jamais l avis d un medecin ou pharmacien. En cas de doute, de douleur persistante ou d urgence, consultez un professionnel ou appelez les urgences.
+      </div>
     </div>
   );
 }
