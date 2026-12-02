@@ -16,13 +16,11 @@ export default function Cours() {
   const [ouvert, setOuvert] = useState(null);
   const [reponses, setReponses] = useState({});
   const [scores, setScores] = useState({});
-
   function verifier(id, choix) {
     const m = modules.find((x) => x.id === id);
     setReponses({ ...reponses, [id]: choix });
     setScores({ ...scores, [id]: choix === m.quiz.reponse ? "✅ Bravo ! Bonne réponse !" : "❌ Pas encore, réessaie !" });
   }
-
   return (
     <div className="min-h-screen bg-gray-50 pb-20">
       <div className="bg-gradient-to-r from-blue-600 to-purple-600 text-white p-6 rounded-b-3xl">
@@ -35,26 +33,19 @@ export default function Cours() {
           <div key={m.id} className={`bg-gradient-to-r ${m.couleur} text-white p-5 rounded-3xl shadow`}>
             <div className="flex items-center gap-3">
               <span className="text-4xl">{m.emoji}</span>
-              <div>
-                <p className="font-bold text-lg">Module {i + 1} : {m.titre}</p>
-                <p className="text-sm opacity-90">{m.desc}</p>
-              </div>
+              <div><p className="font-bold text-lg">Module {i + 1} : {m.titre}</p><p className="text-sm opacity-90">{m.desc}</p></div>
             </div>
             {ouvert === m.id ? (
               <div className="mt-4 bg-white text-gray-800 rounded-2xl p-4">
                 {m.cours.map((c, idx) => (<p key={idx} className="mb-2">• {c}</p>))}
                 <div className="mt-4 bg-purple-50 p-3 rounded-xl">
                   <p className="font-bold">📝 Quiz : {m.quiz.q}</p>
-                  {m.quiz.options.map((op, oi) => (
-                    <button key={oi} onClick={() => verifier(m.id, oi)} className={`block w-full text-left mt-2 p-2 rounded-lg border ${reponses[m.id] === oi ? "bg-purple-600 text-white" : "bg-white"}`}>{op}</button>
-                  ))}
+                  {m.quiz.options.map((op, oi) => (<button key={oi} onClick={() => verifier(m.id, oi)} className={`block w-full text-left mt-2 p-2 rounded-lg border ${reponses[m.id] === oi ? "bg-purple-600 text-white" : "bg-white"}`}>{op}</button>))}
                   {scores[m.id] && <p className="mt-2 font-bold">{scores[m.id]}</p>}
                 </div>
                 <button onClick={() => setOuvert(null)} className="mt-3 text-sm font-bold text-purple-600">Fermer ↑</button>
               </div>
-            ) : (
-              <button onClick={() => setOuvert(m.id)} className="mt-3 bg-white text-gray-800 px-4 py-2 rounded-full font-bold text-sm">Ouvrir le cours →</button>
-            )}
+            ) : (<button onClick={() => setOuvert(m.id)} className="mt-3 bg-white text-gray-800 px-4 py-2 rounded-full font-bold text-sm">Ouvrir le cours →</button>)}
           </div>
         ))}
       </div>
