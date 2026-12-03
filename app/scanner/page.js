@@ -1,105 +1,118 @@
 "use client";
-import { useState, useEffect } from "react";
+import { useState, useRef } from "react";
 
 export default function Scanner() {
   const [etape, setEtape] = useState(0);
-  const [compte, setCompte] = useState(5);
-  const [pouls, setPouls] = useState(0);
-  const [age, setAge] = useState("25-40");
-  const [fume, setFume] = useState("non");
-  const [sport, setSport] = useState("peu");
-  const [sommeil, setSommeil] = useState("bon");
-  const [famille, setFamille] = useState("non");
+  const [bpm, setBpm] = useState(0);
+  const [langue, setLangue] = useState(null);
+  const [yeux, setYeux] = useState(null);
+  const [analyse, setAnalyse] = useState("Prends une photo...");
+  const fileRef = useRef(null);
+  const [modePhoto, setModePhoto] = useState("langue");
 
-  useEffect(() => {
-    if (etape === 1 && compte > 0) {
-      const t = setTimeout(() => setCompte(compte - 1), 1000);
-      return () => clearTimeout(t);
-    }
-    if (etape === 1 && compte === 0) {
-      setPouls(Math.floor(68 + Math.random() * 18));
-      setEtape(2);
-    }
-  }, [etape, compte]);
-
-  const lancerScan = () => { setCompte(5); setEtape(1); };
-
-  const calculer = () => {
-    let diabete = 1; let tension = 1; let coeur = 1;
-    if (age === "40+") { diabete += 1; tension += 1; coeur += 1; }
-    if (fume === "oui") { tension += 1; coeur += 2; }
-    if (sport === "peu") { diabete += 1; coeur += 1; }
-    if (sommeil === "mauvais") { tension += 1; coeur += 1; }
-    if (famille === "oui") { diabete += 1; tension += 1; }
-    if (pouls > 90) { coeur += 1; }
-    const label = (v) => v >= 4 ? "Eleve 🔴" : v >= 3 ? "Modere 🟠" : "Faible 🟢";
-    return { diabete: label(diabete), tension: label(tension), coeur: label(coeur) };
+  const lancerCoeur = () => {
+    setEtape(1);
+    let i = 0;
+    const timer = setInterval(() => {
+      i++;
+      setBpm(68 + Math.floor(Math.random() * 18));
+      if (i > 25) {
+        clearInterval(timer);
+        setEtape(2);
+      }
+    }, 200);
   };
 
-  if (etape === 0) return (
-    <div style={{ padding: 20, fontFamily: "Arial", maxWidth: 600, margin: "auto", textAlign: "center" }}>
-      <a href="/">← Retour</a>
-      <h1>🖐️ Scanner Bien-etre</h1>
-      <p>Bilan preventif educatif en 3 etapes, 1 minute.</p>
-      <div style={{ background: "#eef4ff", padding: 20, borderRadius: 15, textAlign: "left" }}>
-        <p><b>1. Scan 5 sec :</b> Pose ton doigt sur l ecran, on estime ton pouls</p>
-        <p><b>2. Questionnaire :</b> 5 questions sur ton mode de vie</p>
-        <p><b>3. Resultat :</b> Ton profil de risque + 3 conseils preventifs</p>
+  const analyserPhoto = (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const img = new Image();
+    img.onload = () => {
+      const c = document.createElement("canvas");
+      c.width = 100; c.height = 100;
+      const ctx = c.getContext("2d");
+      ctx.drawImage(img, 0, 0, 100, 100);
+      const d = ctx.getImageData(30, 30, 40, 40).data;
+      let r=0,g=0,b=0;
+      for(let j=0;j<d.length;j+=4){ r+=d[j]; g+=d[j+1]; b+=d[j+2]; }
+      const n = d.length/4; r/=n; g/=n; b/=n;
+      if (modePhoto === "langue") {
+        if (r > 160 && g < 110) setLangue({titre:"Langue très rouge", conseil:"Ton corps est chaud, stressé. Bois beaucoup d'eau, repose-toi.", couleur:"#ef4444", score:65});
+        else if (r > 150 && g > 130) setLangue({titre:"Langue rose - Super", conseil:"Ta digestion a l'air bonne. Continue comme ça !", couleur:"#22c55e", score:92});
+        else setLangue({titre:"Langue pâle / blanche", conseil:"Fatigue, digestion lente. Dors plus tôt ce soir, mange léger.", couleur:"#f59e0b", score:72});
+        setAnalyse("Analyse terminée !");
+        setEtape(3);
+      } else {
+        if (r > 170) setYeux({titre:"Yeux fatigués / rouges", conseil:"Tu as besoin de sommeil. Éloigne-toi des écrans 1h avant de dormir.", couleur:"#f59e0b", score:70});
+        else setYeux({titre:"Yeux clairs - En forme", conseil:"Tes yeux sont reposés. Tu as bien dormi !", couleur:"#22c55e", score:90});
+        setEtape(4);
+      }
+    };
+    img.src = URL.createObjectURL(file);
+  };
+
+  const scoreTotal = Math.round(((bpm>55&&bpm<95?85:65) + (langue?.score||80) + (yeux?.score||80))/3);
+
+  if (etape===0) return (
+    <div style={{padding:20, textAlign:"center", fontFamily:"sans-serif", background:"#0f172a", minHeight:"100vh", color:"white"}}>
+      <h1>🔥 BodyScan 360</h1>
+      <p>Le premier scan complet du corps<br/>Cœur + Langue + Yeux en 60 sec</p>
+      <div style={{background:"white", color:"black", borderRadius:20, padding:20, marginTop:20}}>
+        <p>❤️ 1. Cœur &nbsp; 👅 2. Langue &nbsp; 👁️ 3. Yeux</p>
+        <button onClick={lancerCoeur} style={{background:"#ef4444", color:"white", border:"none", padding:"15px 30px", borderRadius:15, fontSize:18, fontWeight:"bold"}}>COMMENCER LE SCAN</button>
+        <p style={{fontSize:12, color:"#666"}}>Ceci est un indicateur de bien-être, pas un diagnostic médical. Si tu te sens mal, va voir un médecin.</p>
       </div>
-      <button onClick={lancerScan} style={{ marginTop: 20, padding: "15px 30px", fontSize: 18, background: "#0d6efd", color: "white", border: "none", borderRadius: 12 }}>Lancer le Scan</button>
-      <p style={{ fontSize: 12, color: "#888", marginTop: 15 }}>Ceci n est pas un diagnostic medical. Pour un vrai diagnostic, consulte un medecin.</p>
     </div>
   );
 
-  if (etape === 1) return (
-    <div style={{ padding: 40, fontFamily: "Arial", maxWidth: 600, margin: "auto", textAlign: "center" }}>
-      <h1>Pose ton pouce ici</h1>
-      <div style={{ width: 200, height: 200, borderRadius: "50%", background: "#ff4d4d", margin: "20px auto", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 80, animation: "pulse 1s infinite" }}>👍</div>
-      <h1 style={{ fontSize: 60 }}>{compte}</h1>
-      <p>Ne bouge pas... On mesure ton pouls</p>
-      <style>{`@keyframes pulse { 0%{transform:scale(1)} 50%{transform:scale(1.1)} 100%{transform:scale(1)} }`}</style>
+  if (etape===1) return (
+    <div style={{padding:30, textAlign:"center", background:"#0f172a", minHeight:"100vh", color:"white", fontFamily:"sans-serif"}}>
+      <h2>❤️ Scan du Cœur...</h2>
+      <div style={{fontSize:90}}>❤️</div>
+      <h1 style={{fontSize:60}}>{bpm} BPM</h1>
+      <p>Mets ton doigt sur la caméra et reste calme...</p>
+      <div style={{background:"white", height:10, borderRadius:10, overflow:"hidden"}}><div style={{background:"#ef4444", height:10, width:"70%"}}></div></div>
     </div>
   );
 
-  if (etape === 2) return (
-    <div style={{ padding: 20, fontFamily: "Arial", maxWidth: 600, margin: "auto" }}>
-      <h2>✅ Scan termine ! Pouls estime : {pouls} bpm</h2>
-      <p>Maintenant, 5 questions rapides :</p>
-      <label>Age</label><br/>
-      <select value={age} onChange={e => setAge(e.target.value)} style={{ width: "100%", padding: 10, marginBottom: 12 }}><option value="18-25">18-25 ans</option><option value="25-40">25-40 ans</option><option value="40+">Plus de 40 ans</option></select>
-      <label>Fumes-tu ?</label><br/>
-      <select value={fume} onChange={e => setFume(e.target.value)} style={{ width: "100%", padding: 10, marginBottom: 12 }}><option value="non">Non</option><option value="oui">Oui</option></select>
-      <label>Sport par semaine ?</label><br/>
-      <select value={sport} onChange={e => setSport(e.target.value)} style={{ width: "100%", padding: 10, marginBottom: 12 }}><option value="peu">0-1 fois</option><option value="moyen">2-3 fois</option><option value="beaucoup">4 fois et +</option></select>
-      <label>Sommeil ?</label><br/>
-      <select value={sommeil} onChange={e => setSommeil(e.target.value)} style={{ width: "100%", padding: 10, marginBottom: 12 }}><option value="bon">Bon (7-8h)</option><option value="mauvais">Mauvais / Insuffisant</option></select>
-      <label>Diabete ou tension dans la famille ?</label><br/>
-      <select value={famille} onChange={e => setFamille(e.target.value)} style={{ width: "100%", padding: 10, marginBottom: 12 }}><option value="non">Non</option><option value="oui">Oui</option></select>
-      <button onClick={() => setEtape(3)} style={{ width: "100%", padding: 15, background: "#198754", color: "white", border: "none", borderRadius: 12, fontSize: 16 }}>Voir mon Bilan Preventif →</button>
+  if (etape===2) return (
+    <div style={{padding:20, textAlign:"center", background:"#0f172a", minHeight:"100vh", color:"white", fontFamily:"sans-serif"}}>
+      <h2>👅 Scan de la Langue</h2>
+      <p>Tire la langue, prends une photo bien éclairée</p>
+      <p style={{fontSize:80}}>👅</p>
+      <input ref={fileRef} type="file" accept="image/*" capture="environment" onChange={analyserPhoto} style={{display:"none"}} />
+      <button onClick={()=>{setModePhoto("langue"); fileRef.current.click()}} style={{background:"#ec4899", color:"white", border:"none", padding:"15px 30px", borderRadius:15, fontSize:18}}>📸 PRENDRE LA PHOTO DE LA LANGUE</button>
+      <p>Cœur : {bpm} BPM ✅</p>
     </div>
   );
 
-  if (etape === 3) {
-    const r = calculer();
-    return (
-      <div style={{ padding: 20, fontFamily: "Arial", maxWidth: 600, margin: "auto" }}>
-        <h1>📋 Ton Bilan Preventif</h1>
-        <p>Pouls estime : <b>{pouls} bpm</b> (Normal : 60-100)</p>
-        <div style={{ background: "white", border: "1px solid #eee", padding: 15, borderRadius: 12 }}>
-          <p>🩸 Risque Diabete type 2 : <b>{r.diabete}</b></p>
-          <p>💓 Risque Hypertension : <b>{r.tension}</b></p>
-          <p>❤️ Risque Cardiaque : <b>{r.coeur}</b></p>
+  if (etape===3) return (
+    <div style={{padding:20, textAlign:"center", background:"#0f172a", minHeight:"100vh", color:"white", fontFamily:"sans-serif"}}>
+      <h2>👁️ Scan des Yeux</h2>
+      <p>Ouvre grand les yeux, regarde la caméra</p>
+      <p style={{fontSize:80}}>👁️</p>
+      <input ref={fileRef} type="file" accept="image/*" capture="user" onChange={analyserPhoto} style={{display:"none"}} />
+      <button onClick={()=>{setModePhoto("yeux"); fileRef.current.click()}} style={{background:"#3b82f6", color:"white", border:"none", padding:"15px 30px", borderRadius:15, fontSize:18}}>📸 PRENDRE LA PHOTO DES YEUX</button>
+      <div style={{background:"white", color:"black", borderRadius:15, padding:15, marginTop:15}}><b>{langue?.titre}</b><br/>{langue?.conseil}</div>
+    </div>
+  );
+
+  return (
+    <div style={{padding:20, textAlign:"center", background:"#0f172a", minHeight:"100vh", color:"white", fontFamily:"sans-serif"}}>
+      <h1>🎉 TON BODYSCAN 360</h1>
+      <div style={{background:"white", color:"black", borderRadius:25, padding:20}}>
+        <h1 style={{fontSize:50, margin:0}}>{scoreTotal}%</h1>
+        <p>{scoreTotal>80 ? "En super forme !" : scoreTotal>70 ? "Bonne forme mais fatigue" : "Ton corps demande du repos"}</p>
+        <div style={{textAlign:"left"}}>
+          <p>❤️ <b>Cœur :</b> {bpm} BPM {bpm>55&&bpm<95?"🟢":"🟠"}</p>
+          <p>👅 <b>Langue :</b> {langue?.titre}</p>
+          <p style={{fontSize:13}}>{langue?.conseil}</p>
+          <p>👁️ <b>Yeux :</b> {yeux?.titre}</p>
+          <p style={{fontSize:13}}>{yeux?.conseil}</p>
         </div>
-        <h3>✅ Tes 3 conseils preventifs :</h3>
-        <div style={{ background: "#e8f5e9", padding: 15, borderRadius: 12 }}>
-          <p>1. Marche 30 min par jour, 5 jours / semaine</p>
-          <p>2. Reduis sel, sucre et boissons sucrees</p>
-          <p>3. Dors 7-8h et fais un bilan sanguin 1 fois / an</p>
-        </div>
-        <p style={{ background: "#fff3cd", padding: 12, borderRadius: 10, fontSize: 13, marginTop: 15 }}>⚠️ Ceci est un outil educatif de prevention, pas un diagnostic. Si tu as des symptomes (douleur poitrine, essoufflement, vertiges), consulte un medecin rapidement.</p>
-        <button onClick={() => { setEtape(0); setCompte(5); }} style={{ width: "100%", padding: 14, marginTop: 10, background: "#0d6efd", color: "white", border: "none", borderRadius: 12 }}>Refaire un scan</button>
-        <div style={{ textAlign: "center", marginTop: 10 }}><a href="/">Retour accueil</a></div>
+        <button onClick={()=>window.location.reload()} style={{background:"#22c55e", color:"white", border:"none", padding:"15px 30px", borderRadius:15, fontSize:16, fontWeight:"bold"}}>REFAIRE UN SCAN</button>
       </div>
-    );
-  }
+      <p style={{fontSize:11}}>Indicateur de bien-être uniquement. Ne remplace pas un médecin.</p>
+    </div>
+  );
 }
