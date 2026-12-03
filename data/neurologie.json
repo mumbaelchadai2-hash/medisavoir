@@ -1,0 +1,27 @@
+[
+  {
+    "id": "migraine",
+    "nom": "Migraine",
+    "synonymes": ["mal de tête", "céphalée", "migraine avec aura", "headache", "dolor de cabeza"],
+    "chapitre_cim11": "Maladies du système nerveux",
+    "code_cim11": "8A80",
+    "cours_lie": "Neurologie - Année 4",
+    "niveau_urgence": "orange",
+    "definition": "La migraine est une maladie neurologique chronique caractérisée par des crises de maux de tête intenses, pulsatiles, le plus souvent d'un seul côté de la tête, durant de 4 à 72 heures. Elle touche environ 15% de la population mondiale et est 2 à 3 fois plus fréquente chez la femme.",
+    "causes": "La migraine est due à une activation anormale du système trigémino-vasculaire. Le cerveau du migraineux est hyperexcitable. Lors d'une crise, des vaisseaux sanguins cérébraux se dilatent et libèrent des substances inflammatoires qui activent les nerfs de la douleur.",
+    "facteurs_risque": ["Antécédents familiaux", "Sexe féminin", "Stress", "Manque de sommeil", "Variations hormonales", "Certains aliments : chocolat, fromage vieilli, vin rouge", "Lumière vive, bruits forts", "Jeûne prolongé"],
+    "symptomes": ["Douleur pulsatile, d'un côté", "Nausées et vomissements", "Sensibilité à la lumière (photophobie)", "Sensibilité au bruit (phonophobie)", "Aura visuelle : éclairs, points lumineux", "Fatigue et troubles de la concentration", "Vertiges"],
+    "diagnostic": "Le diagnostic est clinique, basé sur les critères de l'International Headache Society. Il n'y a pas d'examen d'imagerie pour diagnostiquer la migraine. L'IRM est demandée uniquement si le médecin suspecte une autre cause : première crise après 50 ans, déficit neurologique, fièvre associée.",
+    "traitement": "1. Traitement de crise : Paracétamol, AINS (ibuprofène), Triptans (sumatriptan) en cas de crise sévère. Repos dans une pièce sombre et calme. 2. Traitement de fond si plus de 4 crises par mois : Bêta-bloquants, Topiramate, ou anticorps anti-CGRP. 3. Mesures non médicamenteuses : sommeil régulier, hydratation, gestion du stress.",
+    "prevention": "Identifier et éviter ses déclencheurs. Dormir 7 à 8h régulièrement. Boire 1,5 à 2L d'eau par jour. Pratiquer une activité physique régulière. Éviter le jeûne prolongé. Tenir un agenda de la migraine pour repérer les facteurs déclenchants.",
+    "signes_alerte": "CONSULTEZ EN URGENCE SI : Mal de tête brutal, le plus violent de votre vie. Mal de tête après un traumatisme. Fièvre + raideur de la nuque. Trouble de la vision, faiblesse d'un côté du corps, trouble de la parole. Première migraine après 50 ans.",
+    "sources": "OMS CIM-11 (8A80), International Headache Society 2023, MSD Manual, Vidal",
+    "quiz": [
+      {
+        "question": "Combien de temps dure une crise de migraine sans traitement ?",
+        "options": ["30 minutes", "4 à 72 heures", "1 semaine"],
+        "reponse": 1
+      }
+    ]
+  }
+]
