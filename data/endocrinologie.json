@@ -1,0 +1,27 @@
+[
+  {
+    "id": "diabete-type-2",
+    "nom": "Diabète de type 2",
+    "synonymes": ["diabète", "sucre", "taux de sucre élevé", "diabetes", "diabetes tipo 2"],
+    "chapitre_cim11": "Maladies endocriniennes, nutritionnelles ou métaboliques",
+    "code_cim11": "5A11",
+    "cours_lie": "Endocrinologie - Année 3",
+    "niveau_urgence": "orange",
+    "definition": "Le diabète de type 2 est une maladie chronique caractérisée par une hyperglycémie persistante, c'est-à-dire un taux de sucre dans le sang trop élevé. Il est dû à une résistance des cellules à l'insuline et à une production insuffisante d'insuline par le pancréas. Il touche plus de 500 millions de personnes dans le monde.",
+    "causes": "Le pancréas produit de l'insuline, une hormone qui permet au sucre d'entrer dans les cellules pour produire de l'énergie. Dans le diabète de type 2, les cellules deviennent résistantes à l'insuline, puis le pancréas s'épuise et ne produit plus assez d'insuline. Le sucre s'accumule alors dans le sang.",
+    "facteurs_risque": ["Surpoids et obésité", "Sédentarité", "Antécédents familiaux de diabète", "Âge supérieur à 45 ans", "Hypertension artérielle", "Alimentation riche en sucre et en graisses", "Diabète gestationnel pendant une grossesse"],
+    "symptomes": ["Soif excessive", "Envie d'uriner fréquente", "Fatigue inexpliquée", "Vision floue", "Cicatrisation lente des plaies", "Infections urinaires ou mycoses à répétition", "Picotements dans les pieds et les mains", "Perte de poids inexpliquée"],
+    "diagnostic": "Le diagnostic est posé par une prise de sang à jeun : glycémie à jeun supérieure ou égale à 1,26 g/L à deux reprises. Ou HbA1c supérieure ou égale à 6,5%. Ou glycémie supérieure à 2 g/L à n'importe quel moment de la journée avec des symptômes. Le médecin demande aussi un bilan du cholestérol, des reins et un examen des yeux.",
+    "traitement": "1. Mesures hygiéno-diététiques en premier : alimentation équilibrée, activité physique 30 min par jour, perte de poids. 2. Médicaments : Metformine en première intention, puis autres antidiabétiques selon le cas. 3. Insuline si nécessaire en cas de diabète déséquilibré. 4. Suivi régulier : glycémie, HbA1c tous les 3 mois, examen des pieds, des yeux et des reins chaque année.",
+    "prevention": "Maintenir un poids normal. Pratiquer une activité physique régulière. Manger équilibré : légumes, fruits, céréales complètes, limiter les boissons sucrées. Ne pas fumer. Dépister la glycémie tous les 3 ans après 45 ans, ou plus tôt si facteurs de risque.",
+    "signes_alerte": "CONSULTEZ EN URGENCE SI : Soif intense + vomissements + douleurs abdominales + haleine fruitée. Confusion, somnolence. Plaie au pied qui ne guérit pas, qui devient noire. Vision qui baisse brutalement. Glycémie supérieure à 3 g/L avec symptômes.",
+    "sources": "OMS CIM-11 (5A11), Fédération Internationale du Diabète 2024, MSD Manual, Vidal",
+    "quiz": [
+      {
+        "question": "Quel est le taux de glycémie à jeun qui permet de diagnostiquer un diabète ?",
+        "options": ["0,80 g/L", "1,26 g/L", "2,50 g/L"],
+        "reponse": 1
+      }
+    ]
+  }
+]
