@@ -8,8 +8,9 @@ import top2 from "../../data/02-top25.json";
 import top3 from "../../data/03-top25.json";
 import top4 from "../../data/04-top25.json";
 import top5 from "../../data/05-top25.json";
+import top6 from "../../data/06-top25.json";
 
-const toutes = [...neuro, ...endo, ...communes, ...top1, ...top2, ...top3, ...top4, ...top5];
+const toutes = [...neuro, ...endo, ...communes, ...top1, ...top2, ...top3, ...top4, ...top5, ...top6];
 
 export default function Bibliotheque() {
   const [q, setQ] = useState("");
@@ -45,7 +46,7 @@ export default function Bibliotheque() {
   return (
     <div style={{ padding: 20, fontFamily: "Arial", maxWidth: 700, margin: "0 auto" }}>
       <h1>📚 Bibliothèque Médicale Mondiale</h1>
-      <p style={{ color: "#666" }}>137 maladies - OMS CIM-11 • Tape pour chercher</p>
+      <p style={{ color: "#666" }}>162 maladies - OMS CIM-11 • Tape pour chercher</p>
       <input value={q} onChange={e => setQ(e.target.value)} placeholder="Tape : tension, rhume, diabète, mal de dos..." style={{ width: "100%", padding: 14, fontSize: 16, borderRadius: 12, border: "1px solid #ddd" }} />
       {recherche && resultats.length === 0 && (
         <div style={{ marginTop: 20, background: "#fff3cd", padding: 15, borderRadius: 12 }}>
