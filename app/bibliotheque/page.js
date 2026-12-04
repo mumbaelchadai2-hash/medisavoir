@@ -2,8 +2,10 @@
 import { useState } from "react";
 import neuro from "../../data/neurologie.json";
 import endo from "../../data/endocrinologie.json";
+import communes from "../../data/communes.json";
+import top1 from "../../data/01-top25.json";
 
-const toutes = [...neuro, ...endo];
+const toutes = [...neuro, ...endo, ...communes, ...top1];
 
 export default function Bibliotheque() {
   const [q, setQ] = useState("");
@@ -39,11 +41,11 @@ export default function Bibliotheque() {
   return (
     <div style={{ padding: 20, fontFamily: "Arial", maxWidth: 700, margin: "0 auto" }}>
       <h1>📚 Bibliothèque Médicale Mondiale</h1>
-      <p style={{ color: "#666" }}>Toutes les maladies reconnues par l'OMS - CIM-11</p>
-      <input value={q} onChange={e => setQ(e.target.value)} placeholder="Tape : mal de tête, diabète, sucre, headache..." style={{ width: "100%", padding: 14, fontSize: 16, borderRadius: 12, border: "1px solid #ddd" }} />
+      <p style={{ color: "#666" }}>37 maladies - OMS CIM-11 • Tape pour chercher</p>
+      <input value={q} onChange={e => setQ(e.target.value)} placeholder="Tape : tension, rhume, diabète, mal de dos..." style={{ width: "100%", padding: 14, fontSize: 16, borderRadius: 12, border: "1px solid #ddd" }} />
       {recherche && resultats.length === 0 && (
         <div style={{ marginTop: 20, background: "#fff3cd", padding: 15, borderRadius: 12 }}>
-          <b>Aucune maladie exacte pour "{q}".</b><br/>Voici les plus proches : Migraine, Diabète de type 2.
+          <b>Aucune maladie exacte pour "{q}".</b><br/>Essaie : Migraine, Diabète, Hypertension, Rhume.
         </div>
       )}
       {recherche && resultats.length > 0 && <p style={{ color: "green" }}>✅ {resultats.length} résultat(s) - Vouliez-vous dire : {resultats[0].nom} ?</p>}
