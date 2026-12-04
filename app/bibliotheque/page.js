@@ -1,14 +1,22 @@
 "use client";
-import { useState } from "react";
+import { useState, useEffect, Suspense } from "react";
+import { useSearchParams } from "next/navigation";
 import neuro from "../../data/neurologie.json";
 import endo from "../../data/endocrinologie.json";
 import communes from "../../data/communes.json";
 
 const toutes = [...neuro, ...endo, ...communes];
 
-export default function Bibliotheque() {
+function Contenu() {
+  const params = useSearchParams();
   const [q, setQ] = useState("");
   const [selected, setSelected] = useState(null);
+
+  useEffect(() => {
+    const qq = params.get("q");
+    if (qq) setQ(qq);
+  }, [params]);
+
   const recherche = q.toLowerCase().trim();
   const resultats = toutes.filter(m => {
     if (!recherche) return true;
@@ -54,4 +62,8 @@ export default function Bibliotheque() {
       </div>
     </div>
   );
+}
+
+export default function Bibliotheque() {
+  return <Suspense><Contenu /></Suspense>;
 }
