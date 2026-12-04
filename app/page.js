@@ -1,26 +1,65 @@
-export default function Home() {
+"use client";
+import { useState } from "react";
+import { useRouter } from "next/navigation";
+
+export default function Accueil() {
+  const [q, setQ] = useState("");
+  const router = useRouter();
+
+  const categories = [
+    { titre: "Encyclopédie", icone: "📖", lien: "/bibliotheque", desc: "Toutes les maladies" },
+    { titre: "Anatomie", icone: "🫀", lien: "/bibliotheque", desc: "Organes & corps" },
+    { titre: "Pathologies", icone: "🔬", lien: "/bibliotheque", desc: "Maladies par système" },
+    { titre: "Pharmacologie", icone: "💊", lien: "/bibliotheque", desc: "Médicaments" },
+    { titre: "Examens médicaux", icone: "🩺", lien: "/bibliotheque", desc: "Analyses & imagerie" },
+    { titre: "Prévention", icone: "🛡️", lien: "/bibliotheque", desc: "Se protéger" },
+    { titre: "Cours médicaux", icone: "🎓", lien: "/bibliotheque", desc: "Apprendre" },
+    { titre: "Médecine traditionnelle", icone: "🌿", lien: "/bibliotheque", desc: "Plantes & naturel" },
+  ];
+
+  const chercher = (e) => {
+    e.preventDefault();
+    if (!q.trim()) return;
+    router.push("/bibliotheque?q=" + encodeURIComponent(q));
+  };
+
   return (
-    <div style={{ padding: 20, fontFamily: "Arial", maxWidth: 800, margin: "auto", background: "#f8f9fa", minHeight: "100vh" }}>
-      <h1 style={{ fontSize: 32, textAlign: "center" }}>🩺 MediSavoir</h1>
-      <p style={{ textAlign: "center", color: "#555" }}>Apprends la medecine, simplement. Teste ton bien-etre.</p>
-      <div style={{ display: "grid", gap: 12, marginTop: 20 }}>
-        <a href="/bibliotheque" style={{ background: "white", padding: 18, borderRadius: 15, textDecoration: "none", color: "black", boxShadow: "0 2px 8px rgba(0,0,0,0.08)" }}>
-          <h3 style={{ margin: 0 }}>📚 Bibliotheque Medicale</h3>
-          <p style={{ margin: "5px 0 0 0", color: "#666" }}>Fiches detaillees : Traditionnelle, Moderne et Encyclopedie</p>
-        </a>
-        <a href="/cours" style={{ background: "white", padding: 18, borderRadius: 15, textDecoration: "none", color: "black", boxShadow: "0 2px 8px rgba(0,0,0,0.08)" }}>
-          <h3 style={{ margin: 0 }}>🎓 Cours Complets</h3>
-          <p style={{ margin: "5px 0 0 0", color: "#666" }}>Anatomie, Physiologie, Pathologie + Quiz</p>
-        </a>
-        <a href="/scanner" style={{ background: "#0d6efd", padding: 18, borderRadius: 15, textDecoration: "none", color: "white", boxShadow: "0 2px 8px rgba(0,0,0,0.15)" }}>
-          <h3 style={{ margin: 0 }}>🖐️ Scanner Bien-etre - NOUVEAU</h3>
-          <p style={{ margin: "5px 0 0 0", color: "#e0eaff" }}>Scan 5 sec + Bilan preventif personnalise</p>
-        </a><a href="/recherche" style={{ display: "block", background: "#111", color: "white", padding: 18, borderRadius: 15, textAlign: "center", textDecoration: "none" }}>
-<h3 style={{ margin: 0 }}>🌍 Recherche Universelle</h3>
-<p style={{ margin: "5px 0 0 0", color: "#ddd" }}>Medecine + Sante Publique - Tapez n importe quel sujet</p>
-</a>
+    <div style={{ background: "#eef3f7", minHeight: "100vh", padding: 20, fontFamily: "Arial" }}>
+      <div style={{ maxWidth: 600, margin: "0 auto" }}>
+        <h1 style={{ fontSize: 32, fontWeight: 800, lineHeight: 1.1, color: "#1a2a3a", margin: "20px 0" }}>
+          Que souhaitez-vous<br/>apprendre ?
+        </h1>
+
+        <form onSubmit={chercher} style={{ background: "white", borderRadius: 16, padding: "16px 16px", display: "flex", alignItems: "center", gap: 10, boxShadow: "0 4px 20px rgba(0,0,0,0.05)" }}>
+          <span style={{ fontSize: 22 }}>🔍</span>
+          <input
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+            placeholder="Rechercher une maladie, un organe, un médicament..."
+            style={{ border: "none", outline: "none", width: "100%", fontSize: 18, color: "#333" }}
+          />
+        </form>
+
+        <h2 style={{ fontSize: 20, fontWeight: 700, margin: "28px 0 14px 0", color: "#1a2a3a" }}>Explorer la médecine</h2>
+
+        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 12 }}>
+          {categories.map((c) => (
+            <div
+              key={c.titre}
+              onClick={() => router.push(c.lien)}
+              style={{ background: "white", borderRadius: 16, padding: 18, cursor: "pointer", minHeight: 105, display: "flex", flexDirection: "column", justifyContent: "center", boxShadow: "0 2px 10px rgba(0,0,0,0.04)" }}
+            >
+              <div style={{ fontSize: 26 }}>{c.icone}</div>
+              <div style={{ fontSize: 18, fontWeight: 700, color: "#1a2a3a", marginTop: 8, lineHeight: 1.2 }}>{c.titre}</div>
+              <div style={{ fontSize: 12, color: "#888", marginTop: 2 }}>{c.desc}</div>
+            </div>
+          ))}
+        </div>
+
+        <p style={{ textAlign: "center", color: "#888", fontSize: 13, marginTop: 30 }}>
+          📚 Bibliothèque Médicale Mondiale • OMS CIM-11 • 37 maladies
+        </p>
       </div>
-      <p style={{ textAlign: "center", marginTop: 30, color: "#888", fontSize: 12 }}>MediSavoir - Outil educatif, ne remplace pas un medecin</p>
     </div>
   );
 }
