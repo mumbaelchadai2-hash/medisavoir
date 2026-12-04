@@ -1,92 +1,333 @@
+
 "use client";
+
 import { useState } from "react";
 
-function simplifier(texte) {
-  if (!texte) return "";
-  let t = texte;
+function simplifier(texte = "") {
   const dico = [
-    ["pathologie", "maladie"], ["plexus", "groupe de veines"], ["anastomoses", "connexions entre veines"],
-    ["hémorroïdaire", "des hémorroïdes"], ["hemorroidaire", "des hemorroides"],
-    ["prolapsus", "sortie vers l exterieur"], ["thrombose", "caillot de sang"],
-    ["hypertension", "tension trop elevee"], ["diabete", "trop de sucre dans le sang"],
-    ["inflammation", "gonflement et rougeur"], ["symptome", "signe de la maladie"],
-    ["chronique", "qui dure longtemps"], ["aigue", "soudain et fort"],
-    ["etiologie", "cause"], ["diagnostic", "identification de la maladie"],
-    ["therapeutique", "traitement"], ["prophylaxie", "prevention"],
-    ["hemorragie", "saignement"], ["oedeme", "gonflement"],
-    ["arteriel", "des arteres"], ["veineux", "des veines"],
-    ["gastro-intestinal", "de l estomac et des intestins"],
-    ["cardiovasculaire", "du coeur et des vaisseaux"],
-    ["respiratoire", "de la respiration"], ["renal", "des reins"],
-    ["hepatique", "du foie"], ["neurologique", "du cerveau et des nerfs"],
-    ["benin", "pas grave"], ["malin", "grave"],
-    ["lesion", "blessure"], ["ulcere", "petite plaie"],
-    ["constipation", "difficulte a aller aux toilettes"],
-    ["hemorroides", "veines gonflees autour de l anus"],
+    ["pathologie", "maladie"],
+    ["thrombose", "formation d'un caillot sanguin"],
+    ["hypertension", "pression artérielle trop élevée"],
+    ["inflammation", "réaction de défense de l'organisme"],
+    ["chronique", "qui dure longtemps"],
+    ["aiguë", "qui apparaît rapidement"],
+    ["étiologie", "cause de la maladie"],
+    ["diagnostic", "identification d'une maladie"],
+    ["thérapeutique", "traitement"],
+    ["prophylaxie", "prévention"],
+    ["hémorragie", "saignement"],
+    ["œdème", "gonflement lié à un excès de liquide"],
+    ["cardiovasculaire", "du cœur et des vaisseaux sanguins"],
+    ["neurologique", "du cerveau et des nerfs"],
+    ["rénal", "des reins"],
+    ["hépatique", "du foie"]
   ];
-  dico.forEach(([a, b]) => { t = t.split(a).join(b); t = t.split(a.charAt(0).toUpperCase() + a.slice(1)).join(b); });
-  return t;
+
+  let resultat = texte;
+
+  dico.forEach(([mot, explication]) => {
+    resultat = resultat.replace(
+      new RegExp(`\\b${mot}\\b`, "gi"),
+      explication
+    );
+  });
+
+  return resultat;
 }
 
 export default function Recherche() {
   const [q, setQ] = useState("");
-  const [wiki, setWiki] = useState(null);
+  const [results, setResults] = useState([]);
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
   const [simple, setSimple] = useState(false);
+  const [searched, setSearched] = useState(false);
 
   async function chercher() {
-    if (!q) return;
-    setLoading(true); setWiki(null); setSimple(false);
+    const terme = q.trim();
+
+    if (terme.length < 2) {
+      setError("Veuillez entrer au moins deux caractères.");
+      return;
+    }
+
+    setLoading(true);
+    setError("");
+    setResults([]);
+    setSearched(true);
+    setSimple(false);
+
+    let resultats = [];
+
     try {
-      const res = await fetch(`https://fr.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(q)}`);
-      const data = await res.json();
-      if (data.extract) setWiki(data);
-      else setWiki({ title: q, extract: "Aucun resultat. Essayez un autre mot." });
-    } catch { setWiki({ title: q, extract: "Erreur de connexion." }); }
+      // 1. Recherche dans le moteur documentaire MediSavoir
+      const response = await fetch(
+        `/api/medical-search?q=${encodeURIComponent(terme)}&lang=en`
+      );
+
+      if (response.ok) {
+        const data = await response.json();
+
+        if (Array.isArray(data.results)) {
+          resultats = data.results.map(item => ({
+            title: item.title,
+            summary: item.summary || "Résumé non disponible.",
+            source: item.source || "MedlinePlus",
+            url: item.url || "",
+            type: "documentaire"
+          }));
+        }
+      }
+    } catch (e) {
+      console.error("Erreur moteur MediSavoir:", e);
+    }
+
+    // 2. Si aucune réponse, consulter Wikipédia français
+    if (resultats.length === 0) {
+      try {
+        const response = await fetch(
+          `https://fr.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(terme)}`
+        );
+
+        if (response.ok) {
+          const data = await response.json();
+
+          if (data.extract) {
+            resultats.push({
+              title: data.title || terme,
+              summary: data.extract,
+              source: "Wikipédia français",
+              url: data.content_urls?.desktop?.page || "",
+              image: data.thumbnail?.source || "",
+              type: "encyclopedique"
+            });
+          }
+        }
+      } catch (e) {
+        console.error("Erreur Wikipédia:", e);
+      }
+    }
+
+    if (resultats.length === 0) {
+      setError(
+        "Aucun document trouvé dans les sources actuellement connectées. Essayez un autre terme."
+      );
+    }
+
+    setResults(resultats);
     setLoading(false);
   }
 
   return (
-    <div style={{ padding: 20, fontFamily: "Arial", maxWidth: 780, margin: "auto", background: "#f8f9fa", minHeight: "100vh" }}>
-      <a href="/">← Retour Accueil</a>
-      <h1>🌍 Recherche Universelle MediSavoir</h1>
-      <p style={{ color: "#555" }}>Medecine + Sante Publique + Cours + Bibliotheque. Tapez n importe quel sujet.</p>
-      <div style={{ display: "flex", gap: 8 }}>
-        <input placeholder="🔍 Ex : diabete, hypertension, paludisme, sante publique..." value={q} onChange={e => setQ(e.target.value)} onKeyDown={e => e.key === "Enter" && chercher()} style={{ flex: 1, padding: 14, borderRadius: 12, border: "1px solid #ddd", fontSize: 16 }} />
-        <button onClick={chercher} style={{ padding: "14px 20px", borderRadius: 12, border: "none", background: "#111", color: "white", fontWeight: "bold" }}>Chercher</button>
-      </div>
-      <div style={{ display: "flex", gap: 8, marginTop: 16, flexWrap: "wrap" }}>
-        <a href={`/bibliotheque`} style={{ padding: "10px 14px", background: "#0d6efd", color: "white", borderRadius: 20, textDecoration: "none" }}>📚 Voir dans Bibliotheque</a>
-        <a href={`/cours`} style={{ padding: "10px 14px", background: "#198754", color: "white", borderRadius: 20, textDecoration: "none" }}>🎓 Voir dans Cours</a>
-      </div>
-      {loading && <p style={{ textAlign: "center", marginTop: 20 }}>🌍 Recherche...</p>}
-      {wiki && (
-        <div style={{ background: "white", borderRadius: 14, padding: 18, marginTop: 20, border: "2px solid #111" }}>
-          <h2>🌍 {wiki.title}</h2>
-          {wiki.thumbnail && <img src={wiki.thumbnail.source} style={{ width: "100%", borderRadius: 10, maxHeight: 240, objectFit: "cover" }} />}
-          
-          <div style={{ display: "flex", gap: 8, marginBottom: 12 }}>
-            <button onClick={() => setSimple(false)} style={{ flex: 1, padding: 10, borderRadius: 10, border: "none", background: !simple ? "#111" : "#ddd", color: !simple ? "white" : "black", fontWeight: "bold" }}>📖 Version Wikipedia</button>
-            <button onClick={() => setSimple(true)} style={{ flex: 1, padding: 10, borderRadius: 10, border: "none", background: simple ? "#198754" : "#ddd", color: simple ? "white" : "black", fontWeight: "bold" }}>💬 Version Simple MediSavoir</button>
-          </div>
+    <main style={{
+      padding: 20,
+      fontFamily: "Arial, sans-serif",
+      maxWidth: 850,
+      margin: "auto",
+      background: "#f5f7fa",
+      minHeight: "100vh"
+    }}>
 
-          {!simple && <p style={{ lineHeight: 1.7, fontSize: 16 }}>{wiki.extract}</p>}
-          {simple && (
-            <div style={{ background: "#e8f5e9", padding: 14, borderRadius: 10 }}>
-              <b>💬 En langage simple :</b>
-              <p style={{ lineHeight: 1.7, fontSize: 16 }}>{simplifier(wiki.extract)}</p>
-              <p style={{ fontSize: 13, color: "#555" }}>💡 Astuce : Si tu ne comprends pas un mot, c est normal. Retiens l idee principale : c est quoi, pourquoi ca arrive, et quand consulter.</p>
-            </div>
-          )}
+      <a href="/" style={{ color: "#173451" }}>
+        ← Retour Accueil
+      </a>
 
-          <div style={{ display: "flex", gap: 10, flexWrap: "wrap", marginTop: 12 }}>
-            <a href={`/bibliotheque`} style={{ background: "#0d6efd", color: "white", padding: "10px 14px", borderRadius: 10, textDecoration: "none" }}>📚 Fiche Bibliotheque</a>
-            <a href={`/cours`} style={{ background: "#198754", color: "white", padding: "10px 14px", borderRadius: 10, textDecoration: "none" }}>🎓 Cours lie</a>
-            {wiki.content_urls && <a href={wiki.content_urls.desktop.page} target="_blank" style={{ background: "#111", color: "white", padding: "10px 14px", borderRadius: 10, textDecoration: "none" }}>📖 Article complet →</a>}
-          </div>
-          <p style={{ fontSize: 12, color: "#888", marginTop: 12 }}>Sources : Wikipedia Medical + MediSavoir verifie. Contenu educatif, ne remplace pas un medecin.</p>
+      <h1 style={{ color: "#173451" }}>
+        🌍 Recherche Universelle MediSavoir
+      </h1>
+
+      <p style={{ color: "#555" }}>
+        Médecine, santé publique, anatomie, maladies,
+        pharmacologie et connaissances scientifiques.
+      </p>
+
+      <div style={{
+        display: "flex",
+        gap: 8,
+        flexWrap: "wrap"
+      }}>
+        <input
+          value={q}
+          onChange={e => setQ(e.target.value)}
+          onKeyDown={e => e.key === "Enter" && chercher()}
+          placeholder="Rechercher une maladie ou un sujet médical..."
+          style={{
+            flex: 1,
+            minWidth: 180,
+            padding: 15,
+            borderRadius: 12,
+            border: "1px solid #ccc",
+            fontSize: 16
+          }}
+        />
+
+        <button
+          onClick={chercher}
+          disabled={loading}
+          style={{
+            padding: "14px 20px",
+            borderRadius: 12,
+            border: "none",
+            background: "#173451",
+            color: "white",
+            fontWeight: "bold"
+          }}
+        >
+          {loading ? "Recherche..." : "Chercher"}
+        </button>
+      </div>
+
+      <div style={{
+        display: "flex",
+        gap: 10,
+        marginTop: 16,
+        flexWrap: "wrap"
+      }}>
+        <a href="/bibliotheque"
+          style={{
+            background: "#1769aa",
+            color: "white",
+            padding: 12,
+            borderRadius: 10,
+            textDecoration: "none"
+          }}>
+          📚 Bibliothèque
+        </a>
+
+        <a href="/cours"
+          style={{
+            background: "#198754",
+            color: "white",
+            padding: 12,
+            borderRadius: 10,
+            textDecoration: "none"
+          }}>
+          🎓 Cours médicaux
+        </a>
+      </div>
+
+      {loading && (
+        <p style={{ textAlign: "center", padding: 25 }}>
+          🔎 Recherche dans les ressources documentaires...
+        </p>
+      )}
+
+      {error && (
+        <div style={{
+          background: "#fff3cd",
+          padding: 15,
+          borderRadius: 10,
+          marginTop: 20,
+          color: "#664d03"
+        }}>
+          ⚠️ {error}
         </div>
       )}
-    </div>
+
+      {results.map((item, index) => (
+        <article
+          key={index}
+          style={{
+            background: "white",
+            padding: 20,
+            marginTop: 20,
+            borderRadius: 14,
+            border: "1px solid #ddd"
+          }}
+        >
+          <h2 style={{ color: "#173451" }}>
+            {item.title}
+          </h2>
+
+          <p style={{
+            fontSize: 12,
+            color: "#777"
+          }}>
+            Source documentaire : {item.source}
+          </p>
+
+          {item.image && (
+            <img
+              src={item.image}
+              alt={item.title}
+              style={{
+                width: "100%",
+                maxHeight: 240,
+                objectFit: "cover",
+                borderRadius: 10
+              }}
+            />
+          )}
+
+          <div style={{
+            display: "flex",
+            gap: 8,
+            margin: "15px 0"
+          }}>
+            <button
+              onClick={() => setSimple(false)}
+              style={{
+                flex: 1,
+                padding: 10,
+                border: "none",
+                borderRadius: 8,
+                background: !simple ? "#173451" : "#eee",
+                color: !simple ? "white" : "#222"
+              }}>
+              📖 Version documentaire
+            </button>
+
+            <button
+              onClick={() => setSimple(true)}
+              style={{
+                flex: 1,
+                padding: 10,
+                border: "none",
+                borderRadius: 8,
+                background: simple ? "#198754" : "#eee",
+                color: simple ? "white" : "#222"
+              }}>
+              💬 Version simple
+            </button>
+          </div>
+
+          <p style={{
+            lineHeight: 1.8,
+            fontSize: 16,
+            color: "#333"
+          }}>
+            {simple
+              ? simplifier(item.summary)
+              : item.summary}
+          </p>
+
+          {item.url && (
+            <a
+              href={item.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                display: "inline-block",
+                marginTop: 12,
+                color: "#1769aa",
+                fontWeight: "bold"
+              }}>
+              Consulter la source originale →
+            </a>
+          )}
+        </article>
+      ))}
+
+      <p style={{
+        marginTop: 35,
+        textAlign: "center",
+        color: "#888",
+        fontSize: 12
+      }}>
+        MediSavoir est une plateforme éducative.
+        Les informations ne remplacent pas une consultation médicale.
+      </p>
+
+    </main>
   );
 }
