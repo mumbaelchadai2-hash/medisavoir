@@ -29,4 +29,52 @@ const PAGES = [
 { t: "Page 25 - Les muscles : vue générale", c: "Le corps a plus de 600 muscles. Ils représentent 40% du poids du corps. Ils ont 3 fonctions : bouger, maintenir la posture, produire de la chaleur. Sans muscles, on ne peut ni marcher, ni parler, ni respirer. Le muscle le plus actif est le coeur, il ne s'arrête jamais." },
 { t: "Page 26 - Les 3 types de muscles", c: "Type 1 : squelettique, attaché aux os, tu le contrôles volontairement, comme le biceps. Type 2 : lisse, dans l'intestin, l'estomac, les vaisseaux, tu ne le contrôles pas. Type 3 : cardiaque, uniquement dans le coeur, il bat seul, sans que tu y penses. Chaque type a une structure différente au microscope." },
 { t: "Page 27 - Comment un muscle bouge ?", c: "Un muscle ne peut que tirer, jamais pousser. Il est attaché à 2 os par un tendon. Quand il se contracte, il raccourcit et rapproche les 2 os. Quand il se relâche, il s'allonge. Les muscles travaillent toujours par paires : quand le biceps se contracte pour plier le bras, le triceps se relâche. C'est l'antagonisme." },
-{ t: "Page 28 - Les tendons", c:
+{ t: "Page 28 - Les tendons", c:{ t: "Page 28 - Les tendons", c: "Le tendon est une corde très solide qui relie le muscle à l'os. Le tendon le plus connu est le tendon d'Achille, derrière la cheville. Il peut se rompre chez le sportif. La tendinite est l'inflammation du tendon, très douloureuse au coude, à l'épaule, au genou." },
+{ t: "Page 29 - Muscles de la tête", c: "Les muscles de la tête permettent de mâcher, parler, et faire des expressions. Le masséter est le muscle le plus puissant, il permet de mâcher. Une paralysie faciale bloque un côté du visage, la bouche tombe d'un côté." },
+{ t: "Page 30 - Muscles du cou", c: "Les muscles du cou soutiennent la tête. Le plus important est le sterno-cléido-mastoïdien, de chaque côté du cou. Le torticolis est une contracture douloureuse de ce muscle, le cou reste bloqué d'un côté." },
+{ t: "Page 31 - Muscles du dos", c: "Les muscles du dos maintiennent la colonne droite. Le trapèze va du cou au milieu du dos. Le grand dorsal est le muscle le plus large. Le mal de dos est souvent dû à des muscles du dos trop faibles." },
+{ t: "Page 32 - Muscles du thorax", c: "Les muscles du thorax permettent de respirer. Le diaphragme est le muscle principal de la respiration. Quand il se contracte, il descend et l'air entre. Le hoquet est une contraction brusque du diaphragme." },
+{ t: "Page 33 - Muscles de l'abdomen", c: "Les abdominaux protègent les organes et maintiennent le dos. Il y a le grand droit devant, les obliques sur les côtés, le transverse en profondeur. Un transverse faible donne un mal de dos." },
+{ t: "Page 34 - Muscles de l'épaule", c: "L'épaule a 4 muscles qui forment la coiffe des rotateurs. Le deltoïde donne la forme ronde à l'épaule. Une tendinite de la coiffe est très fréquente après 40 ans." },
+{ t: "Page 35 - Muscles du bras", c: "Le bras a 2 muscles principaux : le biceps devant, il plie le coude, et le triceps derrière, il tend le coude. Quand tu fais une flexion, c'est le biceps qui travaille. Quand tu fais une pompe, c'est le triceps." },
+{ t: "Page 36 - Muscles de l'avant-bras", c: "L'avant-bras a beaucoup de petits muscles qui contrôlent la main et les doigts. Les fléchisseurs ferment la main, les extenseurs l'ouvrent. C'est pour ça qu'on peut écrire et saisir." },
+{ t: "Page 37 - Muscles de la main", c: "Le muscle du pouce permet l'opposition du pouce, c'est ce qui rend l'homme unique : il peut saisir avec précision. Sans pouce, on ne peut pas écrire ni boutonner." },
+{ t: "Page 38 - Muscles du bassin", c: "Le grand fessier est le muscle le plus grand et le plus puissant, il permet de monter les escaliers. Le psoas relie la colonne à la cuisse, il permet de lever la jambe." },
+{ t: "Page 39 - Muscles de la cuisse", c: "La cuisse a 3 groupes. Devant : le quadriceps qui tend le genou. Derrière : les ischio-jambiers qui plient le genou, ils se déchirent souvent, c'est le claquage. Dedans : les adducteurs." },
+{ t: "Page 40 - Muscles de la jambe", c: "Derrière : le mollet qui permet de se mettre sur la pointe des pieds. Une crampe est une contraction involontaire et douloureuse du mollet. Elle passe avec l'étirement et l'hydratation." },
+{ t: "Page 41 - Muscles du pied", c: "Le pied a des muscles qui maintiennent la voûte plantaire. Son inflammation donne l'épine calcanéenne, une douleur au talon le matin. Marcher pieds nus sur du sable renforce les muscles du pied." },
+{ t: "Page 42 - Le muscle cardiaque", c: "Le muscle cardiaque est unique. Il ne se fatigue jamais. Il bat 100 000 fois par jour sans s'arrêter. Quand une artère du coeur se bouche, une partie du muscle meurt, c'est l'infarctus." },
+{ t: "Page 43 - L'énergie du muscle", c: "Pour se contracter, le muscle a besoin d'énergie : l'ATP. Il la fabrique avec le glucose et l'oxygène. Quand on fait un effort intense, il manque d'oxygène, le muscle fabrique de l'acide lactique, c'est les courbatures." },
+{ t: "Page 44 - La crampe", c: "La crampe est une contraction brutale et involontaire d'un muscle. Causes : déshydratation, manque de magnésium, effort intense. Traitement : étirer doucement, boire de l'eau, masser." },
+{ t: "Page 45 - Le claquage", c: "Le claquage est une déchirure d'un muscle. Il arrive quand on fait un effort brusque sans échauffement. Traitement : glace, repos, pas de massage les premiers jours. Reprise progressive." },
+{ t: "Page 46 - L'atrophie", c: "Quand on n'utilise pas un muscle, il fond, c'est l'atrophie. Après un plâtre de 1 mois, le bras a déjà perdu beaucoup de muscle. C'est pour ça qu'il faut faire de la kinésithérapie après un plâtre." },
+{ t: "Page 47 - Cas clinique 1", c: "Monsieur Karim, 25 ans, footballeur, ressent une douleur brutale derrière la cuisse en sprintant. C'est un claquage des ischio-jambiers. Que faire ? Glace, repos, ne pas masser, consulter. Prévention : échauffement." },
+{ t: "Page 48 - Cas clinique 2", c: "Madame Salma, 60 ans, tombe sur la main. Son poignet est déformé. Diagnostic probable : Fracture de Pouteau-Colles du radius. Que faire ? Immobiliser, glace, aller aux urgences, radio. Ne jamais remettre un os soi-même." },
+{ t: "Page 49 - Révision Tome 1", c: "Retiens : 206 os, 600 muscles. Crâne 22 os, colonne 33 vertèbres, cage 12 paires de côtes. Fémur = plus long, Étrier = plus petit. Biceps plie, Triceps tend. Coeur = muscle qui ne fatigue jamais." },
+{ t: "Page 50 - Fin du Tome 1", c: "Bravo ! Tu as fini les 50 pages du Tome 1. Tu connais maintenant le squelette et les muscles. Prochain tome : Tome 2, pages 51 à 100 : Le Coeur, les Poumons et le Sang." },
+];
+
+export default function Livre() {
+  const [page, setPage] = useState(0);
+  useEffect(() => { const s = localStorage.getItem("anatomie-t1"); if (s) setPage(parseInt(s)); }, []);
+  useEffect(() => { localStorage.setItem("anatomie-t1", page.toString()); }, [page]);
+  const p = PAGES[page];
+  return (
+    <div style={{ background: "#f8f9fa", minHeight: "100vh", padding: 16, fontFamily: "Arial" }}>
+      <div style={{ maxWidth: 620, margin: "0 auto" }}>
+        <a href="/cours" style={{ color: "#0d6efd", fontWeight: "bold", textDecoration: "none" }}>← Tous les livres</a>
+        <div style={{ background: "white", borderRadius: 16, padding: 22, marginTop: 12, minHeight: 380 }}>
+          <div style={{ display: "flex", justifyContent: "space-between", fontSize: 13, color: "#888" }}><span>📖 Anatomie - Tome 1</span><span>Page {page + 1} / 50</span></div>
+          <div style={{ background: "#eee", height: 6, borderRadius: 10, margin: "12px 0" }}><div style={{ width: `${((page + 1) / 50) * 100}%`, background: "#0d6efd", height: 6, borderRadius: 10 }}></div></div>
+          <h2 style={{ fontSize: 22, fontWeight: 800 }}>{p.t}</h2>
+          <p style={{ lineHeight: 1.8, fontSize: 16, marginTop: 12, whiteSpace: "pre-line" }}>{p.c}</p>
+        </div>
+        <div style={{ display: "flex", gap: 10, marginTop: 14 }}>
+          <button disabled={page === 0} onClick={() => setPage(page - 1)} style={{ flex: 1, padding: 14, borderRadius: 12, border: "none", background: page === 0 ? "#ddd" : "#6c757d", color: "white", fontWeight: "bold" }}>← Précédent</button>
+          {page < 49 ? <button onClick={() => setPage(page + 1)} style={{ flex: 1, padding: 14, borderRadius: 12, border: "none", background: "#0d6efd", color: "white", fontWeight: "bold" }}>Suivant →</button> : <a href="/cours" style={{ flex: 1, padding: 14, borderRadius: 12, background: "#198754", color: "white", fontWeight: "bold", textAlign: "center", textDecoration: "none" }}>Terminer Tome 1 ✓</a>}
+        </div>
+        <p style={{ textAlign: "center", fontSize: 12, color: "#888", marginTop: 10 }}>Ta page est sauvegardée automatiquement</p>
+      </div>
+    </div>
+  );
+}
