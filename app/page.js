@@ -27,17 +27,18 @@ export default function Accueil() {
     <div style={{ background: "#eef3f7", minHeight: "100vh", padding: 20, fontFamily: "Arial" }}>
       <div style={{ maxWidth: 600, margin: "0 auto" }}>
         <h1 style={{ fontSize: 32, fontWeight: 800, lineHeight: 1.1, color: "#1a2a3a", margin: "20px 0" }}>
-          Que souhaitez-vous<br/>apprendre ?
+          Que souhaitez-vous<br />apprendre ?
         </h1>
 
-        <form onSubmit={chercher} style={{ background: "white", borderRadius: 16, padding: "16px 16px", display: "flex", alignItems: "center", gap: 10, boxShadow: "0 4px 20px rgba(0,0,0,0.05)" }}>
+        <form onSubmit={chercher} style={{ background: "white", borderRadius: 16, padding: "12px 12px", display: "flex", alignItems: "center", gap: 8, boxShadow: "0 4px 20px rgba(0,0,0,0.05)" }}>
           <span style={{ fontSize: 22 }}>🔍</span>
           <input
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            placeholder="Rechercher une maladie, un organe, un médicament..."
+            placeholder="Rechercher..."
             style={{ border: "none", outline: "none", width: "100%", fontSize: 18, color: "#333" }}
           />
+          <button type="submit" style={{ background: "#0d6efd", color: "white", border: "none", borderRadius: 12, padding: "12px 16px", fontSize: 15, fontWeight: "bold" }}>Voir</button>
         </form>
 
         <h2 style={{ fontSize: 20, fontWeight: 700, margin: "28px 0 14px 0", color: "#1a2a3a" }}>Explorer la médecine</h2>
