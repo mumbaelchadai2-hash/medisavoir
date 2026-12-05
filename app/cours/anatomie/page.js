@@ -1,78 +1,130 @@
 "use client";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 
-const PAGES = [
-{ t: "Page 1 - Bienvenue", c: "Bienvenue dans le Livre Anatomie Tome 1. Ce tome contient 50 pages. Tu vas apprendre le squelette et les muscles en detail, page par page. Chaque page = une idee. Appuie sur Suivant." },
-{ t: "Page 2 - Anatomie", c: "L anatomie est la science qui etudie la structure du corps humain. Elle repond a la question : de quoi le corps est-il fait et ou se trouve chaque chose ? C est la base de toute la medecine." },
-{ t: "Page 3 - Les 3 niveaux", c: "Niveau 1 : la cellule. Niveau 2 : le tissu, un groupe de cellules. Il y a 4 tissus : epithelial, conjonctif, musculaire, nerveux. Niveau 3 : l organe, comme le coeur, le poumon, le foie." },
-{ t: "Page 4 - Position anatomique", c: "On decrit toujours le corps debout, face vers nous, bras le long du corps, paumes vers l avant. Quand on dit droit ou gauche, c est le droit et le gauche du patient." },
-{ t: "Page 5 - Les plans", c: "Plan sagittal : coupe droite-gauche. Plan frontal : coupe devant-derriere. Plan transversal : coupe horizontale, haut et bas. Les scanners utilisent ces plans." },
-{ t: "Page 6 - Squelette", c: "Le squelette adulte a 206 os. Le bebe en a 300, certains se soudent. Roles : soutenir le corps, proteger les organes, fabriquer le sang dans la moelle osseuse." },
-{ t: "Page 7 - Crane", c: "Le crane a 22 os. 8 os forment la boite cranienne qui protege le cerveau. 14 os forment la face. La mandibule est le seul os mobile de la tete." },
-{ t: "Page 8 - Sutures", c: "Les os du crane sont relies par des sutures fixes. Chez le bebe, ce sont les fontanelles. Elles permettent au cerveau de grandir. Elles se ferment vers 2 ans." },
-{ t: "Page 9 - Colonne", c: "La colonne a 33 vertebres : 7 cervicales, 12 thoraciques, 5 lombaires, 5 sacrees, 4 coccygiennes. Elle protege la moelle epiniere. Entre chaque vertebre, un disque amortit." },
-{ t: "Page 10 - Cervicales", c: "Les 7 cervicales sont au cou. La 1ere Atlas porte la tete. La 2eme Axis permet de tourner la tete. C est la zone la plus fragile." },
-{ t: "Page 11 - Lombaires", c: "Les 5 lombaires sont les plus grosses, elles portent tout le poids. C est ici que le mal de dos apparait : le lumbago. Pour bien porter, plie les genoux, dos droit." },
-{ t: "Page 12 - Cage thoracique", c: "12 paires de cotes + le sternum. Elle protege le coeur et les poumons. Les 7 premieres sont vraies, les 3 suivantes fausses, les 2 dernieres flottantes." },
-{ t: "Page 13 - Sternum", c: "Le sternum est au milieu de la poitrine. C est sur le sternum qu on fait le massage cardiaque : 100 fois par minute." },
-{ t: "Page 14 - Epaule", c: "Epaule = clavicule + omoplate + humerus. La clavicule est l os le plus souvent casse chez l enfant. L epaule est la plus mobile mais aussi la plus instable." },
-{ t: "Page 15 - Bras", c: "Bras = humerus. Avant-bras = radius cote pouce + ulna cote petit doigt. Fracture la plus frequente : fracture de Pouteau-Colles du radius." },
-{ t: "Page 16 - Main", c: "La main a 27 os : 8 carpe, 5 metacarpiens, 14 phalanges. Chaque doigt a 3 phalanges sauf le pouce qui en a 2." },
-{ t: "Page 17 - Bassin", c: "Bassin = 2 os coxaux + sacrum. Il protege vessie, intestin, organes genitaux. Chez la femme, il est plus large pour l accouchement." },
-{ t: "Page 18 - Jambe", c: "Cuisse = femur, l os le plus long et le plus solide. Jambe = tibia + perone. Genou = plus grosse articulation. Rotule devant le genou." },
-{ t: "Page 19 - Pied", c: "Pied = 26 os. Voute plantaire qui amortit. Calcanéum = os du talon. Entorse la plus frequente : cheville." },
-{ t: "Page 20 - Articulations", c: "3 types : fixes comme le crane, semi-mobiles comme les vertebres, mobiles comme le genou. Arthrose = usure du cartilage. Arthrite = inflammation." },
-{ t: "Page 21 - Cartilage", c: "Le cartilage est blanc, lisse, sans vaisseaux. Il recouvre les os dans les articulations. Il ne se repare presque pas. Quand il est use, c est l arthrose." },
-{ t: "Page 22 - Ligaments", c: "Les ligaments relient un os a un autre os. Quand un ligament se dechire, c est une entorse. Rupture du ligament croise tres frequente chez les footballeurs." },
-{ t: "Page 23 - Moelle osseuse", c: "La moelle rouge fabrique le sang : globules rouges, blancs, plaquettes. Elle fabrique 200 milliards de globules rouges par jour." },
-{ t: "Page 24 - Croissance", c: "Les os grandissent grace au cartilage de croissance. Il se ferme a la puberte. Vitamine D essentielle. Manque = rachitisme chez l enfant." },
-{ t: "Page 25 - Muscles", c: "Plus de 600 muscles. 40 pourcent du poids du corps. 3 fonctions : bouger, maintenir la posture, produire de la chaleur." },
-{ t: "Page 26 - 3 types de muscles", c: "Type 1 : squelettique, tu le controles. Type 2 : lisse, dans l intestin, tu ne le controles pas. Type 3 : cardiaque, dans le coeur, il bat seul." },
-{ t: "Page 27 - Comment ca bouge", c: "Un muscle ne peut que tirer. Il est attache a 2 os par un tendon. Quand il se contracte, il rapproche les 2 os. Les muscles travaillent par paires." },
-{ t: "Page 28 - Tendons", c: "Le tendon relie le muscle a l os. Le plus connu : tendon d Achille. La tendinite est l inflammation du tendon, tres douloureuse." },
-{ t: "Page 29 - Muscles tete", c: "Masseter = muscle le plus puissant, pour macher. Les muscles de la face permettent de sourire. Paralysie faciale = un cote du visage bloque." },
-{ t: "Page 30 - Muscles cou", c: "Sterno-cleido-mastoidien permet de tourner la tete. Torticolis = contracture de ce muscle, cou bloque d un cote." },
-{ t: "Page 31 - Muscles dos", c: "Trapeze du cou au milieu du dos. Grand dorsal = plus large. Mal de dos souvent du a des muscles trop faibles." },
-{ t: "Page 32 - Muscles thorax", c: "Diaphragme = muscle principal de la respiration. Quand il se contracte, l air entre. Hoquet = contraction brusque du diaphragme." },
-{ t: "Page 33 - Abdominaux", c: "Grand droit devant, obliques sur les cotes, transverse en profondeur. Un transverse faible donne mal de dos." },
-{ t: "Page 34 - Epaule muscles", c: "Coiffe des rotateurs = 4 muscles qui stabilisent l epaule. Deltoide = forme ronde. Tendinite tres frequente apres 40 ans." },
-{ t: "Page 35 - Bras muscles", c: "Biceps devant, il plie le coude. Triceps derriere, il tend le coude. Flexion = biceps. Pompe = triceps." },
-{ t: "Page 36 - Avant-bras", c: "Flechisseurs ferment la main, extenseurs l ouvrent. C est pour ca qu on peut ecrire, taper, saisir." },
-{ t: "Page 37 - Main muscles", c: "Le pouce permet l opposition, c est ce qui rend l homme unique. Sans pouce, on ne peut pas ecrire ni boutonner." },
-{ t: "Page 38 - Bassin muscles", c: "Grand fessier = plus grand et plus puissant, pour monter les escaliers. Psoas relie colonne et cuisse." },
-{ t: "Page 39 - Cuisse muscles", c: "Devant : quadriceps qui tend le genou. Derriere : ischio-jambiers qui plient, ils se dechirent souvent, c est le claquage." },
-{ t: "Page 40 - Jambe muscles", c: "Mollet permet de se mettre sur la pointe des pieds. Crampe = contraction douloureuse du mollet. Etirement + eau." },
-{ t: "Page 41 - Pied muscles", c: "Muscles du pied maintiennent la voute. Epine calcaneenne = douleur au talon le matin." },
-{ t: "Page 42 - Coeur muscle", c: "Le muscle cardiaque ne se fatigue jamais. Il bat 100 000 fois par jour. Artere bouchee = infarctus." },
-{ t: "Page 43 - Energie", c: "Le muscle a besoin d ATP, fabrique avec glucose et oxygene. Effort intense = acide lactique = courbatures." },
-{ t: "Page 44 - Crampe", c: "Crampe = contraction brutale involontaire. Causes : deshydratation, manque de magnesium, effort. Traitement : etirer, boire, masser." },
-{ t: "Page 45 - Claquage", c: "Claquage = dechirure d un muscle. Effort brusque sans echauffement. Traitement : glace, repos, pas de massage les premiers jours." },
-{ t: "Page 46 - Atrophie", c: "Muscle non utilise = il fond, c est l atrophie. Apres un platre, il faut de la kine. Entrainement = hypertrophie." },
-{ t: "Page 47 - Cas 1", c: "Karim, 25 ans, douleur brutale derriere la cuisse en sprintant. C est un claquage des ischio-jambiers. Glace, repos, consulter." },
-{ t: "Page 48 - Cas 2", c: "Salma, 60 ans, tombe sur la main, poignet deforme. Fracture de Pouteau-Colles du radius. Immobiliser, glace, urgences, radio." },
-{ t: "Page 49 - Revision", c: "Retiens : 206 os, 600 muscles. Crane 22 os, colonne 33 vertebres, cage 12 paires de cotes. Femur plus long. Biceps plie, Triceps tend." },
-{ t: "Page 50 - Fin Tome 1", c: "Bravo ! Tu as fini les 50 pages du Tome 1. Tu connais le squelette et les muscles. Prochain tome : Coeur, Poumons et Sang." },
+const COURS = [
+  {
+    id: 1,
+    image: "/planches/corps.jpg",
+    titre: { fr: "Vue d'ensemble du corps", en: "Overview of the Body" },
+    explication: {
+      fr: "Le corps est formé de 4 systèmes principaux : squelette, muscles, circulation et nerfs. Le squelette soutient, les muscles bougent, le sang nourrit, les nerfs commandent.",
+      en: "The body has 4 main systems: skeleton, muscles, circulation and nerves. Skeleton supports, muscles move, blood feeds, nerves control."
+    },
+    points: [
+      { fr: "Squelette = soutient le corps", en: "Skeleton = supports the body" },
+      { fr: "Muscles = permettent le mouvement", en: "Muscles = allow movement" },
+      { fr: "Cœur = pompe le sang", en: "Heart = pumps blood" },
+    ]
+  },
+  {
+    id: 2,
+    image: "/planches/coeur.jpg",
+    titre: { fr: "Le Cœur", en: "The Heart" },
+    explication: {
+      fr: "Le cœur est une pompe. Il envoie le sang dans tout le corps. Il a 4 cavités : 2 oreillettes en haut, 2 ventricules en bas.",
+      en: "The heart is a pump. It sends blood to the whole body. It has 4 chambers: 2 atria on top, 2 ventricles below."
+    },
+    points: [
+      { fr: "Oreillette droite = reçoit le sang", en: "Right atrium = receives blood" },
+      { fr: "Ventricule gauche = le plus puissant", en: "Left ventricle = the strongest" },
+      { fr: "Artère coronaire = nourrit le cœur", en: "Coronary artery = feeds the heart" },
+    ]
+  },
+  {
+    id: 3,
+    image: "/planches/poumons.jpg",
+    titre: { fr: "Les Poumons", en: "The Lungs" },
+    explication: {
+      fr: "Les poumons servent à respirer. L'air entre par la trachée, puis va dans les bronches. Le poumon droit a 3 lobes, le gauche en a 2.",
+      en: "Lungs are for breathing. Air enters through the trachea, then goes to the bronchi. Right lung has 3 lobes, left lung has 2."
+    },
+    points: [
+      { fr: "Trachée = tuyau de l'air", en: "Trachea = air pipe" },
+      { fr: "Bronches = distribuent l'air", en: "Bronchi = distribute air" },
+      { fr: "Diaphragme = muscle de la respiration", en: "Diaphragm = breathing muscle" },
+    ]
+  },
+  {
+    id: 4,
+    image: "/planches/cerveau.jpg",
+    titre: { fr: "Le Cerveau", en: "The Brain" },
+    explication: {
+      fr: "Le cerveau commande tout. Le cerveau (cerebrum) pense, le cervelet (cerebellum) équilibre, le tronc cérébral contrôle la respiration.",
+      en: "The brain controls everything. Cerebrum thinks, cerebellum balances, brainstem controls breathing."
+    },
+    points: [
+      { fr: "Cerveau = pensée, mémoire", en: "Cerebrum = thinking, memory" },
+      { fr: "Cervelet = équilibre", en: "Cerebellum = balance" },
+      { fr: "Moelle épinière = transmet les ordres", en: "Spinal cord = sends orders" },
+    ]
+  },
+  {
+    id: 5,
+    image: "/planches/nerveux.jpg",
+    titre: { fr: "Système Nerveux", en: "Nervous System" },
+    explication: {
+      fr: "Les nerfs sont comme des câbles électriques. Ils portent les ordres du cerveau vers les muscles et ramènent les sensations.",
+      en: "Nerves are like electric cables. They carry orders from brain to muscles and bring back sensations."
+    },
+    points: [
+      { fr: "Nerfs crâniens = tête et cou", en: "Cranial nerves = head and neck" },
+      { fr: "Nerfs spinaux = reste du corps", en: "Spinal nerves = rest of body" },
+    ]
+  },
 ];
 
-export default function Livre() {
-  const [page, setPage] = useState(0);
-  useEffect(() => { const s = localStorage.getItem("anatomie-t1"); if (s) setPage(parseInt(s)); }, []);
-  useEffect(() => { localStorage.setItem("anatomie-t1", page.toString()); }, [page]);
-  const p = PAGES[page];
+export default function AnatomieVisuelle() {
+  const [langue, setLangue] = useState("fr");
+  const [chapitreActif, setChapitreActif] = useState(0);
+  const cours = COURS[chapitreActif];
+
   return (
     <div style={{ background: "#f8f9fa", minHeight: "100vh", padding: 16, fontFamily: "Arial" }}>
-      <div style={{ maxWidth: 620, margin: "0 auto" }}>
-        <a href="/cours" style={{ color: "#0d6efd", fontWeight: "bold", textDecoration: "none" }}>← Tous les livres</a>
-        <div style={{ background: "white", borderRadius: 16, padding: 22, marginTop: 12, minHeight: 380 }}>
-          <div style={{ display: "flex", justifyContent: "space-between", fontSize: 13, color: "#888" }}><span>Anatomie - Tome 1</span><span>Page {page + 1} / 50</span></div>
-          <div style={{ background: "#eee", height: 6, borderRadius: 10, margin: "12px 0" }}><div style={{ width: `${((page + 1) / 50) * 100}%`, background: "#0d6efd", height: 6, borderRadius: 10 }}></div></div>
-          <h2 style={{ fontSize: 22, fontWeight: 800 }}>{p.t}</h2>
-          <p style={{ lineHeight: 1.8, fontSize: 16, marginTop: 12 }}>{p.c}</p>
+      <div style={{ maxWidth: 800, margin: "0 auto" }}>
+        <a href="/cours" style={{ color: "#0d6efd", fontWeight: "bold", textDecoration: "none" }}>← Tous les cours</a>
+        
+        <h2 style={{ textAlign: "center" }}>🦴 {langue === "fr" ? "Anatomie Visuelle" : "Visual Anatomy"}</h2>
+
+        {/* BOUTON LANGUE */}
+        <div style={{ display: "flex", gap: 10, justifyContent: "center", margin: "16px 0" }}>
+          <button onClick={() => setLangue("fr")} style={{ padding: "12px 24px", borderRadius: 25, border: "none", background: langue === "fr" ? "#0d6efd" : "#ddd", color: langue === "fr" ? "white" : "#000", fontWeight: "bold", fontSize: 16 }}>🇫🇷 Français</button>
+          <button onClick={() => setLangue("en")} style={{ padding: "12px 24px", borderRadius: 25, border: "none", background: langue === "en" ? "#0d6efd" : "#ddd", color: langue === "en" ? "white" : "#000", fontWeight: "bold", fontSize: 16 }}>🇬🇧 English</button>
         </div>
-        <div style={{ display: "flex", gap: 10, marginTop: 14 }}>
-          <button disabled={page === 0} onClick={() => setPage(page - 1)} style={{ flex: 1, padding: 14, borderRadius: 12, border: "none", background: page === 0 ? "#ddd" : "#6c757d", color: "white", fontWeight: "bold" }}>← Precedent</button>
-          {page < 49 ? <button onClick={() => setPage(page + 1)} style={{ flex: 1, padding: 14, borderRadius: 12, border: "none", background: "#0d6efd", color: "white", fontWeight: "bold" }}>Suivant →</button> : <a href="/cours" style={{ flex: 1, padding: 14, borderRadius: 12, background: "#198754", color: "white", fontWeight: "bold", textAlign: "center", textDecoration: "none" }}>Terminer ✓</a>}
+
+        {/* MENU CHAPITRES */}
+        <div style={{ display: "flex", gap: 8, overflowX: "auto", paddingBottom: 8 }}>
+          {COURS.map((c, i) => (
+            <button key={c.id} onClick={() => setChapitreActif(i)} style={{ whiteSpace: "nowrap", padding: "8px 14px", borderRadius: 20, border: "none", background: i === chapitreActif ? "#198754" : "white", color: i === chapitreActif ? "white" : "#000", fontWeight: "bold" }}>
+              {c.titre[langue]}
+            </button>
+          ))}
         </div>
+
+        {/* PLANCHE DÉTAILLÉE */}
+        <div style={{ background: "white", borderRadius: 16, padding: 16, marginTop: 12, boxShadow: "0 2px 10px rgba(0,0,0,0.1)" }}>
+          <h3 style={{ textAlign: "center" }}>{cours.titre[langue]}</h3>
+          <img src={cours.image} alt={cours.titre[langue]} style={{ width: "100%", borderRadius: 12, border: "1px solid #eee" }} />
+          
+          {/* EXPLICATION SIMPLE */}
+          <p style={{ fontSize: 16, lineHeight: 1.6, marginTop: 16 }}>{cours.explication[langue]}</p>
+          
+          <div style={{ background: "#fff3cd", padding: 12, borderRadius: 12 }}>
+            <b>📌 {langue === "fr" ? "À retenir :" : "To remember:"}</b>
+            <ul style={{ margin: "8px 0 0 0", paddingLeft: 18 }}>
+              {cours.points.map((p, idx) => <li key={idx} style={{ marginBottom: 6 }}>{p[langue]}</li>)}
+            </ul>
+          </div>
+
+          {/* NAVIGATION */}
+          <div style={{ display: "flex", justifyContent: "space-between", marginTop: 16 }}>
+            <button disabled={chapitreActif === 0} onClick={() => setChapitreActif(chapitreActif - 1)} style={{ padding: "10px 16px", borderRadius: 10, border: "none", background: "#eee" }}>← {langue === "fr" ? "Précédent" : "Previous"}</button>
+            <button disabled={chapitreActif === COURS.length - 1} onClick={() => setChapitreActif(chapitreActif + 1)} style={{ padding: "10px 16px", borderRadius: 10, border: "none", background: "#0d6efd", color: "white", fontWeight: "bold" }}>{langue === "fr" ? "Suivant" : "Next"} →</button>
+          </div>
+        </div>
+
+        <p style={{ textAlign: "center", color: "#888", fontSize: 12, marginTop: 16 }}>
+          {langue === "fr" ? "Planches détaillées • Explications simples • Médecine" : "Detailed plates • Simple explanations • Medicine"}
+        </p>
       </div>
     </div>
   );
