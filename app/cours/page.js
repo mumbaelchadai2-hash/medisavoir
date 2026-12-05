@@ -1,59 +1,65 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
 
 const modules = [
-  { id: "anatomie", titre: "Anatomie", emoji: "🦴", desc: "Les os, muscles, organes", couleur: "from-blue-500 to-blue-700", cours: "Le corps humain est formé de systèmes : squelettique (206 os), musculaire (600 muscles), nerveux, circulatoire. L'os le plus long : le fémur. L'os le plus petit : l'étrier dans l'oreille. Le coeur pompe 5 litres de sang par minute.", quiz: { q: "Combien d'os dans le corps adulte ?", options: ["206 os", "100 os", "300 os"], reponse: 0 } },
-  { id: "histologie", titre: "Histologie", emoji: "🔬", desc: "La science des tissus", couleur: "from-purple-500 to-purple-700", cours: "Il existe 4 tissus : épithélial (recouvre), conjonctif (soutient), musculaire (bouge), nerveux (transmet). Le sang est un tissu conjonctif liquide. Chaque tissu est fait de cellules spécialisées.", quiz: { q: "Combien de types de tissus ?", options: ["4 tissus", "2 tissus", "10 tissus"], reponse: 0 } },
-  { id: "embryologie", titre: "Embryologie", emoji: "👶", desc: "De la fécondation à la naissance", couleur: "from-pink-500 to-pink-700", cours: "La fécondation : spermatozoïde + ovule = zygote. En 9 mois, une seule cellule devient un bébé de 3kg. Les 3 premiers mois sont les plus importants : tous les organes se forment. C'est la période d'organogenèse.", quiz: { q: "La fécondation donne ?", options: ["Un zygote", "Un os", "Un muscle"], reponse: 0 } },
-  { id: "biochimie", titre: "Biochimie", emoji: "🧪", desc: "La chimie du vivant", couleur: "from-green-500 to-green-700", cours: "Le corps est fait de : eau (60%), protéines, lipides, glucides, vitamines. Le glucose est le carburant du cerveau. Les protéines construisent les muscles. Les lipides stockent l'énergie.", quiz: { q: "Quel est le carburant du cerveau ?", options: ["Le glucose", "Le fer", "Le calcium"], reponse: 0 } },
-  { id: "physiologie", titre: "Physiologie", emoji: "🫀", desc: "Comment le corps fonctionne", couleur: "from-red-500 to-red-700", cours: "Physiologie = fonctionnement. Le coeur bat 70 fois/min, 100 000 fois/jour. Les poumons échangent O2 et CO2. Les reins filtrent 180L de sang par jour pour faire 1,5L d'urine.", quiz: { q: "Combien de fois le coeur bat par jour ?", options: ["Environ 100 000 fois", "1000 fois", "10 fois"], reponse: 0 } },
-  { id: "biophysique", titre: "Biophysique", emoji: "⚡", desc: "Physique appliquée au corps", couleur: "from-yellow-500 to-yellow-700", cours: "La tension, la pression, les rayons X, l'échographie : c'est de la biophysique. L'échographie utilise des ultrasons. La radio utilise des rayons X. L'IRM utilise des aimants.", quiz: { q: "L'échographie utilise ?", options: ["Des ultrasons", "Des rayons X", "Du laser"], reponse: 0 } },
-  { id: "biostat", titre: "Biostat + Santé Publique", emoji: "📊", desc: "Statistiques et prévention", couleur: "from-teal-500 to-teal-700", cours: "La santé publique cherche à protéger toute la population : vaccins, eau propre, dépistage. La prévalence = nombre de malades. L'incidence = nouveaux cas. Le vaccin est la plus grande réussite de la médecine.", quiz: { q: "La prévalence c'est ?", options: ["Le nombre total de malades", "Le nombre de médecins", "Le nombre d'hôpitaux"], reponse: 0 } },
-  { id: "secourisme", titre: "Secourisme", emoji: "🚑", desc: "Sauver une vie", couleur: "from-orange-500 to-orange-700", cours: "4 gestes qui sauvent : 1) Vérifier la sécurité 2) Appeler les secours 3) PLS si inconscient qui respire 4) Massage cardiaque si ne respire pas : 100 compressions/min au milieu de la poitrine. Ne jamais laisser une victime seule.", quiz: { q: "Si quelqu'un ne respire pas, on fait ?", options: ["Massage cardiaque", "On lui donne à boire", "On attend"], reponse: 0 } },
-  { id: "cardio", titre: "Cardiologie - Hypertension", emoji: "🫀", desc: "Cours pilote complet", couleur: "from-rose-500 to-rose-700", cours: "COURS COMPLET : Hypertension = tension ≥ 14/9 à plusieurs mesures. 1 adulte sur 3. Souvent sans symptôme, mais abîme coeur, cerveau, reins, yeux. Causes : 90% essentielle (sel, surpoids, stress, hérédité), 10% secondaire (rein, thyroïde). Traitement : moins de sel, sport, perte de poids + médicaments à vie, ne jamais arrêter seul. Complications : infarctus, AVC, insuffisance rénale.", quiz: { q: "Hypertension = ?", options: ["≥ 14/9 à plusieurs mesures", "10/6 une fois", "12/8 une fois"], reponse: 0 } },
+  { id: "anatomie", titre: "Anatomie", emoji: "🦴", desc: "Bases anatomiques - Ostéologie, Myologie, Splanchnologie", couleur: "from-red-500 to-pink-500", synthese: "Anatomie générale : étude du corps humain, os, muscles, organes. Base de toute la médecine.", quiz: { q: "Combien d'os dans le corps adulte ?", options: ["206", "106", "306"], reponse: 0 } },
+  { id: "histologie", titre: "Histologie", emoji: "🔬", desc: "Tissus et cellules", couleur: "from-purple-500 to-indigo-500", synthese: "Histologie : étude des tissus. 4 tissus : épithélial, conjonctif, musculaire, nerveux.", quiz: { q: "Combien de types de tissus ?", options: ["2", "4", "6"], reponse: 1 } },
+  { id: "embryologie", titre: "Embryologie", emoji: "👶", desc: "Développement embryonnaire", couleur: "from-blue-500 to-cyan-500", synthese: "Embryologie : de la fécondation à la naissance. 3 feuillets : ectoderme, mésoderme, endoderme.", quiz: { q: "Combien de feuillets embryonnaires ?", options: ["2", "3", "4"], reponse: 1 } },
+  { id: "biochimie", titre: "Biochimie", emoji: "🧪", desc: "Métabolisme et molécules", couleur: "from-green-500 to-emerald-500", synthese: "Biochimie : glucides, lipides, protéines, enzymes, métabolisme énergétique.", quiz: { q: "L'ATP c'est quoi ?", options: ["Énergie de la cellule", "Un os", "Un muscle"], reponse: 0 } },
+  { id: "physiologie", titre: "Physiologie", emoji: "❤️", desc: "Fonctionnement du corps", couleur: "from-orange-500 to-amber-500", synthese: "Physiologie : comment le corps fonctionne. Coeur, poumons, reins, cerveau.", quiz: { q: "Le coeur pompe le sang vers ?", options: ["Tout le corps", "Que le bras", "Que la tête"], reponse: 0 } },
+  { id: "biophysique", titre: "Biophysique", emoji: "⚡", desc: "Physique appliquée au corps", couleur: "from-yellow-500 to-orange-500", synthese: "Biophysique : radiations, optique, acoustique, fluides appliqués à la médecine.", quiz: { q: "L'unité de la radioactivité ?", options: ["Becquerel", "Mètre", "Litre"], reponse: 0 } },
+  { id: "biostat", titre: "Biostatistique", emoji: "📊", desc: "Statistiques médicales", couleur: "from-slate-500 to-gray-500", synthese: "Biostatistique : moyenne, médiane, écart-type, p-value, sensibilité et spécificité.", quiz: { q: "p < 0.05 veut dire ?", options: ["Résultat significatif", "Résultat faux", "Pas de résultat"], reponse: 0 } },
+  { id: "secourisme", titre: "Secourisme", emoji: "🚑", desc: "Gestes qui sauvent", couleur: "from-rose-500 to-red-500", synthese: "Secourisme : PLS, RCP, hémorragie, étouffement. Réagir vite pour sauver une vie.", quiz: { q: "En cas d'arrêt cardiaque, on fait ?", options: ["RCP", "On attend", "On donne à boire"], reponse: 0 } },
+  { id: "cardio", titre: "Cardiologie", emoji: "🫀", desc: "Cœur et vaisseaux", couleur: "from-pink-500 to-rose-500", synthese: "Cardiologie : coeur, ECG, hypertension, insuffisance cardiaque.", quiz: { q: "La tension normale ?", options: ["120/80", "200/100", "90/200"], reponse: 0 } },
+  { id: "stomato", titre: "Stomatologie", emoji: "🦷", desc: "Bouche, dents et face - Synthèse Pr Odimba / Pr Kaij", couleur: "from-teal-500 to-green-500", synthese: "1. C'EST QUOI ? Médecine de la bouche et de la face. Odontologie + Stomatologie + Chirurgie Maxillo-Faciale. 2. ANATOMIE : Crâne : Frontal, Ethmoïde, Occipital, 2 Temporaux, 2 Pariétaux. Face en 3 étages : Frontal, Maxillaire, Mandibulaire. Dent : Couronne + Collet + Racine. Émail + Dentine + Pulpe. 20 dents de lait, 32 dents définitives. Glandes : Parotide = Canal de Sténon, Sous-mandibulaire = Canal de Wharton (70% salive), Sublinguale = Canal de Bartholin. Nerfs : V = Trijumeau, VII = Facial. 3. EXAMEN : Exobuccal : Inspection, Palpation, Motricité. Endobuccal : Lèvres, Joues, Langue, Palais, Denture, Parodonte. 4. CARIE : Streptocoques + Saccharose + Mauvaise hygiène. Sucre -> Acide -> pH < 5,7 -> Dissout l'émail. Traitement : Brossage + Fluor + Moins de sucre. Curatif : Obturation, Dévitalisation, Extraction. 5. EXTRACTION : Anesthésie -> Syndesmotomie -> Subluxation -> Luxation + Avulsion. Complications : Saignement, Douleur, Œdème, Alvéolite, Paresthésie. 6. URGENCE : Cellulite faciale = Œdème + Fièvre + Trismus = Antibiotiques + Extraction. Si plancher buccal = HOSPITALISATION. Endocardite = Bactériémie après extraction -> Infection du coeur. Source : Synthèse originale basée sur le cours de Stomatologie - Pr Odimba BFK Etienne - Pr Kaij K. Alphonse.", quiz: { q: "Quel canal pour la glande parotide ?", options: ["Wharton", "Sténon", "Bartholin"], reponse: 1 } },
 ];
 
 export default function Cours() {
-  const [ouvert, setOuvert] = useState(null);
-  const [reponses, setReponses] = useState({});
-  const [scores, setScores] = useState({});
+  const [selected, setSelected] = useState(null);
+  const [recherche, setRecherche] = useState("");
+  const [rep, setRep] = useState(null);
 
-  function verifier(id, choix) {
-    const m = modules.find((x) => x.id === id);
-    setReponses({ ...reponses, [id]: choix });
-    setScores({ ...scores, [id]: choix === m.quiz.reponse ? "✅ Bravo !" : "❌ Raté, relis le cours" });
+  const filtres = modules.filter(m => m.titre.toLowerCase().includes(recherche.toLowerCase()));
+
+  if (selected) {
+    const m = modules.find(x => x.id === selected);
+    return (
+      <div className="min-h-screen bg-gray-50 p-4">
+        <button onClick={() => { setSelected(null); setRep(null); }} className="mb-4 bg-white px-4 py-2 rounded-full shadow">← Retour</button>
+        <div className={`bg-gradient-to-r ${m.couleur} text-white p-6 rounded-2xl`}>
+          <div className="text-4xl">{m.emoji}</div>
+          <h1 className="text-2xl font-bold mt-2">{m.titre}</h1>
+          <p className="opacity-90">{m.desc}</p>
+        </div>
+        <div className="bg-white p-5 rounded-2xl mt-4 shadow whitespace-pre-line leading-relaxed">{m.synthese}</div>
+        <div className="bg-white p-5 rounded-2xl mt-4 shadow">
+          <h2 className="font-bold mb-3">📝 Quiz rapide</h2>
+          <p className="mb-3">{m.quiz.q}</p>
+          {m.quiz.options.map((o, i) => (
+            <button key={i} onClick={() => setRep(i)} className={`block w-full text-left p-3 mb-2 rounded-xl border ${rep === i ? (i === m.quiz.reponse ? "bg-green-100 border-green-500" : "bg-red-100 border-red-500") : "bg-gray-50"}`}>{o}</button>
+          ))}
+          {rep !== null && <p className="font-bold mt-2">{rep === m.quiz.reponse ? "✅ Bravo !" : "❌ Essaie encore"}</p>}
+        </div>
+      </div>
+    );
   }
 
   return (
-    <div className="min-h-screen bg-gray-50 pb-20">
-      <div className="bg-gradient-to-r from-blue-600 to-purple-600 text-white p-6">
-        <a href="/" className="text-sm opacity-80">← Accueil</a>
-        <h1 className="text-3xl font-bold mt-2">Cours Année 1</h1>
-        <p className="mt-1 opacity-90">9 Modules • Cours + Quiz</p>
-      </div>
-      <div className="p-4 grid gap-4 max-w-3xl mx-auto">
-        {modules.map((m, i) => (
-          <div key={m.id} className={`bg-gradient-to-r ${m.couleur} text-white rounded-2xl p-4`}>
-            <div className="flex items-center gap-3">
-              <span className="text-4xl">{m.emoji}</span>
-              <div><p className="font-bold text-lg">Module {i + 1} : {m.titre}</p><p className="text-sm opacity-90">{m.desc}</p></div>
-            </div>
-            {ouvert === m.id ? (
-              <div className="mt-4 bg-white text-gray-800 rounded-2xl p-4">
-                <p className="mb-2">{m.cours}</p>
-                <div className="mt-4 bg-purple-50 p-3 rounded-xl">
-                  <p className="font-bold">📝 Quiz : {m.quiz.q}</p>
-                  {m.quiz.options.map((op, oi) => (
-                    <button key={oi} onClick={() => verifier(m.id, oi)} className="block w-full text-left mt-2 bg-white border rounded-lg p-2">{op}</button>
-                  ))}
-                  {scores[m.id] && <p className="mt-2 font-bold">{scores[m.id]}</p>}
-                </div>
-                <button onClick={() => setOuvert(null)} className="mt-3 bg-gray-800 text-white px-4 py-2 rounded-lg">Fermer</button>
-              </div>
-            ) : (<button onClick={() => setOuvert(m.id)} className="mt-3 bg-white text-gray-900 px-4 py-2 rounded-lg font-bold">Ouvrir le cours ↓</button>)}
-          </div>
+    <div className="min-h-screen bg-gray-50 p-4">
+      <Link href="/" className="text-sm text-gray-500">← Accueil</Link>
+      <h1 className="text-2xl font-bold mt-2">📚 Mes Cours</h1>
+      <input value={recherche} onChange={e => setRecherche(e.target.value)} placeholder="Rechercher un cours..." className="w-full p-3 mt-4 rounded-xl border bg-white" />
+      <div className="grid grid-cols-2 gap-3 mt-4">
+        {filtres.map(m => (
+          <button key={m.id} onClick={() => setSelected(m.id)} className={`bg-gradient-to-br ${m.couleur} text-white p-4 rounded-2xl text-left`}>
+            <div className="text-3xl">{m.emoji}</div>
+            <div className="font-bold mt-2">{m.titre}</div>
+            <div className="text-xs opacity-90 mt-1">{m.desc}</div>
+          </button>
         ))}
       </div>
+      {filtres.length === 0 && <p className="text-center mt-10 text-gray-500">Aucun cours trouvé</p>}
     </div>
   );
 }
