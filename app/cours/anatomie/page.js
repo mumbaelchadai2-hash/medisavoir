@@ -4,7 +4,7 @@ import { useState } from "react";
 const COURS = [
   {
     id: 1,
-    image: "/planches/corps.jpg",
+    image: "image: "/osteologie.jpg",
     titre: { fr: "Vue d'ensemble du corps", en: "Overview of the Body" },
     explication: {
       fr: "Le corps est formé de 4 systèmes principaux : squelette, muscles, circulation et nerfs. Le squelette soutient, les muscles bougent, le sang nourrit, les nerfs commandent.",
