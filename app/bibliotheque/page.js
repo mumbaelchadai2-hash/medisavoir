@@ -1,69 +1,24 @@
 "use client";
-import { useState, useEffect, Suspense } from "react";
-import { useSearchParams } from "next/navigation";
-import neuro from "../../data/neurologie.json";
-import endo from "../../data/endocrinologie.json";
-import communes from "../../data/communes.json";
+import Link from "next/link";
 
-const toutes = [...neuro, ...endo, ...communes];
-
-function Contenu() {
-  const params = useSearchParams();
-  const [q, setQ] = useState("");
-  const [selected, setSelected] = useState(null);
-
-  useEffect(() => {
-    const qq = params.get("q");
-    if (qq) setQ(qq);
-  }, [params]);
-
-  const recherche = q.toLowerCase().trim();
-  const resultats = toutes.filter(m => {
-    if (!recherche) return true;
-    return m.nom.toLowerCase().includes(recherche) ||
-      m.synonymes.some(s => s.toLowerCase().includes(recherche)) ||
-      m.definition.toLowerCase().includes(recherche);
-  });
-
-  if (selected) {
-    return (
-      <div style={{ padding: 20, fontFamily: "Arial", maxWidth: 700, margin: "0 auto" }}>
-        <button onClick={() => setSelected(null)} style={{ background: "#eee", border: "none", padding: "8px 14px", borderRadius: 20 }}>← Retour</button>
-        <h1 style={{ fontSize: 28 }}>{selected.nom}</h1>
-        <p style={{ background: "#fff3cd", padding: 10, borderRadius: 10 }}>⚠️ {selected.signes_alerte}</p>
-        <p><b>Code OMS CIM-11 :</b> {selected.code_cim11} • {selected.chapitre_cim11}</p>
-        <h3>📖 Définition</h3><p>{selected.definition}</p>
-        <h3>🔍 Causes</h3><p>{selected.causes}</p>
-        <h3>⚠️ Facteurs de risque</h3><ul>{selected.facteurs_risque.map((f,i) => <li key={i}>{f}</li>)}</ul>
-        <h3>🩺 Symptômes</h3><ul>{selected.symptomes.map((s,i) => <li key={i}>{s}</li>)}</ul>
-        <h3>🔬 Diagnostic</h3><p>{selected.diagnostic}</p>
-        <h3>💊 Traitement</h3><p>{selected.traitement}</p>
-        <h3>🛡️ Prévention</h3><p>{selected.prevention}</p>
-        <p style={{ color: "#888", fontSize: 12 }}>Sources : {selected.sources}</p>
-        <p style={{ background: "#e8f5e9", padding: 12, borderRadius: 10 }}>📚 Cours lié : {selected.cours_lie}</p>
-      </div>
-    );
-  }
-
+export default function Bibliotheque() {
   return (
-    <div style={{ padding: 20, fontFamily: "Arial", maxWidth: 700, margin: "0 auto" }}>
-      <h1>📚 Bibliothèque Médicale Mondiale</h1>
-      <p style={{ color: "#666" }}>37 maladies - OMS CIM-11 • Tape pour chercher</p>
-      <input value={q} onChange={e => setQ(e.target.value)} placeholder="Tape : tension, rhume, diabète, mal de dos..." style={{ width: "100%", padding: 14, fontSize: 16, borderRadius: 12, border: "1px solid #ddd" }} />
-      <div style={{ marginTop: 20, display: "grid", gap: 12 }}>
-        {resultats.map(m => (
-          <div key={m.id} onClick={() => setSelected(m)} style={{ background: "white", border: "1px solid #eee", padding: 16, borderRadius: 14, cursor: "pointer" }}>
-            <h3 style={{ margin: 0 }}>{m.nom}</h3>
-            <p style={{ color: "#666", margin: "5px 0 0 0" }}>{m.chapitre_cim11} • {m.code_cim11}</p>
-            <p style={{ fontSize: 14 }}>{m.definition.slice(0, 120)}...</p>
-            <span style={{ color: "#0d6efd", fontWeight: "bold" }}>Ouvrir la fiche complète →</span>
+    <div className="min-h-screen bg-gray-50">
+      <div className="bg-teal-600 text-white p-4">
+        <div className="flex items-center gap-2">
+          <Link href="/" className="text-sm">←</Link>
+          <div>
+            <h1 className="text-xl font-bold">Bibliothèque Médicale</h1>
+            <p className="text-xs opacity-80">Bientôt disponible</p>
           </div>
-        ))}
+        </div>
+      </div>
+
+      <div className="p-6 text-center">
+        <div className="text-5xl mb-4">📚</div>
+        <h2 className="font-bold text-lg mb-2">Bibliothèque vide pour l'instant</h2>
+        <p className="text-gray-500 text-sm">On ajoutera les maladies une par une, avec du vrai contenu vérifié.</p>
       </div>
     </div>
   );
-}
-
-export default function Bibliotheque() {
-  return <Suspense><Contenu /></Suspense>;
 }
