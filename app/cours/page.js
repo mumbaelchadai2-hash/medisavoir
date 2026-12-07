@@ -11,6 +11,12 @@ export default function Cours() {
         { nom: "Chapitre 1", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_1_version_finale.pdf" },
         { nom: "Chapitre 2", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_2_version_finale.pdf" },
         { nom: "Chapitre 3", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_3_version_finale.pdf" },
+        { nom: "Chapitre 4", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_4_version_finale.pdf" },
+        { nom: "Chapitre 5", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_5_version_finale.pdf" },
+        { nom: "Chapitre 6", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_6_version_finale.pdf" },
+        { nom: "Chapitre 7", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_7_version_finale.pdf" },
+        { nom: "Chapitre 8", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_8_version_finale.pdf" },
+        { nom: "Chapitre 9", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_9_version_finale.pdf" },
       ]
     },
     {
