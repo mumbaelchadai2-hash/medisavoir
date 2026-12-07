@@ -1,27 +1,48 @@
 "use client";
-import { useState } from "react";
 import Link from "next/link";
 
 export default function Cours() {
-  return (
-    <div className="min-h-screen bg-gray-50">
-      <div className="bg-blue-600 text-white p-4">
-        <div className="flex items-center gap-2">
-          <Link href="/" className="text-sm">←</Link>
-          <div>
-            <h1 className="text-xl font-bold">Mes cours</h1>
-            <p className="text-xs opacity-80">Apprends à ton rythme</p>
-          </div>
-        </div>
-      </div>
+  const livres = [
+    {
+      titre: "Hématologie",
+      desc: "9 chapitres - Le sang",
+      icone: "🩸",
+      chapitres: [
+        { nom: "Chapitre 1", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_1_version_finale.pdf" },
+        { nom: "Chapitre 2", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_2_version_finale.pdf" },
+        { nom: "Chapitre 3", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_3_version_finale.pdf" },
+      ]
+    },
+    {
+      titre: "Histologie",
+      desc: "4 chapitres - Cellules et Tissus",
+      icone: "🔬",
+      chapitres: [
+        { nom: "Chapitre 1 - Tissu épithélial", fichier: "/MediSavoir_Histologie_Chapitre_1_Tissu_epithelial.pdf" },
+        { nom: "Chapitre 2 - Tissu conjonctif", fichier: "/MediSavoir_Histologie_Chapitre_2_Tissu_conjonctif.pdf" },
+        { nom: "Chapitre 3 - Tissu musculaire", fichier: "/MediSavoir_Histologie_Chapitre_3_Tissu_musculaire.pdf" },
+        { nom: "Chapitre 4 - Tissu nerveux", fichier: "/MediSavoir_Histologie_Chapitre_4_Tissu_nerveux.pdf" },
+      ]
+    },
+  ];
 
-      <div className="p-4">
-        <Link href="/cours/hematologie" className="block bg-white rounded-2xl p-4 shadow">
-          <div className="text-3xl mb-2">🩸</div>
-          <div className="font-bold text-sm">Hématologie</div>
-          <div className="text-xs text-gray-500 mt-1">Sang, anémies, hémostase - 9 chapitres</div>
-          <div className="text-xs text-blue-600 font-bold mt-2">Ouvrir →</div>
-        </Link>
+  return (
+    <div style={{ background: "#f8f9fa", minHeight: "100vh", padding: 16, fontFamily: "Arial" }}>
+      <div style={{ maxWidth: 700, margin: "0 auto" }}>
+        <Link href="/" style={{ textDecoration: "none", color: "#007bff" }}>← Retour</Link>
+        <h1 style={{ fontSize: 26 }}>📖 Cours médicaux</h1>
+        {livres.map((livre) => (
+          <div key={livre.titre} style={{ background: "white", borderRadius: 14, padding: 16, marginTop: 16 }}>
+            <div style={{ fontSize: 28 }}>{livre.icone}</div>
+            <div style={{ fontWeight: "bold", fontSize: 18 }}>{livre.titre}</div>
+            <div style={{ color: "#888", fontSize: 13 }}>{livre.desc}</div>
+            {livre.chapitres.map((ch) => (
+              <a key={ch.nom} href={ch.fichier} target="_blank" style={{ display: "block", background: "#f0f0f0", padding: 10, borderRadius: 10, marginTop: 8, textDecoration: "none", color: "black" }}>
+                📄 {ch.nom} →
+              </a>
+            ))}
+          </div>
+        ))}
       </div>
     </div>
   );
