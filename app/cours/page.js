@@ -1,6 +1,8 @@
 "use client";
 import Link from "next/link";
 
+const BASE = "https://raw.githubusercontent.com/mumbaelchadai2-hash/medisavoir/main/public";
+
 export default function Cours() {
   const livres = [
     {
@@ -8,15 +10,15 @@ export default function Cours() {
       desc: "9 chapitres - Le sang",
       icone: "🩸",
       chapitres: [
-        { nom: "Chapitre 1", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_1_version_finale.pdf" },
-        { nom: "Chapitre 2", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_2_version_finale.pdf" },
-        { nom: "Chapitre 3", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_3_version_finale.pdf" },
-        { nom: "Chapitre 4", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_4_version_finale.pdf" },
-        { nom: "Chapitre 5", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_5_version_finale.pdf" },
-        { nom: "Chapitre 6", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_6_version_finale.pdf" },
-        { nom: "Chapitre 7", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_7_version_finale.pdf" },
-        { nom: "Chapitre 8", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_8_version_finale.pdf" },
-        { nom: "Chapitre 9", fichier: "/MediSavoir_Cours_Hematologie_Chapitre_9_version_finale.pdf" },
+        { nom: "Chapitre 1", fichier: `${BASE}/MediSavoir_Cours_Hematologie_Chapitre_1_version_finale.pdf` },
+        { nom: "Chapitre 2", fichier: `${BASE}/MediSavoir_Cours_Hematologie_Chapitre_2_version_finale.pdf` },
+        { nom: "Chapitre 3", fichier: `${BASE}/MediSavoir_Cours_Hematologie_Chapitre_3_version_finale.pdf` },
+        { nom: "Chapitre 4", fichier: `${BASE}/MediSavoir_Cours_Hematologie_Chapitre_4_version_finale.pdf` },
+        { nom: "Chapitre 5", fichier: `${BASE}/MediSavoir_Cours_Hematologie_Chapitre_5_version_finale.pdf` },
+        { nom: "Chapitre 6", fichier: `${BASE}/MediSavoir_Cours_Hematologie_Chapitre_6_version_finale.pdf` },
+        { nom: "Chapitre 7", fichier: `${BASE}/MediSavoir_Cours_Hematologie_Chapitre_7_version_finale.pdf` },
+        { nom: "Chapitre 8", fichier: `${BASE}/MediSavoir_Cours_Hematologie_Chapitre_8_version_finale.pdf` },
+        { nom: "Chapitre 9", fichier: `${BASE}/MediSavoir_Cours_Hematologie_Chapitre_9_version_finale.pdf` },
       ]
     },
     {
@@ -24,10 +26,10 @@ export default function Cours() {
       desc: "4 chapitres - Cellules et Tissus",
       icone: "🔬",
       chapitres: [
-        { nom: "Chapitre 1 - Tissu épithélial", fichier: "/MediSavoir_Histologie_Chapitre_1_Tissu_epithelial.pdf" },
-        { nom: "Chapitre 2 - Tissu conjonctif", fichier: "/MediSavoir_Histologie_Chapitre_2_Tissu_conjonctif.pdf" },
-        { nom: "Chapitre 3 - Tissu musculaire", fichier: "/MediSavoir_Histologie_Chapitre_3_Tissu_musculaire.pdf" },
-        { nom: "Chapitre 4 - Tissu nerveux", fichier: "/MediSavoir_Histologie_Chapitre_4_Tissu_nerveux.pdf" },
+        { nom: "Chapitre 1 - Tissu épithélial", fichier: `${BASE}/MediSavoir_Histologie_Chapitre_1_Tissu_epithelial.pdf` },
+        { nom: "Chapitre 2 - Tissu conjonctif", fichier: `${BASE}/MediSavoir_Histologie_Chapitre_2_Tissu_conjonctif.pdf` },
+        { nom: "Chapitre 3 - Tissu musculaire", fichier: `${BASE}/MediSavoir_Histologie_Chapitre_3_Tissu_musculaire.pdf` },
+        { nom: "Chapitre 4 - Tissu nerveux", fichier: `${BASE}/MediSavoir_Histologie_Chapitre_4_Tissu_nerveux.pdf` },
       ]
     },
   ];
