@@ -2,11 +2,10 @@
 import { useState } from "react";
 
 const TEXT = {
-  fr: { titre: "MediSavoir", sous: "Apprends à réagir comme un médecin", choisir: "Choisis ton mode :", simu: "🩺 Simulateur de Médecin", simuDesc: "30 cas - Tu es le médecin", urgence: "🚨 Guide d'Urgence", urgenceDesc: "30 gestes qui sauvent", retour: "← Retour", score: "Score", question: "Cas", suivant: "Cas suivant →", voirScore: "Voir mon résultat →", recommencer: "🔄 Recommencer", accueil: "🏠 Accueil", bravo: "✅ Bravo !", faux: "❌ La bonne réponse est :", termine: "Terminé !", excellent: "Excellent, tu réagis comme un vrai médecin ! 🔥", bien: "Bien, continue ! 💪", recommence: "Recommence, tu vas y arriver ! 📚", lire: "Voir le geste →", geste: "Geste à faire :" },
-  en: { titre: "MediSavoir", sous: "Learn to react like a doctor", choisir: "Choose your mode :", simu: "🩺 Doctor Simulator", simuDesc: "30 cases - You are the doctor", urgence: "🚨 Emergency Guide", urgenceDesc: "30 life-saving actions", retour: "← Back", score: "Score", question: "Case", suivant: "Next case →", voirScore: "See my result →", recommencer: "🔄 Restart", accueil: "🏠 Home", bravo: "✅ Bravo !", faux: "❌ The right answer is :", termine: "Finished !", excellent: "Excellent, you react like a real doctor ! 🔥", bien: "Good, keep training ! 💪", recommence: "Try again ! 📚", lire: "See what to do →", geste: "What to do :" }
+  fr: { titre: "MediSavoir", sous: "Apprends à réagir comme un médecin", choisir: "Choisis ton mode :", simu: "🩺 Simulateur de Médecin", simuDesc: "30 cas - Tu es le médecin", urgence: "🚨 Guide d'Urgence", urgenceDesc: "30 gestes qui sauvent", scanner: "📸 Scanner Médicament", scannerDesc: "12 médicaments - Cherche par nom", retour: "← Retour", score: "Score", question: "Cas", suivant: "Cas suivant →", voirScore: "Voir mon résultat →", recommencer: "🔄 Recommencer", accueil: "🏠 Accueil", bravo: "✅ Bravo !", faux: "❌ La bonne réponse est :", termine: "Terminé !", excellent: "Excellent, tu réagis comme un vrai médecin ! 🔥", bien: "Bien, continue ! 💪", recommence: "Recommence, tu vas y arriver ! 📚", lire: "Voir le geste →", geste: "Geste à faire :" },
+  en: { titre: "MediSavoir", sous: "Learn to react like a doctor", choisir: "Choose your mode :", simu: "🩺 Doctor Simulator", simuDesc: "30 cases - You are the doctor", urgence: "🚨 Emergency Guide", urgenceDesc: "30 life-saving actions", scanner: "📸 Medicine Scanner", scannerDesc: "12 medicines - Search by name", retour: "← Back", score: "Score", question: "Case", suivant: "Next case →", voirScore: "See my result →", recommencer: "🔄 Restart", accueil: "🏠 Home", bravo: "✅ Bravo !", faux: "❌ The right answer is :", termine: "Finished !", excellent: "Excellent, you react like a real doctor ! 🔥", bien: "Good, keep training ! 💪", recommence: "Try again ! 📚", lire: "See what to do →", geste: "What to do :" }
 };
 
-// 30 CAS - FR
 const CAS_FR = [
   { t: "Enfant fièvre 39°", s: "Enfant 5 ans, 39° fièvre, toux 3 jours, mal à la tête. Que fais-tu en premier ?", o: ["Donner antibiotique", "Poser des questions, vérifier gorge, vérifier palu", "Renvoyer à la maison"], r: 1, e: "Toujours examiner avant de donner un médicament." },
   { t: "Homme s'évanouit", s: "Un homme tombe dans la rue, il ne répond pas. Que fais-tu ?", o: ["Lui donner de l'eau", "Vérifier respiration, position latérale, appeler à l'aide", "Le secouer très fort"], r: 1, e: "Respiration d'abord, puis position latérale." },
@@ -40,7 +39,6 @@ const CAS_FR = [
   { t: "Perte connaissance diabète", s: "Diabétique inconscient, tu ne sais pas si sucre haut ou bas. Que fais-tu ?", o: ["Lui donner du sucre dans la bouche", "Ne rien mettre dans sa bouche, position latérale, appeler urgence", "Lui donner insuline"], r: 1, e: "Inconscient = rien dans la bouche." },
 ];
 
-// 30 CAS - EN
 const CAS_EN = [
   { t: "Child fever 39°", s: "Child 5 years, 39° fever, cough 3 days, headache. What do you do first?", o: ["Give antibiotic", "Ask questions, check throat, check malaria", "Send home"], r: 1, e: "Always examine before medicine." },
   { t: "Man faints", s: "A man falls in street, doesn't answer. What do you do?", o: ["Give water", "Check breathing, recovery position, call help", "Shake him hard"], r: 1, e: "Breathing first, then recovery position." },
@@ -140,6 +138,37 @@ const URG_EN = [
   { t: "🦵 Sprain", g: "Ice, rest, elevate. If very swollen, go to center." },
 ];
 
+const MEDS = {
+  fr: [
+    { nom: "Paracétamol", pour: "Fièvre et douleur légère", dose: "Adulte : 500mg - 1000mg, max 3x par jour. Enfant : selon poids.", attention: "Ne jamais dépasser 4g par jour. Dangereux pour le foie." },
+    { nom: "Ibuprofène", pour: "Douleur, inflammation, fièvre", dose: "Adulte : 200-400mg, max 3x par jour, avec nourriture.", attention: "Pas à jeun. Pas si ulcère, pas si femme enceinte 3e trimestre." },
+    { nom: "Amoxicilline", pour: "Infection bactérienne - Angine, otite, infection urinaire", dose: "Seulement sur ordonnance. Finir tout le traitement.", attention: "Ne jamais arrêter avant la fin. Allergie possible." },
+    { nom: "Ciprofloxacine", pour: "Infection urinaire, diarrhée bactérienne", dose: "Sur ordonnance uniquement.", attention: "Boire beaucoup d'eau. Pas pour les enfants sauf avis médecin." },
+    { nom: "Métronidazole (Flagyl)", pour: "Infection, diarrhée, infection vaginale", dose: "Sur ordonnance. Ne pas boire d'alcool pendant le traitement.", attention: "Alcool interdit pendant + 2 jours après." },
+    { nom: "Oméprazole", pour: "Brûlure d'estomac, ulcère, reflux", dose: "1 par jour le matin avant de manger.", attention: "Si douleur forte + vomissement sang, va à l'hôpital." },
+    { nom: "SRO - Sel de Réhydratation", pour: "Diarrhée, déshydratation", dose: "1 sachet dans 1L d'eau propre. Boire petit à petit.", attention: "Si enfant ne boit plus, va vite au centre." },
+    { nom: "Artéméther / Coartem", pour: "Paludisme", dose: "Sur test palu positif uniquement. Suivre ordonnance 3 jours.", attention: "Ne pas prendre sans test palu. Finir les 3 jours." },
+    { nom: "Vitamine C", pour: "Fatigue, renforcer immunité", dose: "1 par jour.", attention: "Ne remplace pas une bonne alimentation." },
+    { nom: "Fer", pour: "Anémie, manque de fer", dose: "1 par jour avec jus d'orange. Pendant 2-3 mois.", attention: "Peut donner selles noires, c'est normal." },
+    { nom: "Doliprane", pour: "Fièvre, douleur - C'est du Paracétamol", dose: "Comme Paracétamol.", attention: "Ne pas prendre Doliprane + Paracétamol en même temps." },
+    { nom: "Aspirine", pour: "Douleur, fièvre, coeur", dose: "Sur avis médecin uniquement.", attention: "Interdit chez l'enfant. Pas si ulcère." },
+  ],
+  en: [
+    { nom: "Paracetamol", pour: "Fever and mild pain", dose: "Adult: 500mg - 1000mg, max 3x per day. Child: by weight.", attention: "Never exceed 4g per day. Dangerous for liver." },
+    { nom: "Ibuprofen", pour: "Pain, inflammation, fever", dose: "Adult: 200-400mg, max 3x per day, with food.", attention: "Not on empty stomach. No if ulcer, no if pregnant 3rd trimester." },
+    { nom: "Amoxicillin", pour: "Bacterial infection - Angina, otitis, urinary infection", dose: "Only on doctor prescription. Finish all treatment.", attention: "Never stop early. Allergy possible." },
+    { nom: "Ciprofloxacin", pour: "Urinary infection, bacterial diarrhea", dose: "On prescription only.", attention: "Drink a lot of water. Not for children unless doctor says." },
+    { nom: "Metronidazole (Flagyl)", pour: "Infection, diarrhea, vaginal infection", dose: "On prescription. No alcohol during treatment.", attention: "Alcohol forbidden during + 2 days after." },
+    { nom: "Omeprazole", pour: "Stomach burn, ulcer, reflux", dose: "1 per day in morning before eating.", attention: "If strong pain + vomiting blood, go to hospital." },
+    { nom: "ORS - Rehydration Salt", pour: "Diarrhea, dehydration", dose: "1 sachet in 1L clean water. Drink little by little.", attention: "If child doesn't drink anymore, go fast to center." },
+    { nom: "Artemether / Coartem", pour: "Malaria", dose: "Only if malaria test positive. Follow prescription 3 days.", attention: "Don't take without malaria test. Finish 3 days." },
+    { nom: "Vitamin C", pour: "Fatigue, boost immunity", dose: "1 per day.", attention: "Does not replace good food." },
+    { nom: "Iron", pour: "Anemia, iron deficiency", dose: "1 per day with orange juice. For 2-3 months.", attention: "Can give black stools, it's normal." },
+    { nom: "Doliprane", pour: "Fever, pain - It's Paracetamol", dose: "Same as Paracetamol.", attention: "Don't take Doliprane + Paracetamol together." },
+    { nom: "Aspirin", pour: "Pain, fever, heart", dose: "On doctor advice only.", attention: "Forbidden in child. No if ulcer." },
+  ]
+};
+
 export default function Home() {
   const [lang, setLang] = useState("fr");
   const [mode, setMode] = useState(null);
@@ -148,6 +177,7 @@ export default function Home() {
   const [choix, setChoix] = useState(null);
   const [fini, setFini] = useState(false);
   const [urgenceOuverte, setUrgenceOuverte] = useState(null);
+  const [rechercheMed, setRechercheMed] = useState("");
   const t = TEXT[lang];
   const CAS = lang === "fr" ? CAS_FR : CAS_EN;
   const URG = lang === "fr" ? URG_FR : URG_EN;
@@ -166,7 +196,33 @@ export default function Home() {
         <p style={{ fontSize: 13, color: "#888" }}>{t.choisir}</p>
         <button onClick={demarrer} style={{ display: "block", width: "100%", maxWidth: 400, margin: "12px auto", padding: 20, fontSize: 18, borderRadius: 14, border: "none", background: "white", textAlign: "left" }}>{t.simu}<br /><span style={{ fontSize: 13, color: "#888" }}>{t.simuDesc}</span></button>
         <button onClick={() => setMode("urgence")} style={{ display: "block", width: "100%", maxWidth: 400, margin: "12px auto", padding: 20, fontSize: 18, borderRadius: 14, border: "none", background: "white", textAlign: "left" }}>{t.urgence}<br /><span style={{ fontSize: 13, color: "#888" }}>{t.urgenceDesc}</span></button>
+        <button onClick={() => setMode("scanner")} style={{ display: "block", width: "100%", maxWidth: 400, margin: "12px auto", padding: 20, fontSize: 18, borderRadius: 14, border: "none", background: "white", textAlign: "left" }}>{t.scanner}<br /><span style={{ fontSize: 13, color: "#888" }}>{t.scannerDesc}</span></button>
         <p style={{ fontSize: 12, color: "#999", marginTop: 20 }}>⚠️ Ceci ne remplace pas un médecin. En cas d'urgence grave, allez à l'hôpital.</p>
+      </div>
+    );
+  }
+
+  if (mode === "scanner") {
+    return (
+      <div style={{ minHeight: "100vh", background: "#f0fff4", padding: 16, fontFamily: "Arial" }}>
+        <div style={{ maxWidth: 600, margin: "0 auto" }}>
+          <div style={{ display: "flex", justifyContent: "space-between" }}>
+            <button onClick={() => setMode(null)} style={{ background: "none", border: "none", color: "#007bff" }}>{t.retour}</button>
+            <button onClick={() => setLang(lang === "fr" ? "en" : "fr")} style={{ padding: "6px 12px", borderRadius: 20, border: "none", background: "white" }}>{lang === "fr" ? "🇬🇧 English" : "🇫🇷 Français"}</button>
+          </div>
+          <h1>{t.scanner}</h1>
+          <p style={{ color: "#666", fontSize: 14 }}>{lang === "fr" ? "Tape le nom du médicament sur la boîte :" : "Type the name on the box :"}</p>
+          <input placeholder={lang === "fr" ? "Ex: Paracétamol..." : "Ex: Paracetamol..."} onChange={(e) => setRechercheMed(e.target.value.toLowerCase())} style={{ width: "100%", padding: 14, borderRadius: 12, border: "1px solid #ddd", fontSize: 16, boxSizing: "border-box" }} />
+          {MEDS[lang].filter(m => !rechercheMed || m.nom.toLowerCase().includes(rechercheMed)).map((m, i) => (
+            <div key={i} style={{ background: "white", borderRadius: 14, padding: 16, marginTop: 12 }}>
+              <div style={{ fontWeight: "bold", fontSize: 17 }}>💊 {m.nom}</div>
+              <p><b>{lang === "fr" ? "Ça sert pour :" : "For :"}</b> {m.pour}</p>
+              <p><b>{lang === "fr" ? "Dose :" : "Dose :"}</b> {m.dose}</p>
+              <p style={{ background: "#fff3cd", padding: 10, borderRadius: 10 }}>⚠️ {m.attention}</p>
+            </div>
+          ))}
+          <p style={{ fontSize: 12, color: "#999", marginTop: 16, textAlign: "center" }}>{lang === "fr" ? "Ceci ne remplace pas un médecin. En cas de doute, va voir un médecin." : "This does not replace a doctor. If in doubt, see a doctor."}</p>
+        </div>
       </div>
     );
   }
