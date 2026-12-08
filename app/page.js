@@ -276,7 +276,8 @@ const [malSel, setMalSel] = useState(null);
       ))}
     </div>
   );
-}if (page === "conseil") return (
+}
+if (page === "conseil") return (
     <div style={{ maxWidth: 480, margin: "0 auto", padding: 20, fontFamily: "sans-serif", background: "#fffbeb", minHeight: "100vh" }}>
       <button onClick={() => go("home")} style={{ border: "none", background: "none", fontSize: 16, cursor: "pointer" }}>{T.retour}</button>
       <h1 style={{ textAlign: "center", fontSize: 28 }}>💡 {T.conseil}</h1>
