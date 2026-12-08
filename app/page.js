@@ -2,8 +2,8 @@
 import { useState } from "react";
 
 const TEXT = {
-  fr: { titre: "MediSavoir", sous: "Apprends à réagir comme un médecin", choisir: "Choisis ton mode :", simu: "🩺 Simulateur de Médecin", simuDesc: "30 cas - Tu es le médecin", urgence: "🚨 Guide d'Urgence", urgenceDesc: "30 gestes qui sauvent", scanner: "📸 Scanner Médicament", scannerDesc: "12 médicaments - Cherche par nom", retour: "← Retour", score: "Score", question: "Cas", suivant: "Cas suivant →", voirScore: "Voir mon résultat →", recommencer: "🔄 Recommencer", accueil: "🏠 Accueil", bravo: "✅ Bravo !", faux: "❌ La bonne réponse est :", termine: "Terminé !", excellent: "Excellent, tu réagis comme un vrai médecin ! 🔥", bien: "Bien, continue ! 💪", recommence: "Recommence, tu vas y arriver ! 📚", lire: "Voir le geste →", geste: "Geste à faire :" },
-  en: { titre: "MediSavoir", sous: "Learn to react like a doctor", choisir: "Choose your mode :", simu: "🩺 Doctor Simulator", simuDesc: "30 cases - You are the doctor", urgence: "🚨 Emergency Guide", urgenceDesc: "30 life-saving actions", scanner: "📸 Medicine Scanner", scannerDesc: "12 medicines - Search by name", retour: "← Back", score: "Score", question: "Case", suivant: "Next case →", voirScore: "See my result →", recommencer: "🔄 Restart", accueil: "🏠 Home", bravo: "✅ Bravo !", faux: "❌ The right answer is :", termine: "Finished !", excellent: "Excellent, you react like a real doctor ! 🔥", bien: "Good, keep training ! 💪", recommence: "Try again ! 📚", lire: "See what to do →", geste: "What to do :" }
+  fr: { titre: "MediSavoir", sous: "Apprends à réagir comme un médecin", choisir: "Choisis ton mode :", simu: "🩺 Simulateur de Médecin", simuDesc: "30 cas - Tu es le médecin", urgence: "🚨 Guide d'Urgence", urgenceDesc: "30 gestes qui sauvent", scanner: "📸 Scanner Médicament", scannerDesc: "12 médicaments - Cherche par nom", conseil: "💡 Conseil du Jour", conseilDesc: "1 conseil santé chaque jour", retour: "← Retour", score: "Score", question: "Cas", suivant: "Cas suivant →", voirScore: "Voir mon résultat →", recommencer: "🔄 Recommencer", accueil: "🏠 Accueil", bravo: "✅ Bravo !", faux: "❌ La bonne réponse est :", termine: "Terminé !", excellent: "Excellent, tu réagis comme un vrai médecin ! 🔥", bien: "Bien, continue ! 💪", recommence: "Recommence, tu vas y arriver ! 📚", lire: "Voir le geste →", geste: "Geste à faire :" },
+  en: { titre: "MediSavoir", sous: "Learn to react like a doctor", choisir: "Choose your mode :", simu: "🩺 Doctor Simulator", simuDesc: "30 cases - You are the doctor", urgence: "🚨 Emergency Guide", urgenceDesc: "30 life-saving actions", scanner: "📸 Medicine Scanner", scannerDesc: "12 medicines - Search by name", conseil: "💡 Tip of the Day", conseilDesc: "1 health tip every day", retour: "← Back", score: "Score", question: "Case", suivant: "Next case →", voirScore: "See my result →", recommencer: "🔄 Restart", accueil: "🏠 Home", bravo: "✅ Bravo !", faux: "❌ The right answer is :", termine: "Finished !", excellent: "Excellent, you react like a real doctor ! 🔥", bien: "Good, keep training ! 💪", recommence: "Try again ! 📚", lire: "See what to do →", geste: "What to do :" }
 };
 
 const CAS_FR = [
@@ -37,9 +37,7 @@ const CAS_FR = [
   { t: "Accouchement à la maison", s: "Femme accouche à la maison, bébé sort. Que fais-tu ?", o: ["Tirer le bébé", "Laisser sortir, sécher bébé, appeler aide, ne pas tirer cordon", "Couper cordon avec ciseaux sales"], r: 1, e: "Ne pas tirer, appeler aide, hygiène." },
   { t: "Piqûre scorpion", s: "Enfant piqué par scorpion, douleur forte. Que fais-tu ?", o: ["Sucer", "Nettoyer, glace, aller vite à l'hôpital", "Attendre"], r: 1, e: "Hôpital vite pour enfant." },
   { t: "Perte connaissance diabète", s: "Diabétique inconscient, tu ne sais pas si sucre haut ou bas. Que fais-tu ?", o: ["Lui donner du sucre dans la bouche", "Ne rien mettre dans sa bouche, position latérale, appeler urgence", "Lui donner insuline"], r: 1, e: "Inconscient = rien dans la bouche." },
-];
-
-const CAS_EN = [
+];const CAS_EN = [
   { t: "Child fever 39°", s: "Child 5 years, 39° fever, cough 3 days, headache. What do you do first?", o: ["Give antibiotic", "Ask questions, check throat, check malaria", "Send home"], r: 1, e: "Always examine before medicine." },
   { t: "Man faints", s: "A man falls in street, doesn't answer. What do you do?", o: ["Give water", "Check breathing, recovery position, call help", "Shake him hard"], r: 1, e: "Breathing first, then recovery position." },
   { t: "Hand burn", s: "Someone burns hand with hot water. What do you do?", o: ["Put butter", "Put under cold water 10 min", "Pierce blister"], r: 1, e: "Cold water 10 min, never butter." },
@@ -70,9 +68,7 @@ const CAS_EN = [
   { t: "Home delivery", s: "Woman delivers at home, baby comes out. What do you do?", o: ["Pull baby", "Let it come, dry baby, call help, don't pull cord", "Cut cord with dirty scissors"], r: 1, e: "Don't pull, call help, hygiene." },
   { t: "Scorpion sting", s: "Child stung by scorpion, strong pain. What do you do?", o: ["Suck", "Clean, ice, go fast to hospital", "Wait"], r: 1, e: "Hospital fast for child." },
   { t: "Diabetic unconscious", s: "Diabetic unconscious, you don't know if sugar high or low. What do you do?", o: ["Give sugar in mouth", "Nothing in mouth, recovery position, call emergency", "Give insulin"], r: 1, e: "Unconscious = nothing in mouth." },
-];
-
-const URG_FR = [
+];const URG_FR = [
   { t: "🔥 Brûlure", g: "Eau froide 10 min. Pas de beurre, pas de dentifrice. Ne perce pas. Hôpital si grande." },
   { t: "🤢 Javel avalée", g: "Ne fais PAS vomir. Pas de lait. Un peu d'eau. Va VITE à l'hôpital avec le produit." },
   { t: "😵 Évanouissement", g: "Vérifie respiration. Mets sur le côté. Appelle à l'aide. Pas d'eau si inconscient." },
@@ -136,9 +132,7 @@ const URG_EN = [
   { t: "🌡️ Heat stroke", g: "Put in shade, cool water, wet cloth. Hospital if confused." },
   { t: "🫁 Coughing blood", g: "Give nothing. Go fast to hospital." },
   { t: "🦵 Sprain", g: "Ice, rest, elevate. If very swollen, go to center." },
-];
-
-const MEDS = {
+];const MEDS = {
   fr: [
     { nom: "Paracétamol", pour: "Fièvre et douleur légère", dose: "Adulte : 500mg - 1000mg, max 3x par jour. Enfant : selon poids.", attention: "Ne jamais dépasser 4g par jour. Dangereux pour le foie." },
     { nom: "Ibuprofène", pour: "Douleur, inflammation, fièvre", dose: "Adulte : 200-400mg, max 3x par jour, avec nourriture.", attention: "Pas à jeun. Pas si ulcère, pas si femme enceinte 3e trimestre." },
@@ -169,122 +163,201 @@ const MEDS = {
   ]
 };
 
-export default function Home() {
+const CONSEILS = {
+  fr: [
+    "💧 Bois 2 litres d'eau par jour. Ton corps en a besoin pour fonctionner.",
+    "🚶 Marche 30 minutes par jour. C'est le meilleur médicament gratuit.",
+    "🍬 Réduis le sucre : pas plus de 2 morceaux par jour. Tes dents et ton pancréas te diront merci.",
+    "🧂 Mets moins de sel. Trop de sel = tension qui monte.",
+    "😴 Dors 7 à 8 heures. Le manque de sommeil rend malade.",
+    "🍎 Mange un fruit par jour. C'est mieux qu'une vitamine en comprimé.",
+    "🚬 Ne fume pas. Chaque cigarette abîme tes poumons.",
+    "🧼 Lave-toi les mains avant de manger. Ça évite 50% des diarrhées.",
+    "🦟 Dors sous moustiquaire. C'est la meilleure protection contre le palu.",
+    "🦷 Brosse-toi les dents 2 fois par jour, 2 minutes.",
+    "🥦 Mange des légumes verts 3 fois par semaine. Ils donnent du fer.",
+    "☀️ Prends un peu de soleil le matin, 15 min. C'est bon pour la vitamine D.",
+    "📱 Ne reste pas assis plus de 2h sans bouger. Lève-toi, marche.",
+    "🍔 Évite la nourriture trop grasse tous les jours. Ton coeur te dira merci.",
+    "🧠 Prends 10 min pour respirer calmement. Le stress rend malade aussi.",
+    "💊 Ne prends pas d'antibiotique sans ordonnance. Ça crée des résistances.",
+    "🤒 Si tu as fièvre + frissons, fais un test palu, n'attends pas.",
+    "👶 Fais vacciner ton enfant. Les vaccins sauvent des vies.",
+    "🩸 Fais contrôler ta tension 1 fois par an après 30 ans.",
+    "🍺 Ne bois pas d'alcool tous les jours. Ton foie a besoin de repos.",
+    "🧴 Mets de la crème solaire si tu restes longtemps au soleil.",
+    "🦶 Si tu es diabétique, regarde tes pieds tous les jours. Une petite plaie peut devenir grave.",
+    "🥛 Bois du lait ou mange du yaourt pour tes os.",
+    "🚽 Ne reste pas trop longtemps assis aux toilettes. Ça donne des hémorroïdes.",
+    "🧑‍⚕️ Va voir un médecin si un symptôme dure plus de 3 jours.",
+    "🍌 Mange une banane quand tu es fatigué. C'est du potassium naturel.",
+    "🛌 Ne dors pas avec le ventilateur directement sur toi toute la nuit.",
+    "🧃 Évite les sodas sucrés. Un soda = 7 morceaux de sucre.",
+    "👀 Repose tes yeux : toutes les 20 min, regarde loin 20 secondes.",
+    "❤️ Dis à tes proches que tu les aimes. La bonne humeur, c'est aussi de la santé.",
+  ],
+  en: [
+    "💧 Drink 2 litres of water per day. Your body needs it to work.",
+    "🚶 Walk 30 minutes per day. It's the best free medicine.",
+    "🍬 Reduce sugar: no more than 2 cubes per day. Your teeth and pancreas will thank you.",
+    "🧂 Put less salt. Too much salt = blood pressure rises.",
+    "😴 Sleep 7 to 8 hours. Lack of sleep makes you sick.",
+    "🍎 Eat one fruit per day. It's better than a vitamin pill.",
+    "🚬 Don't smoke. Each cigarette damages your lungs.",
+    "🧼 Wash your hands before eating. It prevents 50% of diarrhea.",
+    "🦟 Sleep under mosquito net. Best protection against malaria.",
+    "🦷 Brush your teeth 2 times per day, 2 minutes.",
+    "🥦 Eat green vegetables 3 times per week. They give iron.",
+    "☀️ Take a little sun in the morning, 15 min. Good for vitamin D.",
+    "📱 Don't stay seated more than 2h without moving. Stand up, walk.",
+    "🍔 Avoid too fatty food every day. Your heart will thank you.",
+    "🧠 Take 10 min to breathe calmly. Stress makes sick too.",
+    "💊 Don't take antibiotic without prescription. It creates resistance.",
+    "🤒 If you have fever + chills, do malaria test, don't wait.",
+    "👶 Vaccinate your child. Vaccines save lives.",
+    "🩸 Check your blood pressure once a year after 30.",
+    "🍺 Don't drink alcohol every day. Your liver needs rest.",
+    "🧴 Put sunscreen if you stay long in sun.",
+    "🦶 If you are diabetic, check your feet every day. Small wound can become serious.",
+    "🥛 Drink milk or eat yogurt for your bones.",
+    "🚽 Don't stay too long seated on toilet. It gives hemorrhoids.",
+    "🧑‍⚕️ See a doctor if a symptom lasts more than 3 days.",
+    "🍌 Eat a banana when tired. It's natural potassium.",
+    "🛌 Don't sleep with fan directly on you all night.",
+    "🧃 Avoid sweet sodas. One soda = 7 sugar cubes.",
+    "👀 Rest your eyes: every 20 min, look far 20 seconds.",
+    "❤️ Tell your loved ones you love them. Good mood is health too.",
+  ]
+};export default function Home() {
   const [lang, setLang] = useState("fr");
-  const [mode, setMode] = useState(null);
-  const [index, setIndex] = useState(0);
+  const [page, setPage] = useState("home");
+  const [idx, setIdx] = useState(0);
   const [score, setScore] = useState(0);
   const [choix, setChoix] = useState(null);
   const [fini, setFini] = useState(false);
-  const [urgenceOuverte, setUrgenceOuverte] = useState(null);
-  const [rechercheMed, setRechercheMed] = useState("");
-  const t = TEXT[lang];
+  const [search, setSearch] = useState("");
+  const [medSel, setMedSel] = useState(null);
+  const [urgSel, setUrgSel] = useState(null);
+  const [conseilIdx, setConseilIdx] = useState(new Date().getDate() % 30);
+  const T = TEXT[lang];
   const CAS = lang === "fr" ? CAS_FR : CAS_EN;
   const URG = lang === "fr" ? URG_FR : URG_EN;
-  const demarrer = () => { setMode("simu"); setIndex(0); setScore(0); setChoix(null); setFini(false); };
+  const cas = CAS[idx];
 
-  if (!mode) {
-    return (
-      <div style={{ minHeight: "100vh", background: "#f0f4ff", padding: 20, fontFamily: "Arial", textAlign: "center" }}>
-        <div style={{ display: "flex", justifyContent: "center", gap: 8 }}>
-          <button onClick={() => setLang("fr")} style={{ padding: "8px 16px", borderRadius: 20, border: "none", background: lang === "fr" ? "#007bff" : "white", color: lang === "fr" ? "white" : "black" }}>🇫🇷 Français</button>
-          <button onClick={() => setLang("en")} style={{ padding: "8px 16px", borderRadius: 20, border: "none", background: lang === "en" ? "#007bff" : "white", color: lang === "en" ? "white" : "black" }}>🇬🇧 English</button>
-        </div>
-        <div style={{ fontSize: 50, marginTop: 30 }}>🩺</div>
-        <h1 style={{ fontSize: 32, margin: 5 }}>{t.titre}</h1>
-        <p style={{ color: "#666" }}>{t.sous}</p>
-        <p style={{ fontSize: 13, color: "#888" }}>{t.choisir}</p>
-        <button onClick={demarrer} style={{ display: "block", width: "100%", maxWidth: 400, margin: "12px auto", padding: 20, fontSize: 18, borderRadius: 14, border: "none", background: "white", textAlign: "left" }}>{t.simu}<br /><span style={{ fontSize: 13, color: "#888" }}>{t.simuDesc}</span></button>
-        <button onClick={() => setMode("urgence")} style={{ display: "block", width: "100%", maxWidth: 400, margin: "12px auto", padding: 20, fontSize: 18, borderRadius: 14, border: "none", background: "white", textAlign: "left" }}>{t.urgence}<br /><span style={{ fontSize: 13, color: "#888" }}>{t.urgenceDesc}</span></button>
-        <button onClick={() => setMode("scanner")} style={{ display: "block", width: "100%", maxWidth: 400, margin: "12px auto", padding: 20, fontSize: 18, borderRadius: 14, border: "none", background: "white", textAlign: "left" }}>{t.scanner}<br /><span style={{ fontSize: 13, color: "#888" }}>{t.scannerDesc}</span></button>
-        <p style={{ fontSize: 12, color: "#999", marginTop: 20 }}>⚠️ Ceci ne remplace pas un médecin. En cas d'urgence grave, allez à l'hôpital.</p>
+  const resetSimu = () => { setIdx(0); setScore(0); setChoix(null); setFini(false); };
+  const go = (p) => { setPage(p); resetSimu(); setSearch(""); setMedSel(null); setUrgSel(null); };
+  const repondre = (i) => { if (choix !== null) return; setChoix(i); if (i === cas.r) setScore(score + 1); };
+  const next = () => { if (idx + 1 >= CAS.length) setFini(true); else { setIdx(idx + 1); setChoix(null); } };
+
+  const btn = { width: "100%", padding: 16, marginTop: 10, borderRadius: 14, border: "none", fontSize: 16, fontWeight: "bold", cursor: "pointer", textAlign: "left", background: "#fff", boxShadow: "0 2px 8px rgba(0,0,0,0.08)" };
+  const card = { background: "#fff", padding: 18, borderRadius: 16, boxShadow: "0 2px 10px rgba(0,0,0,0.08)", marginTop: 12 };
+
+  if (page === "conseil") return (
+    <div style={{ maxWidth: 480, margin: "0 auto", padding: 20, fontFamily: "sans-serif", background: "#fffbeb", minHeight: "100vh" }}>
+      <button onClick={() => go("home")} style={{ border: "none", background: "none", fontSize: 16, cursor: "pointer" }}>{T.retour}</button>
+      <h1 style={{ textAlign: "center", fontSize: 28 }}>💡 {T.conseil}</h1>
+      <p style={{ textAlign: "center", color: "#666" }}>{lang === "fr" ? "Conseil du jour" : "Tip of the day"} - {new Date().toLocaleDateString()}</p>
+      <div style={{ background: "#fff", padding: 24, borderRadius: 20, fontSize: 20, lineHeight: 1.6, textAlign: "center", boxShadow: "0 4px 16px rgba(0,0,0,0.1)", marginTop: 20 }}>
+        {CONSEILS[lang][conseilIdx]}
       </div>
-    );
-  }
+      <button onClick={() => setConseilIdx((conseilIdx + 1) % 30)} style={{ ...btn, background: "#f59e0b", color: "#fff", textAlign: "center" }}>{lang === "fr" ? "🎲 Autre conseil" : "🎲 Another tip"}</button>
+      <button onClick={() => setConseilIdx(new Date().getDate() % 30)} style={{ ...btn, textAlign: "center" }}>{lang === "fr" ? "📅 Revenir au conseil du jour" : "📅 Back to today's tip"}</button>
+      <p style={{ textAlign: "center", color: "#888", fontSize: 12, marginTop: 20 }}>{lang === "fr" ? "Conseil général, ne remplace pas un médecin." : "General tip, does not replace a doctor."}</p>
+    </div>
+  );
 
-  if (mode === "scanner") {
+  if (page === "scanner") {
+    const liste = MEDS[lang].filter(m => m.nom.toLowerCase().includes(search.toLowerCase()));
     return (
-      <div style={{ minHeight: "100vh", background: "#f0fff4", padding: 16, fontFamily: "Arial" }}>
-        <div style={{ maxWidth: 600, margin: "0 auto" }}>
-          <div style={{ display: "flex", justifyContent: "space-between" }}>
-            <button onClick={() => setMode(null)} style={{ background: "none", border: "none", color: "#007bff" }}>{t.retour}</button>
-            <button onClick={() => setLang(lang === "fr" ? "en" : "fr")} style={{ padding: "6px 12px", borderRadius: 20, border: "none", background: "white" }}>{lang === "fr" ? "🇬🇧 English" : "🇫🇷 Français"}</button>
+      <div style={{ maxWidth: 480, margin: "0 auto", padding: 20, fontFamily: "sans-serif", background: "#f0fdf4", minHeight: "100vh" }}>
+        <button onClick={() => go("home")} style={{ border: "none", background: "none", fontSize: 16, cursor: "pointer" }}>{T.retour}</button>
+        <h1 style={{ textAlign: "center" }}>📸 {T.scanner}</h1>
+        <input value={search} onChange={e => { setSearch(e.target.value); setMedSel(null); }} placeholder={lang === "fr" ? "🔍 Tape : paracétamol, fer..." : "🔍 Type: paracetamol, iron..."} style={{ width: "100%", padding: 14, borderRadius: 12, border: "1px solid #ddd", fontSize: 16, boxSizing: "border-box" }} />
+        {medSel ? (
+          <div style={card}>
+            <h2 style={{ margin: 0 }}>💊 {medSel.nom}</h2>
+            <p><b>{lang === "fr" ? "Pour :" : "For:"}</b> {medSel.pour}</p>
+            <p><b>{lang === "fr" ? "Dose :" : "Dose:"}</b> {medSel.dose}</p>
+            <p style={{ background: "#fef3c7", padding: 12, borderRadius: 10 }}>⚠️ {medSel.attention}</p>
+            <button onClick={() => setMedSel(null)} style={{ ...btn, textAlign: "center", background: "#eee" }}>{T.retour}</button>
           </div>
-          <h1>{t.scanner}</h1>
-          <p style={{ color: "#666", fontSize: 14 }}>{lang === "fr" ? "Tape le nom du médicament sur la boîte :" : "Type the name on the box :"}</p>
-          <input placeholder={lang === "fr" ? "Ex: Paracétamol..." : "Ex: Paracetamol..."} onChange={(e) => setRechercheMed(e.target.value.toLowerCase())} style={{ width: "100%", padding: 14, borderRadius: 12, border: "1px solid #ddd", fontSize: 16, boxSizing: "border-box" }} />
-          {MEDS[lang].filter(m => !rechercheMed || m.nom.toLowerCase().includes(rechercheMed)).map((m, i) => (
-            <div key={i} style={{ background: "white", borderRadius: 14, padding: 16, marginTop: 12 }}>
-              <div style={{ fontWeight: "bold", fontSize: 17 }}>💊 {m.nom}</div>
-              <p><b>{lang === "fr" ? "Ça sert pour :" : "For :"}</b> {m.pour}</p>
-              <p><b>{lang === "fr" ? "Dose :" : "Dose :"}</b> {m.dose}</p>
-              <p style={{ background: "#fff3cd", padding: 10, borderRadius: 10 }}>⚠️ {m.attention}</p>
-            </div>
-          ))}
-          <p style={{ fontSize: 12, color: "#999", marginTop: 16, textAlign: "center" }}>{lang === "fr" ? "Ceci ne remplace pas un médecin. En cas de doute, va voir un médecin." : "This does not replace a doctor. If in doubt, see a doctor."}</p>
-        </div>
+        ) : liste.map((m, i) => (
+          <button key={i} onClick={() => setMedSel(m)} style={btn}>💊 <b>{m.nom}</b><br /><span style={{ fontWeight: "normal", fontSize: 13, color: "#666" }}>{m.pour}</span></button>
+        ))}
+        {liste.length === 0 && <p style={{ textAlign: "center", marginTop: 20 }}>{lang === "fr" ? "Aucun médicament trouvé." : "No medicine found."}</p>}
       </div>
     );
   }
 
-  if (mode === "urgence") {
+  if (page === "urgence") return (
+    <div style={{ maxWidth: 480, margin: "0 auto", padding: 20, fontFamily: "sans-serif", background: "#fef2f2", minHeight: "100vh" }}>
+      <button onClick={() => go("home")} style={{ border: "none", background: "none", fontSize: 16, cursor: "pointer" }}>{T.retour}</button>
+      <h1 style={{ textAlign: "center" }}>🚨 {T.urgence}</h1>
+      {urgSel ? (
+        <div style={card}>
+          <h2>{urgSel.t}</h2>
+          <p style={{ fontSize: 18, lineHeight: 1.6 }}><b>{T.geste}</b><br />{urgSel.g}</p>
+          <button onClick={() => setUrgSel(null)} style={{ ...btn, textAlign: "center", background: "#eee" }}>{T.retour}</button>
+        </div>
+      ) : URG.map((u, i) => (
+        <button key={i} onClick={() => setUrgSel(u)} style={btn}>{u.t}<span style={{ float: "right" }}>→</span></button>
+      ))}
+    </div>
+  );
+
+  if (page === "simu") {
+    if (fini) return (
+      <div style={{ maxWidth: 480, margin: "0 auto", padding: 20, fontFamily: "sans-serif", textAlign: "center", background: "#f0f9ff", minHeight: "100vh" }}>
+        <h1>🎉 {T.termine}</h1>
+        <p style={{ fontSize: 28, fontWeight: "bold" }}>{T.score} : {score} / {CAS.length}</p>
+        <p style={{ fontSize: 18 }}>{score >= 25 ? T.excellent : score >= 15 ? T.bien : T.recommence}</p>
+        <button onClick={resetSimu} style={{ ...btn, textAlign: "center", background: "#0284c7", color: "#fff" }}>{T.recommencer}</button>
+        <button onClick={() => go("home")} style={{ ...btn, textAlign: "center" }}>{T.accueil}</button>
+      </div>
+    );
     return (
-      <div style={{ minHeight: "100vh", background: "#fff5f5", padding: 16, fontFamily: "Arial" }}>
-        <div style={{ maxWidth: 600, margin: "0 auto" }}>
-          <div style={{ display: "flex", justifyContent: "space-between" }}>
-            <button onClick={() => setMode(null)} style={{ background: "none", border: "none", color: "#007bff" }}>{t.retour}</button>
-            <button onClick={() => setLang(lang === "fr" ? "en" : "fr")} style={{ padding: "6px 12px", borderRadius: 20, border: "none", background: "white" }}>{lang === "fr" ? "🇬🇧 English" : "🇫🇷 Français"}</button>
+      <div style={{ maxWidth: 480, margin: "0 auto", padding: 20, fontFamily: "sans-serif", background: "#f0f9ff", minHeight: "100vh" }}>
+        <button onClick={() => go("home")} style={{ border: "none", background: "none", fontSize: 16, cursor: "pointer" }}>{T.retour}</button>
+        <p style={{ textAlign: "right", fontWeight: "bold" }}>{T.score} : {score} | {T.question} {idx + 1}/{CAS.length}</p>
+        <div style={card}>
+          <h2 style={{ margin: 0 }}>{cas.t}</h2>
+          <p style={{ fontSize: 17, lineHeight: 1.5 }}>{cas.s}</p>
+        </div>
+        {cas.o.map((opt, i) => {
+          let bg = "#fff";
+          if (choix !== null) { if (i === cas.r) bg = "#dcfce7"; else if (i === choix) bg = "#fee2e2"; }
+          return <button key={i} onClick={() => repondre(i)} style={{ ...btn, background: bg }}>{opt}</button>;
+        })}
+        {choix !== null && (
+          <div style={card}>
+            <p style={{ fontWeight: "bold", margin: 0 }}>{choix === cas.r ? T.bravo : T.faux + " " + cas.o[cas.r]}</p>
+            <p>{cas.e}</p>
+            <button onClick={next} style={{ ...btn, textAlign: "center", background: "#0284c7", color: "#fff" }}>{idx + 1 >= CAS.length ? T.voirScore : T.suivant}</button>
           </div>
-          <h1>{t.urgence}</h1>
-          {URG.map((u, i) => (
-            <div key={i} style={{ background: "white", borderRadius: 14, padding: 16, marginTop: 12 }}>
-              <div style={{ fontWeight: "bold", fontSize: 17 }}>{u.t}</div>
-              {urgenceOuverte === i ? <p style={{ background: "#fff3cd", padding: 12, borderRadius: 10 }}>{t.geste} {u.g}</p> : <button onClick={() => setUrgenceOuverte(i)} style={{ marginTop: 10, padding: "10px 16px", borderRadius: 10, border: "none", background: "#dc3545", color: "white" }}>{t.lire}</button>}
-            </div>
-          ))}
-        </div>
-      </div>
-    );
-  }
-
-  const cas = CAS[index];
-  if (fini) {
-    return (
-      <div style={{ minHeight: "100vh", background: "#f0f4ff", padding: 20, fontFamily: "Arial", textAlign: "center" }}>
-        <div style={{ fontSize: 60, marginTop: 50 }}>🎉</div>
-        <h1>{t.termine}</h1>
-        <p style={{ fontSize: 24 }}>{t.score} : {score} / {CAS.length}</p>
-        <p>{score >= 21 ? t.excellent : score >= 15 ? t.bien : t.recommence}</p>
-        <button onClick={demarrer} style={{ padding: "14px 24px", borderRadius: 12, border: "none", background: "#007bff", color: "white", fontSize: 16, margin: 8 }}>{t.recommencer}</button>
-        <button onClick={() => setMode(null)} style={{ padding: "14px 24px", borderRadius: 12, border: "1px solid #ddd", background: "white", fontSize: 16, margin: 8 }}>{t.accueil}</button>
+        )}
       </div>
     );
   }
 
   return (
-    <div style={{ minHeight: "100vh", background: "#f0f4ff", padding: 16, fontFamily: "Arial" }}>
-      <div style={{ maxWidth: 600, margin: "0 auto" }}>
-        <div style={{ display: "flex", justifyContent: "space-between" }}>
-          <button onClick={() => setMode(null)} style={{ background: "none", border: "none", color: "#007bff" }}>{t.retour}</button>
-          <button onClick={() => setLang(lang === "fr" ? "en" : "fr")} style={{ padding: "6px 12px", borderRadius: 20, border: "none", background: "white" }}>{lang === "fr" ? "🇬🇧 English" : "🇫🇷 Français"}</button>
-        </div>
-        <p style={{ color: "#888" }}>{cas.t} - {t.question} {index + 1} / {CAS.length} - {t.score} : {score}</p>
-        <div style={{ background: "white", borderRadius: 16, padding: 20 }}>
-          <h2 style={{ fontSize: 19 }}>{cas.s}</h2>
-          {cas.o.map((opt, i) => {
-            let bg = "#f0f0f0";
-            if (choix !== null) { if (i === cas.r) bg = "#d4edda"; else if (i === choix) bg = "#f8d7da"; }
-            return <button key={i} onClick={() => { if (choix === null) { setChoix(i); if (i === cas.r) setScore(score + 1); } }} style={{ display: "block", width: "100%", padding: 14, marginTop: 10, borderRadius: 12, border: "none", background: bg, textAlign: "left", fontSize: 16 }}>{opt}</button>;
-          })}
-          {choix !== null && (
-            <div style={{ marginTop: 16 }}>
-              <p>{choix === cas.r ? t.bravo : t.faux + " " + cas.o[cas.r]}</p>
-              <p style={{ background: "#e7f1ff", padding: 12, borderRadius: 10, fontSize: 14 }}>💡 {cas.e}</p>
-              <button onClick={() => { if (index + 1 >= CAS.length) setFini(true); else { setIndex(index + 1); setChoix(null); } }} style={{ width: "100%", padding: 14, borderRadius: 12, border: "none", background: "#007bff", color: "white", fontSize: 16 }}>{index + 1 >= CAS.length ? t.voirScore : t.suivant}</button>
-            </div>
-          )}
-        </div>
+    <div style={{ maxWidth: 480, margin: "0 auto", padding: 20, fontFamily: "sans-serif", background: "#f0f9ff", minHeight: "100vh" }}>
+      <div style={{ display: "flex", justifyContent: "center", gap: 10 }}>
+        <button onClick={() => setLang("fr")} style={{ padding: "8px 18px", borderRadius: 20, border: "none", background: lang === "fr" ? "#0284c7" : "#e5e7eb", color: lang === "fr" ? "#fff" : "#000", fontWeight: "bold" }}>🇫🇷 FR</button>
+        <button onClick={() => setLang("en")} style={{ padding: "8px 18px", borderRadius: 20, border: "none", background: lang === "en" ? "#0284c7" : "#e5e7eb", color: lang === "en" ? "#fff" : "#000", fontWeight: "bold" }}>🇬🇧 EN</button>
       </div>
+      <h1 style={{ textAlign: "center", fontSize: 36, marginBottom: 0 }}>🩺 {T.titre}</h1>
+      <p style={{ textAlign: "center", color: "#555", fontSize: 16 }}>{T.sous}</p>
+      <div style={{ background: "#fffbeb", padding: 16, borderRadius: 16, marginTop: 16, border: "1px solid #fde68a" }}>
+        <p style={{ margin: 0, fontWeight: "bold" }}>💡 {lang === "fr" ? "Conseil du jour" : "Tip of the day"}</p>
+        <p style={{ margin: "8px 0 0", lineHeight: 1.5 }}>{CONSEILS[lang][new Date().getDate() % 30]}</p>
+        <button onClick={() => go("conseil")} style={{ border: "none", background: "none", color: "#d97706", fontWeight: "bold", marginTop: 8, cursor: "pointer" }}>{lang === "fr" ? "Voir tous les conseils →" : "See all tips →"}</button>
+      </div>
+      <p style={{ fontWeight: "bold", marginTop: 20 }}>{T.choisir}</p>
+      <button onClick={() => go("simu")} style={btn}><span style={{ fontSize: 22 }}>{T.simu}</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>{T.simuDesc}</span></button>
+      <button onClick={() => go("urgence")} style={btn}><span style={{ fontSize: 22 }}>{T.urgence}</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>{T.urgenceDesc}</span></button>
+      <button onClick={() => go("scanner")} style={btn}><span style={{ fontSize: 22 }}>{T.scanner}</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>{T.scannerDesc}</span></button>
+      <button onClick={() => go("conseil")} style={btn}><span style={{ fontSize: 22 }}>{T.conseil}</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>{T.conseilDesc}</span></button>
+      <p style={{ textAlign: "center", color: "#888", fontSize: 11, marginTop: 30 }}>{lang === "fr" ? "Apprentissage uniquement - Ne remplace pas un médecin." : "Learning only - Does not replace a doctor."}</p>
     </div>
   );
 }
