@@ -254,7 +254,29 @@ const [malSel, setMalSel] = useState(null);
   const btn = { width: "100%", padding: 16, marginTop: 10, borderRadius: 14, border: "none", fontSize: 16, fontWeight: "bold", cursor: "pointer", textAlign: "left", background: "#fff", boxShadow: "0 2px 8px rgba(0,0,0,0.08)" };
   const card = { background: "#fff", padding: 18, borderRadius: 16, boxShadow: "0 2px 10px rgba(0,0,0,0.08)", marginTop: 12 };
 
-  if (page === "conseil") return (
+  if (page === "maladies") {
+  const listeM = TOUTES_MALADIES.filter(m => m.nom.toLowerCase().includes(malSearch.toLowerCase()));
+  return (
+    <div style={{ maxWidth: 480, margin: "0 auto", padding: 20, fontFamily: "sans-serif", background: "#f0f9ff", minHeight: "100vh" }}>
+      <button onClick={() => go("home")} style={{ border: "none", background: "none", fontSize: 16, cursor: "pointer" }}>{T.retour}</button>
+      <h1 style={{ textAlign: "center" }}>📚 100 Maladies</h1>
+      <input value={malSearch} onChange={e => { setMalSearch(e.target.value); setMalSel(null); }} placeholder="🔍 Cherche : palu, diabète..." style={{ width: "100%", padding: 14, borderRadius: 12, border: "1px solid #ddd", fontSize: 16, boxSizing: "border-box" }} />
+      {malSel ? (
+        <div style={card}>
+          <h2>{malSel.nom}</h2>
+          <p><b>Symptômes :</b> {malSel.sym}</p>
+          <p><b>Cause :</b> {malSel.cause}</p>
+          <p><b>Traitement :</b> {malSel.trait}</p>
+          <p style={{ background: "#fee2e2", padding: 12, borderRadius: 10 }}>🚨 {malSel.danger}</p>
+          <p><b>Prévention :</b> {malSel.prev}</p>
+          <button onClick={() => setMalSel(null)} style={{ ...btn, textAlign: "center", background: "#eee" }}>{T.retour}</button>
+        </div>
+      ) : listeM.map((m, i) => (
+        <button key={i} onClick={() => setMalSel(m)} style={btn}>{m.nom}<span style={{ float: "right" }}>→</span></button>
+      ))}
+    </div>
+  );
+}if (page === "conseil") return (
     <div style={{ maxWidth: 480, margin: "0 auto", padding: 20, fontFamily: "sans-serif", background: "#fffbeb", minHeight: "100vh" }}>
       <button onClick={() => go("home")} style={{ border: "none", background: "none", fontSize: 16, cursor: "pointer" }}>{T.retour}</button>
       <h1 style={{ textAlign: "center", fontSize: 28 }}>💡 {T.conseil}</h1>
