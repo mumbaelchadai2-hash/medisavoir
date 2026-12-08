@@ -7,14 +7,34 @@ const MATIERES = {
     questions: [
       { q: "Quelle cellule transporte l'oxygène ?", options: ["Globule blanc", "Globule rouge", "Plaquette", "Plasma"], reponse: 1 },
       { q: "Où sont fabriqués les globules rouges ?", options: ["Le foie", "La rate", "La moelle osseuse", "Le poumon"], reponse: 2 },
-      { q: "Quel est le rôle des plaquettes ?", options: ["Transporter l'oxygène", "Défendre le corps", "La coagulation du sang", "Transporter le CO2"], reponse: 2 },
-      { q: "Quelle protéine transporte l'oxygène ?", options: ["L'albumine", "L'hémoglobine", "Le fibrinogène", "La globuline"], reponse: 1 },
+      { q: "Quel est le rôle des plaquettes ?", options: ["Transporter l'oxygène", "Défendre le corps", "La coagulation", "Transporter le CO2"], reponse: 2 },
+      { q: "Quelle protéine transporte l'oxygène ?", options: ["Albumine", "Hémoglobine", "Fibrinogène", "Globuline"], reponse: 1 },
       { q: "Quel globule défend contre les infections ?", options: ["Globule rouge", "Plaquette", "Globule blanc", "Hématie"], reponse: 2 },
-      { q: "La durée de vie d'un globule rouge est de ?", options: ["7 jours", "30 jours", "120 jours", "1 an"], reponse: 2 },
+      { q: "Durée de vie d'un globule rouge ?", options: ["7 jours", "30 jours", "120 jours", "1 an"], reponse: 2 },
       { q: "L'anémie, c'est quoi ?", options: ["Trop de globules blancs", "Manque d'hémoglobine / globules rouges", "Trop de plaquettes", "Sang trop épais"], reponse: 1 },
-      { q: "Le plasma, c'est quoi ?", options: ["La partie liquide du sang", "Un globule", "Un os", "Un muscle"], reponse: 0 },
+      { q: "Le plasma, c'est quoi ?", options: ["Partie liquide du sang", "Un globule", "Un os", "Un muscle"], reponse: 0 },
       { q: "Quel organe détruit les vieux globules rouges ?", options: ["Le rein", "La rate", "Le coeur", "Le foie"], reponse: 1 },
-      { q: "Le groupe sanguin O- est ?", options: ["Donneur universel", "Receveur universel", "Le plus rare", "N'existe pas"], reponse: 0 },
+      { q: "Le groupe O- est ?", options: ["Donneur universel", "Receveur universel", "Le plus rare", "N'existe pas"], reponse: 0 },
+      { q: "Le sang est composé de combien de % de plasma ?", options: ["20%", "55%", "80%", "90%"], reponse: 1 },
+      { q: "L'hématie est un autre nom de ?", options: ["Globule blanc", "Globule rouge", "Plaquette", "Plasma"], reponse: 1 },
+      { q: "La leucémie touche surtout ?", options: ["Les globules rouges", "Les globules blancs", "Les plaquettes", "Le plasma"], reponse: 1 },
+      { q: "Le fer sert à fabriquer ?", options: ["Le plasma", "L'hémoglobine", "Les plaquettes", "Les anticorps"], reponse: 1 },
+      { q: "La thrombose, c'est ?", options: ["Un caillot dans un vaisseau", "Une anémie", "Une infection", "Une hémorragie"], reponse: 0 },
+      { q: "Quel examen mesure les cellules du sang ?", options: ["Glycémie", "NFS / Numération", "ECG", "Radio"], reponse: 1 },
+      { q: "Les neutrophiles sont des ?", options: ["Globules rouges", "Globules blancs", "Plaquettes", "Hormones"], reponse: 1 },
+      { q: "La vitamine B12 est importante pour ?", options: ["Les os", "Les globules rouges", "La peau", "Les cheveux"], reponse: 1 },
+      { q: "L'hémophilie est un trouble de ?", options: ["La coagulation", "L'oxygène", "L'immunité", "La vision"], reponse: 0 },
+      { q: "Le taux normal d'hémoglobine chez l'homme est environ ?", options: ["5 g/dL", "10 g/dL", "14 g/dL", "25 g/dL"], reponse: 2 },
+      { q: "La moelle osseuse rouge produit ?", options: ["Seulement les globules rouges", "Toutes les cellules sanguines", "Seulement le plasma", "Seulement les plaquettes"], reponse: 1 },
+      { q: "Les lymphocytes produisent ?", options: ["Des anticorps", "De l'hémoglobine", "Des plaquettes", "Du plasma"], reponse: 0 },
+      { q: "La drépanocytose touche ?", options: ["Les globules rouges", "Les globules blancs", "Les plaquettes", "Le foie"], reponse: 0 },
+      { q: "Un taux de plaquettes bas augmente le risque de ?", options: ["Infection", "Hémorragie", "Anémie", "Diabète"], reponse: 1 },
+      { q: "Le groupe AB+ est ?", options: ["Donneur universel", "Receveur universel", "Le plus fréquent", "N'existe pas"], reponse: 1 },
+      { q: "L'érythropoïétine (EPO) stimule la production de ?", options: ["Globules blancs", "Globules rouges", "Plaquettes", "Plasma"], reponse: 1 },
+      { q: "La rate est située ?", options: ["À droite", "À gauche sous les côtes", "Dans le cou", "Dans le bassin"], reponse: 1 },
+      { q: "La transfusion sanguine doit respecter ?", options: ["La couleur", "La compatibilité ABO / Rhésus", "L'âge", "Le poids"], reponse: 1 },
+      { q: "Le myélome touche ?", options: ["Les plasmocytes", "Les globules rouges", "Les plaquettes", "Le plasma"], reponse: 0 },
+      { q: "Un globule blanc normal est entre ?", options: ["100-500 /mm3", "4000-10000 /mm3", "50000-100000 /mm3", "1 million /mm3"], reponse: 1 },
     ]
   },
   histo: {
@@ -30,6 +50,26 @@ const MATIERES = {
       { q: "Le neurone transmet ?", options: ["Du sang", "L'influx nerveux", "De l'oxygène", "Des hormones"], reponse: 1 },
       { q: "Les fibroblastes fabriquent ?", options: ["Du collagène", "De l'hémoglobine", "Des neurones", "Du calcium"], reponse: 0 },
       { q: "Le muscle cardiaque est ?", options: ["Volontaire", "Involontaire et strié", "Lisse", "Épithélial"], reponse: 1 },
+      { q: "L'unité de base du tissu nerveux est ?", options: ["Le fibroblaste", "Le neurone", "Le myocyte", "L'ostéocyte"], reponse: 1 },
+      { q: "Le tissu adipeux stocke ?", options: ["Du calcium", "De la graisse", "Du sang", "Des neurones"], reponse: 1 },
+      { q: "L'os est un tissu ?", options: ["Épithélial", "Conjonctif spécialisé", "Musculaire", "Nerveux"], reponse: 1 },
+      { q: "Les glandes sont formées de tissu ?", options: ["Musculaire", "Épithélial glandulaire", "Nerveux", "Conjonctif"], reponse: 1 },
+      { q: "Le muscle lisse se trouve dans ?", options: ["Les bras", "L'intestin", "Le coeur", "Les jambes"], reponse: 1 },
+      { q: "La membrane basale se trouve sous ?", options: ["Le muscle", "L'épithélium", "Le neurone", "L'os"], reponse: 1 },
+      { q: "Les cellules de Schwann entourent ?", options: ["Les os", "Les axones", "Les muscles", "Les vaisseaux"], reponse: 1 },
+      { q: "Le tissu épithélial simple a ?", options: ["Plusieurs couches", "Une seule couche", "Aucune cellule", "Que du collagène"], reponse: 1 },
+      { q: "L'ostéocyte est la cellule de ?", options: ["Du cartilage", "De l'os", "Du muscle", "Du sang"], reponse: 1 },
+      { q: "Le chondrocyte est la cellule du ?", options: ["Os", "Cartilage", "Muscle", "Nerf"], reponse: 1 },
+      { q: "La synapse est ?", options: ["Une cellule", "Une jonction entre neurones", "Un os", "Un muscle"], reponse: 1 },
+      { q: "Le tissu sanguin est un tissu ?", options: ["Épithélial", "Musculaire", "Conjonctif liquide", "Nerveux"], reponse: 2 },
+      { q: "Les kératinocytes sont dans ?", options: ["L'os", "La peau", "Le muscle", "Le sang"], reponse: 1 },
+      { q: "Le muscle squelettique est ?", options: ["Lisse", "Strié volontaire", "Cardiaque", "Épithélial"], reponse: 1 },
+      { q: "La dendrite sert à ?", options: ["Recevoir l'information", "Produire du sang", "Contracter", "Sécréter"], reponse: 0 },
+      { q: "Le collagène donne au tissu ?", options: ["La couleur", "La résistance", "Le mouvement", "L'influx"], reponse: 1 },
+      { q: "L'épithélium intestinal absorbe ?", options: ["La lumière", "Les nutriments", "Le sang", "L'air"], reponse: 1 },
+      { q: "Les macrophages font partie du tissu ?", options: ["Nerveux", "Conjonctif", "Musculaire", "Épithélial"], reponse: 1 },
+      { q: "Le tissu nerveux ne se régénère ?", options: ["Très bien", "Très mal / presque pas", "Comme la peau", "Comme l'os"], reponse: 1 },
+      { q: "Le noyau de la cellule contient ?", options: ["L'ADN", "Le collagène", "Le sang", "Le calcium"], reponse: 0 },
     ]
   }
 };
@@ -50,8 +90,8 @@ export default function Home() {
         <h1 style={{ fontSize: 32, margin: 5 }}>MediSavoir</h1>
         <p style={{ color: "#666" }}>Révise avec des QCM</p>
         <p style={{ fontSize: 13, color: "#888" }}>Choisis une matière :</p>
-        <button onClick={() => demarrer("hemato")} style={{ display: "block", width: "100%", maxWidth: 400, margin: "12px auto", padding: 20, fontSize: 18, borderRadius: 14, border: "none", background: "white", cursor: "pointer", textAlign: "left" }}>🩸 Hématologie<br /><span style={{ fontSize: 13, color: "#888" }}>10 questions - Le sang</span></button>
-        <button onClick={() => demarrer("histo")} style={{ display: "block", width: "100%", maxWidth: 400, margin: "12px auto", padding: 20, fontSize: 18, borderRadius: 14, border: "none", background: "white", cursor: "pointer", textAlign: "left" }}>🔬 Histologie<br /><span style={{ fontSize: 13, color: "#888" }}>10 questions - Cellules et Tissus</span></button>
+        <button onClick={() => demarrer("hemato")} style={{ display: "block", width: "100%", maxWidth: 400, margin: "12px auto", padding: 20, fontSize: 18, borderRadius: 14, border: "none", background: "white", cursor: "pointer", textAlign: "left" }}>🩸 Hématologie<br /><span style={{ fontSize: 13, color: "#888" }}>30 questions - Le sang</span></button>
+        <button onClick={() => demarrer("histo")} style={{ display: "block", width: "100%", maxWidth: 400, margin: "12px auto", padding: 20, fontSize: 18, borderRadius: 14, border: "none", background: "white", cursor: "pointer", textAlign: "left" }}>🔬 Histologie<br /><span style={{ fontSize: 13, color: "#888" }}>30 questions - Cellules et Tissus</span></button>
       </div>
     );
   }
@@ -65,7 +105,7 @@ export default function Home() {
         <div style={{ fontSize: 60, marginTop: 50 }}>🎉</div>
         <h1>Terminé !</h1>
         <p style={{ fontSize: 24 }}>Ton score : {score} / {data.questions.length}</p>
-        <p>{score >= 7 ? "Excellent ! 🔥" : score >= 5 ? "Bien, continue ! 💪" : "Recommence, tu vas y arriver ! 📚"}</p>
+        <p>{score >= 21 ? "Excellent ! 🔥" : score >= 15 ? "Bien, continue ! 💪" : "Recommence, tu vas y arriver ! 📚"}</p>
         <button onClick={() => demarrer(matiere)} style={{ padding: "14px 24px", borderRadius: 12, border: "none", background: "#007bff", color: "white", fontSize: 16, margin: 8 }}>🔄 Recommencer</button>
         <button onClick={() => setMatiere(null)} style={{ padding: "14px 24px", borderRadius: 12, border: "1px solid #ddd", background: "white", fontSize: 16, margin: 8 }}>🏠 Accueil</button>
       </div>
