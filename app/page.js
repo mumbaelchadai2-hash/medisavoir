@@ -239,6 +239,8 @@ const CONSEILS = {
   const [medSel, setMedSel] = useState(null);
   const [urgSel, setUrgSel] = useState(null);
   const [conseilIdx, setConseilIdx] = useState(new Date().getDate() % 30);
+  const [malSearch, setMalSearch] = useState("");
+const [malSel, setMalSel] = useState(null);
   const T = TEXT[lang];
   const CAS = lang === "fr" ? CAS_FR : CAS_EN;
   const URG = lang === "fr" ? URG_FR : URG_EN;
