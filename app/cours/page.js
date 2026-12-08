@@ -3,6 +3,8 @@ import Link from "next/link";
 
 const BASE = "https://raw.githubusercontent.com/mumbaelchadai2-hash/medisavoir/main/public";
 
+const viewer = (url) => `https://docs.google.com/viewer?url=${encodeURIComponent(url)}&embedded=true`;
+
 export default function Cours() {
   const livres = [
     {
@@ -45,7 +47,7 @@ export default function Cours() {
             <div style={{ fontWeight: "bold", fontSize: 18 }}>{livre.titre}</div>
             <div style={{ color: "#888", fontSize: 13 }}>{livre.desc}</div>
             {livre.chapitres.map((ch) => (
-              <a key={ch.nom} href={ch.fichier} target="_blank" style={{ display: "block", background: "#f0f0f0", padding: 10, borderRadius: 10, marginTop: 8, textDecoration: "none", color: "black" }}>
+              <a key={ch.nom} href={viewer(ch.fichier)} target="_blank" style={{ display: "block", background: "#f0f0f0", padding: 10, borderRadius: 10, marginTop: 8, textDecoration: "none", color: "black" }}>
                 📄 {ch.nom} →
               </a>
             ))}
