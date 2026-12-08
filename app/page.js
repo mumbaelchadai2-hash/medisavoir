@@ -382,10 +382,12 @@ if (page === "conseil") return (
       <button onClick={() => go("urgence")} style={btn}><span style={{ fontSize: 22 }}>{T.urgence}</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>{T.urgenceDesc}</span></button>
       <button onClick={() => go("scanner")} style={btn}><span style={{ fontSize: 22 }}>{T.scanner}</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>{T.scannerDesc}</span></button>
       <button onClick={() => go("conseil")} style={btn}><span style={{ fontSize: 22 }}>{T.conseil}</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>{T.conseilDesc}</span></button>
+    <button onClick={() => go("maladies")} style={btn}><span style={{ fontSize: 22 }}>📚 100 Maladies</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>Symptômes, traitement, prévention</span></button>
       <p style={{ textAlign: "center", color: "#888", fontSize: 11, marginTop: 30 }}>{lang === "fr" ? "Apprentissage uniquement - Ne remplace pas un médecin." : "Learning only - Does not replace a doctor."}</p>
     </div>
   );
-}const MALADIES = [
+}
+const MALADIES = [
   { nom: "1. Paludisme", sym: "Fièvre, frissons, maux de tête, sueurs, fatigue, vomissements.", cause: "Piqûre de moustique infecté (parasite Plasmodium).", trait: "Test palu + médicaments antipaludiques (Coartem) pendant 3 jours. Repos, beaucoup d'eau.", danger: "Si fièvre + confusion, convulsions, ou enfant qui ne boit plus = HÔPITAL VITE.", prev: "Dormir sous moustiquaire, anti-moustique, éliminer eaux stagnantes." },
   { nom: "2. Grippe", sym: "Fièvre, toux, mal de gorge, courbatures, fatigue, nez qui coule.", cause: "Virus de la grippe, transmis par toux et contact.", trait: "Repos, eau, paracétamol. Pas d'antibiotique, c'est un virus.", danger: "Si difficulté à respirer, fièvre > 3 jours, bébé ou personne âgée = centre.", prev: "Se laver les mains, éviter contact avec malades, bien manger." },
   { nom: "3. Diarrhée", sym: "Selles liquides plusieurs fois, crampes ventre, parfois fièvre.", cause: "Eau ou nourriture sale, virus, bactérie.", trait: "SRO petit à petit, eau, riz, banane. Pas de lait.", danger: "Si sang dans selles, déshydratation, enfant fatigué = HÔPITAL.", prev: "Eau propre, laver mains, bien cuire nourriture." },
