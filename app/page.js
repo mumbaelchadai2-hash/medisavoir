@@ -291,7 +291,7 @@ if (page === "conseil") return (
     </div>
   );
 
-  if (page === "scanner") {
+  if (page === "medicaments" || page === "scanner") {
     const liste = MEDS[lang].filter(m => m.nom.toLowerCase().includes(search.toLowerCase()));
     return (
       <div style={{ maxWidth: 480, margin: "0 auto", padding: 20, fontFamily: "sans-serif", background: "#f0fdf4", minHeight: "100vh" }}>
@@ -330,7 +330,20 @@ if (page === "conseil") return (
     </div>
   );
 
-  if (page === "simu") {
+  if (page === "anatomie" || page === "physiologie" || page === "cours") {
+  const titre = page === "anatomie" ? "🦴 Anatomie" : page === "physiologie" ? "⚙️ Physiologie" : "📚 Cours";
+  const texte = lang === "fr"
+    ? "Bientôt disponible. On va ajouter les leçons ici, en petites parties."
+    : "Coming soon. Lessons will be added here step by step.";
+  return (
+    <div style={{ maxWidth: 480, margin: "0 auto", padding: 20, fontFamily: "sans-serif" }}>
+      <button onClick={() => go("home")} style={{ border: "none", background: "none", fontSize: 20 }}>⬅️</button>
+      <h1 style={{ textAlign: "center" }}>{titre}</h1>
+      <p style={{ textAlign: "center", color: "#555", fontSize: 16, lineHeight: 1.6 }}>{texte}</p>
+      <p style={{ textAlign: "center", color: "#888", fontSize: 12, marginTop: 20 }}>⚠️ App éducative. Ce n'est pas un diagnostic.</p>
+    </div>
+  );
+}if (page === "simu") {
     if (fini) return (
       <div style={{ maxWidth: 480, margin: "0 auto", padding: 20, fontFamily: "sans-serif", textAlign: "center", background: "#f0f9ff", minHeight: "100vh" }}>
         <h1>🎉 {T.termine}</h1>
@@ -382,7 +395,10 @@ if (page === "conseil") return (
       <button onClick={() => go("urgence")} style={btn}><span style={{ fontSize: 22 }}>{T.urgence}</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>{T.urgenceDesc}</span></button>
       <button onClick={() => go("scanner")} style={btn}><span style={{ fontSize: 22 }}>{T.scanner}</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>{T.scannerDesc}</span></button>
       <button onClick={() => go("conseil")} style={btn}><span style={{ fontSize: 22 }}>{T.conseil}</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>{T.conseilDesc}</span></button>
-    <button onClick={() => go("maladies")} style={btn}><span style={{ fontSize: 22 }}>📚 100 Maladies</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>Symptômes, traitement, prévention</span></button>
+    <button onClick={() => go("maladies")} style={btn}><span style={{ fontSize: 22 }}>📚 100 Maladies</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>Symptômes, traitement, prévention</span></button><button onClick={() => go("medicaments")} style={btn}><span style={{ fontSize: 22 }}>💊</span><br /><span style={{ fontWeight: "bold", fontSize: 12 }}>{lang === "fr" ? "Médicaments" : "Medicines"}</span></button>
+<button onClick={() => go("anatomie")} style={btn}><span style={{ fontSize: 22 }}>🦴</span><br /><span style={{ fontWeight: "bold", fontSize: 12 }}>{lang === "fr" ? "Anatomie" : "Anatomy"}</span></button>
+<button onClick={() => go("physiologie")} style={btn}><span style={{ fontSize: 22 }}>⚙️</span><br /><span style={{ fontWeight: "bold", fontSize: 12 }}>{lang === "fr" ? "Physiologie" : "Physiology"}</span></button>
+<button onClick={() => go("cours")} style={btn}><span style={{ fontSize: 22 }}>📚</span><br /><span style={{ fontWeight: "bold", fontSize: 12 }}>{lang === "fr" ? "Cours" : "Courses"}</span></button>
       <p style={{ textAlign: "center", color: "#888", fontSize: 11, marginTop: 30 }}>{lang === "fr" ? "Apprentissage uniquement - Ne remplace pas un médecin." : "Learning only - Does not replace a doctor."}</p>
     </div>
   );
