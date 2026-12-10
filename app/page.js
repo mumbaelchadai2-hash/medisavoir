@@ -393,7 +393,7 @@ if (page === "conseil") return (
       <p style={{ fontWeight: "bold", marginTop: 20 }}>{T.choisir}</p>
       <button onClick={() => go("simu")} style={btn}><span style={{ fontSize: 22 }}>{T.simu}</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>{T.simuDesc}</span></button>
       <button onClick={() => go("urgence")} style={btn}><span style={{ fontSize: 22 }}>{T.urgence}</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>{T.urgenceDesc}</span></button>
-      <button onClick={() => go("scanner")} style={btn}><span style={{ fontSize: 22 }}>{T.scanner}</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>{T.scannerDesc}</span></button>
+    
       <button onClick={() => go("conseil")} style={btn}><span style={{ fontSize: 22 }}>{T.conseil}</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>{T.conseilDesc}</span></button>
     <button onClick={() => go("medicaments")} style={btn}><span style={{ fontSize: 22 }}>💊</span><br /><span style={{ fontWeight: "bold", fontSize: 12 }}>{lang === "fr" ? "Médicaments" : "Medicines"}</span></button>
     <button onClick={() => go("maladies")} style={btn}><span style={{ fontSize: 22 }}>📚 100 Maladies</span><br /><span style={{ fontWeight: "normal", color: "#666", fontSize: 13 }}>Symptômes, traitement, prévention</span></button><button onClick={() => go("medicaments")} style={btn}><span style={{ fontSize: 22 }}>💊</span><br /><span style={{ fontWeight: "bold", fontSize: 12 }}>{lang === "fr" ? "Médicaments" : "Medicines"}</span></button>
