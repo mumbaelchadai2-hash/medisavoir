@@ -404,6 +404,42 @@ if (page === "physiologie") return (
         <p><b>Explication :</b> Asthme = inflammation + bronchoconstriction. Les bronches se rétrécissent, surtout à l'expiration. L'air entre mais a du mal à sortir = piégeage d'air. C'est l'application directe des Leçons 1 + 2. Sifflement = air qui passe dans une bronche rétrécie.</p>
         <p><b>⭐ Examen :</b> Asthme = trouble obstructif, difficulté à expirer. BPCO = pareil mais chronique et irréversible.</p>
       </div>
+      <h1 style={{ textAlign: "center", marginTop: 30 }}>🫘 Module 3 : Rénal - 6 leçons complètes</h1>
+
+      <div style={{ background: "white", padding: 15, borderRadius: 15, marginTop: 15 }}>
+        <h2>Leçon 1 : Filtration glomérulaire</h2>
+        <p><b>Définition :</b> Le rein filtre le sang pour fabriquer l'urine primitive.</p>
+        <p><b>Mécanisme :</b> Le sang arrive par l'artériole afférente, passe dans le glomérule. La pression pousse l'eau + petites molécules à travers la barrière de filtration : endothélium + membrane basale + podocytes. Les grosses molécules comme les protéines et les globules rouges ne passent pas. 180 L filtrés par jour, mais on n'urine que 1.5 L, le reste est réabsorbé.</p>
+        <p><b>Valeurs :</b> DFG normal 90-120 mL/min. Créatinine 6-12 mg/L. Urée 0.15-0.45 g/L.</p>
+        <p><b>⭐ Examen :</b> Si protéines dans les urines = barrière de filtration cassée = glomérulopathie.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 2 : Réabsorption et Sécrétion tubulaire</h2>
+        <p><b>Définition :</b> Le tubule récupère ce qui est utile et jette ce qui est toxique.</p>
+        <p><b>Mécanisme :</b> Tube contourné proximal : réabsorbe 65% de l'eau, 100% du glucose, 100% des acides aminés, Na+, HCO3-. Anse de Henlé : réabsorbe Na+, K+, Cl-, crée le gradient de concentration. Tube distal : réabsorbe Na+ et Ca++ sous contrôle de l'aldostérone et PTH. Sécrétion : le tubule sécrète H+, K+, médicaments, créatinine.</p>
+        <p><b>⭐ Examen :</b> Glucose dans les urines = seuil rénal dépassé, comme dans le diabète. Le rein ne réabsorbe plus tout le glucose.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 3 : Concentration de l'urine et ADH</h2>
+        <p><b>Définition :</b> Le rein décide si l'urine sera concentrée ou diluée selon l'hydratation.</p>
+        <p><b>Mécanisme :</b> Si tu es déshydraté : osmolalité du sang monte = ADH libérée par l'hypophyse = ADH ouvre les aquaporines dans le canal collecteur = l'eau est réabsorbée = urine concentrée, peu abondante, foncée. Si tu bois beaucoup : ADH baisse = aquaporines fermées = eau éliminée = urine diluée, abondante, claire.</p>
+        <p><b>Valeurs :</b> Osmolalité plasmatique 285-295 mOsm/kg. Diurèse normale 1-2 L/jour.</p>
+        <p><b>⭐ Examen :</b> Pas d'ADH = diabète insipide = urine 10 L/jour très claire. Trop d'ADH = SIADH = hyponatrémie.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 4 : Équilibre acido-basique</h2>
+        <p><b>Définition :</b> Le rein + le poumon gardent le pH à 7.4.</p>
+        <p><b>Mécanisme :</b> Poumon = rapide, en minutes : si pH baisse, on hyperventile pour éliminer CO2. Rein = lent, en heures-jours : il réabsorbe HCO3- et sécrète H+. Si acidose métabolique : HCO3- baisse, le rein en fabrique plus. Si alcalose : le rein élimine HCO3-.</p>
+        <p><b>Valeurs :</b> pH 7.38-7.42. HCO3- 22-26 mmol/L. pCO2 35-45 mmHg.</p>
+        <p><b>⭐ Examen :</b> pH bas + HCO3- bas = acidose métabolique. pH bas + pCO2 haut = acidose respiratoire.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 5 : Régulation de la tension - Système Rénine-Angiotensine</h2>
+        <p><b>Définition :</b> Le rein contrôle la tension artérielle sur le long terme.</p>
+        <p><b>Mécanisme :</b> Si tension baisse : le rein libère Rénine. Rénine transforme Angiotensinogène en Angiotensine I. L'enzyme de conversion transforme Angiotensine I en Angiotensine II. Angiotensine II = vasoconstriction puissante + stimule Aldostérone. Aldostérone = réabsorbe Na+ et eau = volume augmente = tension remonte.</p>
+        <p><b>⭐ Examen :</b> IEC = bloque la conversion = tension baisse. C'est pour ça qu'on donne des IEC dans l'hypertension et l'insuffisance cardiaque.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 6 : Cas clinique - Insuffisance rénale aiguë</h2>
+        <p>Homme 72 ans, déshydraté après diarrhée, urine très peu, créatinine 35 mg/L, urée 1.2 g/L, K+ 6.5 mmol/L.</p>
+        <p><b>Explication :</b> Déshydratation = débit sanguin rénal baisse = filtration baisse = DFG chute = créatinine et urée montent, K+ monte car le rein ne l'élimine plus. C'est l'application directe des Leçons 1 + 5. Hyperkaliémie à 6.5 = urgence, risque d'arrêt cardiaque.</p>
+        <p><b>⭐ Examen :</b> Insuffisance rénale = DFG ↓ + Créatinine ↑ + Urée ↑ + K+ ↑.</p>
+      </div>
   if (page === "anatomie" || page === "cours") {
   const titre = page === "anatomie" ? "🦴 Anatomie" : page === "physiologie" ? "🫀 Physiologie" : "📚 Cours";
   const texte = lang === "fr"
