@@ -330,7 +330,49 @@ if (page === "conseil") return (
     </div>
   );
 
-  if (page === "anatomie" || page === "physiologie" || page === "cours") {
+if (page === "physiologie") return (
+  <div style={{ maxWidth: 480, margin: "0 auto", padding: 20, fontFamily: "sans-serif" }}>
+    <button onClick={() => go("home")} style={{ border: "none", background: "none", fontSize: 16, cursor: "pointer" }}>← Accueil</button>
+    <h1 style={{ textAlign: "center" }}>❤️ Physiologie - COURS COMPLET</h1>
+    <p style={{ textAlign: "center", color: "#555" }}>Module 1 : Le Coeur - 6 leçons complètes</p>
+
+    <div style={{ background: "white", padding: 15, borderRadius: 15, marginTop: 15 }}>
+      <h2>Leçon 1 : Potentiel d'action cardiaque</h2>
+      <p><b>Définition :</b> Signal électrique qui déclenche la contraction.</p>
+      <p><b>Mécanisme :</b> Phase 0 : Entrée Na+ = dépolarisation. Phase 1 : Sortie K+. Phase 2 : Entrée Ca++ = plateau, contraction longue. Phase 3 : Sortie K+ = repolarisation. Phase 4 : Repos.</p>
+      <p><b>Valeurs :</b> Durée ~250 ms, beaucoup plus long que le neurone.</p>
+      <p><b>⭐ Examen :</b> Le plateau = Ca++, c'est la différence clé avec le neurone.</p>
+
+      <h2 style={{ marginTop: 20 }}>Leçon 2 : Cycle cardiaque</h2>
+      <p><b>Définition :</b> Remplissage + éjection à chaque battement.</p>
+      <p><b>Mécanisme :</b> 1. Remplissage 70% passif + 30% contraction auriculaire. 2. Contraction isovolumétrique : valves fermées, pression monte. 3. Éjection : valve aortique s'ouvre. 4. Relaxation isovolumétrique.</p>
+      <p><b>Valeurs :</b> VTD 120 mL, VTS 50 mL, VES 70 mL, FEVG 60%.</p>
+      <p><b>⭐ Examen :</b> FEVG = VES / VTD. Normal 55-70%.</p>
+
+      <h2 style={{ marginTop: 20 }}>Leçon 3 : ECG</h2>
+      <p><b>Définition :</b> Enregistre l'activité électrique, pas la contraction.</p>
+      <p><b>Mécanisme :</b> Onde P = auriculaire. QRS = ventriculaire. Onde T = repolarisation ventriculaire. PR = temps auriculo-ventriculaire. ST = phase plateau.</p>
+      <p><b>Valeurs :</b> FC 60-100, PR 0.12-0.20s, QRS {"<"} 0.12s.</p>
+      <p><b>⭐ Examen :</b> ST sus-décalé = Infarctus = Urgence.</p>
+
+      <h2 style={{ marginTop: 20 }}>Leçon 4 : Débit cardiaque</h2>
+      <p><b>Définition :</b> Volume pompé par minute.</p>
+      <p><b>Mécanisme :</b> Débit = FC x VES = 70 x 70 = 5 L/min. Sympathique ↑ FC, Parasympathique ↓ FC. Loi de Frank-Starling : plus rempli, plus fort.</p>
+      <p><b>⭐ Examen :</b> 5 L/min au repos, jusqu'à 25 L/min à l'effort.</p>
+
+      <h2 style={{ marginTop: 20 }}>Leçon 5 : Tension artérielle</h2>
+      <p><b>Définition :</b> Pression du sang sur les artères.</p>
+      <p><b>Mécanisme :</b> PA = Débit x Résistances. Barorécepteurs (rapide), Rénine-Angiotensine (lent), ADH, Aldostérone.</p>
+      <p><b>Valeurs :</b> Normale 120/80. Hypertension si {">"} 140/90.</p>
+
+      <h2 style={{ marginTop: 20 }}>Leçon 6 : Cas clinique - Insuffisance cardiaque</h2>
+      <p>Homme 68 ans, essoufflé à l'effort, jambes gonflées, fatigue. FEVG 35%.</p>
+      <p><b>Explication :</b> Coeur ne pompe plus assez. VES ↓ donc Débit ↓. Sang stagne = oedèmes + essoufflement.</p>
+      <p><b>⭐ Examen :</b> Insuffisance = Débit ↓ + Congestion ↑.</p>
+    </div>
+  </div>
+);
+  if (page === "anatomie" || page === "cours") {
   const titre = page === "anatomie" ? "🦴 Anatomie" : page === "physiologie" ? "⚙️ Physiologie" : "📚 Cours";
   const texte = lang === "fr"
     ? "Bientôt disponible. On va ajouter les leçons ici, en petites parties."
