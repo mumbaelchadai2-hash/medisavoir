@@ -371,7 +371,7 @@ if (page === "physiologie") return (
       <p><b>⭐ Examen :</b> Insuffisance = Débit ↓ + Congestion ↑.</p>
     </div>
   </div>
-);
+
       <h1 style={{ textAlign: "center", marginTop: 30 }}>🫁 Module 2 : Respiratoire - 5 leçons complètes</h1>
 
       <div style={{ background: "white", padding: 15, borderRadius: 15, marginTop: 15 }}>
