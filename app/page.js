@@ -467,6 +467,35 @@ if (page === "physiologie") return (
         <p><b>Cas clinique :</b> Femme 70 ans sous AVK, saigne du nez, INR 6. Explication : AVK bloque la Vitamine K = facteurs de coagulation ↓ = sang ne coagule plus = INR ↑. Traitement = arrêter AVK + Vitamine K.</p>
         <p><b>⭐ Examen :</b> INR normal = 1. Sous AVK, cible 2-3. INR 6 = surdosage = risque hémorragie.</p>
       </div>
+      <h1 style={{ textAlign: "center", marginTop: 30 }}>🧠 Module 5 : Système Nerveux - 5 leçons complètes</h1>
+
+      <div style={{ background: "white", padding: 15, borderRadius: 15, marginTop: 15 }}>
+        <h2>Leçon 1 : Le Neurone</h2>
+        <p><b>Définition :</b> Le neurone = cellule qui transmet l'information.</p>
+        <p><b>Mécanisme :</b> Corps cellulaire + Dendrites qui reçoivent + Axone qui envoie. Le signal est électrique dans l'axone, chimique dans la synapse. Myéline = gaine qui accélère le signal. Sans myéline, vitesse 1 m/s. Avec myéline, vitesse 100 m/s. Potentiel de repos -70 mV, maintenu par la pompe Na+/K+ : 3 Na+ sortent, 2 K+ entrent.</p>
+        <p><b>Valeurs :</b> Potentiel de repos -70 mV. Seuil -55 mV. Pic +30 mV.</p>
+        <p><b>⭐ Examen :</b> Myéline détruite = sclérose en plaques = signal lent = troubles moteurs.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 2 : Potentiel d'action</h2>
+        <p><b>Définition :</b> Le signal électrique qui voyage le long de l'axone.</p>
+        <p><b>Mécanisme :</b> Au repos : canaux Na+ fermés. Stimulus : si on atteint le seuil -55 mV, les canaux Na+ s'ouvrent = Na+ entre en masse = dépolarisation jusqu'à +30 mV. Puis canaux Na+ se ferment, canaux K+ s'ouvrent = K+ sort = repolarisation. Puis hyperpolarisation légère, puis retour à -70 mV. Loi du tout ou rien : soit le potentiel part en entier, soit il ne part pas.</p>
+        <p><b>⭐ Examen :</b> Neurone = 1-2 ms, Coeur = 250 ms avec plateau Ca++. C'est la différence à connaître par coeur.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 3 : La Synapse</h2>
+        <p><b>Définition :</b> La synapse = zone de communication entre 2 neurones.</p>
+        <p><b>Mécanisme :</b> Le potentiel d'action arrive au bouton terminal = Ca++ entre = vésicules libèrent le neurotransmetteur dans la fente synaptique. Le neurotransmetteur se fixe sur le récepteur du neurone suivant. Excitateur : Glutamate = active. Inhibiteur : GABA = calme. Autres : Acétylcholine, Dopamine, Sérotonine, Noradrénaline. Après, le neurotransmetteur est recapté ou détruit.</p>
+        <p><b>⭐ Examen :</b> Myasthénie = anticorps contre récepteur à l'acétylcholine = faiblesse musculaire. Parkinson = manque de Dopamine.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 4 : Système Nerveux Autonome</h2>
+        <p><b>Définition :</b> Le système qui contrôle les organes sans qu'on y pense.</p>
+        <p><b>Mécanisme :</b> Sympathique = alerte, stress, fuite. Il augmente FC, dilate bronches, dilate pupille, bloque digestion. Médiateur : Noradrénaline. Parasympathique = repos, digestion. Il diminue FC, rétrécit bronches, rétrécit pupille, stimule digestion. Médiateur : Acétylcholine, nerf vague. Les 2 travaillent en opposition permanente pour garder l'équilibre.</p>
+        <p><b>⭐ Examen :</b> Sympathique = ↑ FC, Parasympathique = ↓ FC. Vague = parasympathique = bradycardie.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 5 : Cas clinique - AVC</h2>
+        <p>Homme 65 ans, hypertendu, brutalement : bouche déviée, bras droit ne bouge plus, parole incompréhensible, il y a 1 heure.</p>
+        <p><b>Explication :</b> AVC ischémique = caillot bouche une artère cérébrale = neurones ne reçoivent plus O2 = ils meurent en quelques minutes. Chaque minute compte. C'est l'application directe des Leçons 1 + 2 : sans O2, pas de potentiel d'action, pas de transmission. Traitement = thrombolyse en urgence avant 4h30, si pas de contre-indication.</p>
+        <p><b>⭐ Examen :</b> AVC = déficit brutal + FAST : Face, Arm, Speech, Time. Time = appeler urgence immédiatement.</p>
+      </div>
   if (page === "anatomie" || page === "cours") {
   const titre = page === "anatomie" ? "🦴 Anatomie" : page === "physiologie" ? "🫀 Physiologie" : "📚 Cours";
   const texte = lang === "fr"
