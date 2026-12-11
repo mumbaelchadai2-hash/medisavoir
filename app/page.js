@@ -496,6 +496,60 @@ if (page === "physiologie") return (
         <p><b>Explication :</b> AVC ischémique = caillot bouche une artère cérébrale = neurones ne reçoivent plus O2 = ils meurent en quelques minutes. Chaque minute compte. C'est l'application directe des Leçons 1 + 2 : sans O2, pas de potentiel d'action, pas de transmission. Traitement = thrombolyse en urgence avant 4h30, si pas de contre-indication.</p>
         <p><b>⭐ Examen :</b> AVC = déficit brutal + FAST : Face, Arm, Speech, Time. Time = appeler urgence immédiatement.</p>
       </div>
+      <h1 style={{ textAlign: "center", marginTop: 30 }}>💊 Module 6 : Endocrine - 5 leçons complètes</h1>
+
+      <div style={{ background: "white", padding: 15, borderRadius: 15, marginTop: 15 }}>
+        <h2>Leçon 1 : Hormones - Généralités</h2>
+        <p><b>Définition :</b> Une hormone = messager chimique qui voyage dans le sang.</p>
+        <p><b>Mécanisme :</b> Glande endocrine fabrique l'hormone → elle part dans le sang → elle se fixe sur un récepteur spécifique dans l'organe cible → elle change le fonctionnement de l'organe. Régulation par rétrocontrôle négatif : si l'hormone est trop haute, la glande freine. Si trop basse, la glande accélère. Exemple : TSH stimule la thyroïde, si T3/T4 montent, TSH baisse.</p>
+        <p><b>⭐ Examen :</b> Rétrocontrôle négatif = toujours demandé. Hormone haute + TSH basse = problème dans la glande elle-même.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 2 : Pancréas - Insuline et Glucagon</h2>
+        <p><b>Définition :</b> Le pancréas contrôle la glycémie.</p>
+        <p><b>Mécanisme :</b> Après un repas, glycémie monte = cellules Bêta du pancréas libèrent Insuline = Insuline fait entrer le glucose dans les cellules + stocke en glycogène = glycémie baisse. À jeun, glycémie baisse = cellules Alpha libèrent Glucagon = Glucagon casse le glycogène et fabrique du glucose = glycémie remonte. Les 2 travaillent en opposition.</p>
+        <p><b>Valeurs :</b> Glycémie à jeun 0.70-1.10 g/L. HbA1c normale < 5.7%. Diabète si glycémie à jeun ≥ 1.26 g/L.</p>
+        <p><b>⭐ Examen :</b> Diabète type 1 = pas d'insuline. Type 2 = insuline ne marche plus = insulino-résistance.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 3 : Thyroïde</h2>
+        <p><b>Définition :</b> La thyroïde contrôle le métabolisme de tout le corps.</p>
+        <p><b>Mécanisme :</b> Hypothalamus → TRH → Hypophyse → TSH → Thyroïde → T3 et T4. T3/T4 augmentent le métabolisme, la FC, la température, la consommation d'O2. Besoin d'iode pour fabriquer T3/T4. Hypothyroïdie = T3/T4 bas, TSH haute = fatigue, prise de poids, frilosité, constipation. Hyperthyroïdie = T3/T4 haut, TSH basse = perte de poids, tachycardie, tremblement, chaleur.</p>
+        <p><b>Valeurs :</b> TSH 0.4-4 mUI/L. T4 12-22 pmol/L.</p>
+        <p><b>⭐ Examen :</b> TSH haute + T4 basse = hypothyroïdie primaire. TSH basse + T4 haute = hyperthyroïdie.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 4 : Surrénales et Cortisol</h2>
+        <p><b>Définition :</b> Les surrénales gèrent le stress et la tension.</p>
+        <p><b>Mécanisme :</b> Corticosurrénale : Aldostérone = retient Na+ et eau = tension ↑. Cortisol = hormone du stress, augmente glycémie, anti-inflammatoire. Médullosurrénale : Adrénaline et Noradrénaline = augmentent FC, tension, glycémie en cas de stress. Maladie d'Addison = surrénales détruites = cortisol ↓ + aldostérone ↓ = hypotension, fatigue, peau bronzée. Syndrome de Cushing = trop de cortisol = obésité du visage, vergetures, hypertension.</p>
+        <p><b>⭐ Examen :</b> Addison = hypotension + peau bronzée. Cushing = visage rond + hypertension + vergetures.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 5 : Cas clinique - Acidocétose diabétique</h2>
+        <p>Garçon 12 ans, diabète type 1, vomissements, haleine fruitée, respiration rapide et profonde, glycémie 4.5 g/L, pH 7.10.</p>
+        <p><b>Explication :</b> Pas d'insuline = glucose ne rentre pas dans les cellules = corps brûle les graisses = fabrique des corps cétoniques acides = pH chute = acidose. Respiration rapide = le poumon essaie de compenser en éliminant CO2. C'est l'application directe des Leçons 2 + Module 2 Respiratoire. Urgence vitale.</p>
+        <p><b>⭐ Examen :</b> Acidocétose = Diabète type 1 + Glycémie très haute + pH bas + Corps cétoniques + Haleine fruitée.</p>
+      </div>
+      <h1 style={{ textAlign: "center", marginTop: 30 }}>🍽️ Module 7 : Digestif - 4 leçons complètes</h1>
+
+      <div style={{ background: "white", padding: 15, borderRadius: 15, marginTop: 15 }}>
+        <h2>Leçon 1 : Motilité - De la bouche à l'anus</h2>
+        <p><b>Définition :</b> La motilité = mouvement qui fait avancer la nourriture.</p>
+        <p><b>Mécanisme :</b> Mastication = bouche broie + salive avec amylase commence la digestion des glucides. Déglutition = pharynx + oesophage font descendre le bol alimentaire. Péristaltisme = vague de contraction qui pousse le bol du haut vers le bas, de l'oesophage au colon. Estomac = brasse et mélange avec HCl et pepsine. Intestin grêle = absorbe. Colon = réabsorbe l'eau et forme les selles.</p>
+        <p><b>⭐ Examen :</b> Péristaltisme = de haut en bas. Si il s'arrête = occlusion = ventre ballonné + vomissements + arrêt des selles et des gaz.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 2 : Digestion et Absorption</h2>
+        <p><b>Définition :</b> Digestion = couper en petits morceaux. Absorption = faire passer dans le sang.</p>
+        <p><b>Mécanisme :</b> Glucides : Amylase salivaire + pancréatique → Maltose → Glucose, absorbé dans le jéjunum. Protéines : Pepsine dans l'estomac + Trypsine pancréatique → Acides aminés, absorbés dans le jéjunum. Lipides : Bile du foie émulsifie + Lipase pancréatique → Acides gras + Glycérol, absorbés dans l'iléon. Eau et vitamines : absorbées tout le long. Surface d'absorption énorme grâce aux villosités : 200 m2.</p>
+        <p><b>⭐ Examen :</b> Sans bile = graisses non digérées = selles grasses = stéatorrhée. Sans lipase = pareil.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 3 : Foie et Bilirubine</h2>
+        <p><b>Définition :</b> Le foie = usine du corps.</p>
+        <p><b>Mécanisme :</b> Le foie fabrique : Albumine, Facteurs de coagulation, Bile, Glycogène. Il détoxifie : alcool, médicaments, ammoniac → urée. Bilirubine : Globules rouges vieux → Hème → Bilirubine libre → Foie la conjugue → Bilirubine conjuguée → Bile → Selles. Si le foie ne marche pas : bilirubine monte = jaunisse, ictère. Si albumine baisse = oedèmes. Si facteurs de coagulation baissent = saignement.</p>
+        <p><b>Valeurs :</b> Bilirubine totale < 12 mg/L. Albumine 35-50 g/L. Transaminases ASAT/ALAT 10-40 UI/L.</p>
+        <p><b>⭐ Examen :</b> Ictère + Bilirubine ↑ = foie ou obstruction biliaire. Cirrhose = Albumine ↓ + Facteurs ↓ + Oedèmes.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 4 : Cas clinique - Reflux et Ulcère</h2>
+        <p>Homme 45 ans, brûlure derrière le sternum après repas, remontée acide, pire allongé. Prend des AINS tous les jours.</p>
+        <p><b>Explication :</b> Reflux gastro-oesophagien = sphincter oesophagien ne se ferme plus = acide de l'estomac remonte dans l'oesophage = brûlure. AINS = détruisent la muqueuse protectrice de l'estomac = risque d'ulcère. Estomac se protège par le mucus et le bicarbonate. Si protection cassée = HCl attaque la paroi = ulcère.</p>
+        <p><b>⭐ Examen :</b> RGO = brûlure rétrosternale après repas. Ulcère = douleur épigastrique + AINS. Traitement = IPP, comme oméprazole, bloque la pompe à protons.</p>
+      </div>
   if (page === "anatomie" || page === "cours") {
   const titre = page === "anatomie" ? "🦴 Anatomie" : page === "physiologie" ? "🫀 Physiologie" : "📚 Cours";
   const texte = lang === "fr"
