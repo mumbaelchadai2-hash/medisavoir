@@ -370,7 +370,7 @@ if (page === "physiologie") return (
       <p><b>Explication :</b> Coeur ne pompe plus assez. VES ↓ donc Débit ↓. Sang stagne = oedèmes + essoufflement.</p>
       <p><b>⭐ Examen :</b> Insuffisance = Débit ↓ + Congestion ↑.</p>
     </div>
-  </div>
+  
 
       <h1 style={{ textAlign: "center", marginTop: 30 }}>🫁 Module 2 : Respiratoire - 5 leçons complètes</h1>
 
