@@ -372,6 +372,38 @@ if (page === "physiologie") return (
     </div>
   </div>
 );
+      <h1 style={{ textAlign: "center", marginTop: 30 }}>🫁 Module 2 : Respiratoire - 5 leçons complètes</h1>
+
+      <div style={{ background: "white", padding: 15, borderRadius: 15, marginTop: 15 }}>
+        <h2>Leçon 1 : Mécanique ventilatoire</h2>
+        <p><b>Définition :</b> C'est comment l'air entre et sort des poumons.</p>
+        <p><b>Mécanisme :</b> Inspiration = active. Diaphragme se contracte et descend + muscles intercostaux soulèvent les côtes = thorax s'agrandit = pression dans les poumons diminue = l'air entre. Expiration = passive au repos. Diaphragme se relâche = thorax diminue = pression augmente = l'air sort.</p>
+        <p><b>Valeurs :</b> Fréquence respiratoire 12-20 / min. Volume courant 500 mL. Capacité vitale 4-5 L.</p>
+        <p><b>⭐ Examen :</b> Inspiration = active, Expiration = passive. C'est toujours demandé.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 2 : Échanges gazeux dans l'alvéole</h2>
+        <p><b>Définition :</b> Dans l'alvéole, O2 entre dans le sang, CO2 sort du sang.</p>
+        <p><b>Mécanisme :</b> Par diffusion, du plus concentré vers le moins concentré. Dans l'alvéole : beaucoup d'O2, peu de CO2. Dans le sang veineux : peu d'O2, beaucoup de CO2. Donc O2 va alvéole → sang, CO2 va sang → alvéole. La barrière est très fine : 0.5 micromètre.</p>
+        <p><b>Valeurs :</b> PO2 alvéolaire 100 mmHg, PCO2 40 mmHg. PO2 artérielle 95 mmHg, PCO2 40 mmHg.</p>
+        <p><b>⭐ Examen :</b> Alvéole = échange O2 / CO2 par diffusion. Si barrière épaissie = O2 ne passe plus = hypoxie.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 3 : Transport de O2 et CO2 dans le sang</h2>
+        <p><b>Définition :</b> Comment le sang transporte les gaz jusqu'aux organes.</p>
+        <p><b>Mécanisme :</b> O2 : 98% accroché à l'hémoglobine dans les globules rouges, 2% dissous. 1 g d'hémoglobine transporte 1.34 mL d'O2. CO2 : 70% en bicarbonate HCO3-, 20% accroché à l'hémoglobine, 10% dissous. Courbe de dissociation : si pH baisse ou température monte, l'hémoglobine lâche plus vite O2 là où on en a besoin.</p>
+        <p><b>Valeurs :</b> Hb homme 13-17 g/dL, femme 12-15 g/dL. SaO2 normale 97-99%.</p>
+        <p><b>⭐ Examen :</b> Si Hb baisse = anémie = O2 transporté baisse même si poumons normaux.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 4 : Régulation de la respiration</h2>
+        <p><b>Définition :</b> Le cerveau contrôle la respiration sans qu'on y pense.</p>
+        <p><b>Mécanisme :</b> Centre respiratoire dans le bulbe. Le stimulus principal = CO2, pas O2. Si CO2 monte = on respire plus vite et plus profond pour éliminer CO2. Si CO2 baisse = on respire moins. Chémorécepteurs centraux sensibles au pH et CO2, périphériques sensibles à O2. À l'effort, CO2 monte = hyperventilation.</p>
+        <p><b>Valeurs :</b> pH normal 7.38-7.42. pCO2 35-45 mmHg.</p>
+        <p><b>⭐ Examen :</b> Le CO2 commande la respiration, pas l'O2. Hyperventilation = CO2 ↓ = pH ↑ = alcalose.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 5 : Cas clinique - Crise d'asthme</h2>
+        <p>Fille 14 ans, crise la nuit, sifflement, toux, difficulté à expirer, SpO2 91%.</p>
+        <p><b>Explication :</b> Asthme = inflammation + bronchoconstriction. Les bronches se rétrécissent, surtout à l'expiration. L'air entre mais a du mal à sortir = piégeage d'air. C'est l'application directe des Leçons 1 + 2. Sifflement = air qui passe dans une bronche rétrécie.</p>
+        <p><b>⭐ Examen :</b> Asthme = trouble obstructif, difficulté à expirer. BPCO = pareil mais chronique et irréversible.</p>
+      </div>
   if (page === "anatomie" || page === "cours") {
   const titre = page === "anatomie" ? "🦴 Anatomie" : page === "physiologie" ? "🫀 Physiologie" : "📚 Cours";
   const texte = lang === "fr"
