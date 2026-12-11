@@ -373,7 +373,7 @@ if (page === "physiologie") return (
   </div>
 );
   if (page === "anatomie" || page === "cours") {
-  const titre = page === "anatomie" ? "🦴 Anatomie" : page === "physiologie" ? "⚙️ Physiologie" : "📚 Cours";
+  const titre = page === "anatomie" ? "🦴 Anatomie" : page === "physiologie" ? "🫀 Physiologie" : "📚 Cours";
   const texte = lang === "fr"
     ? "Bientôt disponible. On va ajouter les leçons ici, en petites parties."
     : "Coming soon. Lessons will be added here step by step.";
