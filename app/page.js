@@ -440,6 +440,33 @@ if (page === "physiologie") return (
         <p><b>Explication :</b> Déshydratation = débit sanguin rénal baisse = filtration baisse = DFG chute = créatinine et urée montent, K+ monte car le rein ne l'élimine plus. C'est l'application directe des Leçons 1 + 5. Hyperkaliémie à 6.5 = urgence, risque d'arrêt cardiaque.</p>
         <p><b>⭐ Examen :</b> Insuffisance rénale = DFG ↓ + Créatinine ↑ + Urée ↑ + K+ ↑.</p>
       </div>
+      <h1 style={{ textAlign: "center", marginTop: 30 }}>🩸 Module 4 : Sang - 4 leçons complètes</h1>
+
+      <div style={{ background: "white", padding: 15, borderRadius: 15, marginTop: 15 }}>
+        <h2>Leçon 1 : Composition du sang</h2>
+        <p><b>Définition :</b> Le sang = liquide qui transporte tout dans le corps.</p>
+        <p><b>Mécanisme :</b> 55% plasma + 45% éléments figurés. Plasma = 90% eau + protéines : Albumine (pression oncotique), Globulines (immunité), Fibrinogène (coagulation). Éléments figurés : Globules rouges 4-5 millions/mm3, Globules blancs 4000-10000/mm3, Plaquettes 150000-400000/mm3.</p>
+        <p><b>Valeurs :</b> Volume total 5 L. Hématocrite homme 40-50%, femme 36-46%.</p>
+        <p><b>⭐ Examen :</b> Hématocrite = % de globules rouges dans le sang. Si bas = anémie.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 2 : Globules rouges et Hémoglobine</h2>
+        <p><b>Définition :</b> Les globules rouges transportent l'O2 grâce à l'hémoglobine.</p>
+        <p><b>Mécanisme :</b> Fabriqués dans la moelle osseuse sous l'effet de l'EPO, hormone fabriquée par le rein quand O2 baisse. Durée de vie 120 jours. Détruits dans la rate. Hémoglobine = 4 chaînes + 4 hèmes + fer. 1 Hb transporte 4 O2. Dans les poumons, Hb capte O2. Dans les tissus, Hb lâche O2.</p>
+        <p><b>Valeurs :</b> Hb homme 13-17 g/dL, femme 12-15 g/dL. Fer 70-150 µg/dL.</p>
+        <p><b>⭐ Examen :</b> Insuffisance rénale = EPO ↓ = anémie. C'est le lien Rénal + Sang, très demandé.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 3 : Globules blancs et Immunité</h2>
+        <p><b>Définition :</b> Les globules blancs défendent le corps.</p>
+        <p><b>Mécanisme :</b> Neutrophiles 60% : première ligne, phagocytent les bactéries. Lymphocytes 30% : B = fabriquent les anticorps, T = tuent les cellules infectées. Monocytes : deviennent macrophages, nettoient. Éosinophiles : parasites et allergies. Basophiles : histamine et allergies.</p>
+        <p><b>Valeurs :</b> Leucocytes 4000-10000/mm3. Neutrophiles 2000-7000.</p>
+        <p><b>⭐ Examen :</b> Neutrophiles ↑ = infection bactérienne. Lymphocytes ↑ = infection virale. Éosinophiles ↑ = allergie ou parasite.</p>
+
+        <h2 style={{ marginTop: 20 }}>Leçon 4 : Hémostase et Coagulation - Cas clinique</h2>
+        <p><b>Définition :</b> L'hémostase = arrêt du saignement.</p>
+        <p><b>Mécanisme :</b> 3 temps : 1. Vasoconstriction : le vaisseau se resserre. 2. Hémostase primaire : plaquettes collent et forment le clou plaquettaire. 3. Coagulation : cascade de facteurs. Voie intrinsèque + extrinsèque → Facteur X → Thrombine → Fibrinogène devient Fibrine = caillot stable. Vitamine K nécessaire pour fabriquer facteurs II, VII, IX, X.</p>
+        <p><b>Cas clinique :</b> Femme 70 ans sous AVK, saigne du nez, INR 6. Explication : AVK bloque la Vitamine K = facteurs de coagulation ↓ = sang ne coagule plus = INR ↑. Traitement = arrêter AVK + Vitamine K.</p>
+        <p><b>⭐ Examen :</b> INR normal = 1. Sous AVK, cible 2-3. INR 6 = surdosage = risque hémorragie.</p>
+      </div>
   if (page === "anatomie" || page === "cours") {
   const titre = page === "anatomie" ? "🦴 Anatomie" : page === "physiologie" ? "🫀 Physiologie" : "📚 Cours";
   const texte = lang === "fr"
