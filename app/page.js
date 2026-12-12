@@ -507,7 +507,7 @@ if (page === "physiologie") return (
         <h2 style={{ marginTop: 20 }}>Leçon 2 : Pancréas - Insuline et Glucagon</h2>
         <p><b>Définition :</b> Le pancréas contrôle la glycémie.</p>
         <p><b>Mécanisme :</b> Après un repas, glycémie monte = cellules Bêta du pancréas libèrent Insuline = Insuline fait entrer le glucose dans les cellules + stocke en glycogène = glycémie baisse. À jeun, glycémie baisse = cellules Alpha libèrent Glucagon = Glucagon casse le glycogène et fabrique du glucose = glycémie remonte. Les 2 travaillent en opposition.</p>
-        <p><b>Valeurs :</b> Glycémie à jeun 0.70-1.10 g/L. HbA1c normale < 5.7%. Diabète si glycémie à jeun ≥ 1.26 g/L.</p>
+        <p><b>Valeurs :</b> Glycémie à jeun 0.70-1.10 g/L. HbA1c normale moins de 5.7%. Diabète si glycémie à jeun ≥ 1.26 g/L.</p>
         <p><b>⭐ Examen :</b> Diabète type 1 = pas d'insuline. Type 2 = insuline ne marche plus = insulino-résistance.</p>
 
         <h2 style={{ marginTop: 20 }}>Leçon 3 : Thyroïde</h2>
@@ -542,7 +542,7 @@ if (page === "physiologie") return (
         <h2 style={{ marginTop: 20 }}>Leçon 3 : Foie et Bilirubine</h2>
         <p><b>Définition :</b> Le foie = usine du corps.</p>
         <p><b>Mécanisme :</b> Le foie fabrique : Albumine, Facteurs de coagulation, Bile, Glycogène. Il détoxifie : alcool, médicaments, ammoniac → urée. Bilirubine : Globules rouges vieux → Hème → Bilirubine libre → Foie la conjugue → Bilirubine conjuguée → Bile → Selles. Si le foie ne marche pas : bilirubine monte = jaunisse, ictère. Si albumine baisse = oedèmes. Si facteurs de coagulation baissent = saignement.</p>
-        <p><b>Valeurs :</b> Bilirubine totale < 12 mg/L. Albumine 35-50 g/L. Transaminases ASAT/ALAT 10-40 UI/L.</p>
+        <p><b>Valeurs :</b> Bilirubine totale moins de 12 mg/L. Albumine 35-50 g/L. Transaminases ASAT/ALAT 10-40 UI/L.</p>
         <p><b>⭐ Examen :</b> Ictère + Bilirubine ↑ = foie ou obstruction biliaire. Cirrhose = Albumine ↓ + Facteurs ↓ + Oedèmes.</p>
 
         <h2 style={{ marginTop: 20 }}>Leçon 4 : Cas clinique - Reflux et Ulcère</h2>
