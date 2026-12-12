@@ -552,20 +552,31 @@ if (page === "physiologie") return (
       </div>
   </div>
 );
-  if (page === "anatomie" || page === "cours") {
-  const titre = page === "anatomie" ? "🦴 Anatomie" : page === "physiologie" ? "🫀 Physiologie" : "📚 Cours";
-  const texte = lang === "fr"
-    ? "Bientôt disponible. On va ajouter les leçons ici, en petites parties."
-    : "Coming soon. Lessons will be added here step by step.";
+  if (page === "anatomie") {
+  const planches = [
+    { titre: "🦴 Squelette", desc: "Crâne, Côtes, Fémur, Tibia...", img: "/anatomie/squelette.jpg" },
+    { titre: "💪 Muscles", desc: "Biceps, Quadriceps, Abdominaux...", img: "/anatomie/muscles.jpg" },
+    { titre: "❤️ Cœur", desc: "Oreillettes, Ventricules, Aorte...", img: "/anatomie/coeur.jpg" },
+    { titre: "🫁 Poumons", desc: "Trachée, Bronches, Alvéoles...", img: "/anatomie/poumons.jpg" },
+    { titre: "🧠 Cerveau", desc: "Lobes, Cervelet, Tronc cérébral...", img: "/anatomie/cerveau.jpg" },
+    { titre: "🫃 Digestion", desc: "Estomac, Foie, Intestins...", img: "/anatomie/digestion.jpg" },
+  ];
   return (
     <div style={{ maxWidth: 480, margin: "0 auto", padding: 20, fontFamily: "sans-serif" }}>
-      <button onClick={() => go("home")} style={{ border: "none", background: "none", fontSize: 20 }}>⬅️</button>
-      <h1 style={{ textAlign: "center" }}>{titre}</h1>
-      <p style={{ textAlign: "center", color: "#555", fontSize: 16, lineHeight: 1.6 }}>{texte}</p>
-      <p style={{ textAlign: "center", color: "#888", fontSize: 12, marginTop: 20 }}>⚠️ App éducative. Ce n'est pas un diagnostic.</p>
+      <button onClick={() => go("home")} style={{ border: "none", background: "none", fontSize: 20 }}>← {lang === "fr" ? "Retour" : "Back"}</button>
+      <h1 style={{ textAlign: "center" }}>🦴 Anatomie</h1>
+      <p style={{ textAlign: "center", color: "#555" }}>Atlas - 6 planches en français</p>
+      {planches.map((p) => (
+        <div key={p.titre} style={{ background: "white", padding: 15, borderRadius: 15, marginTop: 15 }}>
+          <img src={p.img} style={{ width: "100%", borderRadius: 10 }} />
+          <h2 style={{ margin: "10px 0 5px" }}>{p.titre}</h2>
+          <p style={{ margin: 0, color: "#555" }}>{p.desc}</p>
+        </div>
+      ))}
     </div>
   );
-}if (page === "simu") {
+}
+  if (page === "simu") {
     if (fini) return (
       <div style={{ maxWidth: 480, margin: "0 auto", padding: 20, fontFamily: "sans-serif", textAlign: "center", background: "#f0f9ff", minHeight: "100vh" }}>
         <h1>🎉 {T.termine}</h1>
