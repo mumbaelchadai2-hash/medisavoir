@@ -550,6 +550,7 @@ if (page === "physiologie") return (
         <p><b>Explication :</b> Reflux gastro-oesophagien = sphincter oesophagien ne se ferme plus = acide de l'estomac remonte dans l'oesophage = brûlure. AINS = détruisent la muqueuse protectrice de l'estomac = risque d'ulcère. Estomac se protège par le mucus et le bicarbonate. Si protection cassée = HCl attaque la paroi = ulcère.</p>
         <p><b>⭐ Examen :</b> RGO = brûlure rétrosternale après repas. Ulcère = douleur épigastrique + AINS. Traitement = IPP, comme oméprazole, bloque la pompe à protons.</p>
       </div>
+  </div>
 );
   if (page === "anatomie" || page === "cours") {
   const titre = page === "anatomie" ? "🦴 Anatomie" : page === "physiologie" ? "🫀 Physiologie" : "📚 Cours";
