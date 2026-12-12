@@ -2794,7 +2794,428 @@ return (
 <p><b>Q5 :</b> Fracture col du fémur = jambe : A) Longue B) Raccourcie et en rotation externe C) Normale. Réponse : B</p>
 </div>
 
-<p style={{ textAlign: "center", marginTop: 20 }}>Cours N°21 : Les Antibiotiques - en cours d'ajout...</p>
+{/* ============ COURS N°21 : LES ANTIBIOTIQUES - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>💊 COURS N°21 : LES ANTIBIOTIQUES</h1>
+<p style={{ textAlign: "center" }}>Module : Pharmacologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est un antibiotique et comment il tue les bactéries</p>
+<p>2. Différencier bactéricide et bactériostatique</p>
+<p>3. Citer les 4 grandes familles d'antibiotiques</p>
+<p>4. Expliquer l'antibiorésistance et pourquoi elle tue</p>
+<p>5. Savoir quand donner et quand ne pas donner un antibiotique</p>
+<p>6. Répondre à un cas clinique d'angine</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Avant les antibiotiques, une simple coupure pouvait tuer. Une pneumonie tuait 1 personne sur 3. En 1928, Fleming découvre la pénicilline par hasard, et la médecine change pour toujours. Mais aujourd'hui, on utilise trop d'antibiotiques, pour des rhumes, pour des virus, on arrête trop tôt, et les bactéries apprennent à résister. En 2050, l'antibiorésistance tuera plus que le cancer si on ne change pas.</p>
+<p>Dans ce cours, on va apprendre à utiliser les antibiotiques comme des trésors, pas comme des bonbons.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Un antibiotique = un médicament qui tue les bactéries ou qui les empêche de se multiplier.</b> Il ne tue que les bactéries. Il ne tue pas les virus (grippe, rhume, COVID), ni les champignons, ni les parasites. Donner un antibiotique pour un virus = inutile + dangereux, car ça crée des résistances.</p>
+<p><b>Bactéricide :</b> Il tue la bactérie. Ex : Pénicilline, Céphalosporines.</p>
+<p><b>Bactériostatique :</b> Il bloque la multiplication, le corps finit le travail. Ex : Tétracyclines, Macrolides.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - COMMENT ÇA TUE ?</h2>
+<p>La bactérie est une cellule avec une paroi, une membrane, des ribosomes, de l'ADN. L'antibiotique attaque un point faible :</p>
+<p><b>1) La Paroi :</b> Pénicillines, Céphalosporines cassent la paroi, la bactérie explose. C'est comme casser le mur d'une maison.</p>
+<p><b>2) Les Ribosomes :</b> Macrolides, Tétracyclines bloquent la fabrication des protéines, la bactérie ne peut plus grandir. C'est comme couper l'usine.</p>
+<p><b>3) L'ADN :</b> Fluoroquinolones bloquent la copie de l'ADN, la bactérie ne peut plus se diviser.</p>
+<p><b>4) La Membrane :</b> Polymyxines percent la membrane, la bactérie se vide.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Les 4 Grandes Familles :</b></p>
+<p><b>Bêta-lactamines :</b> Pénicilline (Amoxicilline), Céphalosporines. Les plus utilisées. Pour angine, otite, pneumonie, infection urinaire. Allergie = urticaire, choc anaphylactique.</p>
+<p><b>Macrolides :</b> Azithromycine, Clarithromycine. Pour allergiques à la pénicilline, pour pneumonie atypique, pour IST. Effet : nausées, troubles du goût.</p>
+<p><b>Fluoroquinolones :</b> Ciprofloxacine, Lévofloxacine. Pour infections urinaires graves, prostatite. Ne jamais donner chez l'enfant (tendons), ni chez femme enceinte. Effet : rupture de tendon.</p>
+<p><b>Tétracyclines :</b> Doxycycline. Pour acné, Lyme, paludisme. Ne jamais donner chez enfant {'<'} 8 ans (dents jaunes), ni femme enceinte.</p>
+<p><b>3.2 L'Antibiorésistance :</b></p>
+<p>La bactérie apprend à résister : elle fabrique une enzyme qui casse l'antibiotique (bêta-lactamase), elle change sa paroi, elle pompe l'antibiotique dehors. Chaque fois qu'on prend un antibiotique pour rien, ou qu'on arrête trop tôt, on sélectionne les bactéries les plus résistantes. Elles se transmettent entre elles par plasmides. Résultat : plus aucun antibiotique ne marche = retour à 1928.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Quand donner un antibiotique :</b> Fièvre + Pus + Infection bactérienne confirmée : Angine à streptocoque (test +), Pneumonie bactérienne, Infection urinaire, Méningite, Cellulite. Signes de bactérie : pus jaune/vert, CRP élevée, polynucléaires élevés.</p>
+<p><b>Quand ne PAS donner :</b> Rhume, Grippe, Bronchite virale, Gastro virale, COVID, Angine virale. Signes de virus : nez qui coule, toux, pas de pus, fièvre modérée, plusieurs personnes malades autour.</p>
+<p><b>Effets secondaires :</b> Diarrhée + Mycose (bouche blanche, vagin) + Allergie (urticaire, oedème) + Nausées. Si allergie grave = arrêt + urgence.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Test rapide angine (TDR) :</b> En 5 min, on sait si c'est streptocoque = antibiotique, ou virus = pas d'antibiotique.</p>
+<p><b>ECBU :</b> Examen cytobactériologique des urines, pour infection urinaire.</p>
+<p><b>Antibiogramme :</b> On teste quel antibiotique tue la bactérie. C'est l'examen qui guide le traitement.</p>
+<p><b>CRP :</b> Protéine qui monte si infection bactérienne. CRP basse = plutôt virus.</p>
+
+<h2>6. TRAITEMENT - LES 5 RÈGLES D'OR</h2>
+<p><b>1) Bonne indication :</b> Seulement si bactérie, pas si virus.</p>
+<p><b>2) Bonne molécule :</b> Choisir la plus étroite, pas la plus forte. On garde les gros antibiotiques pour les cas graves.</p>
+<p><b>3) Bonne dose :</b> Au poids chez l'enfant, à la fonction rénale chez l'âgé. Sous-dosage = résistance.</p>
+<p><b>4) Bonne durée :</b> Finir le traitement, même si on va mieux. Arrêter à 2 jours = les bactéries les plus fortes survivent.</p>
+<p><b>5) Ne jamais partager :</b> Ne jamais prendre l'antibiotique d'un autre, ne jamais garder pour plus tard.</p>
+<p><b>Angine à streptocoque :</b> Amoxicilline 1g x 2/jour pendant 6 jours. Si allergie pénicilline = Azithromycine.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Antibiotique pour virus = résistance + diarrhée + mycose, sans bénéfice.</p>
+<p>Antibiotique arrêté trop tôt = rechute avec bactérie résistante.</p>
+<p>Antibiorésistance = plus aucun traitement = mort pour une simple infection.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Lina, 18 ans, a mal à la gorge depuis 2 jours, fièvre 39°C, amygdales rouges avec du pus blanc, ganglions au cou, pas de toux, pas de nez qui coule. Son frère a eu la même chose la semaine dernière, il a pris de l'amoxicilline et il va mieux.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ? Pourquoi ?</p>
+<p>Q2 : Quel examen tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Angine à streptocoque probable.</b> Pourquoi ? Fièvre élevée + mal de gorge + pus sur amygdales + ganglions + pas de toux + pas de rhume = score de Centor élevé = bactérie, pas virus. Un virus donnerait toux + rhume.</p>
+<p><b>R2 : Test rapide angine (TDR). Si + = streptocoque = antibiotique. Si - = virus = pas d'antibiotique.</b></p>
+<p><b>R3 : Si TDR + : Amoxicilline 1g x 2/jour pendant 6 jours + Paracétamol pour fièvre + Boire beaucoup + Repos. Expliquer : finir le traitement même si on va mieux, ne pas partager, ne pas prendre pour un rhume. Si TDR - : pas d'antibiotique, seulement paracétamol + repos.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Antibiotique = bactéries seulement, jamais virus.</p>
+<p>✅ Bactéricide = tue. Bactériostatique = bloque.</p>
+<p>✅ Finir le traitement, même si on va mieux.</p>
+<p>✅ TDR angine = on ne devine pas, on teste.</p>
+<p>✅ Résistance = bactérie qui apprend, à cause du mauvais usage.</p>
+<p>✅ Ne jamais prendre l'antibiotique d'un autre.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Antibiotique tue : A) Virus B) Bactéries C) Les deux. Réponse : B</p>
+<p><b>Q2 :</b> Rhume = : A) Antibiotique B) Pas d'antibiotique C) 2 antibiotiques. Réponse : B</p>
+<p><b>Q3 :</b> On arrête l'antibiotique : A) Quand on va mieux B) À la fin du traitement C) Après 1 jour. Réponse : B</p>
+<p><b>Q4 :</b> Angine streptocoque = : A) Amoxicilline B) Rien C) Vitamine. Réponse : A</p>
+<p><b>Q5 :</b> Résistance = : A) Bactérie qui résiste B) Patient qui résiste C) Médecin qui résiste. Réponse : A</p>
+</div>
+
+{/* ============ COURS N°22 : LA VACCINATION - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>💉 COURS N°22 : LA VACCINATION</h1>
+<p style={{ textAlign: "center" }}>Module : Immunologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer comment un vaccin protège</p>
+<p>2. Différencier les types de vaccins : vivant, inactivé, ARNm</p>
+<p>3. Expliquer l'immunité collective</p>
+<p>4. Citer le calendrier vaccinal de base</p>
+<p>5. Répondre aux idées reçues sur les vaccins</p>
+<p>6. Répondre à un cas clinique de vaccination</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>La vaccination a sauvé plus de vies que toutes les autres interventions médicales réunies. La variole, qui tuait 300 millions de personnes, a disparu grâce au vaccin. La polio, qui paralysait des milliers d'enfants, est presque disparue. Pourtant, on entend beaucoup de fausses informations. Un vaccin, ce n'est pas une injection magique, c'est un entraînement pour ton immunité.</p>
+<p>Dans ce cours, on va comprendre, avec des faits, sans peur.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Un vaccin = un produit qui entraîne le système immunitaire à reconnaître un microbe, sans provoquer la maladie.</b> On injecte une version affaiblie, tuée, ou juste un morceau du microbe. Le corps fabrique des anticorps et des cellules mémoires. Quand le vrai microbe arrive, le corps le reconnaît et le détruit en quelques heures, avant qu'il ne rende malade.</p>
+<p>C'est comme un entraînement de foot avant le match.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - L'IMMUNITÉ</h2>
+<p><b>Les Anticorps :</b> Des protéines qui collent au microbe et le neutralisent. Fabriqués par les lymphocytes B.</p>
+<p><b>Les Cellules Mémoires :</b> Des lymphocytes qui se souviennent du microbe pendant des années, parfois toute la vie. C'est pour ça que certains vaccins protègent à vie.</p>
+<p><b>Les Lymphocytes T :</b> Ils tuent les cellules infectées. Essentiels pour les virus.</p>
+<p><b>Les 3 réponses :</b> 1ère dose = le corps apprend lentement. 2ème dose = rappel, réponse plus forte. Rappel des années après = la mémoire se réveille.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Les Types de Vaccins :</b></p>
+<p><b>Vaccin vivant atténué :</b> Microbe vivant mais affaibli. Ex : ROR (rougeole, oreillons, rubéole), BCG. Très efficace, mais interdit chez immunodéprimé et femme enceinte.</p>
+<p><b>Vaccin inactivé :</b> Microbe tué. Ex : Polio injectable, Hépatite A. Plus sûr, mais il faut des rappels.</p>
+<p><b>Vaccin à ARNm :</b> On injecte juste le mode d'emploi pour fabriquer un morceau du virus. Le corps fabrique le morceau, puis l'immunité apprend. Ex : COVID Pfizer, Moderna. L'ARNm ne touche pas l'ADN, il disparaît en quelques jours.</p>
+<p><b>Vaccin anatoxine :</b> On injecte la toxine rendue inoffensive. Ex : Tétanos, Diphtérie.</p>
+<p><b>3.2 L'Immunité Collective :</b></p>
+<p>Si 95% des gens sont vaccinés, le virus ne trouve personne à infecter, il disparaît. Les bébés trop petits, les malades qui ne peuvent pas se vacciner, sont protégés par les autres. Se vacciner, c'est se protéger soi + protéger les autres. Si on descend en dessous de 90%, les maladies reviennent : c'est ce qui se passe avec la rougeole en ce moment.</p>
+<h2>4. SIGNES CLINIQUES - EFFETS SECONDAIRES NORMAUX</h2>
+<p><b>Normaux, 24-48h :</b> Douleur au point d'injection + Rougeur + Petite fièvre + Fatigue + Mal de tête. C'est le signe que l'immunité travaille. Paracétamol si besoin, repos.</p>
+<p><b>Anormaux - Urgence :</b> Oedème du visage + Difficulté à respirer + Urticaire généralisée dans les 15 min = choc anaphylactique. C'est pour ça qu'on attend 15 min après le vaccin. C'est très rare : 1 cas sur 1 million.</p>
+<p><b>Ce que le vaccin ne fait PAS :</b> Il ne donne pas la maladie (sauf vaccin vivant très rare), il ne change pas l'ADN, il ne rend pas stérile, il ne cause pas l'autisme (étude frauduleuse de 1998, retirée, jamais reproduite).</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Carnet de vaccination :</b> L'examen le plus important. Vérifier ce qui est fait, ce qui manque, ce qui est à rappeler.</p>
+<p><b>Sérologie :</b> Dosage des anticorps pour vérifier si on est protégé (ex : hépatite B, rubéole chez femme enceinte).</p>
+
+<h2>6. TRAITEMENT - CALENDRIER VACCINAL DE BASE</h2>
+<p><b>Naissance :</b> BCG + Hépatite B (1ère dose).</p>
+<p><b>2, 4, 6 mois :</b> DTC (Diphtérie, Tétanos, Coqueluche) + Polio + Hib + Hépatite B + Pneumocoque.</p>
+<p><b>9 mois :</b> Rougeole. <b>12 mois :</b> ROR (Rougeole, Oreillons, Rubéole).</p>
+<p><b>18 mois :</b> Rappel DTC + Polio.</p>
+<p><b>6 ans :</b> Rappel DTC + Polio.</p>
+<p><b>Adolescent :</b> HPV (contre cancer du col de l'utérus) + Rappel Tétanos.</p>
+<p><b>Adulte :</b> Rappel Tétanos tous les 10 ans. Grippe chaque année si âgé ou malade chronique. COVID selon recommandations.</p>
+<p><b>Règles :</b> Ne jamais vacciner si fièvre forte. Attendre 15 min après. Noter dans le carnet. Expliquer les effets secondaires normaux.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Non vacciné = rougeole = pneumonie + encéphalite + mort. Tétanos = mort. Polio = paralysie à vie.</p>
+<p>Couverture vaccinale qui baisse = retour des épidémies.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Madame Mariem, 28 ans, enceinte de 2 mois, vient car elle ne sait pas si elle est vaccinée contre la rubéole. Elle a entendu que le vaccin donne l'autisme, elle a peur. Son premier enfant, 2 ans, n'a pas eu son ROR car elle avait peur. Elle demande si elle doit vacciner son enfant et elle-même.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quels sont les risques de la rubéole pendant la grossesse ?</p>
+<p>Q2 : Que répondre à la peur de l'autisme ?</p>
+<p>Q3 : Que faire pour elle et pour son enfant ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Rubéole pendant grossesse = malformations graves :</b> Surdité, cécité, retard mental, malformation cardiaque. C'est pour ça qu'on vaccine avant la grossesse. Pendant la grossesse, on ne peut pas donner le ROR (vaccin vivant), on fait une sérologie pour vérifier si elle est déjà protégée.</p>
+<p><b>R2 : L'étude de 1998 qui liait ROR et autisme était frauduleuse, retirée, jamais reproduite.</b> Des millions d'enfants étudiés depuis : aucun lien. Le vaccin ne cause pas l'autisme. Ce qui cause l'autisme, c'est génétique + environnement prénatal, pas le vaccin.</p>
+<p><b>R3 : Pour elle : Sérologie rubéole maintenant, vaccination ROR après l'accouchement si non protégée, ne jamais vacciner pendant la grossesse. Pour son enfant de 2 ans : Vacciner ROR dès maintenant, rattrapage, expliquer les effets normaux (petite fièvre, douleur), rester 15 min. Expliquer avec bienveillance, sans juger, avec des faits.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Vaccin = entraînement de l'immunité, pas maladie.</p>
+<p>✅ ARNm ne touche pas l'ADN, il disparaît en quelques jours.</p>
+<p>✅ Immunité collective = 95% pour protéger les fragiles.</p>
+<p>✅ ROR = vivant, interdit pendant grossesse et immunodéprimé.</p>
+<p>✅ Effets normaux = douleur + petite fièvre 24-48h.</p>
+<p>✅ Attendre 15 min après chaque vaccin.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Vaccin = : A) Maladie B) Entraînement de l'immunité C) Antibiotique. Réponse : B</p>
+<p><b>Q2 :</b> ARNm : A) Change l'ADN B) Disparaît en quelques jours C) Reste à vie. Réponse : B</p>
+<p><b>Q3 :</b> Immunité collective = : A) 50% B) 95% C) 10%. Réponse : B</p>
+<p><b>Q4 :</b> ROR pendant grossesse = : A) Oui B) Non, vaccin vivant C) Oui si peur. Réponse : B</p>
+<p><b>Q5 :</b> Après vaccin, on attend : A) 0 min B) 15 min C) 2h. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°23 : LE DIABÈTE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🩸 COURS N°23 : LE DIABÈTE</h1>
+<p style={{ textAlign: "center" }}>Module : Endocrinologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer le rôle de l'insuline et du glucose</p>
+<p>2. Différencier diabète type 1, type 2, gestationnel</p>
+<p>3. Reconnaître les signes d'hyperglycémie et d'hypoglycémie</p>
+<p>4. Expliquer l'HbA1c et les seuils diagnostiques</p>
+<p>5. Savoir agir devant un coma hypoglycémique</p>
+<p>6. Répondre à un cas clinique de diabète type 2</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>1 adulte sur 10 dans le monde est diabétique. En Tunisie, 1 adulte sur 5. Le diabète ne fait pas mal au début, il est silencieux, mais il détruit lentement les yeux, les reins, le coeur, les pieds. C'est la 1ère cause d'amputation, de cécité, d'insuffisance rénale. Pourtant, il est évitable et contrôlable. Tout se joue sur le sucre, l'insuline, et les habitudes.</p>
+<p>Dans ce cours, on va comprendre le diabète pour le prévenir et le traiter.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Le diabète = une hyperglycémie chronique, c'est-à-dire trop de sucre dans le sang, en permanence.</b> Normal : glycémie à jeun 0,70 - 1,10 g/l. Diabète : glycémie à jeun {'>'}= 1,26 g/l à 2 reprises, ou glycémie quelconque {'>'}= 2 g/l + symptômes, ou HbA1c {'>'}= 6,5%.</p>
+<p>Le sucre vient de l'alimentation. L'insuline, fabriquée par le pancréas, est la clé qui ouvre les cellules pour faire entrer le sucre. Sans insuline, ou si la clé ne marche plus, le sucre reste dans le sang et abîme tout.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE PANCRÉAS</h2>
+<p>Le pancréas est derrière l'estomac. Il a 2 fonctions : Exocrine (enzymes pour digérer) et Endocrine (hormones). Les îlots de Langerhans fabriquent : Insuline (fait baisser le sucre) et Glucagon (fait monter le sucre). C'est un thermostat : insuline quand trop de sucre, glucagon quand pas assez.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Diabète Type 1 :</b></p>
+<p>Le système immunitaire détruit le pancréas. Plus d'insuline du tout. Enfant, adolescent, maigre, soif énorme, urine beaucoup, maigrit vite, cétone. Traitement : Insuline à vie, obligatoire, sinon coma et mort.</p>
+<p><b>3.2 Diabète Type 2 :</b></p>
+<p>Le plus fréquent, 90% des cas. Le pancréas fabrique de l'insuline, mais les cellules ne répondent plus = insulinorésistance. Causes : obésité, sédentarité, âge, génétique. Adulte de plus de 40 ans, en surpoids, silencieux pendant des années. Traitement : Régime + Sport + Metformine, puis insuline si échec.</p>
+<p><b>3.3 Diabète Gestationnel :</b></p>
+<p>Pendant la grossesse, les hormones bloquent l'insuline. Sucre trop haut = bébé trop gros + risque pour la mère. Il disparaît après l'accouchement, mais la mère aura un diabète type 2 plus tard dans 50% des cas.</p>
+<p><b>3.4 Hypoglycémie vs Hyperglycémie :</b></p>
+<p>Hyperglycémie : sucre trop haut, lent, jours/semaines. Hypoglycémie : sucre trop bas {'<'} 0,70 g/l, brutal, minutes. C'est l'urgence : confusion, sueurs, tremblements, coma. Cause : trop d'insuline, pas mangé, trop de sport.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Hyperglycémie - Les 3 P :</b> Polyurie (urine beaucoup) + Polydipsie (soif énorme) + Polyphagie (mange beaucoup mais maigrit) + Fatigue + Vision floue + Infections à répétition (mycoses, furoncles) + Plaies qui cicatrisent mal.</p>
+<p><b>Hypoglycémie - Brutal, en minutes :</b> Sueurs + Tremblements + Faim + Palpitations + Confusion + Agitation + Puis coma. C'est l'urgence la plus dangereuse chez le diabétique. Règle : si on hésite entre hypo et hyper chez un inconscient, on donne du sucre, car l'hypo tue en minutes, l'hyper en jours.</p>
+<p><b>Pied diabétique :</b> Perte de sensibilité (ne sent plus la blessure) + Mauvaise circulation + Infection = plaie qui ne guérit pas = amputation si non traitée. Il faut regarder les pieds à chaque visite.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Glycémie à jeun :</b> Normale 0,70 - 1,10 g/l. Diabète {'>'}= 1,26 g/l à 2 reprises. Prédiabète 1,10 - 1,26 g/l.</p>
+<p><b>HbA1c :</b> Moyenne du sucre sur 3 mois. Normale {'<'} 5,7%. Prédiabète 5,7 - 6,4%. Diabète {'>'}= 6,5%. Cible chez diabétique : {'<'} 7%.</p>
+<p><b>Bandelette urinaire :</b> Sucre + Cétones dans les urines = acidocétose.</p>
+<p><b>Bilan des complications :</b> Fond d'oeil (rétinopathie), Créatinine + Microalbuminurie (rein), ECG (coeur), Examen des pieds.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Hypoglycémie - Conscient :</b> Règle des 15 : 15g de sucre rapide (3 morceaux de sucre / 1 verre de jus) + attendre 15 min + recontrôler + si toujours bas, reprendre 15g + puis sucre lent (pain).</p>
+<p><b>Hypoglycémie - Inconscient :</b> Ne jamais donner à boire, risque de fausse route. Allonger en PLS + Glucagon IM ou Glucose IV par les secours + Appeler urgences.</p>
+<p><b>Diabète Type 1 :</b> Insuline à vie + Autosurveillance + Éducation. Sans insuline = coma acidocétosique = mort.</p>
+<p><b>Diabète Type 2 :</b> 1) Régime + Sport 30 min/jour + Perte de poids 2) Metformine 3) Puis autres antidiabétiques 4) Insuline si échec. 5) Traiter aussi tension + cholestérol, car le diabétique meurt surtout d'infarctus et d'AVC.</p>
+<p><b>Conseils pieds :</b> Laver tous les jours, bien sécher, ne jamais marcher pieds nus, couper les ongles droit, consulter si plaie, même petite.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Hyperglycémie chronique = Microangiopathie : Yeux (cécité) + Reins (dialyse) + Nerfs (neuropathie) + Macroangiopathie : Coeur (infarctus) + Cerveau (AVC) + Pieds (amputation).</p>
+<p>Hypoglycémie sévère = coma + mort cérébrale en minutes.</p>
+<p>Acidocétose = coma + mort si non traitée.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Monsieur Mohamed, 52 ans, 95 kg pour 1,70 m, vient pour fatigue depuis 3 mois, il urine beaucoup la nuit, il a très soif, il a perdu 5 kg sans régime, sa plaie au pied ne guérit pas depuis 2 semaines. Bilan : Glycémie à jeun 2,10 g/l, HbA1c 9,2%, Tension 15/9, Cholestérol élevé.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ? Pourquoi ?</p>
+<p>Q2 : Quels examens complémentaires tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Diabète Type 2 décompensé.</b> Pourquoi ? 52 ans + surpoids + fatigue + polyurie + polydipsie + amaigrissement + plaie qui ne guérit pas + glycémie 2,10 {'>'} 1,26 + HbA1c 9,2% {'>'} 6,5% = diabète. Type 2 car âge + surpoids + début lent, pas type 1.</p>
+<p><b>R2 : Glycémie à jeun de confirmation + HbA1c déjà faite + Fond d'oeil + Créatinine + Microalbuminurie + ECG + Examen des pieds + Bilan lipidique.</b></p>
+<p><b>R3 : 1) Urgences / suivi rapproché, pas d'acidocétose ? 2) Régime : arrêter sodas, sucre, fast-food 3) Marche 30 min/jour 4) Metformine + Traitement tension + cholestérol 5) Soins du pied : pansement, ne pas marcher pieds nus 6) Éducation : autosurveillance, signes d'hypo, pieds 7) Objectif HbA1c {'<'} 7% en 3 mois.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Diabète = glycémie à jeun {'>'}= 1,26 g/l ou HbA1c {'>'}= 6,5%.</p>
+<p>✅ Insuline = clé qui fait entrer le sucre. Sans elle = sucre dans le sang.</p>
+<p>✅ Type 1 = pas d'insuline, enfant, insuline à vie. Type 2 = résistance, 90%, adulte, régime + Metformine.</p>
+<p>✅ Hypo {'<'} 0,70 g/l = urgence, sueurs + confusion. Règle des 15.</p>
+<p>✅ Inconscient diabétique = on donne du sucre, l'hypo tue en minutes.</p>
+<p>✅ Pied diabétique = regarder, laver, jamais pieds nus.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Diabète = glycémie à jeun : A) 0,90 B) 1,26 et plus C) 0,50. Réponse : B</p>
+<p><b>Q2 :</b> HbA1c diabète = : A) 5% B) 6,5% et plus C) 4%. Réponse : B</p>
+<p><b>Q3 :</b> Hypoglycémie = : A) 2 g/l B) Moins de 0,70 g/l C) 1 g/l. Réponse : B</p>
+<p><b>Q4 :</b> Type 1 = : A) Pas d'insuline B) Trop d'insuline C) Rien. Réponse : A</p>
+<p><b>Q5 :</b> Inconscient diabétique, on : A) Donne à boire B) Ne donne rien à boire, PLS + secours C) Attend. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°24 : L'HYPERTENSION - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>❤️ COURS N°24 : L'HYPERTENSION</h1>
+<p style={{ textAlign: "center" }}>Module : Cardiologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la tension artérielle : systolique / diastolique</p>
+<p>2. Donner les seuils : normale, hypertension, urgence</p>
+<p>3. Expliquer pourquoi l'hypertension est silencieuse et tueuse</p>
+<p>4. Citer les facteurs de risque et les organes cibles</p>
+<p>5. Savoir mesurer une tension et reconnaître une urgence hypertensive</p>
+<p>6. Répondre à un cas clinique d'hypertension</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>1 adulte sur 3 est hypertendu. La moitié ne le sait pas. L'hypertension ne fait pas mal, elle ne gratte pas, elle ne fatigue pas au début. Mais chaque jour, elle abîme le coeur, le cerveau, les reins, les yeux. C'est la 1ère cause d'AVC et d'infarctus. On l'appelle le tueur silencieux. Heureusement, elle se mesure en 2 minutes, avec un brassard, et elle se traite.</p>
+<p>Dans ce cours, on va apprendre à la démasquer.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La tension artérielle = la pression du sang sur les parois des artères.</b> On l'exprime en 2 chiffres : 120/80. Le 1er, la systolique, c'est quand le coeur se contracte et pousse le sang. Le 2ème, la diastolique, c'est quand le coeur se relâche.</p>
+<p><b>Normale :</b> {'<'} 120/80. <b>Normale haute :</b> 120-139 / 80-89. <b>Hypertension :</b> {'>'}= 140/90 à 2 consultations. <b>Urgence hypertensive :</b> {'>'}= 180/120 + symptômes (maux de tête, vision floue, douleur thoracique) = urgence.</p>
+<p>L'hypertension, ce n'est pas être nerveux. C'est une pression trop haute, en permanence.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE SYSTÈME DE PRESSION</h2>
+<p><b>Le Coeur :</b> La pompe. Plus il pompe fort, plus la pression monte.</p>
+<p><b>Les Artères :</b> Les tuyaux. Si elles sont rigides (âge, cholestérol), la pression monte.</p>
+<p><b>Les Reins :</b> Ils régulent l'eau et le sel. Trop de sel = trop d'eau retenue = plus de volume = plus de pression.</p>
+<p><b>Le Système Rénine-Angiotensine :</b> Quand la pression baisse, le rein fabrique de la rénine, qui fabrique de l'angiotensine, qui serre les vaisseaux et retient le sel = la pression remonte. C'est ce système que bloquent beaucoup de médicaments.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Hypertension Essentielle (95% des cas) :</b></p>
+<p>Pas de cause unique. C'est sel + obésité + sédentarité + âge + génétique + stress + alcool + tabac. Les artères se rigidifient, le coeur travaille plus, il grossit, il se fatigue.</p>
+<p><b>3.2 Hypertension Secondaire (5%) :</b></p>
+<p>Une cause précise : maladie du rein, sténose de l'artère rénale, hyperthyroïdie, phéochromocytome, médicaments (pilule, cortisone), grossesse (pré-éclampsie). Chez le jeune de moins de 30 ans hypertendu, il faut chercher une cause secondaire.</p>
+<p><b>3.3 Les Organes Cibles :</b></p>
+<p>Le coeur : hypertrophie, infarctus, insuffisance cardiaque. Le cerveau : AVC, démence. Le rein : insuffisance rénale, dialyse. Les yeux : rétinopathie, cécité. Les artères : anévrisme, artérite.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Le plus souvent : AUCUN symptôme.</b> C'est pour ça qu'on la rate. On la découvre par hasard, en mesurant la tension.</p>
+<p><b>Parfois :</b> Maux de tête le matin + Vertiges + Bourdonnements d'oreilles + Saignement de nez + Fatigue + Vision floue. Mais ces signes ne sont pas fiables, il ne faut pas attendre d'avoir mal pour mesurer.</p>
+<p><b>Urgence hypertensive :</b> Tension {'>'}= 180/120 + Maux de tête violent + Vision floue / perte de vision + Douleur thoracique + Confusion + Essoufflement = urgence, appeler les secours, ne pas faire baisser trop vite seul.</p>
+<p><b>Comment bien mesurer :</b> Repos 5 min + Assis, dos appuyé, pieds au sol + Bras au niveau du coeur + Pas de café, pas de cigarette 30 min avant + 2 mesures à 1 min d'intervalle + Mesurer aux 2 bras la 1ère fois.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Mesure de la tension :</b> L'examen de base, 2 consultations pour confirmer.</p>
+<p><b>MAPA :</b> Tension sur 24h, avec un appareil automatique, pour voir si elle monte la nuit, et pour éliminer l'effet blouse blanche (tension qui monte juste chez le médecin).</p>
+<p><b>Bilan des organes cibles :</b> ECG + Échographie coeur (hypertrophie) + Créatinine + Microalbuminurie (rein) + Fond d'oeil (yeux) + Glycémie + Cholestérol.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Hygiène de vie - 1ère ligne, pour tous :</b> 1) Moins de sel : moins de 5g/jour, pas de sel à table, attention pain, fromage, charcuterie 2) Perdre du poids si surpoids 3) Marche 30 min/jour 4) Arrêter tabac + alcool 5) Manger légumes, fruits, moins de fritures.</p>
+<p><b>Médicaments :</b> On commence souvent par 1 médicament, puis on augmente. Familles : IEC (Enalapril) + ARA2 (Losartan) + Diurétiques (Hydrochlorothiazide) + Inhibiteurs calciques (Amlodipine) + Bêtabloquants. Il faut les prendre tous les jours, à vie, même si on se sent bien. Arrêter d'un coup = rebond = AVC.</p>
+<p><b>Règle :</b> On ne traite pas un chiffre, on traite un risque. Tension 150/95 + diabète + tabac = risque plus élevé que tension 150/95 seule.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Hypertension non traitée = AVC + Infarctus + Insuffisance cardiaque + Insuffisance rénale (dialyse) + Cécité + Anévrisme.</p>
+<p>Traitement arrêté = urgence hypertensive = AVC hémorragique.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Madame Aïcha, 58 ans, 92 kg, vient pour un bilan. Elle n'a aucun symptôme. Elle mange très salé, elle ne fait pas de sport, son père est hypertendu. Tension mesurée : 165/100 à 2 consultations. Bilan : Glycémie 1,30 g/l, Cholestérol élevé, Créatinine normale, ECG normal.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quels examens complémentaires tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Hypertension essentielle grade 2 + Syndrome métabolique.</b> Pourquoi ? Tension 165/100 {'>'}= 140/90 à 2 consultations = hypertension. Essentielle car 58 ans + surpoids + sel + antécédents familiaux, pas de cause secondaire évidente. Associée à diabète + cholestérol = risque cardiovasculaire élevé.</p>
+<p><b>R2 : MAPA 24h + Fond d'oeil + Échographie coeur + Microalbuminurie + Bilan complet.</b></p>
+<p><b>R3 : 1) Hygiène de vie : moins de sel, perdre du poids, marche 30 min/jour, arrêter tabac 2) Médicament : IEC ou Amlodipine, tous les jours, à vie 3) Traiter diabète + cholestérol 4) Contrôle tension à domicile, carnet de tension 5) Expliquer : pas de symptômes ne veut pas dire pas malade, ne jamais arrêter le traitement même si on se sent bien.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Hypertension = {'>'}= 140/90 à 2 consultations.</p>
+<p>✅ Systolique = coeur qui pousse. Diastolique = coeur qui se relâche.</p>
+<p>✅ Le plus souvent : aucun symptôme = tueur silencieux.</p>
+<p>✅ Sel = 1er ennemi, moins de 5g/jour.</p>
+<p>✅ Traitement = tous les jours, à vie, ne jamais arrêter d'un coup.</p>
+<p>✅ Urgence = {'>'}= 180/120 + symptômes = secours.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Hypertension = : A) 120/80 B) 140/90 et plus C) 100/60. Réponse : B</p>
+<p><b>Q2 :</b> Systolique = : A) Coeur qui se relâche B) Coeur qui se contracte C) Rien. Réponse : B</p>
+<p><b>Q3 :</b> Hypertension, le plus souvent : A) Douleur B) Aucun symptôme C) Fièvre. Réponse : B</p>
+<p><b>Q4 :</b> Sel par jour = : A) 20g B) Moins de 5g C) 50g. Réponse : B</p>
+<p><b>Q5 :</b> Urgence = : A) 120/80 B) 180/120 + symptômes C) 130/85. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°25 : L'ASTHME - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🫁 COURS N°25 : L'ASTHME</h1>
+<p style={{ textAlign: "center" }}>Module : Pneumologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est l'asthme : inflammation + bronchoconstriction</p>
+<p>2. Différencier asthme et BPCO</p>
+<p>3. Reconnaître une crise d'asthme et ses signes de gravité</p>
+<p>4. Différencier traitement de fond et traitement de crise</p>
+<p>5. Savoir agir devant une crise d'asthme</p>
+<p>6. Répondre à un cas clinique de crise d'asthme</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>300 millions de personnes dans le monde sont asthmatiques. Un enfant sur 10. L'asthme ne se guérit pas, mais il se contrôle. Un asthmatique bien traité vit normalement, fait du sport, dort bien. Un asthmatique mal traité fait des crises la nuit, rate l'école, va aux urgences. La différence, c'est de comprendre les bronches et les 2 types de pompes.</p>
+<p>Dans ce cours, on va apprendre à respirer.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>L'asthme = une inflammation chronique des bronches, qui deviennent hyperréactives et qui se resserrent par crises.</b> Entre les crises, les bronches sont presque normales. Pendant la crise, 3 choses se passent en même temps : 1) Inflammation (bronches gonflées) 2) Bronchoconstriction (muscles autour des bronches se serrent) 3) Hypersécrétion de mucus (bronches bouchées). Résultat : l'air entre difficilement, surtout l'air qui sort = sifflement.</p>
+<p>C'est une maladie réversible, contrairement à la BPCO qui est irréversible.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LES BRONCHES</h2>
+<p>Trachée → Bronches → Bronchioles → Alvéoles. Les bronches sont entourées de muscles lisses. Dans l'asthme, ces muscles se contractent trop vite, et la paroi est gonflée par l'inflammation. Les alvéoles, elles, sont normales. C'est pour ça que l'asthme se traite avec des médicaments inhalés qui vont directement dans les bronches.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Les Déclencheurs :</b></p>
+<p>Poussière + Acariens + Pollen + Poils de chat/chien + Fumée de cigarette + Air froid + Effort + Stress + Infection virale (rhume) + Allergie. Chaque asthmatique a ses déclencheurs. Il faut les repérer et les éviter.</p>
+<p><b>3.2 Asthme vs BPCO :</b></p>
+<p>Asthme : Jeune, allergique, crises par épisodes, réversible, sifflement la nuit. BPCO : Âgé, fumeur, essoufflement permanent, irréversible, toux grasse le matin. Asthme = jeune qui siffle la nuit. BPCO = vieux fumeur qui tousse le matin.</p>
+<p><b>3.3 La Crise :</b></p>
+<p>Le déclencheur arrive → Bronches se resserrent → Air bloqué → On tousse, on siffle, on est essoufflé, surtout pour expirer. Si la crise ne s'arrête pas = état de mal asthmatique = urgence, les bronches ne répondent plus aux pompes.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Crise d'asthme :</b> Toux sèche + Sifflement (wheezing) surtout à l'expiration + Essoufflement + Oppression thoracique + La nuit ou tôt le matin. Entre les crises, souvent rien.</p>
+<p><b>Signes de gravité - Urgence :</b> Ne peut plus parler en phrases complètes + Ne peut plus s'allonger + Lèvres bleues + Pouls rapide + Tirage + Sifflement qui disparaît (plus d'air qui passe = pire) + Somnolence = état de mal asthmatique = appeler les secours.</p>
+<p><b>Facteurs qui aggravent :</b> Ne pas prendre son traitement de fond + Fumée + Infection + Air froid.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Débitmètre de pointe (Peak Flow) :</b> On souffle fort dedans, ça mesure la vitesse de l'air. En crise, il chute. On suit la courbe à domicile.</p>
+<p><b>Spirométrie (EFR) :</b> On souffle dans une machine, on mesure VEMS. Dans l'asthme, VEMS baisse en crise et remonte après Ventoline = réversible. Dans la BPCO, il ne remonte pas.</p>
+<p><b>Test allergique :</b> Pour trouver les déclencheurs : acariens, pollen, poils.</p>
+
+<h2>6. TRAITEMENT - LES 2 POMPES À NE JAMAIS CONFONDRE</h2>
+<p><b>Pompe BLEUE - Crise :</b> Ventoline (Salbutamol). Elle ouvre les bronches en 5 min. C'est le secours. On l'utilise en crise, pas tous les jours. Si on l'utilise plus de 2 fois par semaine = asthme mal contrôlé.</p>
+<p><b>Pompe MARRON / ORANGE - Fond :</b> Corticoïde inhalé (Béclométhasone, Budésonide). Elle calme l'inflammation, tous les jours, même si on se sent bien. C'est elle qui empêche les crises. Il faut se rincer la bouche après, pour éviter la mycose.</p>
+<p><b>Crise - Que faire :</b> 1) Rester calme, s'asseoir, ne pas s'allonger 2) 2 bouffées de Ventoline + chambre d'inhalation 3) Attendre 15 min, si pas mieux, reprendre 2 bouffées 4) Si toujours pas mieux ou signes de gravité = urgences + oxygène + corticoïdes par voie générale.</p>
+<p><b>Éviter les déclencheurs :</b> Housse anti-acariens, pas de tapis, pas de fumée, pas d'animaux dans la chambre, aérer.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Crise non traitée = état de mal asthmatique = arrêt respiratoire = mort.</p>
+<p>Asthme mal contrôlé = nuits sans sommeil + absentéisme scolaire + retard de croissance si corticoïdes oraux en excès.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Yasmine, 10 ans, asthmatique connue, vient aux urgences à 2h du matin. Depuis 2 jours, elle a un rhume. Cette nuit, elle tousse beaucoup, elle siffle, elle est essoufflée, elle ne peut pas parler en phrases complètes, elle ne peut pas s'allonger. Sa maman dit qu'elle n'a pas pris sa pompe marron depuis 1 mois car elle allait bien. Elle a pris 4 bouffées de Ventoline, sans amélioration.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quels sont les signes de gravité ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Crise d'asthme sévère, déclenchée par infection virale + arrêt du traitement de fond.</b> Pourquoi ? Asthmatique + rhume + toux + sifflement + essoufflement nocturne + Ventoline inefficace = crise sévère. L'arrêt de la pompe marron a laissé l'inflammation revenir.</p>
+<p><b>R2 : Ne peut pas parler en phrases + ne peut pas s'allonger + Ventoline inefficace = gravité. Il faut hospitaliser.</b></p>
+<p><b>R3 : 1) Urgences, oxygène, position assise 2) Nébulisation de Ventoline + Corticoïdes par voie générale 3) Surveiller Peak Flow, saturation 4) Après crise : reprendre traitement de fond tous les jours + Éducation : pompe marron tous les jours même si on va bien, pompe bleue seulement en crise, éviter déclencheurs, plan d'action écrit.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Asthme = inflammation + bronchoconstriction + mucus, réversible.</p>
+<p>✅ Pompe BLEUE = crise, ouvre en 5 min. Pompe MARRON = fond, tous les jours.</p>
+<p>✅ Sifflement qui disparaît en crise = pire, plus d'air qui passe.</p>
+<p>✅ Ventoline plus de 2 fois/semaine = asthme mal contrôlé.</p>
+<p>✅ Se rincer la bouche après corticoïde inhalé.</p>
+<p>✅ Asthme = jeune qui siffle la nuit. BPCO = vieux fumeur qui tousse le matin.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Asthme = : A) Irréversible B) Réversible C) Infection. Réponse : B</p>
+<p><b>Q2 :</b> Pompe bleue = : A) Fond B) Crise C) Rien. Réponse : B</p>
+<p><b>Q3 :</b> Pompe marron = : A) Crise B) Fond, tous les jours C) Rien. Réponse : B</p>
+<p><b>Q4 :</b> Sifflement qui disparaît = : A) Guérison B) Gravité C) Rien. Réponse : B</p>
+<p><b>Q5 :</b> Asthme vs BPCO, asthme = : A) Vieux fumeur B) Jeune allergique, réversible C) Infection. Réponse : B</p>
+</div>
+
+<p style={{ textAlign: "center", marginTop: 20 }}>Cours N°26 : L'Anémie - en cours d'ajout...</p>
 </div>
 );
 }
