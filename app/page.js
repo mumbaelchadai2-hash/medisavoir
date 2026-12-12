@@ -928,6 +928,1876 @@ if (page === "physiologie") return (
       </div>
   </div>
 );
+if (page === "cours") {
+return (
+<div>
+<h1 style={{ textAlign: "center" }}>📚 BIBLIOTHÈQUE MÉDICALE - Cours Complets</h1>
+<p style={{ textAlign: "center" }}>Des vrais cours comme à la fac. Complet, détaillé, avec cas clinique et QCM.</p>
+
+{/* ============ COURS N°1 : LE COEUR ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>❤️ COURS N°1 : LE COEUR</h1>
+<p style={{ textAlign: "center" }}>Module : Cardiologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire l'anatomie complète du coeur avec les 4 cavités et les 4 valves</p>
+<p>2. Expliquer le trajet du sang, étape par étape, du corps vers le corps</p>
+<p>3. Expliquer le cycle cardiaque : systole et diastole</p>
+<p>4. Lire un ECG de base et reconnaître un ECG normal</p>
+<p>5. Reconnaître les signes d'un infarctus et d'une insuffisance cardiaque</p>
+<p>6. Répondre à un cas clinique d'infarctus</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le coeur est l'organe le plus important du corps. Il bat environ 100 000 fois par jour, 3 milliards de fois dans une vie. Il pompe 5 litres de sang par minute, 7 500 litres par jour. Sans lui, aucun organe ne reçoit d'oxygène.</p>
+<p>Pour comprendre les maladies du coeur - infarctus, insuffisance cardiaque, hypertension - il faut d'abord comprendre parfaitement comment il fonctionne normalement. C'est ce qu'on va faire dans ce cours, en détail.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Le coeur est une pompe musculaire creuse</b>, située dans le thorax, entre les 2 poumons, derrière le sternum, légèrement à gauche. Il pèse environ 250g chez la femme, 300g chez l'homme. Sa taille = environ la taille du poing de la personne.</p>
+<p>Il a 2 fonctions principales :</p>
+<p><b>- Fonction pompe :</b> Il pousse le sang dans tout le corps.</p>
+<p><b>- Fonction de séparation :</b> Il sépare le sang riche en oxygène (sang rouge, à gauche) du sang pauvre en oxygène (sang bleu, à droite). Ces 2 sangs ne doivent jamais se mélanger.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE</h2>
+<p><b>2.1 Les 4 cavités :</b></p>
+<p><b>- Oreillette Droite (OD) :</b> Reçoit le sang veineux du corps par 2 grosses veines : la veine cave supérieure (haut du corps) et la veine cave inférieure (bas du corps). C'est du sang bleu, pauvre en O2, riche en CO2.</p>
+<p><b>- Ventricule Droit (VD) :</b> Reçoit le sang de l'OD. Il l'envoie vers les poumons par l'artère pulmonaire. Sa paroi est fine (3-4 mm) car il pousse juste jusqu'aux poumons, qui sont proches.</p>
+<p><b>- Oreillette Gauche (OG) :</b> Reçoit le sang rouge des poumons par 4 veines pulmonaires. C'est du sang riche en O2.</p>
+<p><b>- Ventricule Gauche (VG) :</b> Le plus important. Reçoit le sang de l'OG. Il l'envoie dans tout le corps par l'aorte. Sa paroi est très épaisse (10-12 mm) car il doit pousser très fort, jusqu'au bout des pieds.</p>
+<p><b>2.2 Les 4 valves - Les portes :</b></p>
+<p>Les valves empêchent le sang de revenir en arrière. Elles s'ouvrent et se ferment comme des portes.</p>
+<p><b>- Valve Tricuspide :</b> Entre OD et VD. 3 feuillets.</p>
+<p><b>- Valve Mitrale :</b> Entre OG et VG. 2 feuillets. C'est la plus importante en pathologie.</p>
+<p><b>- Valve Pulmonaire :</b> Entre VD et artère pulmonaire.</p>
+<p><b>- Valve Aortique :</b> Entre VG et aorte.</p>
+<p><b>2.3 Les 3 couches du coeur :</b></p>
+<p><b>- Péricarde :</b> Sac externe qui protège. Si liquide dedans = péricardite.</p>
+<p><b>- Myocarde :</b> Muscle lui-même. C'est lui qui se contracte. Infarctus = myocarde qui meurt.</p>
+<p><b>- Endocarde :</b> Couche interne, en contact avec le sang. Endocardite = infection de l'endocarde.</p>
+<p><b>2.4 Les artères coronaires - Le coeur se nourrit lui-même :</b></p>
+<p>Le coeur a besoin de sang pour lui-même. Il est nourri par 2 artères coronaires : coronaire droite et coronaire gauche, qui naissent de l'aorte. Si une coronaire se bouche = infarctus.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - LE CYCLE CARDIAQUE DÉTAILLÉ</h2>
+<p><b>Le cycle cardiaque = 1 battement = 0,8 seconde. Il a 2 phases :</b></p>
+<p><b>3.1 La Diastole - Le coeur se remplit (0,5 sec) :</b></p>
+<p>Le muscle se relâche. Les oreillettes se remplissent de sang. Puis les valves mitrale et tricuspide s'ouvrent, le sang tombe dans les ventricules. Les ventricules se remplissent à 80% passivement, 20% par contraction des oreillettes. C'est la phase de repos.</p>
+<p><b>3.2 La Systole - Le coeur éjecte (0,3 sec) :</b></p>
+<p>Les ventricules se contractent très fort. La pression monte. Les valves mitrale et tricuspide se ferment = B1, le premier bruit du coeur, "BOUM". Puis les valves aortique et pulmonaire s'ouvrent, le sang est éjecté : à droite vers les poumons, à gauche vers tout le corps. Puis les valves aortique et pulmonaire se ferment = B2, le deuxième bruit, "TAC".</p>
+<p><b>Donc quand tu écoutes au stéthoscope : BOUM - TAC, BOUM - TAC. C'est B1 - B2.</b></p>
+<p><b>3.3 Le trajet complet du sang - À apprendre par coeur :</b></p>
+<p>Étape 1 : Sang bleu du corps -&gt; Veines caves -&gt; Oreillette Droite</p>
+<p>Étape 2 : Oreillette Droite -&gt; Valve Tricuspide -&gt; Ventricule Droit</p>
+<p>Étape 3 : Ventricule Droit -&gt; Valve Pulmonaire -&gt; Artère Pulmonaire -&gt; Poumons</p>
+<p>Étape 4 : Dans les poumons : le sang perd son CO2, il prend de l'O2, il devient rouge.</p>
+<p>Étape 5 : Sang rouge des poumons -&gt; Veines Pulmonaires -&gt; Oreillette Gauche</p>
+<p>Étape 6 : Oreillette Gauche -&gt; Valve Mitrale -&gt; Ventricule Gauche</p>
+<p>Étape 7 : Ventricule Gauche -&gt; Valve Aortique -&gt; Aorte -&gt; Tout le corps</p>
+<p>Étape 8 : Dans le corps : les organes prennent l'O2, rejettent le CO2, le sang redevient bleu, et retour à l'Étape 1.</p>
+<p><b>3.4 Le système électrique - Pourquoi le coeur bat tout seul :</b></p>
+<p>Le coeur a son propre pacemaker : le noeud sinusal, dans l'oreillette droite. Il envoie un signal électrique 60 à 100 fois par minute. Ce signal se propage : oreillettes -&gt; noeud AV -&gt; faisceau de His -&gt; fibres de Purkinje -&gt; ventricules. C'est ce signal qu'on enregistre sur l'ECG.</p>
+
+<h2>4. SIGNES CLINIQUES - CE QUE LE PATIENT RESSENT</h2>
+<p><b>Douleur thoracique :</b> Serrement, poids sur la poitrine, qui irradie vers le bras gauche, la mâchoire, le dos. Durée {'>'} 20 min = infarctus jusqu'à preuve du contraire.</p>
+<p><b>Essoufflement (Dyspnée) :</b> D'abord à l'effort, puis au repos, puis la nuit (orthopnée). Le patient dort avec 2-3 oreillers = signe d'insuffisance cardiaque.</p>
+<p><b>Oedèmes :</b> Jambes qui gonflent le soir, chaussures qui serrent. C'est le coeur droit qui ne pousse plus assez.</p>
+<p><b>Palpitations :</b> Coeur qui bat trop vite, trop fort, irrégulier. Le patient sent son coeur.</p>
+<p><b>Fatigue :</b> Le coeur ne pompe plus assez, les muscles manquent d'O2.</p>
+<p><b>Syncope :</b> Perte de connaissance brève = coeur qui s'arrête quelques secondes ou trouble du rythme.</p>
+
+<h2>5. EXAMENS - CE QU'ON DEMANDE</h2>
+<p><b>ECG - Électrocardiogramme :</b> L'examen de base. Il enregistre l'électricité du coeur. Il montre : rythme, infarctus, hypertrophie. Normal = P + QRS + T.</p>
+<p><b>Échographie cardiaque :</b> Échographie du coeur. On voit les cavités, les valves, si le coeur se contracte bien. Fraction d'éjection normale = 55-70%. Si {'<'} 40% = insuffisance cardiaque.</p>
+<p><b>Troponine - Prise de sang :</b> Protéine qui sort du myocarde quand il meurt. Si troponine haute = infarctus. C'est l'examen qui confirme l'infarctus.</p>
+<p><b>Radio thorax :</b> On voit si le coeur est gros, si les poumons sont pleins d'eau.</p>
+<p><b>Coronarographie :</b> On injecte un produit dans les coronaires pour voir si elles sont bouchées. C'est l'examen avant angioplastie.</p>
+
+<h2>6. TRAITEMENT - SELON LA MALADIE</h2>
+<p><b>Infarctus :</b> Urgence. Aspirine 300mg à croquer + secours + désobstruer la coronaire en moins de 90 min (angioplastie ou fibrinolyse) + repos + traitement à vie (Aspirine + Plavix + Bêtabloquant + Statine).</p>
+<p><b>Insuffisance cardiaque :</b> Diurétiques (Furosémide) pour enlever l'eau + IEC (Coversyl) + Bêtabloquant (Bisoprolol) + régime sans sel + pesée tous les jours.</p>
+<p><b>Hypertension :</b> Régime sans sel + sport + arrêt tabac + médicaments à vie, ne jamais arrêter.</p>
+<p><b>Trouble du rythme :</b> Bêtabloquant pour ralentir + anticoagulant si fibrillation pour éviter AVC + parfois pacemaker.</p>
+
+<h2>7. COMPLICATIONS - SI ON NE TRAITE PAS</h2>
+<p>Infarctus non traité = mort du muscle = coeur qui ne pompe plus = insuffisance cardiaque = mort.</p>
+<p>Hypertension non traitée = AVC, infarctus, insuffisance rénale, cécité.</p>
+<p>Fibrillation non traitée = caillot dans le coeur = AVC.</p>
+<p>Insuffisance cardiaque non traitée = oedème pulmonaire = le patient se noie dans son eau = mort.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Monsieur Karim, 58 ans, diabétique, fumeur, vient aux urgences à 2h du matin pour douleur thoracique depuis 1 heure. Il décrit un poids énorme sur la poitrine, qui irradie vers le bras gauche et la mâchoire. Il sue beaucoup, il a des nausées. Il a déjà eu une douleur de 5 min il y a 3 jours en montant les escaliers, mais elle est passée.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ? Pourquoi ?</p>
+<p>Q2 : Quels examens tu demandes en urgence ?</p>
+<p>Q3 : Quel est ton traitement en urgence ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Infarctus du myocarde.</b> Pourquoi ? Homme 58 ans + facteurs de risque (diabète + tabac) + douleur typique (poids, irradiation bras gauche, mâchoire, {'>'} 20 min, sueurs, nausées) + douleur il y a 3 jours = angor d'effort = signe avant-coureur. C'est un infarctus jusqu'à preuve du contraire.</p>
+<p><b>R2 : ECG en moins de 10 min + Troponine + Bilan (glycémie, ionogramme) + Voie veineuse + Scope.</b> L'ECG va montrer un sus-décalage ST. La troponine va monter après 3-4h.</p>
+<p><b>R3 : Appeler cardiologue + Aspirine 300mg à croquer + Oxygène si saturation {'<'} 90% + Morphine si douleur + Aller vite en salle de cathétérisme pour déboucher la coronaire. Temps = muscle. Chaque minute perdue = muscle perdu.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Le coeur = 4 cavités, 4 valves, ne jamais mélanger sang rouge et bleu.</p>
+<p>✅ Trajet du sang : Corps - OD - VD - Poumons - OG - VG - Aorte - Corps.</p>
+<p>✅ B1 = fermeture mitrale/tricuspide, B2 = fermeture aortique/pulmonaire.</p>
+<p>✅ Douleur thoracique {'>'} 20 min + irradiation = infarctus = ECG + Troponine.</p>
+<p>✅ Fraction d'éjection normale = 55-70%.</p>
+<p>✅ Temps = muscle dans l'infarctus.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le ventricule gauche envoie le sang vers : A) Les poumons B) L'aorte C) L'oreillette droite. Réponse : B</p>
+<p><b>Q2 :</b> La valve entre OG et VG s'appelle : A) Tricuspide B) Mitrale C) Aortique. Réponse : B</p>
+<p><b>Q3 :</b> B1 correspond à : A) Fermeture aortique B) Fermeture mitrale/tricuspide C) Ouverture mitrale. Réponse : B</p>
+<p><b>Q4 :</b> La troponine haute signifie : A) Infection B) Mort du myocarde C) Anémie. Réponse : B</p>
+<p><b>Q5 :</b> Douleur thoracique + sueurs + bras gauche = : A) Gastrite B) Infarctus C) Pneumonie. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°2 : LES POUMONS ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🫁 COURS N°2 : LES POUMONS</h1>
+<p style={{ textAlign: "center" }}>Module : Pneumologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire l'anatomie complète de l'appareil respiratoire, du nez aux alvéoles</p>
+<p>2. Expliquer la mécanique ventilatoire : comment on inspire et on expire</p>
+<p>3. Expliquer les échanges gazeux dans l'alvéole, en détail</p>
+<p>4. Reconnaître les signes d'une pneumonie, d'un asthme, d'un pneumothorax</p>
+<p>5. Interpréter une saturation et une gazométrie de base</p>
+<p>6. Répondre à un cas clinique de pneumonie</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>On respire environ 20 000 fois par jour, sans y penser. Chaque respiration apporte de l'oxygène à toutes les cellules et enlève le dioxyde de carbone. Si on arrête de respirer 4 minutes, le cerveau meurt. Les poumons sont donc vitaux.</p>
+<p>Pour comprendre l'asthme, la pneumonie, la tuberculose, il faut d'abord comprendre comment on respire normalement. C'est ce qu'on va faire.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>L'appareil respiratoire a 2 fonctions :</b></p>
+<p><b>- Ventilation :</b> Faire entrer l'air dans les poumons et le faire sortir.</p>
+<p><b>- Hématose :</b> Dans les alvéoles, l'oxygène passe de l'air vers le sang, et le CO2 passe du sang vers l'air.</p>
+<p>Il est divisé en 2 parties : les voies aériennes supérieures (nez, pharynx, larynx) qui filtrent, réchauffent et humidifient l'air, et les voies aériennes inférieures (trachée, bronches, bronchioles, alvéoles) où se font les échanges.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE</h2>
+<p><b>2.1 Du nez aux alvéoles :</b></p>
+<p><b>- Nez :</b> Filtre les poussières avec les poils, réchauffe l'air. C'est la meilleure voie pour respirer, pas la bouche.</p>
+<p><b>- Pharynx :</b> Carrefour entre air et nourriture. C'est là que se fait la fausse route.</p>
+<p><b>- Larynx :</b> Contient les cordes vocales = la voix. L'épiglotte ferme le larynx quand on avale pour ne pas avaler de travers.</p>
+<p><b>- Trachée :</b> Tube de 12 cm, avec des anneaux de cartilage qui le gardent ouvert.</p>
+<p><b>- Bronches :</b> La trachée se divise en 2 : bronche droite (plus large, plus verticale = corps étrangers vont plus souvent à droite) et bronche gauche. Puis elles se divisent 23 fois, de plus en plus petites.</p>
+<p><b>- Bronchioles :</b> Tout petits tubes, sans cartilage, avec du muscle. Dans l'asthme, ce muscle se contracte = bronches se ferment.</p>
+<p><b>- Alvéoles :</b> 300 millions de petits sacs. C'est là que se font les échanges. Si on les déplie, surface = 70 m2, comme un terrain de tennis. Paroi très fine (0,5 micromètre) pour laisser passer les gaz.</p>
+<p><b>2.2 Les 2 poumons :</b></p>
+<p><b>- Poumon droit :</b> 3 lobes. Plus gros.</p>
+<p><b>- Poumon gauche :</b> 2 lobes, plus petit, car il laisse la place au coeur.</p>
+<p><b>- Plèvre :</b> 2 feuillets qui entourent chaque poumon, avec un peu de liquide entre eux pour glisser. Si air entre = pneumothorax. Si liquide = pleurésie.</p>
+<p><b>2.3 Les muscles respiratoires :</b></p>
+<p><b>- Diaphragme :</b> Le muscle principal, 70% du travail. En forme de dôme, il sépare thorax et ventre.</p>
+<p><b>- Muscles intercostaux :</b> Entre les côtes, ils écartent les côtes.</p>
+<p><b>- Muscles accessoires :</b> Cou, épaules, utilisés quand on est essoufflé.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - COMMENT ON RESPIRE, EN DÉTAIL</h2>
+<p><b>3.1 L'inspiration - Active (on dépense de l'énergie) :</b></p>
+<p>Le diaphragme se contracte et descend. Les intercostaux écartent les côtes. Le thorax s'agrandit. La pression dans les poumons devient plus basse que l'air extérieur. L'air entre, comme quand on ouvre une seringue. Durée : 1 seconde.</p>
+<p><b>3.2 L'expiration - Passive au repos :</b></p>
+<p>Les muscles se relâchent. Le diaphragme remonte. Les poumons, élastiques, se vident tout seuls, comme un ballon qu'on lâche. Durée : 2 secondes. En cas d'effort ou d'asthme, l'expiration devient active, avec les abdominaux.</p>
+<p><b>3.3 Les échanges gazeux - L'hématose :</b></p>
+<p>Dans l'alvéole, l'air contient beaucoup d'O2 et peu de CO2. Dans le sang qui arrive, c'est l'inverse : peu d'O2, beaucoup de CO2. Les gaz vont toujours du plus concentré vers le moins concentré. Donc O2 passe de l'alvéole vers le sang, CO2 passe du sang vers l'alvéole. Le sang repart rouge, riche en O2, vers le coeur gauche, puis vers le corps.</p>
+<p><b>3.4 Le contrôle de la respiration :</b></p>
+<p>Le cerveau contrôle la respiration dans le bulbe. Il ne mesure pas l'O2, il mesure le CO2. Si CO2 monte = on respire plus vite et plus profond. C'est pour ça que si on retient sa respiration, c'est l'envie de rejeter le CO2 qui nous force à respirer, pas le manque d'O2.</p>
+<p><b>3.5 Les volumes - À connaître :</b></p>
+<p>Volume courant = 500 ml par respiration normale. Fréquence normale adulte = 12 à 20 par minute. Débit = 500 ml x 15 = 7,5 litres par minute.</p>
+
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Toux :</b> Sèche = irritation, asthme, virus. Grasse = avec crachats, pneumonie, bronchite. Avec sang (hémoptysie) = tuberculose, cancer, urgence.</p>
+<p><b>Essoufflement (Dyspnée) :</b> À l'effort puis au repos. Orthopnée = essoufflé couché = coeur. Dyspnée sifflante = asthme.</p>
+<p><b>Sifflement :</b> On l'entend à l'oreille ou au stéthoscope = bronches rétrécies = asthme.</p>
+<p><b>Douleur thoracique :</b> Pleurésie = douleur qui pique, qui augmente quand on respire profond ou qu'on tousse.</p>
+<p><b>Cyanose :</b> Lèvres bleues = pas assez d'O2 dans le sang = urgence.</p>
+<p><b>Doigts en baguettes de tambour :</b> Ongles bombés = manque d'O2 chronique.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Saturation SpO2 :</b> Petit appareil sur le doigt. Normale {'>'}= 95%. Si {'<'} 90% = urgence, besoin d'oxygène.</p>
+<p><b>Radio thorax :</b> On voit les poumons. Pneumonie = opacité blanche. Pneumothorax = poumon décollé, noir. Pleurésie = liquide en bas.</p>
+<p><b>Gaz du sang :</b> Prise de sang artérielle. Mesure O2, CO2, pH. pH normal = 7,38 - 7,42.</p>
+<p><b>Spirométrie (EFR) :</b> Le patient souffle dans un appareil. Asthme = trouble obstructif : on a du mal à souffler vite.</p>
+<p><b>Crachat / ECBC :</b> On analyse les crachats pour trouver la bactérie.</p>
+
+<h2>6. TRAITEMENT - SELON LA MALADIE</h2>
+<p><b>Pneumonie :</b> Antibiotique (Amoxicilline) + Paracétamol + boire beaucoup + repos. Oxygène si saturation basse. Hospitalisation si âgé ou essoufflé.</p>
+<p><b>Asthme - Crise :</b> Ventoline 2 bouffées, à répéter. Si pas mieux en 10 min = urgences. Traitement de fond = Seretide tous les jours + éviter allergènes.</p>
+<p><b>Pneumothorax :</b> Petit = repos + surveillance. Grand = drain pour enlever l'air + hôpital.</p>
+<p><b>Bronchite :</b> Souvent virus = pas d'antibiotique. Repos + eau + paracétamol. Antibiotique seulement si fièvre + crachats purulents + âgé.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Pneumonie non traitée = abcès du poumon, septicémie, mort.</p>
+<p>Asthme non traité = crise grave = arrêt respiratoire.</p>
+<p>Pneumothorax non traité = poumon complètement collabé = mort.</p>
+<p>Tuberculose non traitée = contagion de toute la famille + mort.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Madame Aïcha, 65 ans, diabétique, vient pour fièvre 39°, toux avec crachats jaunes depuis 3 jours, essoufflement, douleur thoracique à droite quand elle respire. À l'examen : température 39°, fréquence respiratoire 28/min, saturation 91%, crépitants à droite à l'auscultation.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ? Pourquoi ?</p>
+<p>Q2 : Quels examens tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Pneumonie droite.</b> Pourquoi ? Fièvre + toux avec crachats purulents + essoufflement + douleur qui augmente à l'inspiration + crépitants localisés à droite + saturation basse + âgée + diabétique = terrain à risque. C'est une pneumonie jusqu'à preuve du contraire.</p>
+<p><b>R2 : Radio thorax (va montrer opacité droite) + Saturation + Gaz du sang + Prise de sang (CRP, NFS) + ECBC (crachat) + Glycémie.</b></p>
+<p><b>R3 : Hospitalisation (âgée + saturation 91% + diabète) + Oxygène pour monter saturation {'>'}= 95% + Antibiotique Amoxicilline vite + Paracétamol + Boire beaucoup + Surveillance respiration et saturation.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ 300 millions d'alvéoles = 70 m2 d'échanges.</p>
+<p>✅ Inspiration = active, expiration = passive au repos.</p>
+<p>✅ Le cerveau contrôle la respiration par le CO2, pas par l'O2.</p>
+<p>✅ Saturation normale {'>'}= 95%, {'<'} 90% = urgence.</p>
+<p>✅ Crépitants = liquide dans alvéoles. Sibilants = bronches rétrécies.</p>
+<p>✅ Corps étranger va plus souvent à droite (bronche droite plus large).</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le muscle principal de la respiration est : A) Intercostaux B) Diaphragme C) Abdominaux. Réponse : B</p>
+<p><b>Q2 :</b> Les échanges gazeux se font dans : A) Les bronches B) La trachée C) Les alvéoles. Réponse : C</p>
+<p><b>Q3 :</b> Saturation normale : A) {'<'} 85% B) {'>'}= 95% C) 70%. Réponse : B</p>
+<p><b>Q4 :</b> Sibilants = : A) Liquide B) Bronches rétrécies C) Pneumothorax. Réponse : B</p>
+<p><b>Q5 :</b> Corps étranger va plus souvent : A) À gauche B) À droite C) Pareil. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°3 : LE CERVEAU ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧠 COURS N°3 : LE CERVEAU</h1>
+<p style={{ textAlign: "center" }}>Module : Neurologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire l'anatomie du cerveau : 4 lobes, cervelet, tronc cérébral</p>
+<p>2. Expliquer comment un neurone transmet un signal, étape par étape</p>
+<p>3. Expliquer ce qu'est un AVC et pourquoi chaque minute compte</p>
+<p>4. Reconnaître les signes d'un AVC avec FAST</p>
+<p>5. Examiner un patient neurologique : Glasgow, motricité, réflexes</p>
+<p>6. Répondre à un cas clinique d'AVC</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le cerveau pèse 1,4 kg, 2% du poids du corps, mais il consomme 20% de tout l'oxygène. Il contient 86 milliards de neurones. C'est lui qui commande tout : bouger, parler, penser, respirer, se souvenir. Quand il manque d'oxygène 4 minutes, il meurt. C'est pour ça que l'AVC est une urgence absolue.</p>
+<p>Dans ce cours, on va comprendre comment il fonctionne normalement, pour comprendre quand il tombe malade.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Le système nerveux central = encéphale + moelle épinière.</b> L'encéphale = cerveau + cervelet + tronc cérébral. Il est protégé par 3 couches : le crâne (os), les méninges (3 membranes), et le liquide céphalo-rachidien (LCR) qui amortit les chocs.</p>
+<p>Il a 3 fonctions : recevoir les informations (sensibilité), les analyser (intégration), et répondre (motricité).</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE</h2>
+<p><b>2.1 Les 4 lobes du cerveau - Chaque lobe a son travail :</b></p>
+<p><b>- Lobe Frontal :</b> Devant. C'est le chef. Mouvement volontaire, parole, raisonnement, personnalité. Lésion = paralysie du côté opposé + changement de personnalité.</p>
+<p><b>- Lobe Pariétal :</b> En haut, derrière le frontal. Sensibilité : toucher, douleur, température, position du corps. Lésion = on ne sent plus d'un côté.</p>
+<p><b>- Lobe Temporal :</b> Sur les côtés. Audition + mémoire. Lésion = trouble mémoire, ne comprend plus les mots.</p>
+<p><b>- Lobe Occipital :</b> Derrière. Vision. Lésion = cécité d'un côté.</p>
+<p><b>2.2 Le cervelet - Le chef d'orchestre de l'équilibre :</b></p>
+<p>En bas, derrière. Il coordonne les mouvements, l'équilibre, la précision. Il ne commande pas, il corrige. Lésion = marche en zigzag, comme quelqu'un d'ivre, tremblement quand on veut attraper quelque chose.</p>
+<p><b>2.3 Le tronc cérébral - Le centre vital :</b></p>
+<p>Il relie cerveau et moelle. Il contient les centres de la respiration et du coeur. Lésion = coma, arrêt respiratoire, mort. C'est la partie la plus dangereuse.</p>
+<p><b>2.4 Le neurone - L'unité de base :</b></p>
+<p><b>- Corps cellulaire :</b> Contient le noyau, il fabrique l'énergie.</p>
+<p><b>- Dendrites :</b> Petites branches qui reçoivent les signaux des autres neurones.</p>
+<p><b>- Axone :</b> Long fil qui envoie le signal, parfois 1 mètre de long, entouré de myéline qui accélère le signal comme l'isolant d'un fil électrique.</p>
+<p><b>- Synapse :</b> Jonction entre 2 neurones. Le signal électrique devient chimique (neurotransmetteurs : dopamine, sérotonine, acétylcholine), puis redevient électrique.</p>
+<p><b>2.5 Les méninges - Les 3 protections :</b></p>
+<p>Dure-mère (dure, collée au crâne), Arachnoïde (au milieu, avec LCR), Pie-mère (fine, collée au cerveau). Méningite = infection des méninges = fièvre + raideur de nuque + urgence.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - COMMENT LE SIGNAL PASSE, EN DÉTAIL</h2>
+<p><b>3.1 Le potentiel d'action - Le message électrique :</b></p>
+<p>Au repos, le neurone est à -70 mV, avec beaucoup de K+ dedans et beaucoup de Na+ dehors. Quand un signal arrive, les canaux Na+ s'ouvrent, Na+ entre en masse, le neurone passe à +30 mV. C'est le potentiel d'action. Puis les canaux K+ s'ouvrent, K+ sort, le neurone revient à -70 mV. Ce signal voyage le long de l'axone à 120 m/s, comme une vague.</p>
+<p><b>3.2 La synapse - Le passage chimique :</b></p>
+<p>Quand le signal arrive au bout de l'axone, il libère des neurotransmetteurs dans la synapse. Ils traversent, ils se fixent sur le neurone suivant, et ils déclenchent un nouveau signal électrique. C'est là qu'agissent les médicaments : antidépresseurs = augmentent la sérotonine, anti-épileptiques = calment les signaux.</p>
+<p><b>3.3 La vascularisation - Le cerveau a besoin de beaucoup de sang :</b></p>
+<p>Le cerveau est nourri par 4 artères : 2 carotides devant, 2 vertébrales derrière. Elles se rejoignent en un cercle à la base du cerveau : le polygone de Willis. Si une artère se bouche = une partie du cerveau meurt = AVC ischémique (85%). Si une artère se casse = sang dans le cerveau = AVC hémorragique (15%).</p>
+<p><b>3.4 Pourquoi 4 minutes = mort :</b></p>
+<p>Le cerveau ne stocke pas d'énergie. Il a besoin d'O2 en continu. Sans O2, les neurones ne peuvent plus fabriquer d'ATP, les pompes Na+/K+ s'arrêtent, l'eau entre, les neurones gonflent et meurent. Après 4 min sans O2, les lésions deviennent irréversibles.</p>
+
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Déficit moteur :</b> Faiblesse ou paralysie d'un côté du corps (hémiplégie). Le côté paralysé est opposé au côté du cerveau lésé. Lésion à gauche = paralysie à droite.</p>
+<p><b>Trouble de la parole :</b> Aphasie = ne peut plus parler ou ne comprend plus. Dysarthrie = parle bizarrement, comme ivre.</p>
+<p><b>Trouble de la vision :</b> Perte de vision d'un côté, vision double.</p>
+<p><b>Céphalée brutale :</b> Le pire mal de tête de la vie, en coup de tonnerre = hémorragie méningée = urgence.</p>
+<p><b>Confusion, agitation :</b> Le patient ne reconnaît plus, ne sait plus où il est.</p>
+<p><b>Crise d'épilepsie :</b> Perte de connaissance + convulsions + morsure de langue + urine.</p>
+<p><b>Raideur de nuque + fièvre :</b> Méningite.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Score de Glasgow - À connaître par coeur :</b></p>
+<p>Yeux (1-4) + Verbal (1-5) + Moteur (1-6) = 3 à 15. 15 = normal, 8 ou moins = coma, il faut intuber. Exemple : patient ouvre les yeux à la douleur (2) + dit des mots incompréhensibles (3) + retire sa main à la douleur (4) = Glasgow 9.</p>
+<p><b>Scanner cérébral :</b> L'examen d'urgence pour AVC. Il montre vite si c'est hémorragique (blanc) ou ischémique (noir). Il faut le faire en moins de 30 min.</p>
+<p><b>IRM cérébrale :</b> Plus précise que le scanner, mais plus longue. Elle montre les petites lésions.</p>
+<p><b>Ponction lombaire :</b> On prend du LCR dans le bas du dos pour chercher une méningite. LCR trouble + beaucoup de globules blancs = méningite bactérienne.</p>
+<p><b>EEG :</b> Enregistre l'électricité du cerveau, pour l'épilepsie.</p>
+
+<h2>6. TRAITEMENT - SELON LA MALADIE</h2>
+<p><b>AVC ischémique :</b> Thrombolyse = médicament qui dissout le caillot, dans les 4h30 max. Après, c'est trop tard. + Aspirine + rééducation. + traiter la cause : tension, diabète, cholestérol, tabac.</p>
+<p><b>AVC hémorragique :</b> Arrêter les anticoagulants + baisser la tension + parfois chirurgie pour enlever le sang + soins intensifs.</p>
+<p><b>Méningite :</b> Antibiotique vite, sans attendre les résultats, + corticoïdes. Chaque heure perdue = risque de mort.</p>
+<p><b>Épilepsie :</b> Traitement à vie (Dépakine, Tegretol). Ne jamais arrêter d'un coup = risque d'état de mal.</p>
+<p><b>Parkinson :</b> Manque de dopamine = L-Dopa pour remplacer la dopamine.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>AVC non traité = paralysie définitive, perte de parole, coma, mort.</p>
+<p>Méningite non traitée = surdité, retard mental, mort.</p>
+<p>Épilepsie non traitée = état de mal épileptique = mort.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Madame Fatou, 70 ans, hypertendue, se réveille le matin avec la bouche tordue à droite, le bras droit qui ne bouge plus, et elle ne peut plus parler. Son mari dit qu'elle était normale hier soir à 22h. Il est 8h du matin.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ? Pourquoi ?</p>
+<p>Q2 : Quels examens en urgence ?</p>
+<p>Q3 : Quel est ton traitement ? Y a-t-il encore une fenêtre pour la thrombolyse ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : AVC ischémique gauche.</b> Pourquoi ? Femme âgée + HTA = facteur de risque + déficit brutal (bouche + bras droit + aphasie) = territoire de l'artère cérébrale moyenne gauche. Déficit à droite = lésion à gauche. Brutal au réveil = AVC.</p>
+<p><b>R2 : Glasgow + Glycémie (il faut éliminer hypoglycémie qui imite AVC) + Scanner cérébral en urgence + ECG + Tension + Bilan sanguin.</b></p>
+<p><b>R3 : Elle était normale à 22h, il est 8h = 10h de délai. La fenêtre de thrombolyse est 4h30. Donc trop tard pour thrombolyse, on ne peut pas la faire. Traitement = Aspirine + hospitalisation en unité neuro-vasculaire + surveillance + rééducation précoce + traiter HTA, diabète, cholestérol. Et expliquer à la famille que la récupération sera longue.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ 86 milliards de neurones. 4 lobes : frontal = mouvement, pariétal = sensibilité, temporal = audition/mémoire, occipital = vision.</p>
+<p>✅ Cerveau sans O2 4 min = mort.</p>
+<p>✅ Déficit à droite = lésion à gauche, et inversement.</p>
+<p>✅ FAST = Face, Arm, Speech, Time. Chaque minute = 1,9 million de
+  <p>✅ Glasgow 15 = normal, 8 ou moins = intubation.</p>
+<p>✅ Thrombolyse = dans les 4h30 max.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le lobe de la vision est : A) Frontal B) Occipital C) Temporal. Réponse : B</p>
+<p><b>Q2 :</b> Le cervelet sert à : A) Penser B) Équilibre et coordination C) Respirer. Réponse : B</p>
+<p><b>Q3 :</b> FAST, le T signifie : A) Tête B) Temps, appeler vite C) Tension. Réponse : B</p>
+<p><b>Q4 :</b> Glasgow 7 = : A) Normal B) Coma, intubation C) Sommeil. Réponse : B</p>
+<p><b>Q5 :</b> AVC ischémique = : A) Artère cassée B) Artère bouchée C) Infection. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°4 : LE SANG - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🩸 COURS N°4 : LE SANG</h1>
+<p style={{ textAlign: "center" }}>Module : Hématologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire la composition complète du sang : plasma + 3 types de cellules</p>
+<p>2. Expliquer le rôle de chaque cellule : globule rouge, blanc, plaquette</p>
+<p>3. Expliquer les groupes sanguins ABO et Rhésus, et les règles de transfusion</p>
+<p>4. Expliquer ce qu'est une anémie et ses causes</p>
+<p>5. Reconnaître les signes d'une anémie et d'un trouble de la coagulation</p>
+<p>6. Répondre à un cas clinique d'anémie</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>On a 5 litres de sang dans le corps. C'est un transporteur : il transporte l'oxygène, le CO2, les nutriments, les hormones, les médicaments. Il nous défend contre les microbes. Il nous empêche de saigner. Sans sang, aucun organe ne fonctionne. Une hémorragie de 2 litres peut tuer. Une anémie sévère peut tuer.</p>
+<p>Dans ce cours, on va comprendre en détail ce qu'il y a dans une goutte de sang.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Le sang est un tissu liquide</b>, qui circule dans les vaisseaux. Il est composé de 2 parties :</p>
+<p><b>- Le Plasma (55%) :</b> Liquide jaune, 90% d'eau + protéines (albumine, anticorps, facteurs de coagulation) + nutriments + hormones.</p>
+<p><b>- Les Cellules (45%) :</b> Globules rouges (99% des cellules), Globules blancs, Plaquettes. Elles sont fabriquées dans la moelle osseuse, dans les os.</p>
+<p>Si on laisse un tube de sang au repos, il se sépare : en haut le plasma jaune, en bas les globules rouges.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE</h2>
+<p><b>2.1 Les Globules Rouges - Les transporteurs d'O2 :</b></p>
+<p>4 à 5 millions par mm3. En forme de disque creux au milieu, sans noyau. Ils vivent 120 jours, puis ils sont détruits dans la rate. Ils contiennent l'hémoglobine, une protéine avec du fer, qui accroche l'O2. 1 globule rouge = 270 millions de molécules d'hémoglobine. Hémoglobine normale : Femme 12-16 g/dl, Homme 13-17 g/dl.</p>
+<p><b>2.2 Les Globules Blancs - Les soldats :</b></p>
+<p>4 000 à 10 000 par mm3. 3 types : Polynucléaires Neutrophiles (tuent les bactéries), Lymphocytes (fabriquent les anticorps, mémoire), Monocytes (nettoient). Si globules blancs trop hauts = infection. Si trop bas = immunodéprimé.</p>
+<p><b>2.3 Les Plaquettes - Les réparateurs :</b></p>
+<p>150 000 à 400 000 par mm3. Petits fragments, sans noyau. Ils vivent 10 jours. Quand un vaisseau se casse, elles se collent et forment un bouchon. Si plaquettes trop basses = saignement. Si trop hautes = caillot.</p>
+<p><b>2.4 La Moelle Osseuse - L'usine :</b></p>
+<p>Dans les os plats (sternum, bassin, vertèbres), la moelle fabrique 200 milliards de globules rouges par jour. Pour fabriquer, elle a besoin de Fer + Vitamine B12 + Acide Folique. Manque de l'un = anémie.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Comment l'O2 voyage :</b></p>
+<p>Dans les poumons, l'hémoglobine accroche l'O2. Dans les organes, elle le lâche. Le CO2 fait le chemin inverse. C'est un aller-retour permanent.</p>
+<p><b>3.2 Les Groupes Sanguins - ABO + Rhésus :</b></p>
+<p>Chaque globule rouge a des antigènes sur sa surface : A, B, ou rien (O). Le plasma a des anticorps contre les antigènes qu'on n'a pas. Règle : On ne peut pas donner un antigène que le receveur n'a pas, sinon ses anticorps détruisent les globules = hémolyse = mort.</p>
+<p><b>- Groupe O- :</b> Donneur universel, il n'a ni A ni B ni Rhésus, personne ne le rejette.</p>
+<p><b>- Groupe AB+ :</b> Receveur universel, il a tout, il ne rejette rien.</p>
+<p><b>- Rhésus :</b> Si Rhésus - , on ne peut pas recevoir de Rhésus +. Chez la femme enceinte Rhésus -, il faut une injection anti-D après accouchement, sinon le 2ème bébé est en danger.</p>
+<p><b>3.3 La Coagulation - Comment on arrête de saigner :</b></p>
+<p>Étape 1 : Vaisseau se casse. Étape 2 : Plaquettes se collent = clou plaquettaire. Étape 3 : Fibrinogène devient Fibrine = filet qui solidifie le caillot. Étape 4 : Caillot bouche le trou. Étape 5 : Après réparation, le caillot se dissout. Les anticoagulants (Sintrom, Héparine) bloquent cette cascade. Les hémophiles manquent d'un facteur = ils saignent longtemps.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Anémie - Pas assez de globules rouges :</b> Pâleur (conjonctives, paumes), fatigue, essoufflement à l'effort, vertiges, maux de tête, coeur qui bat vite, ongles cassants, cheveux qui tombent.</p>
+<p><b>Infection - Globules blancs hauts :</b> Fièvre + globules blancs {'>'} 10 000 = infection bactérienne. Si globules blancs très bas {'<'} 1 500 = danger, pas de défense.</p>
+<p><b>Trouble de coagulation :</b> Saignement de nez répété, bleus sans raison, saignement des gencives, règles très abondantes, plaie qui saigne longtemps.</p>
+<p><b>Drépanocytose :</b> Globules rouges en faucille = crises de douleurs très fortes dans les os, anémie chronique, ictère (yeux jaunes).</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>NFS - Numération Formule Sanguine :</b> L'examen de base. Il donne : Hémoglobine, Globules rouges, Globules blancs, Plaquettes. C'est l'examen qu'on demande en premier.</p>
+<p><b>Ferritine :</b> Mesure les réserves de fer. Ferritine basse = manque de fer = anémie ferriprive.</p>
+<p><b>Vitamine B12 + Folates :</b> Si basses = anémie macrocytaire, globules rouges trop gros.</p>
+<p><b>Groupe sanguin + Rhésus :</b> Obligatoire avant transfusion, avant accouchement, avant chirurgie.</p>
+<p><b>TP / TCA :</b> Mesurent la coagulation. Si allongés = risque de saignement. Surveillés sous Sintrom / Héparine.</p>
+
+<h2>6. TRAITEMENT - SELON LA CAUSE</h2>
+<p><b>Anémie par manque de fer :</b> Fer (Tardyferon) 3 mois + manger viande, lentilles, épinards + vitamine C pour absorber. Chercher la cause : règles abondantes, saignement digestif.</p>
+<p><b>Anémie par manque de B12 :</b> Injection de B12 à vie si maladie de Biermer.</p>
+<p><b>Anémie sévère (Hb {'<'} 7) :</b> Transfusion de sang + chercher la cause en urgence.</p>
+<p><b>Drépanocytose :</b> Acide folique + boire beaucoup + vaccins + éviter froid, infection. Transfusion si crise grave.</p>
+<p><b>Hémophilie :</b> Injection du facteur manquant (Facteur VIII).</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Anémie sévère non traitée = coeur qui s'épuise = insuffisance cardiaque = mort.</p>
+<p>Transfusion incompatible = hémolyse massive = insuffisance rénale = mort. C'est pour ça qu'on vérifie 2 fois le groupe.</p>
+<p>Plaquettes très basses = hémorragie cérébrale.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Madame Sara, 28 ans, vient pour fatigue depuis 3 mois, essoufflement quand elle monte les escaliers, vertiges. Elle a des règles très abondantes depuis 6 mois. À l'examen : pâleur des conjonctives et des paumes, coeur à 110/min, ongles cassants. NFS : Hémoglobine 8,5 g/dl (normale 12-16), Ferritine très basse.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ? Pourquoi ?</p>
+<p>Q2 : Quels examens complémentaires ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Anémie ferriprive par règles abondantes.</b> Pourquoi ? Femme jeune + fatigue + pâleur + essoufflement + tachycardie + ongles cassants + Hb 8,5 basse + Ferritine basse = manque de fer. Cause = perte de sang par règles abondantes depuis 6 mois.</p>
+<p><b>R2 : Bilan : NFS complète + Ferritine + Bilan gynécologique (échographie pour chercher fibrome) + Bilan digestif si besoin.</b></p>
+<p><b>R3 : Fer Tardyferon 2x/jour pendant 3 mois + Vitamine C + Conseils alimentaires + Traiter les règles abondantes (aller voir gynécologue) + Contrôle NFS dans 1 mois. Pas de transfusion car Hb 8,5, patiente stable, on peut corriger avec fer.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Sang = 55% plasma + 45% cellules.</p>
+<p>✅ Globules rouges vivent 120 jours, plaquettes 10 jours.</p>
+<p>✅ Hémoglobine normale : Femme 12-16, Homme 13-17.</p>
+<p>✅ O- = donneur universel, AB+ = receveur universel.</p>
+<p>✅ Ferritine basse = manque de fer.</p>
+<p>✅ Anémie = pâleur + fatigue + essoufflement + tachycardie.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Les globules rouges vivent : A) 10 jours B) 120 jours C) 1 an. Réponse : B</p>
+<p><b>Q2 :</b> Donneur universel : A) AB+ B) O- C) A+. Réponse : B</p>
+<p><b>Q3 :</b> Ferritine basse = : A) Manque de fer B) Manque de B12 C) Infection. Réponse : A</p>
+<p><b>Q4 :</b> Les plaquettes servent à : A) Transporter O2 B) Défendre C) Arrêter saignement. Réponse : C</p>
+<p><b>Q5 :</b> Hb normale chez femme : A) 7 B) 12-16 C) 20. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°5 : LA DIGESTION - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🍽️ COURS N°5 : LA DIGESTION</h1>
+<p style={{ textAlign: "center" }}>Module : Gastro-entérologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire le trajet complet des aliments, de la bouche à l'anus</p>
+<p>2. Expliquer le rôle de chaque organe : bouche, oesophage, estomac, intestin, foie, pancréas</p>
+<p>3. Expliquer la digestion chimique : amylase, pepsine, lipase, bile</p>
+<p>4. Reconnaître les signes d'une gastro-entérite, d'un ulcère, d'une appendicite</p>
+<p>5. Expliquer pourquoi on a mal au ventre selon l'endroit</p>
+<p>6. Répondre à un cas clinique d'appendicite</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>On mange 3 fois par jour, toute la vie. Le tube digestif fait 8 mètres de long. Son travail : transformer un morceau de pain en glucose, en acides aminés, en vitamines, qui vont dans le sang pour nourrir toutes les cellules. Si la digestion s'arrête, on meurt de faim en quelques semaines. Si elle s'infecte, on se déshydrate en quelques heures.</p>
+<p>Dans ce cours, on va suivre un morceau de pain, de la bouche jusqu'aux toilettes, en détail.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La digestion = 2 phénomènes :</b></p>
+<p><b>- Mécanique :</b> Mâcher, brasser, pousser. On coupe en petits morceaux pour augmenter la surface.</p>
+<p><b>- Chimique :</b> Les enzymes coupent les grosses molécules en petites molécules qui passent dans le sang. Glucides -&gt; Glucose, Protéines -&gt; Acides aminés, Lipides -&gt; Acides gras.</p>
+<p>Il y a 2 types d'organes : le tube digestif lui-même (bouche, oesophage, estomac, intestin grêle, gros intestin) et les glandes annexes (glandes salivaires, foie, pancréas) qui fabriquent les jus.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE VOYAGE D'UN MORCEAU DE PAIN</h2>
+<p><b>2.1 La Bouche - La mastication :</b></p>
+<p>Dents = coupent. Langue = mélange. Glandes salivaires = fabriquent la salive avec amylase, qui commence à couper l'amidon du pain en sucre. Le bol alimentaire se forme. Durée : 30 secondes.</p>
+<p><b>2.2 Le Pharynx + Oesophage - Le transport :</b></p>
+<p>Quand on avale, l'épiglotte ferme la trachée pour ne pas avaler de travers. L'oesophage pousse le bol vers l'estomac par des vagues : le péristaltisme. Durée : 8 secondes. Si ça remonte = reflux.</p>
+<p><b>2.3 L'Estomac - La marmite acide :</b></p>
+<p>Poche de 1 litre, avec un pH de 1,5 à 2, très acide. Il brasse et il sécrète : Acide chlorhydrique (tue les microbes, active les enzymes) + Pepsine (coupe les protéines). Le bol devient le chyme, une bouillie. Durée : 2 à 4 heures. La paroi est protégée par du mucus, sinon l'acide mangerait l'estomac = ulcère.</p>
+<p><b>2.4 L'Intestin Grêle - L'absorption :</b></p>
+<p>6 mètres de long, 3 parties : duodénum, jéjunum, iléon. C'est là que tout se passe : le pancréas envoie ses enzymes, le foie envoie la bile, et les villosités (petits doigts) absorbent les nutriments dans le sang. Surface = 200 m2, comme un terrain de tennis. Durée : 4 à 6 heures.</p>
+<p><b>2.5 Le Gros Intestin - L'eau :</b></p>
+<p>1,5 mètre. Il récupère l'eau du chyme, il forme les selles. Il contient 100 000 milliards de bactéries = microbiote, qui fabriquent des vitamines et nous protègent. Durée : 12 à 24 heures.</p>
+<p><b>2.6 Le Foie - L'usine :</b></p>
+<p>1,5 kg, le plus gros organe. Il fabrique la bile (pour digérer les graisses), il stocke le glucose (glycogène), il détoxifie l'alcool et les médicaments, il fabrique les protéines du sang. Sans foie, on meurt en 48h.</p>
+<p><b>2.7 Le Pancréas - Double rôle :</b></p>
+<p>Derrière l'estomac. Exocrine = fabrique les enzymes digestives (lipase, amylase, trypsine). Endocrine = fabrique l'insuline (fait baisser le sucre) et le glucagon (fait monter le sucre). Pancréatite = inflammation très douloureuse.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - LA DIGESTION CHIMIQUE, EN DÉTAIL</h2>
+<p><b>3.1 Les Glucides :</b></p>
+<p>Bouche : Amylase salivaire coupe l'amidon en maltose. Intestin : Maltase, Lactase, Saccharase coupent en Glucose. Glucose passe dans le sang. Si manque de lactase = intolérance au lactose = ballonnements, diarrhée après lait.</p>
+<p><b>3.2 Les Protéines :</b></p>
+<p>Estomac : Pepsine coupe en petits peptides. Intestin : Trypsine + Chymotrypsine coupent en Acides aminés. Acides aminés passent dans le sang pour fabriquer muscles, anticorps.</p>
+<p><b>3.3 Les Lipides :</b></p>
+<p>Foie : Bile émulsionne les graisses en petites gouttelettes, comme du savon. Pancréas : Lipase coupe en Acides gras. Acides gras passent dans la lymphe. Sans bile = selles grasses, pas de vitamine A, D, E, K.</p>
+<h2>4. SIGNES CLINIQUES - OÙ ÇA FAIT MAL ?</h2>
+<p><b>Douleur en haut à droite :</b> Vésicule biliaire, Foie. Douleur après gras + nausées = colique hépatique.</p>
+<p><b>Douleur en haut au milieu :</b> Estomac, Pancréas. Brûlure après manger = reflux / ulcère. Douleur en ceinture, très forte = pancréatite.</p>
+<p><b>Douleur en bas à droite :</b> Appendice. Douleur qui commence autour du nombril puis va en bas à droite + fièvre + vomissements = appendicite.</p>
+<p><b>Douleur en bas à gauche :</b> Colon, Diverticulite.</p>
+<p><b>Diarrhée :</b> Selles liquides {'>'} 3x/jour. Aiguë = infection, gastro. Chronique = maladie inflammatoire, intolérance.</p>
+<p><b>Constipation :</b> Moins de 3 selles par semaine, selles dures. Causes : pas d'eau, pas de fibres, pas de mouvement, médicaments.</p>
+<p><b>Vomissement avec sang :</b> Ulcère qui saigne = urgence. Selles noires = sang digéré = saignement en haut.</p>
+<p><b>Ictère - Yeux jaunes :</b> Foie malade ou vésicule bouchée.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Échographie abdominale :</b> Examen de base. On voit foie, vésicule, pancréas, appendice. Pas de radiation.</p>
+<p><b>Scanner abdominal :</b> Plus précis pour appendicite, pancréatite, occlusion.</p>
+<p><b>Gastroscopie :</b> Caméra dans l'estomac pour voir ulcère, gastrite, cancer.</p>
+<p><b>Coloscopie :</b> Caméra dans le colon pour voir polypes, cancer, maladie de Crohn.</p>
+<p><b>Prise de sang :</b> Lipase = pancréatite si x3 normale. Bilirubine = ictère. CRP = inflammation.</p>
+<p><b>Coproculture :</b> Analyse des selles pour trouver la bactérie de la gastro.</p>
+
+<h2>6. TRAITEMENT - SELON LA MALADIE</h2>
+<p><b>Gastro-entérite :</b> Le plus important = SRO (Sels de Réhydratation Orale) + boire beaucoup. Pas d'antibiotique si virus. Se laver les mains.</p>
+<p><b>Ulcère :</b> Anti-acide (Oméprazole) + Antibiotique si Helicobacter + arrêter AINS, tabac, alcool.</p>
+<p><b>Appendicite :</b> Chirurgie = appendicectomie + Antibiotique. Ne jamais donner d'antidouleur qui masque avant diagnostic.</p>
+<p><b>Constipation :</b> Eau 2L + fibres (légumes, fruits) + marcher + ne pas se retenir. Laxatif seulement si besoin.</p>
+<p><b>Reflux :</b> Ne pas manger tard + surélever tête lit + Oméprazole + perdre du poids.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Appendicite non traitée = péritonite = infection de tout le ventre = mort.</p>
+<p>Gastro non traitée chez bébé / âgé = déshydratation sévère = mort.</p>
+<p>Ulcère non traité = hémorragie digestive = vomissement de sang = mort.</p>
+<p>Hépatite non traitée = cirrhose = cancer du foie.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Youssef, 14 ans, vient aux urgences pour douleur du ventre depuis 12h. Au début autour du nombril, maintenant en bas à droite, très forte. Il a vomi 2 fois, il a 38,5° de fièvre, il ne veut pas manger, il marche plié en deux. À l'examen : douleur en fosse iliaque droite, défense (ventre dur quand on appuie).</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ? Pourquoi ?</p>
+<p>Q2 : Quels examens tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Appendicite aiguë.</b> Pourquoi ? Garçon 14 ans + douleur qui migre nombril vers fosse iliaque droite + fièvre + vomissements + anorexie + défense = tableau classique d'appendicite. C'est une urgence chirurgicale.</p>
+<p><b>R2 : Prise de sang (NFS = globules blancs hauts, CRP haute) + Échographie abdominale (appendice gonflé) + Bandelette urinaire (pour éliminer infection urinaire) + Ne pas donner d'antidouleur fort avant avis chirurgien.</b></p>
+<p><b>R3 : Hospitalisation + Chirurgien en urgence + Appendicectomie dans les 12h + Antibiotique + À jeun + Perfusion. Expliquer aux parents : si on attend, l'appendice peut éclater = péritonite.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Tube digestif = 8 mètres. Intestin grêle = absorption, Gros intestin = eau.</p>
+<p>✅ Estomac pH 1,5-2, très acide, protégé par mucus.</p>
+<p>✅ Foie = bile + détox. Pancréas = enzymes + insuline.</p>
+<p>✅ Douleur bas à droite + fièvre = appendicite.</p>
+<p>✅ Gastro = SRO d'abord, pas d'antibiotique si virus.</p>
+<p>✅ Selles noires = saignement digestif haut.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'absorption se fait dans : A) Estomac B) Intestin grêle C) Gros intestin. Réponse : B</p>
+<p><b>Q2 :</b> La bile est fabriquée par : A) Pancréas B) Foie C) Estomac. Réponse : B</p>
+<p><b>Q3 :</b> L'insuline est fabriquée par : A) Foie B) Pancréas C) Rate. Réponse : B</p>
+<p><b>Q4 :</b> Appendicite = douleur : A) En haut à gauche B) En bas à droite C) Partout. Réponse : B</p>
+<p><b>Q5 :</b> Gastro-entérite, le plus important : A) Antibiotique B) SRO + boire C) Jeûne. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°6 : LES REINS - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🫘 COURS N°6 : LES REINS</h1>
+<p style={{ textAlign: "center" }}>Module : Néphrologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire l'anatomie des reins et des voies urinaires</p>
+<p>2. Expliquer comment le rein fabrique l'urine, étape par étape : filtration, réabsorption, sécrétion</p>
+<p>3. Expliquer comment le rein contrôle la tension, l'eau, et les déchets</p>
+<p>4. Reconnaître les signes d'une infection urinaire, d'une colique néphrétique, d'une insuffisance rénale</p>
+<p>5. Interpréter une créatinine et une bandelette urinaire</p>
+<p>6. Répondre à un cas clinique de colique néphrétique</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>On a 2 reins, en forme de haricot, de 12 cm, en arrière du ventre. Ils filtrent 180 litres de sang par jour, pour fabriquer 1,5 litre d'urine. Ils enlèvent l'urée, la créatinine, l'excès de sel, l'excès d'eau. Ils contrôlent la tension. Ils fabriquent l'EPO pour les globules rouges et la vitamine D. Sans reins, on meurt en quelques jours, empoisonné par ses propres déchets. C'est pour ça que la dialyse existe.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Le rein est un filtre.</b> Le sang arrive par l'artère rénale, il est filtré dans les néphrons, les déchets partent dans l'urine, le sang propre repart par la veine rénale. L'urine part par l'uretère vers la vessie, puis par l'urètre vers l'extérieur.</p>
+<p>Il a 4 fonctions : filtrer les déchets, équilibrer l'eau et le sel, contrôler la tension, fabriquer des hormones (EPO, vitamine D).</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE</h2>
+<p><b>2.1 Le Rein :</b></p>
+<p>Enveloppe = capsule. À l'intérieur : Cortex (extérieur, avec les glomérules) + Médullaire (pyramides, avec les tubes) + Bassinet (collecte l'urine). 1 rein = 1 million de néphrons. 1 néphron = 1 glomérule + 1 tubule.</p>
+<p><b>2.2 Le Néphron - L'unité de filtration :</b></p>
+<p><b>- Glomérule :</b> Petite pelote de capillaires. C'est le filtre. Le sang passe, l'eau et les petits déchets passent, les grosses protéines et les globules rouges ne passent pas. Si protéines dans les urines = filtre cassé.</p>
+<p><b>- Tubule :</b> Long tube qui récupère l'eau, le sel, le glucose, et qui rejette les déchets. 99% de l'eau filtrée est récupérée, sinon on urinerait 180 litres par jour.</p>
+<p><b>2.3 Les Voies Urinaires :</b></p>
+<p><b>- Uretère :</b> Tube de 25 cm, rein vers vessie. Colique néphrétique = calcul bloqué dedans.</p>
+<p><b>- Vessie :</b> Poche de 500 ml, elle stocke l'urine.</p>
+<p><b>- Urètre :</b> Femme = 4 cm, court = infections plus fréquentes. Homme = 20 cm, long, passe dans la prostate.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - COMMENT ON FABRIQUE L'URINE, EN DÉTAIL</h2>
+<p><b>3.1 Filtration - Le Glomérule :</b></p>
+<p>Le sang arrive avec une pression. Le glomérule filtre 125 ml par minute, soit 180 litres par jour. Il laisse passer : eau, glucose, sel, urée, créatinine. Il bloque : globules rouges, globules blancs, protéines. Filtrat = urine primitive.</p>
+<p><b>3.2 Réabsorption - Le Tubule récupère :</b></p>
+<p>Dans le tube contourné proximal, on récupère 100% du glucose, 65% du sel et de l'eau, toutes les vitamines. Dans l'anse de Henlé, on récupère l'eau et le sel pour concentrer l'urine. Dans le tube distal, on règle le sel et le calcium selon les hormones. Sans cette réabsorption, on se déshydraterait en 1 heure.</p>
+<p><b>3.3 Sécrétion - Le Tubule rejette :</b></p>
+<p>Le tubule rejette dans l'urine : les médicaments, les poisons, l'excès de potassium, l'excès d'acide. C'est pour ça que les médicaments passent dans les urines.</p>
+<p><b>3.4 Le Contrôle de la Tension :</b></p>
+<p>Si tension basse, le rein libère la Rénine. Rénine -&gt; Angiotensine II = vaisseaux se resserrent + Aldostérone = rein garde le sel et l'eau = tension remonte. C'est le système Rénine-Angiotensine-Aldostérone. Les médicaments IEC (Coversyl) et ARA2 (Irbesartan) bloquent ce système.</p>
+<p><b>3.5 Le Contrôle de l'Eau :</b></p>
+<p>Si on manque d'eau, le cerveau libère l'ADH. ADH = rein garde l'eau = urine concentrée, jaune foncé. Si on boit beaucoup, pas d'ADH = urine claire, abondante.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Infection urinaire - Cystite :</b> Brûlures quand on urine + envie d'uriner tout le temps + urine trouble, qui sent mauvais + douleur en bas du ventre. Femme +++, car urètre court. Fièvre + douleur dans le dos = pyélonéphrite = infection montée au rein = plus grave.</p>
+<p><b>Colique néphrétique :</b> Douleur la plus forte, en coup de poignard, dans le dos, qui va vers l'aine, qui bouge, qui ne trouve pas de position. Le patient est agité, il marche, il ne reste pas couché. Souvent avec sang dans les urines + vomissements. Cause = calcul qui bloque l'uretère.</p>
+<p><b>Insuffisance rénale :</b> Fatigue, gonflement des jambes et du visage, urine peu ou pas, nausées, démangeaisons, essoufflement. Créatinine haute.</p>
+<p><b>Oedèmes :</b> Visage le matin = rein. Jambes le soir = coeur.</p>
+<p><b>Sang dans les urines (Hématurie) :</b> Urine rouge / rosée. Causes : calcul, infection, cancer, glomérulonéphrite. Toujours explorer.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Bandelette urinaire :</b> On trempe une bandelette dans l'urine. Elle montre : Leucocytes (infection), Nitrites (bactéries), Sang, Protéines, Glucose. Examen de 1 minute, très utile.</p>
+<p><b>Créatinine :</b> Déchet du muscle, filtré par le rein. Normale : Femme 45-90, Homme 60-110. Si créatinine monte = rein qui filtre moins. C'est le meilleur marqueur du rein.</p>
+<p><b>DFG - Débit de Filtration Glomérulaire :</b> Calculé à partir de la créatinine. Normal {'>'} 90. {'<'} 60 = insuffisance rénale chronique. {'<'} 15 = dialyse.</p>
+<p><b>Échographie rénale :</b> On voit taille des reins, calculs, dilatation. Reins petits = insuffisance chronique.</p>
+<p><b>Scanner :</b> Pour voir les calculs, la colique.</p>
+
+<h2>6. TRAITEMENT - SELON LA MALADIE</h2>
+<p><b>Infection urinaire simple :</b> Antibiotique (Fosfomycine 1 sachet) + boire 2L d'eau + ne pas se retenir. Si fièvre + dos = pyélonéphrite = hospitalisation + antibiotique IV.</p>
+<p><b>Colique néphrétique :</b> Anti-inflammatoire (Kétoprofène IV) = le meilleur anti-douleur pour colique + Spasfon + boire beaucoup + tamiser les urines pour récupérer le calcul + analyse du calcul. Si calcul {'>'} 6mm ou fièvre = urgence urologique.</p>
+<p><b>Insuffisance rénale chronique :</b> Régime sans sel, peu de protéines + traiter tension, diabète + IEC + éviter AINS (Ibuprofène détruit le rein) + dialyse si DFG {'<'} 15 + greffe si possible.</p>
+<p><b>Insuffisance rénale aiguë :</b> Trouver la cause : déshydratation = perfuser, obstacle = enlever, médicament = arrêter.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Pyélonéphrite non traitée = sepsis = mort.</p>
+<p>Colique non traitée + fièvre = pyélonéphrite obstructive = urgence vitale.</p>
+<p>Insuffisance rénale non traitée = potassium trop haut = arrêt cardiaque + eau dans les poumons = mort.</p>
+<p>HTA non traitée = détruit le rein. Rein détruit = HTA. C'est un cercle vicieux.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Monsieur Mehdi, 40 ans, se réveille à 3h du matin avec une douleur atroce dans le dos à droite, qui descend vers l'aine droite. Il ne trouve pas de position, il marche dans la chambre, il vomit. Il a déjà eu un calcul il y a 2 ans. À l'examen : douleur à la percussion du rein droit, pas de fièvre, bandelette : sang +++, leucocytes -.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ? Pourquoi ?</p>
+<p>Q2 : Quels examens tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Colique néphrétique droite.</b> Pourquoi ? Homme 40 ans + douleur en coup de poignard, dos vers aine, agité, vomissements + antécédent de calcul + sang dans les urines + pas de fièvre = calcul qui bloque l'uretère droit.</p>
+<p><b>R2 : Scanner abdominal sans injection (voit le calcul) + Créatinine + Bandelette + Ionogramme + CRP.</b></p>
+<p><b>R3 : Anti-inflammatoire Kétoprofène IV en premier (meilleur que paracétamol pour colique) + Spasfon + Perfusion + Boire + Tamiser urines. Si fièvre apparaît = urgence, il faut drainer le rein en urgence. Conseils : boire 2L/jour, moins de sel, moins de viande rouge.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ 2 reins, 1 million de néphrons par rein, filtrent 180L/jour pour 1,5L d'urine.</p>
+<p>✅ Glomérule = filtre, Tubule = récupère 99% de l'eau.</p>
+<p>✅ Créatinine haute = rein qui filtre mal. DFG {'<'} 60 = insuffisance rénale.</p>
+<p>✅ Colique = douleur dos vers aine, agité, sang dans urines. Traitement = AINS.</p>
+<p>✅ Cystite = brûlures + envie fréquente. Pyélonéphrite = fièvre + dos = plus grave.</p>
+<p>✅ AINS (Ibuprofène) détruisent le rein. Jamais chez insuffisant rénal.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le rein filtre par jour : A) 1,5L B) 180L C) 5L. Réponse : B</p>
+<p><b>Q2 :</b> L'unité de filtration est : A) Glomérule B) Vessie C) Uretère. Réponse : A</p>
+<p><b>Q3 :</b> Créatinine haute = : A) Rein qui va bien B) Rein qui filtre mal C) Infection. Réponse : B</p>
+<p><b>Q4 :</b> Colique néphrétique, meilleur anti-douleur : A) Paracétamol B) AINS C) Morphine seule. Réponse : B</p>
+<p><b>Q5 :</b> Urètre court chez : A) Homme B) Femme C) Pareil. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°7 : LE DIABÈTE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🍬 COURS N°7 : LE DIABÈTE</h1>
+<p style={{ textAlign: "center" }}>Module : Endocrinologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est le glucose et pourquoi le corps en a besoin</p>
+<p>2. Expliquer le rôle de l'insuline et du glucagon, en détail</p>
+<p>3. Différencier diabète type 1 et type 2</p>
+<p>4. Reconnaître les signes d'un diabète et d'une hypoglycémie</p>
+<p>5. Interpréter une glycémie et une HbA1c</p>
+<p>6. Répondre à un cas clinique de diabète</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le diabète touche 1 adulte sur 10 dans le monde, et 1 sur 5 en Tunisie. C'est la maladie chronique la plus fréquente. Elle ne fait pas mal au début, mais elle détruit en silence : les yeux, les reins, le coeur, les pieds. On peut vivre très bien avec un diabète bien suivi, et très mal avec un diabète négligé. Tout dépend de la compréhension.</p>
+<p>Dans ce cours, on va comprendre pourquoi le sucre monte, et comment on le fait baisser.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Le diabète = glycémie trop haute, en permanence.</b> Glycémie = taux de sucre (glucose) dans le sang. Normale à jeun : 0,70 à 1,10 g/l. Diabète si : glycémie à jeun {'>'}= 1,26 g/l deux fois, ou glycémie à n'importe quel moment {'>'}= 2 g/l + symptômes, ou HbA1c {'>'}= 6,5%.</p>
+<p>Ce n'est pas le sucre qu'on mange qui est le problème, c'est que le sucre ne rentre plus dans les cellules. Il reste dans le sang, il abîme les vaisseaux.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE PANCRÉAS</h2>
+<p>Le pancréas est derrière l'estomac. Il a des îlots de Langerhans, avec 2 types de cellules :</p>
+<p><b>- Cellules Bêta :</b> Fabriquent l'insuline. L'insuline est la clé qui ouvre la porte des cellules pour faire entrer le glucose. Sans insuline, le glucose reste dehors, dans le sang.</p>
+<p><b>- Cellules Alpha :</b> Fabriquent le glucagon. Le glucagon est l'inverse : il fait sortir le glucose du foie quand on manque de sucre, pour ne pas tomber en hypoglycémie.</p>
+<p>C'est un équilibre permanent : après manger, insuline monte, sucre baisse. Entre les repas, glucagon monte, sucre remonte.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Le trajet du glucose - Après un repas :</b></p>
+<p>Étape 1 : On mange du pain. Étape 2 : L'intestin coupe l'amidon en glucose. Étape 3 : Le glucose passe dans le sang, glycémie monte à 1,40. Étape 4 : Le pancréas détecte la montée, il libère de l'insuline. Étape 5 : L'insuline ouvre les cellules du muscle, du foie, de la graisse, le glucose entre, il est stocké en glycogène ou brûlé. Étape 6 : Glycémie redescend à 0,90. C'est normal.</p>
+<p><b>3.2 Diabète Type 1 - Le pancréas ne fabrique plus d'insuline :</b></p>
+<p>Maladie auto-immune : le corps détruit ses propres cellules Bêta. Il n'y a plus d'insuline du tout. Le glucose ne peut plus entrer. Il reste dans le sang, il monte à 3, 4, 5 g/l. Il passe dans les urines, il attire l'eau = on urine beaucoup, on a soif, on maigrit. Touche l'enfant et l'adolescent. Traitement = insuline à vie, obligatoire, sinon coma.</p>
+<p><b>3.3 Diabète Type 2 - L'insuline ne marche plus :</b></p>
+<p>90% des diabètes. Le pancréas fabrique de l'insuline, mais les cellules ne l'écoutent plus = insulinorésistance. Causes : surpoids, pas de sport, hérédité, âge. Au début, le pancréas fabrique plus d'insuline pour compenser, puis il s'épuise. Touche l'adulte après 40 ans, mais de plus en plus les jeunes. Traitement = régime + sport + Metformine + parfois insuline.</p>
+<p><b>3.4 Pourquoi le sucre trop haut abîme tout :</b></p>
+<p>Le glucose en excès se colle sur les protéines des vaisseaux = glycation. Les petits vaisseaux se bouchent : yeux (rétinopathie = cécité), reins (néphropathie = dialyse), nerfs (neuropathie = pieds insensibles). Les gros vaisseaux se bouchent aussi : coeur (infarctus), cerveau (AVC), jambes (amputation).</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Les 3 P du diabète - À connaître par coeur :</b> Polyurie (on urine beaucoup), Polydipsie (on a toujours soif), Polyphagie (on a toujours faim) + Amaigrissement. Si tu vois ça, pense diabète.</p>
+<p><b>Hypoglycémie - Sucre trop bas {'<'} 0,70 :</b> Sueurs froides, tremblements, faim, confusion, agressivité, puis coma. C'est une urgence. Causes : trop d'insuline, pas mangé, trop de sport. Le cerveau manque de sucre.</p>
+<p><b>Hyperglycémie - Sucre trop haut {'>'} 2,50 :</b> Soif intense, urine beaucoup, fatigue, vision floue, bouche sèche. Si + vomissements + haleine qui sent l'acétone + ventre douloureux = acidocétose = urgence vitale.</p>
+<p><b>Complications chroniques :</b> Yeux qui voient flou (rétinopathie), pieds qui ne sentent plus (neuropathie), plaie du pied qui ne guérit pas (pied diabétique), urine avec protéines (néphropathie).</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Glycémie à jeun :</b> Normale 0,70-1,10. Diabète si {'>'}= 1,26 deux fois.</p>
+<p><b>HbA1c - Hémoglobine glyquée :</b> L'examen le plus important pour le suivi. Elle montre la moyenne du sucre des 3 derniers mois. Normale {'<'} 5,7%. Diabète si {'>'}= 6,5%. Objectif chez diabétique : {'<'} 7%. C'est comme la mémoire du sucre.</p>
+<p><b>Bandelette urinaire :</b> Glucose dans les urines = glycémie {'>'} 1,80. Corps cétoniques = acidocétose.</p>
+<p><b>Bilan annuel du diabétique :</b> HbA1c tous les 3 mois + Fond d'oeil (yeux) + Créatinine + Urines (protéines) + Bilan lipides + Examen des pieds + ECG.</p>
+
+<h2>6. TRAITEMENT - SELON LE TYPE</h2>
+<p><b>Diabète Type 1 :</b> Insuline à vie, obligatoire. Schéma : Insuline lente le soir + Insuline rapide avant chaque repas + contrôle glycémie 4x/jour + ne jamais arrêter l'insuline même si on ne mange pas.</p>
+<p><b>Diabète Type 2 :</b> Étape 1 : Régime + Sport 30 min/jour + Perdre du poids. Étape 2 : Metformine (Glucophage). Étape 3 : Autres antidiabétiques + parfois insuline. Étape 4 : Suivi des complications.</p>
+<p><b>Règles d'or pour tous :</b> Ne jamais arrêter le traitement + manger équilibré + marcher tous les jours + surveiller les pieds tous les jours + arrêter tabac + contrôler tension et cholestérol.</p>
+<p><b>Hypoglycémie - Traitement :</b> Si conscient = Règle des 15 : 15g de sucre rapide (3 morceaux, 1 verre de jus), attendre 15 min, recontrôler. Si inconscient = jamais donner à boire = position latérale + injection de Glucagon + secours.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Acidocétose non traitée = coma = mort.</p>
+<p>Hypoglycémie sévère non traitée = coma = mort.</p>
+<p>Diabète mal équilibré 10 ans = cécité + dialyse + amputation + infarctus + AVC.</p>
+<p>Pied diabétique : petite plaie = infection = gangrène = amputation. C'est pour ça qu'on examine les pieds à chaque consultation.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Madame Leila, 52 ans, obèse, vient pour fatigue, soif intense, elle urine 10 fois par nuit, elle a perdu 5 kg en 2 mois sans régime. Elle a une mycose génitale qui ne guérit pas. Sa mère est diabétique. Glycémie à jeun : 1,80 g/l. HbA1c : 8,2%.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ? Pourquoi ?</p>
+<p>Q2 : Quels examens tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Diabète Type 2.</b> Pourquoi ? Femme 52 ans + obèse + antécédent familial + 3P (polyurie, polydipsie, amaigrissement) + mycose récidivante (le sucre nourrit les champignons) + glycémie 1,80 {'>'}= 1,26 + HbA1c 8,2% {'>'}= 6,5% = diabète type 2, car âge + obésité + pas de cétose.</p>
+<p><b>R2 : 2ème glycémie à jeun pour confirmer + HbA1c déjà faite + Bilan : Créatinine, Urines, Lipides, Fond d'oeil, ECG, Examen des pieds.</b></p>
+<p><b>R3 : Régime + Marche 30 min/jour + Perdre du poids + Metformine + Éducation : apprendre à surveiller glycémie, pieds, signes d'hypo/hyper + Revoir dans 3 mois avec HbA1c. Objectif HbA1c {'<'} 7%.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Glycémie normale à jeun 0,70-1,10. Diabète si {'>'}= 1,26 deux fois.</p>
+<p>✅ Insuline = fait baisser le sucre. Glucagon = fait monter le sucre.</p>
+<p>✅ Type 1 = pas d'insuline, enfant, insuline à vie. Type 2 = insuline ne marche plus, adulte, 90% des cas.</p>
+<p>✅ HbA1c = moyenne des 3 mois. Objectif {'<'} 7%.</p>
+<p>✅ 3P : Polyurie, Polydipsie, Polyphagie + amaigrissement.</p>
+<p>✅ Hypoglycémie {'<'} 0,70 = 15g sucre rapide. Si inconscient = jamais boire.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Glycémie normale à jeun : A) 0,70-1,10 B) 2-3 C) 0,10. Réponse : A</p>
+<p><b>Q2 :</b> Diabète type 1 = : A) Trop de sucre mangé B) Pas d'insuline, auto-immune C) Trop de sport. Réponse : B</p>
+<p><b>Q3 :</b> HbA1c montre la moyenne de : A) 1 jour B) 3 mois C) 1 an. Réponse : B</p>
+<p><b>Q4 :</b> Hypoglycémie = sucre : A) {'>'} 2 B) {'<'} 0,70 C) 1,10. Réponse : B</p>
+<p><b>Q5 :</b> Type 2, 1er traitement : A) Insuline direct B) Régime + sport + Metformine C) Rien. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°8 : LA TENSION - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>💓 COURS N°8 : LA TENSION</h1>
+<p style={{ textAlign: "center" }}>Module : Cardiologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la tension artérielle, systole et diastole</p>
+<p>2. Expliquer comment le corps contrôle la tension</p>
+<p>3. Différencier hypertension et hypotension</p>
+<p>4. Savoir prendre une tension correctement, sans erreur</p>
+<p>5. Reconnaître les signes d'une poussée de tension et d'une hypotension</p>
+<p>6. Répondre à un cas clinique d'hypertension</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>La tension, c'est la pression du sang sur les parois des artères. Si elle est trop haute, elle use les artères en silence, puis un jour : AVC, infarctus, insuffisance rénale. Si elle est trop basse, le cerveau manque de sang, on tombe. 1 adulte sur 3 a de l'hypertension, et la moitié ne le sait pas, car ça ne fait pas mal. C'est le tueur silencieux.</p>
+<p>Dans ce cours, on va comprendre pourquoi la tension monte, et comment la faire baisser pour la vie.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Tension artérielle = pression du sang dans les artères.</b> Elle s'exprime en 2 chiffres : 120/80.</p>
+<p><b>- Systolique (le 1er, 120) :</b> Pression quand le coeur se contracte et pousse le sang. C'est le maximum.</p>
+<p><b>- Diastolique (le 2ème, 80) :</b> Pression quand le coeur se relâche. C'est le minimum.</p>
+<p>Normale : 120/80. Hypertension si {'>'}= 140/90 à 2 consultations. Hypotension si {'<'} 90/60 + symptômes (vertiges, malaise).</p>
+<p>La tension dépend de 3 choses : le débit du coeur (combien il pompe), la résistance des vaisseaux (serrés ou ouverts), et le volume de sang (beaucoup d'eau et de sel = plus de pression).</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE CIRCUIT</h2>
+<p><b>Le Coeur :</b> La pompe. Plus il pompe fort, plus la tension monte.</p>
+<p><b>Les Artères :</b> Les tuyaux. Jeunes = souples, elles s'ouvrent. Âgées + cholestérol = rigides, elles ne s'ouvrent plus = tension monte. C'est l'athérosclérose.</p>
+<p><b>Les Reins :</b> Le chef du sel et de l'eau. S'ils gardent trop de sel et d'eau, le volume de sang augmente, la tension monte. S'ils libèrent la rénine, les vaisseaux se resserrent, la tension monte.</p>
+<p><b>Le Cerveau :</b> Il contrôle la tension par le système nerveux. Stress = adrénaline = coeur plus vite + vaisseaux resserrés = tension monte.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - COMMENT LE CORPS CONTRÔLE LA TENSION, EN DÉTAIL</h2>
+<p><b>3.1 Le Système Rénine-Angiotensine-Aldostérone :</b></p>
+<p>Si tension baisse, le rein libère la Rénine. Rénine transforme l'Angiotensinogène en Angiotensine I, puis en Angiotensine II. Angiotensine II = vaisseaux se resserrent très fort + Aldostérone libérée = rein garde sel et eau. Résultat : tension remonte. C'est le système le plus important. Les médicaments IEC (Coversyl) et ARA2 (Irbesartan) bloquent ce système.</p>
+<p><b>3.2 Le Système Nerveux :</b></p>
+<p>Si tension monte trop vite, des capteurs dans le cou (barorécepteurs) envoient un signal au cerveau : ralentir le coeur, ouvrir les vaisseaux. Si tension chute, inverse : accélérer le coeur, resserrer les vaisseaux. C'est un réflexe en secondes.</p>
+<p><b>3.3 Pourquoi l'Hypertension arrive :</b></p>
+<p>90% = essentielle, pas de cause unique : sel + surpoids + pas de sport + stress + hérédité + âge + tabac. 10% = secondaire : rein malade, thyroïde, pilule, médicaments. Avec le temps, les artères deviennent rigides, le coeur grossit pour pousser plus fort, puis il s'épuise.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Hypertension - Le tueur silencieux :</b> Souvent aucun signe pendant des années. Quand elle est très haute : maux de tête le matin, vertiges, bourdonnements d'oreilles, saignement de nez, vision floue. Poussée hypertensive = tension {'>'} 180/110 + symptômes = urgence.</p>
+<p><b>Hypotension :</b> Vertiges quand on se lève, malaise, vision noire, fatigue, mains froides. Causes : déshydratation, médicaments, hémorragie, grossesse.</p>
+<p><b>Comment prendre une tension correctement - Très important :</b> 1) Repos 5 min, assis, dos appuyé. 2) Bras sur table, à hauteur du coeur. 3) Ne pas parler, ne pas croiser les jambes. 4) Brassard adapté, pas sur vêtement épais. 5) Mesurer 2 fois, aux 2 bras la 1ère fois. 6) Ne pas prendre après café, tabac, sport, 30 min avant.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Tensiomètre :</b> Électronique au bras, plus fiable qu'au poignet. La moyenne de 3 mesures = la vraie tension.</p>
+<p><b>MAPA - Holter tensionnel :</b> Appareil qui mesure la tension toutes les 30 min pendant 24h. C'est l'examen de référence pour confirmer l'hypertension, car la tension monte chez le médecin (effet blouse blanche).</p>
+<p><b>Bilan de l'hypertendu :</b> Créatinine (reins), Glycémie (diabète), Lipides (cholestérol), ECG (coeur gros ?), Fond d'oeil (vaisseaux abîmés ?), Urines (protéines ?).</p>
+
+<h2>6. TRAITEMENT - POUR LA VIE</h2>
+<p><b>Hypertension - Règles de vie (aussi importantes que les médicaments) :</b> Moins de sel (moins de 5g/jour, pas de sel ajouté, pas de charcuterie), marcher 30 min/jour, perdre du poids, arrêter tabac, moins d'alcool, moins de stress.</p>
+<p><b>Médicaments - Ne jamais arrêter d'un coup :</b> IEC (Coversyl) + Diurétique (Hydrochlorothiazide) + Inhibiteur calcique (Amlodipine) + Bêtabloquant (Bisoprolol) + ARA2 (Irbesartan). Le médecin choisit selon le patient. On commence souvent par 1, puis 2, puis 3. Il faut prendre tous les jours, même si tension normale, car c'est le médicament qui la rend normale.</p>
+<p><b>Hypotension :</b> Boire beaucoup, se lever lentement, bas de contention, parfois médicaments. Si choc = perfusion + urgence.</p>
+<p><b>Poussée hypertensive :</b> Repos + recontrôler + si symptômes (douleur poitrine, trouble neuro) = urgences. Ne jamais faire baisser trop vite, sauf en réanimation.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>HTA non traitée 10 ans = AVC, infarctus, insuffisance cardiaque, insuffisance rénale (dialyse), cécité, démence.</p>
+<p>HTA chez femme enceinte = pré-éclampsie = danger pour mère et bébé.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Monsieur Ali, 55 ans, obèse, fumeur, vient pour maux de tête le matin depuis 2 mois, bourdonnements d'oreilles. Il mange très salé, il ne fait pas de sport. Son père est mort d'AVC à 60 ans. Tension au cabinet : 165/105, 2ème mesure 160/100. Pouls 85. Pas d'autre symptôme.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ? Pourquoi ?</p>
+<p>Q2 : Quels examens tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Hypertension artérielle grade 2.</b> Pourquoi ? Homme 55 ans + facteurs de risque (obésité, tabac, sel, hérédité) + maux de tête matin + bourdonnements + tension 165/105 et 160/100 à 2 mesures = HTA, car {'>'}= 140/90 deux fois.</p>
+<p><b>R2 : MAPA pour confirmer + Bilan : Créatinine, Glycémie, HbA1c, Lipides, ECG, Fond d'oeil, Urines + Mesure aux 2 bras + Poids, IMC.</b></p>
+<p><b>R3 : Règles de vie : moins de sel, marche 30 min/jour, arrêter tabac, perdre du poids + Médicament : IEC ou Inhibiteur calcique + Recontrôle dans 1 mois. Objectif tension {'<'} 140/90. Expliquer : traitement à vie, ne pas arrêter quand tension normale.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Tension normale 120/80. HTA si {'>'}= 140/90 deux fois.</p>
+<p>✅ Systolique = coeur se contracte. Diastolique = coeur se relâche.</p>
+<p>✅ HTA = tueur silencieux, souvent aucun signe.</p>
+<p>✅ Sel + surpoids + tabac + pas de sport = HTA.</p>
+<p>✅ Traitement = règles de vie + médicaments à vie, ne jamais arrêter.</p>
+<p>✅ MAPA = examen de référence, 24h.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Tension normale : A) 160/100 B) 120/80 C) 90/60. Réponse : B</p>
+<p><b>Q2 :</b> HTA si : A) {'>'}= 140/90 deux fois B) 120/80 une fois C) 100/70. Réponse : A</p>
+<p><b>Q3 :</b> Systolique = : A) Coeur se relâche B) Coeur se contracte C) Repos. Réponse : B</p>
+<p><b>Q4 :</b> Le sel fait : A) Baisser tension B) Monter tension C) Rien. Réponse : B</p>
+<p><b>Q5 :</b> Traitement HTA : A) 1 semaine B) À vie C) Quand on y pense. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°9 : LES INFECTIONS - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🦠 COURS N°9 : LES INFECTIONS</h1>
+<p style={{ textAlign: "center" }}>Module : Infectiologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Différencier virus, bactérie, parasite, champignon</p>
+<p>2. Expliquer comment le corps se défend : fièvre, globules blancs, anticorps</p>
+<p>3. Expliquer pourquoi on donne un antibiotique pour bactérie et pas pour virus</p>
+<p>4. Reconnaître les signes d'une infection grave : sepsis</p>
+<p>5. Expliquer la résistance aux antibiotiques</p>
+<p>6. Répondre à un cas clinique de pneumonie infectieuse</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>On vit entouré de microbes : 1 000 milliards de bactéries sur notre peau et dans notre intestin. La plupart sont gentilles, elles nous protègent. Quelques-unes sont méchantes, elles nous rendent malades. La fièvre, c'est le corps qui se bat. L'antibiotique, c'est une aide, mais si on l'utilise mal, les bactéries deviennent résistantes et on n'a plus d'arme.</p>
+<p>Dans ce cours, on va comprendre qui nous attaque, et comment on se défend.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Infection = un microbe entre dans le corps, se multiplie, et provoque des signes.</b> Il ne faut pas confondre : Colonisation = microbe présent mais pas de signe, pas de traitement. Infection = microbe + signes = traitement. Contamination = microbe sur un objet, pas dans le corps.</p>
+<p>Les 4 types de microbes :</p>
+<p><b>- Virus :</b> Très petit, il vit dans la cellule. Ex : grippe, VIH, COVID, rougeole. Pas d'antibiotique.</p>
+<p><b>- Bactérie :</b> Plus grosse, elle vit seule. Ex : streptocoque (angine), E.coli (infection urinaire), pneumocoque (pneumonie). Antibiotique.</p>
+<p><b>- Parasite :</b> Ex : paludisme (Plasmodium), amibe. Antiparasitaire.</p>
+<p><b>- Champignon :</b> Ex : Candida (mycose), Aspergillus. Antifongique.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LES DÉFENSES</h2>
+<p><b>2.1 Les Barrières :</b> Peau (imperméable), Mucus du nez (attrape), Acide de l'estomac (tue), Larmes (lysozyme).</p>
+<p><b>2.2 L'Immunité Innée - La première ligne :</b></p>
+<p>Neutrophiles = mangent les bactéries. Macrophages = mangent et alertent. Fièvre = le corps monte la température pour tuer les microbes qui n'aiment pas le chaud et pour accélérer les défenses.</p>
+<p><b>2.3 L'Immunité Adaptative - La mémoire :</b></p>
+<p>Lymphocytes B = fabriquent les anticorps, spécifiques pour chaque microbe. Lymphocytes T = tuent les cellules infectées. Après une infection, on garde des cellules mémoire : si le même microbe revient, on se défend plus vite. C'est le principe du vaccin.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - COMMENT UNE INFECTION SE DÉVELOPPE, EN DÉTAIL</h2>
+<p><b>3.1 Les Étapes :</b></p>
+<p>Étape 1 : Contamination = microbe arrive. Étape 2 : Colonisation = il s'installe. Étape 3 : Invasion = il passe la barrière. Étape 4 : Multiplication = il se multiplie. Étape 5 : Réponse du corps = fièvre, globules blancs, inflammation. Étape 6 : Guérison ou aggravation.</p>
+<p><b>3.2 La Fièvre - Pourquoi on a chaud :</b></p>
+<p>Les microbes libèrent des pyrogènes. Les pyrogènes vont dans le cerveau, dans l'hypothalamus, le thermostat monte de 37° à 39°. Le corps frissonne pour produire de la chaleur. La fièvre n'est pas la maladie, c'est la défense. On ne traite la fièvre que si elle est mal supportée ou {'>'} 40°.</p>
+<p><b>3.3 Le Sepsis - Quand l'infection devient générale :</b></p>
+<p>Le microbe passe dans le sang = bactériémie. Le corps réagit trop fort = inflammation partout = vaisseaux se dilatent, tension chute, organes manquent de sang = choc septique. Signes : fièvre + pouls rapide + respiration rapide + confusion + tension basse + marbrures. C'est une urgence vitale.</p>
+<p><b>3.4 La Résistance aux Antibiotiques :</b></p>
+<p>Si on donne un antibiotique pour un virus, il ne sert à rien, mais il tue les bonnes bactéries et il sélectionne les résistantes. Si on arrête l'antibiotique trop tôt, les plus fortes survivent et deviennent résistantes. Résultat : plus aucun antibiotique ne marche. C'est pour ça qu'on ne donne un antibiotique que si on est sûr que c'est une bactérie, et qu'on finit le traitement.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Signes généraux d'infection :</b> Fièvre + frissons + fatigue + courbatures + maux de tête + perte d'appétit + sueurs la nuit.</p>
+<p><b>Signes locaux :</b> Rougeur + Chaleur + Gonflement + Douleur = les 4 signes de l'inflammation. Ex : angine = gorge rouge + douleur quand on avale. Infection urinaire = brûlures. Pneumonie = toux + crépitants.</p>
+<p><b>Signes de gravité - Sepsis :</b> Fièvre {'>'} 38,5° ou {'<'} 36° + Pouls {'>'} 100 + Respiration {'>'} 22 + Confusion + Tension basse + Marbrures + Urine peu. Si 2 de ces signes + infection = sepsis = urgences.</p>
+<p><b>Virus ou Bactérie ? :</b> Virus = début progressif, écoulement clair, toux sèche, pas de pus, globules blancs normaux. Bactérie = début brutal, pus jaune/vert, fièvre haute, globules blancs hauts, CRP haute.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>NFS :</b> Globules blancs hauts = infection bactérienne. Lymphocytes hauts = virus. Neutrophiles hauts = bactérie.</p>
+<p><b>CRP :</b> Protéine de l'inflammation. Normale {'<'} 5. Virus = 10-40. Bactérie = 80-200. C'est l'examen qui aide à décider antibiotique ou pas.</p>
+<p><b>ECBU - Examen des urines :</b> Pour infection urinaire, on trouve la bactérie et on teste quel antibiotique la tue.</p>
+<p><b>ECBC - Examen des crachats :</b> Pour pneumonie.</p>
+<p><b>Hémoculture :</b> Prise de sang dans une bouteille pour trouver la bactérie dans le sang, en cas de sepsis.</p>
+<p><b>Test rapide :</b> Angine = test strepto en 5 min. Paludisme = TDR en 15 min. Grippe / COVID = test nasal.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Virus :</b> Repos + eau + paracétamol + temps. Pas d'antibiotique. Le corps guérit seul en 5-7 jours. Antiviral seulement pour certains virus (VIH, herpès).</p>
+<p><b>Bactérie :</b> Antibiotique adapté + finir le traitement jusqu'au bout + ne pas partager. Ex : Angine bactérienne = Amoxicilline 6 jours. Infection urinaire = Fosfomycine. Pneumonie = Amoxicilline.</p>
+<p><b>Parasite :</b> Paludisme = Artemether-Lumefantrine (Coartem) 3 jours. Amibe = Métronidazole.</p>
+<p><b>Champignon :</b> Mycose = Fluconazole ou crème antifongique.</p>
+<p><b>Prévention :</b> Se laver les mains + Vaccins + Eau propre + Moustiquaire pour paludisme + Ne pas prendre d'antibiotique sans ordonnance.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Infection non traitée = abcès = sepsis = choc septique = mort.</p>
+<p>Antibiotique mal utilisé = résistance = plus aucun traitement ne marche.</p>
+<p>Paludisme non traité = anémie + coma = mort, surtout chez l'enfant.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Enfant Yasmine, 6 ans, vient pour fièvre 39,5° depuis 2 jours, toux, mal de gorge, ganglions dans le cou, amygdales rouges avec des points blancs. Elle mange peu. Test strepto : positif. CRP : 90. NFS : globules blancs 14 000, neutrophiles hauts.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Virus ou bactérie ? Pourquoi ?</p>
+<p>Q2 : Quel est le diagnostic ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Bactérie.</b> Pourquoi ? Fièvre haute + points blancs (pus) + ganglions + CRP 90 haute + neutrophiles hauts + test strepto positif = bactérie, pas virus.</p>
+<p><b>R2 : Angine bactérienne à streptocoque.</b></p>
+<p><b>R3 : Amoxicilline 6 jours, à finir jusqu'au bout + Paracétamol pour fièvre + Boire beaucoup + Repos + Recontrôle si fièvre persiste après 48h. Expliquer aux parents : pas d'antibiotique pour un simple rhume, mais ici c'est bactérien, il faut le traiter pour éviter rhumatisme articulaire aigu.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Virus = pas d'antibiotique. Bactérie = antibiotique.</p>
+<p>✅ Fièvre = défense, pas maladie.</p>
+<p>✅ CRP {'<'} 5 normal, 80-200 = bactérie.</p>
+<p>✅ Sepsis = fièvre + pouls rapide + respiration rapide + confusion = urgence.</p>
+<p>✅ Finir l'antibiotique jusqu'au bout, sinon résistance.</p>
+<p>✅ Se laver les mains = 1ère prévention.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Grippe = : A) Bactérie B) Virus C) Parasite. Réponse : B</p>
+<p><b>Q2 :</b> Antibiotique pour : A) Virus B) Bactérie C) Les deux. Réponse : B</p>
+<p><b>Q3 :</b> CRP 120 = : A) Virus B) Bactérie C) Normal. Réponse : B</p>
+<p><b>Q4 :</b> Sepsis = : A) Petite infection B) Infection générale grave C) Allergie. Réponse : B</p>
+<p><b>Q5 :</b> Résistance = : A) Bactérie qui ne répond plus B) Fièvre C) Allergie. Réponse : A</p>
+</div>
+
+{/* ============ COURS N°10 : LES MÉDICAMENTS - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>💊 COURS N°10 : LES MÉDICAMENTS</h1>
+<p style={{ textAlign: "center" }}>Module : Pharmacologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est un médicament et comment il voyage dans le corps</p>
+<p>2. Expliquer les 4 étapes : absorption, distribution, métabolisme, élimination</p>
+<p>3. Différencier les 5 grandes familles : antibiotiques, antalgiques, anti-inflammatoires, antihypertenseurs, antidiabétiques</p>
+<p>4. Expliquer ce qu'est un effet secondaire et une interaction</p>
+<p>5. Savoir lire une ordonnance</p>
+<p>6. Répondre à un cas clinique d'intoxication au paracétamol</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un médicament, c'est un poison qui soigne à petite dose et qui tue à grande dose. Le paracétamol soigne la fièvre à 1g, mais il détruit le foie à 10g. La différence entre un médicament et un poison, c'est la dose. C'est pour ça qu'il faut comprendre comment il voyage, comment il agit, et comment il sort.</p>
+<p>Dans ce cours, on va suivre un comprimé de paracétamol, de la bouche jusqu'aux toilettes.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Un médicament = une substance qui modifie le fonctionnement du corps pour soigner.</b> Il a un nom chimique (DCI : paracétamol) et un nom commercial (Doliprane, Efferalgan). Il a une dose, une voie (orale, IV, IM), une durée, des indications (quand on le donne), des contre-indications (quand on ne le donne pas), des effets secondaires, et des interactions.</p>
+<p><b>Pharmacocinétique = ce que le corps fait au médicament.</b> Pharmacodynamie = ce que le médicament fait au corps.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE VOYAGE DU MÉDICAMENT</h2>
+<p><b>2.1 Absorption - Le médicament entre :</b></p>
+<p>Voie orale = dans l'estomac puis l'intestin, puis le sang. Elle est lente (30-60 min), mais facile. Voie IV = directement dans le sang, immédiate. Voie IM = dans le muscle, 15-30 min. Voie sublinguale = sous la langue, rapide, pour l'urgence (Trinitrine).</p>
+<p><b>2.2 Distribution - Le médicament voyage :</b></p>
+<p>Dans le sang, il se fixe sur l'albumine (protéine). Seule la partie libre agit. Il va dans les organes : foie, rein, cerveau. Certains ne passent pas dans le cerveau (barrière hémato-encéphalique).</p>
+<p><b>2.3 Métabolisme - Le foie transforme :</b></p>
+<p>Le foie transforme le médicament en métabolite, souvent inactif, pour le rendre éliminable. C'est le cytochrome P450. Si le foie est malade, le médicament s'accumule = surdosage.</p>
+<p><b>2.4 Élimination - Le médicament sort :</b></p>
+<p>90% par les reins, dans les urines. 10% par le foie, dans les selles. Si les reins sont malades, le médicament s'accumule = il faut baisser la dose. C'est la demi-vie : temps pour éliminer la moitié. Paracétamol demi-vie = 2h. Amoxicilline = 1h.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - LES 5 GRANDES FAMILLES, EN DÉTAIL</h2>
+<p><b>3.1 Antalgiques - Contre la douleur :</b></p>
+<p>Palier 1 : Paracétamol (Doliprane) + AINS (Ibuprofène). Palier 2 : Codéine + Tramadol. Palier 3 : Morphine. Paracétamol = bloque la douleur et la fièvre dans le cerveau, pas d'effet anti-inflammatoire. Dose max 4g/jour, 3g si foie malade.</p>
+<p><b>3.2 Anti-inflammatoires - Contre l'inflammation :</b></p>
+<p>AINS = Ibuprofène, Diclofénac. Ils bloquent la COX, qui fabrique les prostaglandines (qui font mal et qui font gonfler). Effets : douleur -, fièvre -, inflammation -. Mais effets secondaires : ulcère, rein, saignement. Jamais à jeun, jamais si rein malade, jamais si grossesse.</p>
+<p><b>3.3 Antibiotiques - Contre les bactéries :</b></p>
+<p>Ils tuent les bactéries ou les empêchent de se multiplier. Amoxicilline = détruit la paroi. Ils ne marchent pas sur les virus. Il faut finir le traitement.</p>
+<p><b>3.4 Antihypertenseurs - Contre la tension :</b></p>
+<p>IEC (Coversyl) = bloque l'angiotensine. Diurétiques = enlèvent l'eau. Inhibiteurs calciques (Amlodipine) = ouvrent les vaisseaux. Bêtabloquants (Bisoprolol) = ralentissent le coeur.</p>
+<p><b>3.5 Antidiabétiques - Contre le diabète :</b></p>
+<p>Metformine = fait baisser la production de sucre par le foie. Insuline = fait entrer le sucre dans les cellules. Sulfamides = forcent le pancréas à fabriquer plus d'insuline.</p>
+<h2>4. SIGNES CLINIQUES - EFFETS SECONDAIRES ET ALLERGIE</h2>
+<p><b>Effet secondaire :</b> Tout effet non voulu. Ex : Amoxicilline = diarrhée. Metformine = nausées. Amlodipine = oedème des pieds. Il faut toujours demander au patient : as-tu eu un effet bizarre depuis le nouveau médicament ?</p>
+<p><b>Allergie :</b> Urticaire (boutons qui grattent) + gonflement des lèvres + difficulté à respirer + tension qui chute = anaphylaxie = urgence. Allergie à la pénicilline = ne jamais redonner de pénicilline, on met un bracelet.</p>
+<p><b>Interaction :</b> 2 médicaments qui se gênent. Ex : Ibuprofène + Sintrom = saignement. Alcool + Paracétamol = foie détruit. Pamplemousse + Statine = surdosage. Toujours dire au médecin tous les médicaments qu'on prend.</p>
+<p><b>Surdosage :</b> Paracétamol {'>'} 10g = foie détruit en 24-48h, sans douleur au début. C'est traître. Fer chez l'enfant = mortel.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Dosage du médicament :</b> On mesure le taux dans le sang. Ex : Digoxine, Anti-épileptiques. Si trop haut = toxicité, si trop bas = inefficace.</p>
+<p><b>Bilan hépatique :</b> Transaminases (ASAT, ALAT) montent si le foie est abîmé par un médicament.</p>
+<p><b>Bilan rénal :</b> Créatinine monte si le rein est abîmé.</p>
+<p><b>INR :</b> Pour le Sintrom. Cible 2-3. Si INR {'>'} 5 = risque de saignement. Si INR {'<'} 2 = risque de caillot.</p>
+
+<h2>6. TRAITEMENT - LES RÈGLES D'OR</h2>
+<p><b>Les 5 Bons :</b> Bon médicament, Bonne dose, Bonne voie, Bon moment, Bon patient. Si un des 5 est faux, ne pas donner.</p>
+<p><b>Paracétamol :</b> 1g toutes les 6h, max 4g/jour, 3g si foie malade ou alcoolique. Ne jamais dépasser.</p>
+<p><b>Ibuprofène :</b> Après manger, avec un verre d'eau, max 1200 mg/jour en automédication. Jamais si rein malade, ulcère, grossesse 3ème trimestre.</p>
+<p><b>Antibiotique :</b> À heure fixe, finir le traitement, ne pas donner à un autre.</p>
+<p><b>Intoxication :</b> Appeler centre antipoison + aller aux urgences + apporter la boîte + ne pas faire vomir sauf si médecin le dit. Antidote du paracétamol = N-acétylcystéine, à donner dans les 8h.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Paracétamol en surdosage = insuffisance hépatique = greffe ou mort.</p>
+<p>AINS + déshydratation = insuffisance rénale aiguë.</p>
+<p>Antibiotique mal pris = résistance.</p>
+<p>Arrêt brutal de bêtabloquant = infarctus.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Mademoiselle Ines, 19 ans, vient aux urgences car elle a pris 12 comprimés de Paracétamol 1g il y a 2h, après une dispute. Elle dit qu'elle ne voulait pas mourir, elle voulait juste dormir. Elle n'a aucun symptôme, elle se sent bien. Elle n'a pas d'antécédent.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quelle est la dose prise ? Est-ce dangereux ? Pourquoi ?</p>
+<p>Q2 : Quels examens tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : 12g de paracétamol. Oui, très dangereux.</b> Pourquoi ? Dose toxique = {'>'} 10g ou {'>'} 150 mg/kg. 12g = foie saturé, il fabrique un métabolite toxique (NAPQI) qui détruit le foie. Le piège : pas de symptômes pendant 24h, puis vomissements, puis insuffisance hépatique à 48-72h.</p>
+<p><b>R2 : Dosage du paracétamol dans le sang + Bilan hépatique + Bilan rénal + Glycémie + Psychiatrie (évaluation du risque suicidaire, ne jamais laisser repartir seule).</b></p>
+<p><b>R3 : Urgences + N-acétylcystéine (antidote) le plus vite, dans les 8h = il sauve le foie + Perfusion + Surveillance + Entretien psychiatrique + Hospitalisation. Ne jamais dire : tu n'as rien, rentre chez toi.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Médicament = poison qui soigne à petite dose.</p>
+<p>✅ 4 étapes : Absorption, Distribution, Métabolisme (foie), Élimination (rein).</p>
+<p>✅ Paracétamol max 4g/jour, 3g si foie malade.</p>
+<p>✅ AINS = ulcère + rein + saignement. Jamais à jeun.</p>
+<p>✅ Antibiotique = finir le traitement, jamais pour virus.</p>
+<p>✅ 5 Bons : Bon médicament, dose, voie, moment, patient.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le foie fait : A) Absorption B) Métabolisme C) Distribution. Réponse : B</p>
+<p><b>Q2 :</b> Le rein fait : A) Élimination B) Métabolisme C) Absorption. Réponse : A</p>
+<p><b>Q3 :</b> Paracétamol max / jour : A) 10g B) 4g C) 1g. Réponse : B</p>
+<p><b>Q4 :</b> AINS = : A) Paracétamol B) Ibuprofène C) Amoxicilline. Réponse : B</p>
+<p><b>Q5 :</b> Antidote paracétamol : A) N-acétylcystéine B) Vitamine C C) Charbon seul. Réponse : A</p>
+</div>
+
+{/* ============ COURS N°11 : LA GROSSESSE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🤰 COURS N°11 : LA GROSSESSE</h1>
+<p style={{ textAlign: "center" }}>Module : Gynécologie-Obstétrique | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer la fécondation et les 3 trimestres de la grossesse</p>
+<p>2. Expliquer les modifications du corps de la femme enceinte</p>
+<p>3. Reconnaître les signes de grossesse et calculer le terme</p>
+<p>4. Lister les examens de suivi d'une grossesse normale</p>
+<p>5. Reconnaître les signes d'urgence : saignement, pré-éclampsie, rupture</p>
+<p>6. Répondre à un cas clinique de pré-éclampsie</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>La grossesse dure 40 semaines, 9 mois, 280 jours. C'est un état normal, pas une maladie, mais il faut le surveiller, car 15% des grossesses ont une complication. Le but du suivi : une maman en bonne santé et un bébé en bonne santé. Deux vies à protéger.</p>
+<p>Dans ce cours, on va suivre une grossesse, mois par mois, de la fécondation à l'accouchement.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Grossesse = développement d'un embryon puis d'un foetus dans l'utérus.</b> Elle commence à la fécondation : un spermatozoïde rencontre un ovule dans la trompe, ils fusionnent, ils forment un oeuf. L'oeuf descend et s'implante dans l'utérus à J7 : c'est la nidation. Il devient embryon (0 à 8 semaines), puis foetus (9 semaines à naissance).</p>
+<p>On calcule en semaines d'aménorrhée (SA) : à partir du 1er jour des dernières règles. Terme = 40 SA. Accouchement prématuré si {'<'} 37 SA. Post-terme si {'>'} 42 SA.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE</h2>
+<p><b>2.1 L'Utérus :</b> Muscle de 70g, il passe à 1 100g à terme. Il s'agrandit pour le bébé. Après l'accouchement, il se rétracte.</p>
+<p><b>2.2 Le Placenta :</b> Organe de 500g, il se forme au début de la grossesse. Il est l'échangeur : il apporte O2 et nutriments au bébé, il enlève CO2 et déchets. Il fabrique les hormones de la grossesse (hCG, progestérone). Sans placenta, pas de bébé.</p>
+<p><b>2.3 Le Liquide Amniotique :</b> 800 ml à terme. Il protège le bébé des chocs, il le garde à température, il lui permet de bouger et d'avaler. Si trop peu = souffrance. Si trop = malformation.</p>
+<p><b>2.4 Le Cordon Ombilical :</b> 50 cm, 2 artères + 1 veine. La veine apporte le bon sang, les artères ramènent les déchets.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - LES 3 TRIMESTRES, EN DÉTAIL</h2>
+<p><b>3.1 1er Trimestre - 0 à 14 SA - La formation :</b></p>
+<p>Tous les organes se forment. C'est la période la plus fragile. Signes : retard de règles, nausées, vomissements, seins douloureux, fatigue, envie d'uriner. Risques : fausse couche (10-15%), grossesse extra-utérine. Il faut : acide folique, pas d'alcool, pas de tabac, pas de médicaments sans avis.</p>
+<p><b>3.2 2ème Trimestre - 15 à 28 SA - Le bien-être :</b></p>
+<p>Les nausées passent. Le ventre s'arrondit. On sent le bébé bouger à 20 SA. On fait l'échographie morphologique à 22 SA pour vérifier tous les organes. Risques : diabète gestationnel, anémie.</p>
+<p><b>3.3 3ème Trimestre - 29 à 40 SA - La préparation :</b></p>
+<p>Le bébé grossit, il prend 200g par semaine. La maman a mal au dos, essoufflement, oedèmes, brûlures d'estomac, envie d'uriner. Le col se prépare. Risques : pré-éclampsie, retard de croissance, accouchement prématuré.</p>
+<p><b>3.4 Les Modifications du corps :</b></p>
+<p>Coeur bat plus vite (+15), volume de sang +40%, reins filtrent plus, respiration plus rapide, utérus pousse les autres organes, ligaments se relâchent. C'est normal, mais il faut surveiller.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Signes de grossesse :</b> Retard de règles + nausées + seins tendus + fatigue + envie d'uriner + test urinaire positif + échographie avec sac gestationnel. Test sanguin hCG = le plus fiable.</p>
+<p><b>Signes d'urgence - Aller aux urgences immédiatement :</b> Saignement vaginal + douleurs fortes = fausse couche ou grossesse extra-utérine. Maux de tête + vision floue + oedèmes + tension haute = pré-éclampsie. Perte de liquide = rupture de la poche des eaux. Bébé ne bouge plus = souffrance foetale. Fièvre + brûlures urinaires = infection.</p>
+<p><b>Pré-éclampsie - À connaître par coeur :</b> Après 20 SA, Tension {'>'}= 140/90 + Protéines dans les urines + Oedèmes + Maux de tête + Vision floue. C'est une urgence, ça peut devenir éclampsie (convulsions) = mort mère et bébé.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Échographies :</b> 3 obligatoires. 12 SA = datation + trisomie. 22 SA = morphologique, tous les organes. 32 SA = croissance + position + placenta.</p>
+<p><b>Bilan sanguin :</b> Groupe sanguin + Rhésus (si Rhésus - , injection anti-D) + Glycémie (diabète gestationnel) + Sérologies (toxoplasmose, rubéole, syphilis, VIH, hépatite B) + NFS (anémie).</p>
+<p><b>Tension + Urines :</b> À chaque consultation, tension + protéines dans les urines pour dépister la pré-éclampsie.</p>
+<p><b>Monitoring :</b> Enregistrement du coeur du bébé. Normal 110-160 battements/min.</p>
+
+<h2>6. TRAITEMENT - SUIVI D'UNE GROSSESSE NORMALE</h2>
+<p><b>Alimentation :</b> Acide folique 3 mois avant et 1er trimestre (évite spina bifida) + Fer si anémie + Pas d'alcool + Pas de tabac + Pas de viande crue si toxoplasmose négative + Laver légumes.</p>
+<p><b>Consultations :</b> 1 par mois + 3 échographies + préparation à l'accouchement.</p>
+<p><b>Pré-éclampsie :</b> Hospitalisation + Repos + Traitement tension + Sulfate de magnésium si convulsions + Déclenchement si grave. Le seul vrai traitement = accouchement.</p>
+<p><b>Diabète gestationnel :</b> Régime + contrôle glycémie + parfois insuline. Il disparaît souvent après accouchement, mais il faut surveiller.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Grossesse extra-utérine non traitée = rupture de trompe = hémorragie = mort.</p>
+<p>Pré-éclampsie non traitée = éclampsie = convulsions = mort mère et bébé.</p>
+<p>Diabète gestationnel non traité = gros bébé = accouchement difficile + détresse respiratoire.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Madame Mariem, 30 ans, enceinte de 34 SA, vient pour maux de tête depuis 2 jours, vision floue, oedèmes des jambes et du visage. Tension : 160/105, 2ème mesure 155/100. Bandelette urinaire : protéines +++. Elle n'a pas eu de suivi régulier.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ? Pourquoi ?</p>
+<p>Q2 : Quels examens tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Pré-éclampsie sévère.</b> Pourquoi ? 34 SA + tension {'>'}= 140/90 deux fois + protéines +++ + oedèmes + maux de tête + vision floue = pré-éclampsie sévère. C'est une urgence vitale.</p>
+<p><b>R2 : Hospitalisation immédiate + Tension + Bandelette + Bilan : NFS, Plaquettes, Créatinine, Bilan hépatique, Protéinurie 24h + Échographie + Monitoring du bébé.</b></p>
+<p><b>R3 : Hospitalisation en maternité niveau 3 + Repos + Antihypertenseur + Sulfate de magnésium pour prévenir convulsions + Corticoïdes pour maturer poumons du bébé + Déclenchement si 34 SA et sévère, car le seul traitement définitif = accouchement. Ne jamais laisser repartir chez elle.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Grossesse = 40 SA, 280 jours. Prématuré si {'<'} 37 SA.</p>
+<p>✅ Placenta = échangeur, 500g. Liquide amniotique = 800 ml.</p>
+<p>✅ Acide folique = évite spina bifida.</p>
+<p>✅ Pré-éclampsie = tension {'>'}= 140/90 + protéines + oedèmes après 20 SA = urgence.</p>
+<p>✅ Saignement + douleurs = urgence, penser grossesse extra-utérine.</p>
+<p>✅ Tension + urines à chaque consultation.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Grossesse normale dure : A) 30 SA B) 40 SA C) 50 SA. Réponse : B</p>
+<p><b>Q2 :</b> Le placenta sert à : A) Rien B) Échanger O2 et nutriments C) Faire bouger bébé. Réponse : B</p>
+<p><b>Q3 :</b> Pré-éclampsie = : A) Tension basse B) Tension haute + protéines C) Diabète. Réponse : B</p>
+<p><b>Q4 :</b> Acide folique évite : A) Diabète B) Spina bifida C) Pré-éclampsie. Réponse : B</p>
+<p><b>Q5 :</b> Bébé ne bouge plus = : A) Normal B) Urgence, souffrance foetale C) Il dort. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°12 : L'ENFANT - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>👶 COURS N°12 : L'ENFANT</h1>
+<p style={{ textAlign: "center" }}>Module : Pédiatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer la croissance et le développement d'un enfant, de 0 à 5 ans</p>
+<p>2. Expliquer les différences entre un enfant et un adulte : ce n'est pas un petit adulte</p>
+<p>3. Reconnaître les signes d'une déshydratation chez le bébé</p>
+<p>4. Savoir prendre les constantes d'un enfant selon l'âge</p>
+<p>5. Reconnaître les urgences pédiatriques : fièvre, convulsions, gastro</p>
+<p>6. Répondre à un cas clinique de gastro-entérite chez le nourrisson</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un enfant, ce n'est pas un petit adulte. Son coeur bat plus vite, il respire plus vite, il se déshydrate 3 fois plus vite, ses doses de médicaments sont au poids. Une fièvre à 39° chez un adulte, c'est banal. Chez un bébé de 1 mois, c'est une urgence. Une diarrhée chez un adulte, c'est ennuyeux. Chez un bébé, ça peut tuer en 12 heures.</p>
+<p>Dans ce cours, on va apprendre à ne jamais sous-estimer un enfant malade.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Pédiatrie = médecine de l'enfant, de la naissance à 18 ans.</b> On divise en : Nouveau-né (0-28 jours), Nourrisson (1 mois - 2 ans), Petit enfant (2-5 ans), Grand enfant (5-12 ans), Adolescent (12-18 ans). Chaque âge a ses maladies, ses doses, ses constantes.</p>
+<p>Le principe : plus l'enfant est petit, plus il est fragile. Un nouveau-né a 75% d'eau dans son corps, un adulte 60%. Il perd de l'eau plus vite.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - L'ENFANT VS L'ADULTE</h2>
+<p><b>2.1 La Tête :</b> Grosse, 1/4 du corps à la naissance, contre 1/7 chez l'adulte. Fontanelle ouverte jusqu'à 18 mois. Si fontanelle bombée + fièvre = méningite. Si fontanelle creusée = déshydratation.</p>
+<p><b>2.2 La Respiration :</b> Le bébé respire par le nez, pas par la bouche. Si nez bouché, il ne peut pas téter. Les bronches sont petites, elles se bouchent vite = bronchiolite.</p>
+<p><b>2.3 Le Coeur :</b> Pouls nouveau-né 120-140, nourrisson 100-120, 5 ans 80-100, adulte 60-100. Plus l'enfant est petit, plus le coeur bat vite.</p>
+<p><b>2.4 Les Reins :</b> Immatures, ils ne concentrent pas bien l'urine, ils perdent plus d'eau. C'est pour ça que la déshydratation est si rapide.</p>
+<p><b>2.5 Le Foie :</b> Immature, il métabolise mal les médicaments. Les doses sont au poids, en mg/kg.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - CROISSANCE ET DÉVELOPPEMENT, EN DÉTAIL</h2>
+<p><b>3.1 La Croissance :</b></p>
+<p>Naissance : 3,2 kg, 50 cm. 1 an : 9 kg (x3), 75 cm. 2 ans : 12 kg. 5 ans : 18 kg. La courbe de croissance est le meilleur outil : si l'enfant casse sa courbe, il y a un problème. Poids + Taille + Périmètre crânien à chaque consultation.</p>
+<p><b>3.2 Le Développement psychomoteur :</b></p>
+<p>2 mois : sourit. 3 mois : tient sa tête. 6 mois : s'assoit. 9 mois : se met debout. 12 mois : marche. 18 mois : dit 10 mots. 2 ans : phrases de 2 mots. 3 ans : propre. Si retard important = consulter.</p>
+<p><b>3.3 La Déshydratation - Le danger N°1 :</b></p>
+<p>Le bébé perd de l'eau par diarrhée + vomissements + fièvre. Il a peu de réserves. Signes : fontanelle creusée, yeux cernés, bouche sèche, pas de larmes, pli cutané (la peau reste pliée), urine peu, somnolent. Déshydratation 5% = léger, 10% = modérée, 15% = grave, choc. C'est la 1ère cause de mort de l'enfant dans le monde.</p>
+<p><b>3.4 La Fièvre chez l'enfant :</b></p>
+<p>Fièvre = T° {'>'}= 38°. Chez le bébé {'<'} 3 mois, toute fièvre {'>'}= 38° = urgence, hospitalisation. Chez l'enfant plus grand, on regarde comment il est : s'il joue, c'est rassurant. S'il est somnolent, pâle, marbré, c'est grave. Convulsion fébrile = convulsion à cause de la fièvre, entre 6 mois et 5 ans, impressionnante mais souvent bénigne.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Déshydratation :</b> Fontanelle creusée + yeux cernés + bouche sèche + pas de larmes + pli cutané + urine peu + somnolent. C'est le signe N°1 à chercher chez un bébé qui a diarrhée.</p>
+<p><b>Bronchiolite :</b> Bébé {'<'} 2 ans, toux + respiration rapide + sifflement + tirage (côtes qui se creusent) + nez bouché. Virus VRS. C'est la 1ère cause d'hospitalisation du nourrisson en hiver.</p>
+<p><b>Méningite :</b> Fièvre + fontanelle bombée + pleurs aigus + refus de téter + purpura (taches violettes qui ne s'effacent pas quand on appuie) = urgence vitale.</p>
+<p><b>Signes de gravité chez l'enfant - À retenir :</b> Somnolent + pâle + marbré + respiration rapide + pouls rapide + pas d'urine + convulsion = urgence.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Poids + Taille + Périmètre crânien :</b> À chaque consultation, sur la courbe de croissance.</p>
+<p><b>Température :</b> Rectale chez le bébé, la plus fiable. Fièvre si {'>'}= 38°.</p>
+<p><b>Saturation + Fréquence respiratoire :</b> Bébé normal : FR 30-40, Saturation {'>'}= 95%.</p>
+<p><b>Bandelette urinaire :</b> Pour chercher infection urinaire, souvent sans signe chez le bébé, juste fièvre.</p>
+<p><b>Prise de sang :</b> NFS, CRP, Ionogramme (sel, potassium) si déshydratation.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Gastro-entérite du nourrisson :</b> Le plus important = SRO (Sels de Réhydratation Orale), petites gorgées souvent. Continuer l'allaitement. Pas d'antibiotique si virus. Hospitalisation si déshydratation, vomissements incoercibles, somnolent, {'<'} 6 mois.</p>
+<p><b>Fièvre :</b> Paracétamol 15 mg/kg toutes les 6h + déshabiller + donner à boire + ne pas mettre d'eau froide. Jamais d'aspirine chez l'enfant. Si bébé {'<'} 3 mois + fièvre = hospitalisation.</p>
+<p><b>Bronchiolite :</b> Lavage de nez au sérum physiologique + position demi-assise + boire souvent + surveillance. Pas d'antibiotique, pas de sirop pour la toux. Kiné respiratoire.</p>
+<p><b>Doses au poids :</b> Toujours calculer en mg/kg. Ex : Paracétamol 15 mg/kg. Enfant 10 kg = 150 mg. Ne jamais donner une dose d'adulte.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Gastro non traitée = déshydratation = choc = mort en 12h.</p>
+<p>Méningite non traitée = surdité, retard, mort.</p>
+<p>Fièvre chez nouveau-né non traitée = sepsis = mort.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Bébé Adam, 8 mois, 8 kg, vient pour diarrhée depuis 2 jours (6 selles liquides/jour) + vomissements 3 fois + fièvre 38,5°. Maman dit qu'il boit moins, il n'a pas uriné depuis 6h, il pleure sans larmes. À l'examen : fontanelle creusée, yeux cernés, bouche sèche, pli cutané, somnolent.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ? Pourquoi ?</p>
+<p>Q2 : Quels examens tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Gastro-entérite avec déshydratation modérée à sévère.</b> Pourquoi ? Bébé 8 mois + diarrhée + vomissements + fièvre + fontanelle creusée + pas de larmes + pas d'urine + pli cutané + somnolent = déshydratation. C'est une urgence pédiatrique.</p>
+<p><b>R2 : Hospitalisation immédiate + Poids + Ionogramme + Glycémie + Bandelette urinaire + Selles (coproculture).</b></p>
+<p><b>R3 : Hospitalisation + Perfusion de réhydratation (SRO si boit, sinon IV) + Surveillance poids, urine, fontanelle + Paracétamol 15 mg/kg = 120 mg pour fièvre + Continuer allaitement + Expliquer à la maman les signes d'alerte. Ne jamais laisser repartir un bébé déshydraté.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Enfant = pas un petit adulte. Doses au poids, mg/kg.</p>
+<p>✅ Pouls nouveau-né 120-140, plus petit = plus vite.</p>
+<p>✅ Fontanelle creusée = déshydratation. Fontanelle bombée + fièvre = méningite.</p>
+<p>✅ Fièvre {'<'} 3 mois = urgence, hospitalisation.</p>
+<p>✅ Gastro du bébé = SRO d'abord, petites gorgées souvent.</p>
+<p>✅ Paracétamol enfant = 15 mg/kg.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Paracétamol enfant = : A) 1g B) 15 mg/kg C) 500 mg. Réponse : B</p>
+<p><b>Q2 :</b> Fontanelle creusée = : A) Méningite B) Déshydratation C) Normal. Réponse : B</p>
+<p><b>Q3 :</b> Fièvre bébé 1 mois = : A) Banal B) Urgence C) Attendre. Réponse : B</p>
+<p><b>Q4 :</b> Gastro bébé, le plus important : A) Antibiotique B) SRO C) Jeûne. Réponse : B</p>
+<p><b>Q5 :</b> Pouls nouveau-né : A) 60 B) 120-140 C) 80. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°13 : LE CANCER - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🎗️ COURS N°13 : LE CANCER</h1>
+<p style={{ textAlign: "center" }}>Module : Oncologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est un cancer, une tumeur bénigne vs maligne</p>
+<p>2. Expliquer comment une cellule normale devient cancéreuse, étape par étape</p>
+<p>3. Lister les facteurs de risque et les moyens de prévention</p>
+<p>4. Reconnaître les signes d'alerte d'un cancer</p>
+<p>5. Expliquer les 3 traitements : chirurgie, chimiothérapie, radiothérapie</p>
+<p>6. Répondre à un cas clinique de cancer du sein</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le cancer est la 2ème cause de mort dans le monde. 1 personne sur 3 aura un cancer dans sa vie. Mais 40% des cancers peuvent être évités, et beaucoup peuvent être guéris si on les détecte tôt. Un cancer détecté tôt, c'est 90% de guérison. Un cancer détecté tard, c'est 20%.</p>
+<p>Dans ce cours, on va comprendre pourquoi une cellule devient folle, et comment on la combat.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Le cancer = une cellule qui se multiplie sans contrôle, qui ne meurt plus, et qui envahit les autres organes.</b> Normalement, une cellule naît, elle travaille, elle meurt (apoptose), elle est remplacée. Dans le cancer, elle ne meurt plus, elle se divise sans arrêt, elle forme une masse : la tumeur.</p>
+<p><b>Tumeur bénigne :</b> Elle grossit lentement, elle ne va pas ailleurs, elle ne tue pas, sauf si elle comprime un organe. Ex : fibrome de l'utérus, lipome.</p>
+<p><b>Tumeur maligne = Cancer :</b> Elle grossit vite, elle envahit, elle envoie des métastases (des cellules qui voyagent par le sang ou la lymphe vers d'autres organes). Ex : cancer du sein avec métastases dans les os.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LA CELLULE</h2>
+<p><b>Le Noyau :</b> Contient l'ADN, le livre de recettes de la cellule. L'ADN dit : quand te diviser, quand mourir.</p>
+<p><b>Les Oncogènes :</b> Des gènes qui accélèrent la division. Comme l'accélérateur d'une voiture.</p>
+<p><b>Les Anti-oncogènes :</b> Des gènes qui freinent la division. Comme le frein. Le plus connu : p53, le gardien du génome.</p>
+<p>Si l'accélérateur reste bloqué et le frein est cassé, la voiture ne s'arrête plus = cancer.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - COMMENT ON DEVIENT CANCÉREUX, EN DÉTAIL</h2>
+<p><b>3.1 Les Étapes :</b></p>
+<p>Étape 1 : Initiation = un facteur (tabac, soleil, virus) abîme l'ADN. Étape 2 : Promotion = la cellule abîmée se divise. Étape 3 : Progression = elle accumule d'autres mutations, elle devient de plus en plus agressive. Étape 4 : Invasion = elle traverse la membrane et envahit les tissus voisins. Étape 5 : Métastases = elle voyage dans le sang / lymphe vers foie, poumons, os, cerveau.</p>
+<p>Ce processus prend 10 à 20 ans. C'est pour ça que le dépistage est si important : on a le temps de le trouver avant qu'il ne voyage.</p>
+<p><b>3.2 Les Facteurs de risque :</b></p>
+<p>Tabac = 30% des cancers (poumon, gorge, vessie). Alcool = foie, sein, colon. Soleil = mélanome. Virus = HPV = col de l'utérus, Hépatite B = foie. Alimentation + surpoids = colon, sein. Hérédité = 10% seulement.</p>
+<p><b>3.3 Pourquoi le cancer fatigue et fait maigrir :</b></p>
+<p>La tumeur consomme beaucoup d'énergie, elle vole les nutriments. Le corps fabrique des substances qui coupent l'appétit. C'est la cachexie : amaigrissement + fatigue + perte de muscle.</p>
+<h2>4. SIGNES CLINIQUES - LES SIGNES D'ALERTE</h2>
+<p><b>Règle des 7 signes - Si tu as un de ces signes depuis plus de 2 semaines, consulte :</b> 1) Boule qui grossit. 2) Plaie qui ne guérit pas. 3) Saignement anormal (sang dans selles, urines, crachats). 4) Perte de poids sans raison. 5) Fatigue extrême. 6) Changement d'un grain de beauté. 7) Toux qui ne passe pas + enrouement.</p>
+<p><b>Signes selon l'organe :</b> Sein = boule dure, non douloureuse, qui ne bouge pas + écoulement + peau d'orange. Colon = sang dans selles + changement transit + amaigrissement. Poumon = toux + sang + amaigrissement + tabac. Prostate = difficulté à uriner + sang.</p>
+<p><b>ABCDE du grain de beauté :</b> Asymétrie, Bords irréguliers, Couleur non homogène, Diamètre {'>'} 6mm, Évolution (change). Si 2 critères = dermatologue.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Dépistage :</b> Mammographie (sein, femme 50-74 ans, tous les 2 ans), Frottis (col, femme 25-65 ans), Test sang dans selles (colon, 50-74 ans), PSA (prostate, à discuter).</p>
+<p><b>Imagerie :</b> Échographie, Scanner, IRM, pour voir la tumeur et les métastases.</p>
+<p><b>Biopsie :</b> L'examen qui confirme le cancer. On prend un morceau de la tumeur et on l'analyse au microscope. Sans biopsie, pas de diagnostic de cancer.</p>
+<p><b>Marqueurs tumoraux :</b> PSA (prostate), CA 125 (ovaire), CEA (colon). Ils aident au suivi, mais ils ne font pas le diagnostic seuls.</p>
+
+<h2>6. TRAITEMENT - LES 3 ARMES</h2>
+<p><b>Chirurgie :</b> On enlève la tumeur + une marge de sécurité. C'est le meilleur traitement si le cancer est localisé, sans métastases.</p>
+<p><b>Chimiothérapie :</b> Médicaments qui tuent les cellules qui se divisent vite, par le sang, dans tout le corps. Effets secondaires : chute de cheveux, nausées, fatigue, globules blancs bas, car elle tue aussi les bonnes cellules qui se divisent vite.</p>
+<p><b>Radiothérapie :</b> Rayons qui brûlent la tumeur, localement. 5 jours par semaine, 5 semaines. Effets : brûlure de la peau, fatigue.</p>
+<p><b>Autres :</b> Hormonothérapie (sein, prostate), Immunothérapie (le corps attaque le cancer), Thérapie ciblée (attaque une mutation précise).</p>
+<p><b>Soins palliatifs :</b> Ce n'est pas abandonner, c'est soulager la douleur, l'essoufflement, l'anxiété, pour une meilleure qualité de vie.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Cancer non traité = métastases = mort.</p>
+<p>Chimiothérapie = infection si globules blancs trop bas = fièvre + neutropénie = urgence.</p>
+<p>Tabac + cancer = moins de guérison, plus de récidive.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Madame Nadia, 48 ans, vient car elle a senti une boule dans le sein droit depuis 1 mois, dure, non douloureuse, qui ne bouge pas. Elle a aussi un écoulement du mamelon. Elle n'a jamais fait de mammographie. Sa mère a eu un cancer du sein à 55 ans.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ? Pourquoi ?</p>
+<p>Q2 : Quels examens tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Cancer du sein droit probable.</b> Pourquoi ? Femme 48 ans + antécédent familial + boule dure, non douloureuse, fixe + écoulement = signes classiques. C'est un cancer jusqu'à preuve du contraire, il faut explorer vite.</p>
+<p><b>R2 : Mammographie + Échographie mammaire + Biopsie (pour confirmer) + Bilan d'extension (Scanner, bilan sanguin) + Examen de l'autre sein.</b></p>
+<p><b>R3 : Orientation urgente en sénologie + Biopsie + Selon résultat : Chirurgie + Chimiothérapie / Radiothérapie / Hormonothérapie + Soutien psychologique + Apprendre l'auto-palpation. Expliquer : détecté tôt, 90% de guérison.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Cancer = cellule qui se multiplie sans contrôle + ne meurt plus + métastases.</p>
+<p>✅ Bénigne = ne va pas ailleurs. Maligne = envahit + métastases.</p>
+<p>✅ 40% des cancers évitables : tabac, alcool, soleil, vaccin HPV.</p>
+<p>✅ Biopsie = seul examen qui confirme le cancer.</p>
+<p>✅ 3 armes : Chirurgie + Chimiothérapie + Radiothérapie.</p>
+<p>✅ Boule + perte de poids + saignement = consulter vite.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Tumeur bénigne = : A) Métastases B) Ne va pas ailleurs C) Tue vite. Réponse : B</p>
+<p><b>Q2 :</b> L'examen qui confirme le cancer : A) Scanner B) Biopsie C) Prise de sang. Réponse : B</p>
+<p><b>Q3 :</b> 1er facteur de risque de cancer : A) Tabac B) Sucre C) Stress. Réponse : A</p>
+<p><b>Q4 :</b> Métastase = : A) Tumeur qui voyage B) Tumeur qui disparaît C) Tumeur bénigne. Réponse : A</p>
+<p><b>Q5 :</b> Dépistage sein = : A) Mammographie B) Scanner C) Rien. Réponse : A</p>
+</div>
+
+{/* ============ COURS N°14 : LA PEAU - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧴 COURS N°14 : LA PEAU</h1>
+<p style={{ textAlign: "center" }}>Module : Dermatologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire les 3 couches de la peau et leurs rôles</p>
+<p>2. Expliquer les 4 fonctions de la peau : protection, régulation, sensibilité, vitamine D</p>
+<p>3. Différencier les lésions : macule, papule, vésicule, pustule, ulcère</p>
+<p>4. Reconnaître les signes d'un eczéma, d'une mycose, d'une gale, d'un mélanome</p>
+<p>5. Expliquer les règles de soins d'une plaie et d'une brûlure</p>
+<p>6. Répondre à un cas clinique de gale</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>La peau est le plus grand organe du corps : 2 m2, 4 kg. Elle nous protège des microbes, elle nous garde à 37°, elle nous permet de sentir, elle fabrique la vitamine D. Quand elle est malade, on le voit, car elle est dehors. Une tache, un bouton, une plaie qui ne guérit pas, c'est la peau qui parle.</p>
+<p>Dans ce cours, on va apprendre à lire la peau.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La peau = une barrière vivante.</b> Elle a 3 couches : Épiderme (dehors), Derme (milieu), Hypoderme (graisse). Elle a des annexes : poils, ongles, glandes sudoripares (sueur), glandes sébacées (sébum). Elle se renouvelle tous les 28 jours : les cellules naissent en bas, elles montent, elles meurent et tombent.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE</h2>
+<p><b>2.1 L'Épiderme - La barrière :</b></p>
+<p>0,1 mm, 5 couches de kératinocytes. Les mélanocytes fabriquent la mélanine, qui donne la couleur et protège du soleil. Plus on est au soleil, plus on fabrique de mélanine = bronzage. Si un mélanocyte devient cancéreux = mélanome.</p>
+<p><b>2.2 Le Derme - La force :</b></p>
+<p>1-2 mm, avec collagène (résistance) + élastine (élasticité) + vaisseaux + nerfs + follicules pileux + glandes. C'est là que se fait la cicatrisation. C'est là qu'on sent le toucher, la douleur, la température.</p>
+<p><b>2.3 L'Hypoderme - L'isolant :</b></p>
+<p>Graisse. Il isole du froid, il amortit les chocs, il stocke l'énergie.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - LES 4 FONCTIONS, EN DÉTAIL</h2>
+<p><b>3.1 Protection :</b> Barrière contre microbes, UV, chocs. Le film hydrolipidique (sueur + sébum) est acide, pH 5,5, il tue les bactéries. Si on se lave trop avec du savon agressif, on détruit ce film = eczéma.</p>
+<p><b>3.2 Régulation de la température :</b> Chaud = vaisseaux se dilatent + sueur = on refroidit. Froid = vaisseaux se resserrent + frissons = on se réchauffe.</p>
+<p><b>3.3 Sensibilité :</b> 4 récepteurs : toucher, pression, douleur, température. La peau est le 1er sens d'alerte.</p>
+<p><b>3.4 Vitamine D :</b> Le soleil transforme le cholestérol de la peau en vitamine D, qui fixe le calcium sur les os. Sans soleil, sans vitamine D = rachitisme chez l'enfant, ostéoporose chez l'adulte.</p>
+<p><b>3.5 Les Lésions - Le vocabulaire :</b> Macule = tache plate, rouge. Papule = bouton en relief, dur. Vésicule = petite bulle avec liquide clair (herpès). Pustule = bulle avec pus (acné). Ulcère = plaie profonde. Squame = peau qui pèle.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Eczéma :</b> Plaques rouges qui grattent, qui suintent, puis qui sèchent et qui pèlent. Souvent chez l'enfant atopique, avec asthme et rhinite. Ça gratte la nuit.</p>
+<p><b>Mycose :</b> Plaque ronde, rouge, qui gratte, avec bordure plus rouge que le centre. Pied d'athlète = entre les orteils, ça macère. Mycose des ongles = ongle jaune, épais, qui se casse.</p>
+<p><b>Gale :</b> Démangeaisons terribles la nuit, entre les doigts, poignets, coudes, organes génitaux. Toute la famille gratte. Cause = acarien Sarcoptes, qui creuse des sillons.</p>
+<p><b>Acné :</b> Boutons + points noirs + pustules sur visage, dos, poitrine. Adolescent, hormones. Ne pas percer, ça fait des cicatrices.</p>
+<p><b>Brûlure :</b> 1er degré = rouge, comme coup de soleil. 2ème degré = cloques. 3ème degré = peau noire, cartonnée, ne fait pas mal car nerfs détruits = grave.</p>
+<p><b>Mélanome - ABCDE :</b> Asymétrie, Bords irréguliers, Couleur non homogène, Diamètre {'>'} 6mm, Évolution. Si 2 critères = dermatologue en urgence.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Examen à l'oeil + Dermatoscope :</b> Loupe qui grossit la peau, pour voir le grain de beauté.</p>
+<p><b>Prélèvement :</b> On gratte la peau pour chercher champignon (mycose) ou acarien (gale).</p>
+<p><b>Biopsie cutanée :</b> On prend un petit morceau de peau pour confirmer un cancer ou une maladie rare.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Eczéma :</b> Crème hydratante tous les jours + Cortisone en crème en poussée + Ne pas se gratter + Éviter savon agressif.</p>
+<p><b>Mycose :</b> Crème antifongique 2-3 semaines, continuer 1 semaine après guérison + Sécher les pieds + Ne pas partager serviette.</p>
+<p><b>Gale :</b> Traiter toute la famille le même jour + Crème Benzoate de benzyle ou Ivermectine + Laver tout le linge à 60° + Ne pas oublier entre les doigts.</p>
+<p><b>Plaie :</b> Nettoyer à l'eau + savon + Panser + Surveiller : rougeur qui s'étend + pus + fièvre = infection.</p>
+<p><b>Brûlure :</b> Eau tiède 15 min, pas de glace, pas de beurre, pas de dentifrice. Pansement stérile. Si visage, mains, {'>'} 10% du corps = hôpital.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Gale non traitée = surinfection + toute la famille contaminée.</p>
+<p>Mélanome non traité = métastases = mort.</p>
+<p>Brûlure grave non traitée = infection = sepsis = mort.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Famille de 5 personnes, tous se grattent la nuit depuis 2 semaines, surtout entre les doigts, poignets, coudes. Le petit Ali, 6 ans, a des petits sillons entre les doigts et des boutons. La maman dit qu'ils ont essayé une crème pour eczéma, ça n'a rien fait.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ? Pourquoi ?</p>
+<p>Q2 : Quels examens tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Gale.</b> Pourquoi ? Démangeaisons la nuit + entre les doigts + toute la famille + sillons + eczéma qui ne répond pas = gale. C'est très contagieux par contact prolongé.</p>
+<p><b>R2 : Examen clinique + Prélèvement pour chercher Sarcoptes au microscope.</b></p>
+<p><b>R3 : Traiter les 5 personnes le même jour + Benzoate de benzyle ou Ivermectine + Laver tout le linge, draps, serviettes à 60° + Couper les ongles + Recontrôle à 2 semaines. Expliquer : ce n'est pas un manque d'hygiène, ça arrive à tout le monde.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Peau = 2 m2, 4 kg, 3 couches : Épiderme, Derme, Hypoderme.</p>
+<p>✅ Renouvellement tous les 28 jours.</p>
+<p>✅ Gale = gratte la nuit + toute la famille + entre les doigts.</p>
+<p>✅ Brûlure = eau tiède 15 min, jamais glace, jamais beurre.</p>
+<p>✅ ABCDE pour grain de beauté.</p>
+<p>✅ Mycose = plaque ronde qui gratte, bordure rouge.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La peau se renouvelle tous les : A) 2 jours B) 28 jours C) 1 an. Réponse : B</p>
+<p><b>Q2 :</b> Gale = : A) Champignon B) Acarien C) Bactérie. Réponse : B</p>
+<p><b>Q3 :</b> Brûlure, 1er geste : A) Glace B) Eau tiède 15 min C) Beurre. Réponse : B</p>
+<p><b>Q4 :</b> La vitamine D est fabriquée par : A) Foie B) Peau + soleil C) Rein. Réponse : B</p>
+<p><b>Q5 :</b> Mélanome = : A) Bénin B) Cancer du mélanocyte C) Mycose. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°15 : LES OS - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🦴 COURS N°15 : LES OS</h1>
+<p style={{ textAlign: "center" }}>Module : Orthopédie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire la structure d'un os : compact, spongieux, moelle</p>
+<p>2. Expliquer comment un os se forme et se répare après une fracture</p>
+<p>3. Différencier fracture, entorse, luxation</p>
+<p>4. Reconnaître les signes d'une fracture et d'une ostéoporose</p>
+<p>5. Expliquer les gestes d'urgence devant une fracture</p>
+<p>6. Répondre à un cas clinique de fracture du poignet</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>On a 206 os. Ils nous tiennent debout, ils protègent le cerveau, le coeur, les poumons, ils fabriquent le sang, ils stockent le calcium. Un os est vivant : il se renouvelle, il se répare tout seul après une fracture, comme un chantier permanent. Mais avec l'âge, il devient fragile : c'est l'ostéoporose. Une chute qui ne ferait rien à 20 ans casse le col du fémur à 80 ans.</p>
+<p>Dans ce cours, on va comprendre comment un os vit, se casse, et se répare.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>L'os est un tissu vivant, dur, vascularisé.</b> Il a 4 fonctions : Soutien (on tient debout), Protection (crâne = cerveau, côtes = coeur), Mouvement (les muscles tirent sur les os), Réserve (calcium, moelle qui fabrique le sang).</p>
+<p>Il est composé de : Eau (25%), Collagène (25%, la souplesse), Calcium + Phosphore (50%, la dureté). Sans collagène, l'os casse comme du verre. Sans calcium, l'os est mou comme du caoutchouc.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE</h2>
+<p><b>2.1 La Structure d'un os long (ex : fémur) :</b></p>
+<p><b>- Diaphyse :</b> Le corps, au milieu, os compact, très dur, avec un canal médullaire.</p>
+<p><b>- Épiphyses :</b> Les 2 bouts, os spongieux, avec cartilage pour glisser dans l'articulation.</p>
+<p><b>- Périoste :</b> Membrane qui entoure l'os, avec vaisseaux et nerfs. C'est elle qui fait mal quand on se cogne le tibia. C'est elle qui fabrique le cal osseux pour réparer.</p>
+<p><b>- Moelle osseuse :</b> Rouge = fabrique le sang. Jaune = graisse.</p>
+<p><b>2.2 Les Articulations :</b></p>
+<p>Jonction entre 2 os, avec cartilage (qui amortit) + liquide synovial (qui lubrifie) + ligaments (qui tiennent). Si cartilage usé = arthrose. Si ligament déchiré = entorse.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - COMMENT UN OS SE RÉPARE, EN DÉTAIL</h2>
+<p><b>3.1 La Fracture - Les 4 étapes de la réparation :</b></p>
+<p>Étape 1 : Hématome (J1-3) = sang autour de la fracture, ça fait mal et ça gonfle. Étape 2 : Cal mou (Semaine 2-3) = le périoste fabrique du cartilage, ça colle. Étape 3 : Cal dur (Mois 1-3) = le cartilage devient os, ça devient dur. Étape 4 : Remodelage (Mois 3-12) = l'os reprend sa forme normale. C'est pour ça qu'on immobilise 6 semaines avec un plâtre : pour laisser le cal se former sans bouger.</p>
+<p><b>3.2 Fracture vs Entorse vs Luxation :</b></p>
+<p>Fracture = os cassé. Entorse = ligament déchiré, l'articulation reste en place. Luxation = os déplacé, l'articulation est sortie, il faut la remettre en urgence. Fracture ouverte = os sort par la peau = urgence, infection.</p>
+<p><b>3.3 L'Ostéoporose :</b></p>
+<p>L'os perd du calcium, il devient poreux, comme une éponge. Causes : âge, ménopause (plus d'oestrogènes), manque de calcium, manque de vitamine D, pas de sport, tabac, cortisone. Signes : douleurs de dos, perte de taille, fracture pour un petit choc.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Fracture :</b> Douleur très forte + gonflement + déformation (os tordu) + impossibilité de bouger + craquement + bleu. Si os sort par la peau = fracture ouverte = urgence.</p>
+<p><b>Entorse :</b> Douleur + gonflement + bleu, mais pas de déformation, on peut encore bouger un peu. Cheville = la plus fréquente.</p>
+<p><b>Luxation :</b> Déformation + douleur + articulation bloquée. Épaule = la plus fréquente. Ne jamais essayer de remettre seul si on n'est pas formé, sauf si risque vasculaire.</p>
+<p><b>Ostéoporose :</b> Souvent silencieuse. Douleurs de dos, perte de taille, dos voûté, fracture pour un petit choc (poignet, col du fémur, vertèbre).</p>
+<p><b>Signes de gravité :</b> Membre froid, bleu, sans pouls + perte de sensibilité = vaisseau ou nerf comprimé = urgence. Fracture ouverte + fièvre = infection.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Radio :</b> L'examen de base. On voit la fracture, le déplacement. On fait 2 incidences : face + profil.</p>
+<p><b>Scanner :</b> Pour fractures complexes, bassin, vertèbres.</p>
+<p><b>IRM :</b> Pour ligaments, ménisques, moelle.</p>
+<p><b>Ostéodensitométrie :</b> Mesure la densité de l'os. T-score {'<'} -2,5 = ostéoporose.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Fracture - Urgence :</b> 1) Ne pas bouger le membre, l'immobiliser avec une attelle. 2) Glace pour gonflement. 3) Antidouleur. 4) Si fracture ouverte = pansement stérile, ne pas remettre l'os dedans. 5) Aller aux urgences. 6) Radio + plâtre ou chirurgie si déplacée.</p>
+<p><b>Entorse :</b> RICE : Repos, Ice (glace 15 min), Compression, Élévation. + Antidouleur + Ne pas mettre du poids dessus 48h.</p>
+<p><b>Ostéoporose :</b> Calcium + Vitamine D + Sport (marche, musculation) + Arrêter tabac + Traitement (Bisphosphonates) + Prévenir les chutes.</p>
+<p><b>Arthrose :</b> Perdre du poids + sport doux + antidouleur + kiné. C'est l'usure du cartilage, pas l'inflammation.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Fracture non traitée = cal vicieux = membre tordu + boiterie définitive.</p>
+<p>Fracture ouverte non traitée = ostéomyélite = infection de l'os = amputation possible.</p>
+<p>Fracture du col du fémur chez âgé = alitement = phlébite + pneumonie = mort.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Madame Amina, 72 ans, tombe dans la rue sur sa main. Elle a une douleur très forte au poignet droit, qui est gonflé et déformé en dos de fourchette. Elle ne peut pas bouger sa main. Elle est ménopausée, elle ne prend pas de calcium, elle ne fait pas de sport.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ? Pourquoi ?</p>
+<p>Q2 : Quels examens tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Fracture du poignet (Pouteau-Colles) sur ostéoporose probable.</b> Pourquoi ? Femme âgée + ménopausée + chute sur main + douleur + déformation en dos de fourchette + gonflement + impossibilité de bouger = fracture du radius. Le terrain (âgée, pas de calcium) = ostéoporose.</p>
+<p><b>R2 : Radio poignet face + profil + Bilan : Calcium, Vitamine D, Ostéodensitométrie après.</b></p>
+<p><b>R3 : Urgences + Immobilisation + Glace + Antidouleur + Réduction + Plâtre 6 semaines + Après : Calcium + Vitamine D + Kiné + Prévention des chutes + Traitement ostéoporose.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ 206 os. Os = collagène (souplesse) + calcium (dureté).</p>
+<p>✅ Fracture = os cassé. Entorse = ligament. Luxation = os déplacé.</p>
+<p>✅ Réparation : Hématome - Cal mou - Cal dur - Remodelage.</p>
+<p>✅ Ostéoporose = os poreux, T-score {'<'} -2,5.</p>
+<p>✅ Fracture = immobiliser + glace + urgences. Ne pas remettre seul.</p>
+<p>✅ Entorse = RICE : Repos, Glace, Compression, Élévation.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> On a combien d'os : A) 100 B) 206 C) 500. Réponse : B</p>
+<p><b>Q2 :</b> Entorse = : A) Os cassé B) Ligament déchiré C) Os déplacé. Réponse : B</p>
+<p><b>Q3 :</b> Ostéoporose = : A) Os trop dur B) Os poreux, manque de calcium C) Infection. Réponse : B</p>
+<p><b>Q4 :</b> Fracture, 1er geste : A) Remettre B) Immobiliser + glace C) Masser. Réponse : B</p>
+<p><b>Q5 :</b> Le cal osseux est fabriqué par : A) Moelle B) Périoste C) Cartilage. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°16 : LES URGENCES - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🚨 COURS N°16 : LES URGENCES</h1>
+<p style={{ textAlign: "center" }}>Module : Urgences | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer la chaîne de survie : alerter, masser, défibriller</p>
+<p>2. Faire une RCP : 30 compressions / 2 insufflations, en détail</p>
+<p>3. Reconnaître un arrêt cardiaque, un AVC, un infarctus, une hémorragie</p>
+<p>4. Faire la PLS et la manoeuvre de Heimlich</p>
+<p>5. Savoir quoi faire devant un inconscient, un étouffement, une brûlure</p>
+<p>6. Répondre à un cas clinique d'arrêt cardiaque</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>En urgence, on n'a pas le temps de réfléchir, il faut savoir. Un arrêt cardiaque sans massage pendant 4 minutes = cerveau mort. Un étouffement sans Heimlich en 3 minutes = mort. Une hémorragie sans compression = mort en 5 minutes. Les gestes simples sauvent plus de vies que tous les médicaments.</p>
+<p>Dans ce cours, on va apprendre les gestes qui sauvent.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Urgence = situation où la vie est en danger dans les minutes qui suivent, si on n'agit pas.</b> Il y a 3 urgences vitales : Respiratoire (on ne respire plus), Cardiaque (coeur s'arrête), Hémorragique (on saigne trop). Dans les 3 cas, le cerveau manque d'oxygène.</p>
+<p><b>La chaîne de survie :</b> 1) Reconnaître + Alerter (SAMU, 190, 15). 2) Masser. 3) Défibriller. 4) Réanimation spécialisée. Chaque maillon compte.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - POURQUOI 4 MINUTES ?</h2>
+<p>Le cerveau consomme 20% de l'oxygène, il ne stocke rien. Sans oxygène, les neurones meurent en 4 minutes. Le coeur pompe l'oxygène. Les poumons apportent l'oxygène. Si l'un des deux s'arrête, l'autre ne sert plus. Le massage remplace le coeur, la bouche-à-bouche remplace les poumons.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 L'Arrêt Cardiaque :</b></p>
+<p>Le coeur s'arrête ou il bat n'importe comment (fibrillation). Le sang ne circule plus. Le cerveau meurt. Causes : infarctus, noyade, électrocution, hémorragie, overdose. Signes : inconscient + ne respire pas + pas de pouls. Traitement : Massage + Défibrillateur.</p>
+<p><b>3.2 L'AVC :</b> Vaisseau bouché ou cassé dans le cerveau. Chaque minute = 1,9 million de neurones perdus. FAST : Face, Arm, Speech, Time.</p>
+<p><b>3.3 L'Infarctus :</b> Artère du coeur bouchée. Douleur thoracique {'>'} 20 min + sueurs + bras gauche. Temps = muscle.</p>
+<p><b>3.4 L'Hémorragie :</b> Le sang sort. Si on perd 1 litre, on est en choc. Si on perd 2 litres, on meurt. Signes de choc : pâleur, pouls rapide, tension basse, confusion, soif.</p>
+<p><b>3.5 L'Étouffement :</b> Un objet bloque la gorge. Plus d'air. Si la personne peut tousser = elle se débrouille, on l'encourage. Si elle ne peut ni parler ni tousser = obstruction complète = Heimlich.</p>
+<h2>4. SIGNES CLINIQUES - LES GESTES QUI SAUVENT</h2>
+<p><b>Inconscient qui respire :</b> PLS = Position Latérale de Sécurité. On le met sur le côté, bouche vers le bas, pour qu'il ne s'étouffe pas avec sa langue ou son vomi. On appelle les secours.</p>
+<p><b>Inconscient qui ne respire pas :</b> RCP. 30 compressions / 2 insufflations. Compressions : au milieu de la poitrine, 5 cm de profond, 100-120/min, ne pas s'arrêter. On continue jusqu'à l'arrivée des secours ou du défibrillateur.</p>
+<p><b>Étouffement adulte :</b> 5 claques dans le dos + 5 compressions abdominales (Heimlich) : on se place derrière, poing entre nombril et sternum, on tire vers soi et vers le haut. On alterne jusqu'à ce que l'objet sorte.</p>
+<p><b>Étouffement bébé :</b> Bébé sur l'avant-bras, tête en bas, 5 claques dans le dos + 5 compressions thoraciques avec 2 doigts. Jamais Heimlich chez le bébé.</p>
+<p><b>Hémorragie :</b> Compression directe avec un tissu propre, appuyer fort, ne pas lâcher. Si membre et que ça ne s'arrête pas = garrot, noter l'heure. Allonger la victime, jambes surélevées si choc.</p>
+<p><b>Brûlure :</b> Eau tiède 15 min, pas de glace, pas de beurre. Pansement stérile.</p>
+<p><b>Crise d'épilepsie :</b> Ne rien mettre dans la bouche. Protéger la tête. Mettre sur le côté après. Chronométrer. Si {'>'} 5 min = urgence.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Constantes :</b> Pouls, Respiration, Tension, Saturation, Glycémie, Glasgow. En urgence, on regarde d'abord : Conscience ? Respiration ? Pouls ?</p>
+<p><b>ECG :</b> Pour infarctus, arrêt, trouble du rythme.</p>
+<p><b>Glycémie :</b> Toujours chez un inconscient, car hypoglycémie = réversible en 1 min.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Arrêt cardiaque :</b> Alerter + Masser + Défibriller. Adrénaline IV par les secours. Ne jamais arrêter le massage plus de 10 secondes.</p>
+<p><b>Infarctus :</b> Aspirine 300 mg à croquer + Repos + Secours + Désobstruction en moins de 90 min.</p>
+<p><b>AVC :</b> Ne pas donner à boire, ne pas donner d'aspirine si on ne sait pas si c'est hémorragique. Appeler vite, noter l'heure de début. Scanner en moins de 30 min.</p>
+<p><b>Anaphylaxie :</b> Adrénaline IM dans la cuisse, à répéter si besoin. Antihistaminique seul = insuffisant.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Arrêt sans massage 4 min = mort cérébrale.</p>
+<p>Hémorragie sans compression = choc = mort en 5 min.</p>
+<p>Étouffement sans Heimlich = mort en 3 min.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Monsieur Karim, 60 ans, s'effondre dans la rue. Un passant le trouve inconscient, il ne respire pas, il n'a pas de pouls. Le passant appelle le SAMU, puis il commence le massage.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quels sont les gestes à faire, dans l'ordre ?</p>
+<p>Q3 : Que faire quand le défibrillateur arrive ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Arrêt cardiaque.</b> Pourquoi ? Inconscient + ne respire pas + pas de pouls = arrêt cardiaque. C'est une urgence vitale absolue.</p>
+<p><b>R2 : 1) Sécurité 2) Alerter SAMU 3) Masser : 30 compressions / 2 insufflations, 100-120/min, 5 cm, ne pas s'arrêter 4) Défibriller dès que possible.</b></p>
+<p><b>R3 : Allumer le défibrillateur, coller les électrodes, suivre la voix, ne toucher personne pendant le choc, reprendre le massage immédiatement après le choc. Ne jamais arrêter le massage plus de 10 secondes.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Cerveau sans O2 4 min = mort.</p>
+<p>✅ RCP = 30 / 2, 100-120/min, 5 cm, ne pas s'arrêter.</p>
+<p>✅ Inconscient qui respire = PLS. Qui ne respire pas = RCP.</p>
+<p>✅ Heimlich = 5 claques + 5 compressions abdominales.</p>
+<p>✅ Hémorragie = compression directe, ne pas lâcher.</p>
+<p>✅ Toujours vérifier glycémie chez inconscient.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> RCP = : A) 15/2 B) 30/2 C) 5/1. Réponse : B</p>
+<p><b>Q2 :</b> Inconscient qui respire = : A) RCP B) PLS C) Rien. Réponse : B</p>
+<p><b>Q3 :</b> Étouffement adulte = : A) Heimlich B) Eau C) Tape sur tête. Réponse : A</p>
+<p><b>Q4 :</b> Hémorragie = : A) Garrot direct B) Compression directe C) Pansement léger. Réponse : B</p>
+<p><b>Q5 :</b> Cerveau sans O2 meurt en : A) 30 min B) 4 min C) 1h. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°17 : LA SANTÉ MENTALE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧠 COURS N°17 : LA SANTÉ MENTALE</h1>
+<p style={{ textAlign: "center" }}>Module : Psychiatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la santé mentale, sans tabou</p>
+<p>2. Expliquer le rôle des neurotransmetteurs : sérotonine, dopamine</p>
+<p>3. Différencier dépression, anxiété, psychose</p>
+<p>4. Reconnaître les signes d'une dépression et d'un risque suicidaire</p>
+<p>5. Savoir écouter et orienter une personne en souffrance</p>
+<p>6. Répondre à un cas clinique de dépression</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>1 personne sur 4 aura un trouble mental dans sa vie. La dépression est la 1ère cause de handicap dans le monde. Pourtant, on en parle peu, par honte. La santé mentale, ce n'est pas la folie. C'est comme la santé du coeur : ça peut aller mal, ça se soigne, et il faut en parler. Un cerveau malade, ce n'est pas une faiblesse, c'est une maladie comme une autre.</p>
+<p>Dans ce cours, on va comprendre, sans juger, pour mieux aider.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La santé mentale = un état de bien-être où on peut réaliser ses capacités, gérer le stress, travailler, et contribuer à sa communauté.</b> Un trouble mental = un dysfonctionnement du cerveau qui change la pensée, l'humeur, le comportement, et qui gêne la vie quotidienne pendant plus de 2 semaines.</p>
+<p>Ce n'est pas un choix, ce n'est pas un manque de foi, ce n'est pas une faiblesse. C'est un déséquilibre chimique + psychologique + social.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE CERVEAU ÉMOTIONNEL</h2>
+<p><b>Le Cortex Préfrontal :</b> Devant, c'est le chef, le raisonnement, la décision. Dans la dépression, il fonctionne moins.</p>
+<p><b>Le Système Limbique :</b> Au milieu, c'est les émotions. L'amygdale = la peur. L'hippocampe = la mémoire. Dans l'anxiété, l'amygdale est hyperactive.</p>
+<p><b>Les Neurotransmetteurs :</b> Sérotonine = humeur, sommeil, appétit. Si basse = dépression. Dopamine = plaisir, motivation. Si basse = plus de plaisir. Noradrénaline = vigilance, énergie. GABA = calme. Si bas = anxiété.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 La Dépression :</b></p>
+<p>Le cerveau manque de sérotonine + noradrénaline + dopamine. Causes : génétique + stress + deuil + maladie + isolement + hormones. Le cerveau tourne au ralenti : on n'a plus d'énergie, plus de plaisir, plus de sommeil, plus d'appétit, on se sent inutile, on pense à la mort.</p>
+<p><b>3.2 L'Anxiété :</b></p>
+<p>Le cerveau est en alerte permanente, comme si un danger arrivait. L'amygdale crie, le corps se prépare : coeur rapide, respiration rapide, sueurs, ventre noué, insomnie. C'est normal avant un examen, mais si c'est tous les jours pendant 6 mois, c'est un trouble anxieux.</p>
+<p><b>3.3 La Psychose :</b></p>
+<p>Le cerveau perd le contact avec la réalité : hallucinations (entendre des voix), délires (croire qu'on nous suit), désorganisation. Causes : schizophrénie, drogues (cannabis), fièvre. C'est une urgence psychiatrique.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Dépression - 5 signes pendant plus de 2 semaines :</b> Tristesse permanente + Perte de plaisir (ne plus aimer ce qu'on aimait) + Fatigue + Troubles du sommeil (insomnie ou trop dormir) + Troubles de l'appétit (plus faim ou trop faim) + Sentiment d'inutilité + Difficulté à se concentrer + Pensées de mort. Si 5 de ces signes = dépression.</p>
+<p><b>Anxiété :</b> Inquiétude permanente + Coeur qui bat vite + Respiration rapide + Sueurs + Ventre noué + Insomnie + Impossible de se détendre.</p>
+<p><b>Signes d'urgence - Risque suicidaire :</b> La personne dit qu'elle veut mourir, qu'elle n'a plus de raison de vivre + Elle se replie, elle donne ses affaires + Elle prépare un plan + Elle a déjà essayé. C'est une urgence. Il faut écouter, ne pas juger, ne pas laisser seule, orienter vers un professionnel, appeler les secours si danger immédiat.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Entretien :</b> C'est l'examen principal. On écoute, sans juger, on pose des questions : Depuis quand ? Qu'est-ce qui a changé ? Dors-tu ? Manges-tu ? Penses-tu à la mort ?</p>
+<p><b>Échelles :</b> PHQ-9 pour la dépression, GAD-7 pour l'anxiété. Des questionnaires qui mesurent la sévérité.</p>
+<p><b>Bilan sanguin :</b> Thyroïde (TSH), Vitamine D, B12, Anémie, car une thyroïde ou une anémie peuvent imiter une dépression.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Dépression légère :</b> Écoute + Sport + Sommeil + Soutien social + Psychothérapie. Le sport est un antidépresseur naturel.</p>
+<p><b>Dépression modérée à sévère :</b> Antidépresseur (Sertraline, Fluoxétine) + Psychothérapie. L'antidépresseur met 2-4 semaines à agir, il ne rend pas dépendant, il faut le continuer 6-12 mois, ne jamais arrêter d'un coup.</p>
+<p><b>Anxiété :</b> Psychothérapie + Techniques de respiration + Sport + Parfois antidépresseur. Les anxiolytiques (Lexomil) = seulement en courte durée, car ils rendent dépendants.</p>
+<p><b>Psychose :</b> Antipsychotique + Hospitalisation si danger + Suivi psychiatrique.</p>
+<p><b>Ce qu'il ne faut jamais dire :</b> Secoue-toi, c'est dans ta tête, tu manques de foi, les autres ont pire. Ce qu'il faut dire : Je suis là, je t'écoute, ce que tu vis est réel, tu peux te faire aider, tu n'es pas seul.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Dépression non traitée = suicide, 800 000 morts par an dans le monde.</p>
+<p>Anxiété non traitée = dépression + addictions + isolement.</p>
+<p>Psychose non traitée = danger pour soi et pour les autres.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Mademoiselle Salma, 22 ans, étudiante, vient car depuis 2 mois, elle ne dort plus, elle n'a plus envie de sortir, elle a perdu 4 kg, elle n'a plus de plaisir à voir ses amies, elle pleure souvent, elle se sent nulle, elle a des difficultés à se concentrer en cours, elle pense parfois qu'il vaudrait mieux disparaître. Elle n'a pas de maladie, pas de médicament.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ? Pourquoi ?</p>
+<p>Q2 : Quels examens tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Dépression caractérisée, modérée à sévère.</b> Pourquoi ? Plus de 5 signes depuis plus de 2 semaines : tristesse + perte de plaisir + insomnie + perte de poids + fatigue + sentiment d'inutilité + trouble concentration + pensées de mort = dépression. Il faut évaluer le risque suicidaire en urgence.</p>
+<p><b>R2 : Entretien + PHQ-9 + Bilan : TSH, NFS, Vitamine D, B12 + Évaluation du risque suicidaire : a-t-elle un plan ? A-t-elle essayé ?</b></p>
+<p><b>R3 : Écoute sans jugement + Ne pas laisser seule + Orienter vers psychiatre / psychologue en urgence + Antidépresseur + Psychothérapie + Sport + Soutien familial + Suivi rapproché. Expliquer : c'est une maladie, ça se soigne, tu n'es pas seule, il faut en parler.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Santé mentale = comme santé physique, ça se soigne.</p>
+<p>✅ Dépression = 5 signes pendant plus de 2 semaines + perte de plaisir.</p>
+<p>✅ Sérotonine basse = dépression. Dopamine basse = plus de plaisir.</p>
+<p>✅ Antidépresseur = 2-4 semaines pour agir, 6-12 mois de traitement, ne pas arrêter d'un coup.</p>
+<p>✅ Pensées de mort = urgence, écouter, ne pas juger, ne pas laisser seule.</p>
+<p>✅ Jamais dire : secoue-toi. Toujours dire : je t'écoute, tu peux te faire aider.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Dépression = : A) 1 jour triste B) 5 signes pendant plus de 2 semaines C) Fatigue 1 jour. Réponse : B</p>
+<p><b>Q2 :</b> Sérotonine basse = : A) Anxiété B) Dépression C) Psychose. Réponse : B</p>
+<p><b>Q3 :</b> Antidépresseur agit en : A) 1h B) 2-4 semaines C) 1 an. Réponse : B</p>
+<p><b>Q4 :</b> Pensées de mort = : A) Banal B) Urgence C) Honte. Réponse : B</p>
+<p><b>Q5 :</b> Le sport dans la dépression : A) Inutile B) Antidépresseur naturel C) Dangereux. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°18 : LA NUTRITION - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🥗 COURS N°18 : LA NUTRITION</h1>
+<p style={{ textAlign: "center" }}>Module : Nutrition | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer les 3 macronutriments : glucides, protéines, lipides</p>
+<p>2. Expliquer les micronutriments : vitamines, minéraux, eau</p>
+<p>3. Calculer un IMC et interpréter une courbe de poids</p>
+<p>4. Différencier malnutrition, obésité, carences</p>
+<p>5. Donner les conseils d'une alimentation équilibrée</p>
+<p>6. Répondre à un cas clinique d'obésité</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>On mange pour vivre, mais on mange aussi pour se soigner ou pour se rendre malade. Une mauvaise alimentation tue plus que le tabac : diabète, infarctus, AVC, cancers, carences. Une bonne alimentation, c'est le médicament le moins cher, le plus efficace, et le plus oublié. Hippocrate disait : Que ton aliment soit ton médicament.</p>
+<p>Dans ce cours, on va apprendre à manger pour vivre longtemps, en bonne santé.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La nutrition = l'ensemble des processus par lesquels le corps utilise les aliments pour grandir, se réparer, et produire de l'énergie.</b> Un aliment apporte : Énergie (calories), Matériaux (protéines, calcium), Régulateurs (vitamines, minéraux), Eau.</p>
+<p>Besoin moyen adulte : 2000 kcal femme, 2500 kcal homme. Mais ça dépend de l'âge, du poids, du sport.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LES NUTRIMENTS</h2>
+<p><b>2.1 Les Glucides - L'énergie rapide :</b></p>
+<p>4 kcal/g. Pain, riz, pâtes, couscous, fruits, sucre. Ils deviennent glucose. Glucides lents (pain complet, lentilles) = énergie longue, bon. Glucides rapides (soda, bonbons) = pic de sucre, puis chute, puis faim, puis diabète.</p>
+<p><b>2.2 Les Protéines - Les briques :</b></p>
+<p>4 kcal/g. Viande, poisson, oeufs, lait, lentilles, pois chiches. Elles fabriquent muscles, anticorps, hormones. Besoin : 1g/kg/jour. Enfant, femme enceinte, sportif = plus.</p>
+<p><b>2.3 Les Lipides - L'énergie de réserve :</b></p>
+<p>9 kcal/g, le plus énergétique. Bonnes graisses : huile d'olive, poissons gras, noix. Mauvaises graisses : fritures, charcuterie, beurre en excès = cholestérol. Le cerveau est fait de 60% de lipides.</p>
+<p><b>2.4 Les Vitamines et Minéraux :</b></p>
+<p>Vitamine D = os, soleil. Vitamine C = défenses, fruits. Fer = sang, viande, lentilles. Calcium = os, lait. Iode = thyroïde, sel iodé. Pas besoin de compléments si on mange varié.</p>
+<p><b>2.5 L'Eau :</b> 60% du corps. 1,5 à 2 litres par jour. Sans eau, on meurt en 3 jours. Sans nourriture, on tient 30 jours.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 L'IMC - Indice de Masse Corporelle :</b></p>
+<p>IMC = Poids (kg) / Taille x Taille (m). Ex : 80 kg / (1,70 x 1,70) = 27,7. {'<'} 18,5 = maigreur. 18,5-24,9 = normal. 25-29,9 = surpoids. {'>'}= 30 = obésité. C'est un outil, pas un jugement.</p>
+<p><b>3.2 L'Obésité :</b></p>
+<p>Trop de calories entrent, pas assez sortent. La graisse s'accumule, surtout autour du ventre = graisse viscérale, la plus dangereuse. Elle fabrique des substances qui bloquent l'insuline = diabète, qui bouchent les vaisseaux = infarctus, AVC. Ce n'est pas un manque de volonté, c'est une maladie chronique avec génétique + environnement + stress + sommeil.</p>
+<p><b>3.3 La Malnutrition :</b></p>
+<p>Pas assez de nourriture ou pas assez variée. Chez l'enfant : retard de croissance, cerveau qui se développe mal, infections. Signes : cheveux qui tombent, oedèmes, ventre ballonné, fatigue.</p>
+<p><b>3.4 Les Carences :</b> Fer = anémie. Vitamine D = rachitisme. Vitamine B12 = anémie + troubles neuro. Iode = goitre, retard mental.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Obésité :</b> IMC {'>'}= 30 + Tour de taille {'>'} 102 cm homme, {'>'} 88 cm femme = graisse viscérale + Essoufflement + Douleurs de genoux + Ronflement + Fatigue. Souvent associée à : diabète, hypertension, cholestérol = syndrome métabolique.</p>
+<p><b>Malnutrition enfant :</b> Poids qui ne monte plus + Taille qui stagne + Cheveux ternes qui tombent + Oedèmes des pieds + Ventre ballonné + Infections à répétition + Difficulté à apprendre.</p>
+<p><b>Anémie fer :</b> Pâleur + Fatigue + Ongles cassants + Cheveux qui tombent + Envie de manger de la glace / terre (pica) + Langue lisse.</p>
+<p><b>Carence Vitamine D :</b> Douleurs osseuses + Fractures + Faiblesse musculaire + Chez enfant : jambes arquées, retard de croissance.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>IMC + Tour de taille :</b> Les 2 mesures de base.</p>
+<p><b>Bilan sanguin :</b> Glycémie à jeun, HbA1c, Cholestérol, Triglycérides, Fer, Ferritine, Vitamine D, B12, Calcium.</p>
+<p><b>Courbe de croissance :</b> Chez l'enfant, le poids et la taille sur la courbe, c'est l'examen le plus important.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Alimentation équilibrée - L'assiette idéale :</b> 1/2 légumes + 1/4 protéines + 1/4 féculents complets + 1 cuillère huile d'olive + 1 fruit + Eau. 3 repas + 1 collation si besoin. Pas de régime strict, pas de saut de repas.</p>
+<p><b>Obésité :</b> 1) Pas de régime miracle, changement durable. 2) Réduire sodas, jus, fritures, fast-food. 3) Marcher 30 min/jour, monter les escaliers. 4) Dormir 7-8h, car manque de sommeil = faim. 5) Suivi médical + psychologique. 6) Médicaments ou chirurgie seulement si obésité sévère et échec.</p>
+<p><b>Malnutrition :</b> Renutrition progressive, ne jamais donner trop d'un coup (syndrome de renutrition). Protéines + vitamines + suivi de la courbe.</p>
+<p><b>Anémie fer :</b> Fer + Vitamine C (pour absorber) + Viande, lentilles. Thé juste après le repas = bloque le fer, il faut attendre 1h.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Obésité non traitée = diabète + infarctus + AVC + arthrose + cancers + apnée du sommeil.</p>
+<p>Malnutrition enfant non traitée = retard mental irréversible + mort par infection.</p>
+<p>Anémie sévère = insuffisance cardiaque.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Monsieur Ahmed, 45 ans, 110 kg pour 1,70 m, tour de taille 118 cm. Il boit 2 litres de soda par jour, mange fast-food tous les jours, ne fait pas de sport, dort 5h. Il est fatigué, essoufflé, il ronfle. Bilan : Glycémie 1,40 g/l, Cholestérol élevé, Tension 15/9.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Calcule son IMC et interprète-le.</p>
+<p>Q2 : Quel est le diagnostic global ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : IMC = 110 / (1,70 x 1,70) = 38,1 = Obésité sévère (classe 2).</b> Tour de taille 118 cm = obésité abdominale, graisse viscérale, très à risque.</p>
+<p><b>R2 : Syndrome métabolique :</b> Obésité + Diabète (glycémie 1,40) + Hypertension (15/9) + Cholestérol élevé = risque très élevé d'infarctus et d'AVC. C'est une urgence métabolique, pas esthétique.</p>
+<p><b>R3 : 1) Arrêter sodas, remplacer par eau 2) Assiette équilibrée, moins de fast-food 3) Marcher 30 min/jour 4) Dormir 7-8h 5) Suivi médecin + diététicienne 6) Traiter diabète + tension + cholestérol 7) Objectif réaliste : perdre 5-10% en 6 mois, pas 30 kg en 1 mois. 8) Soutien, sans jugement.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Glucides 4 kcal/g, Protéines 4 kcal/g, Lipides 9 kcal/g.</p>
+<p>✅ IMC = Poids / Taille². {'>'}= 30 = obésité.</p>
+<p>✅ Assiette : 1/2 légumes + 1/4 protéines + 1/4 féculents.</p>
+<p>✅ Soda = sucre liquide = diabète. Eau = meilleur médicament.</p>
+<p>✅ Thé après repas bloque le fer, attendre 1h.</p>
+<p>✅ Obésité = maladie chronique, pas manque de volonté.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> 1g de lipides = : A) 4 kcal B) 9 kcal C) 0 kcal. Réponse : B</p>
+<p><b>Q2 :</b> IMC 32 = : A) Normal B) Surpoids C) Obésité. Réponse : C</p>
+<p><b>Q3 :</b> Assiette idéale = : A) Tout viande B) 1/2 légumes + 1/4 protéines + 1/4 féculents C) Tout riz. Réponse : B</p>
+<p><b>Q4 :</b> Thé après repas : A) Aide le fer B) Bloque le fer C) Rien. Réponse : B</p>
+<p><b>Q5 :</b> Sans eau, on meurt en : A) 30 jours B) 3 jours C) 1 an. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°19 : LA PÉDIATRIE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>👶 COURS N°19 : LA PÉDIATRIE</h1>
+<p style={{ textAlign: "center" }}>Module : Pédiatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer que l'enfant n'est pas un petit adulte</p>
+<p>2. Expliquer la croissance et le développement psychomoteur</p>
+<p>3. Calculer les doses pédiatriques au poids</p>
+<p>4. Reconnaître une déshydratation, une fièvre, une méningite</p>
+<p>5. Expliquer le calendrier vaccinal de base</p>
+<p>6. Répondre à un cas clinique de diarrhée chez l'enfant</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un enfant, ce n'est pas un adulte en petit. Son coeur bat plus vite, il respire plus vite, il se déshydrate 3 fois plus vite, ses doses sont au poids, son cerveau se développe chaque jour. Une diarrhée qui est banale chez l'adulte peut tuer un bébé en 24h. Une fièvre qui est banale peut être une méningite. En pédiatrie, on regarde, on pèse, on mesure, on écoute les parents.</p>
+<p>Dans ce cours, on va apprendre à protéger les plus petits.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La pédiatrie = la médecine de l'enfant, de la naissance à 18 ans.</b> Le nouveau-né = 0 à 28 jours. Le nourrisson = 1 mois à 2 ans. L'enfant = 2 à 12 ans. L'adolescent = 12 à 18 ans. Chaque âge a ses maladies, ses doses, ses dangers.</p>
+<p><b>La règle d'or :</b> Tout est au poids. On ne donne jamais une dose d'adulte à un enfant.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - POURQUOI L'ENFANT EST DIFFÉRENT</h2>
+<p><b>Le Coeur :</b> Nouveau-né 120-140 bpm, 1 an 110 bpm, 5 ans 100 bpm, Adulte 70 bpm. Le coeur de l'enfant bat vite pour compenser son petit volume.</p>
+<p><b>La Respiration :</b> Nouveau-né 40-60/min, 1 an 30/min, Adulte 16/min.</p>
+<p><b>L'Eau :</b> Le bébé est 75% d'eau (adulte 60%). Il perd plus d'eau par la peau, par la respiration, par les selles. Donc il se déshydrate très vite.</p>
+<p><b>Le Cerveau :</b> Le cerveau double de volume la 1ère année. Les 1000 premiers jours = les plus importants pour l'intelligence. Manque de nourriture, manque d'amour, manque de stimulation = retard irréversible.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 La Déshydratation :</b></p>
+<p>Le bébé perd de l'eau par diarrhée + vomissements + fièvre. Signes : fontanelle creusée, yeux creux, bouche sèche, pas de larmes, pli cutané qui reste, peu d'urines, somnolence. C'est la 1ère cause de mort de l'enfant de moins de 5 ans dans le monde. Traitement : SRO = Sel de Réhydratation Orale, à donner petit à petit.</p>
+<p><b>3.2 La Fièvre :</b></p>
+<p>Température {'>'}= 38°C. Ce n'est pas une maladie, c'est une défense. Mais chez le nourrisson de moins de 3 mois, toute fièvre = urgence, car son immunité est immature. Chez l'enfant, fièvre + raideur de nuque + taches violettes = méningite = urgence absolue.</p>
+<p><b>3.3 La Méningite :</b> Infection des méninges. Fièvre + maux de tête + vomissements + raideur de nuque + photophobie + purpura (taches qui ne s'effacent pas à la pression). Mort en quelques heures si non traitée.</p>
+<p><b>3.4 Le Développement Psychomoteur :</b></p>
+<p>2 mois : sourit. 3 mois : tient sa tête. 6 mois : s'assoit. 9 mois : 4 pattes. 12 mois : marche + 1er mot. 18 mois : 10 mots. 2 ans : phrases de 2 mots. Si retard = consulter, ne pas attendre.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Déshydratation :</b> Fontanelle creusée + Yeux creux + Bouche sèche + Pas de larmes + Pli cutané + Peu d'urines + Somnolence. Légère : soif, bouche sèche. Modérée : yeux creux, pli cutané. Sévère : somnolence, pouls rapide, mains froides = urgence.</p>
+<p><b>Méningite :</b> Fièvre + Maux de tête + Vomissements + Raideur de nuque + Taches violettes qui ne s'effacent pas (test du verre) = urgence absolue. Chez bébé : fontanelle bombée + pleurs aigus + refus de téter.</p>
+<p><b>Détresse respiratoire enfant :</b> Respiration rapide + Tirage (creux sous les côtes) + Battement des ailes du nez + Lèvres bleues + Sifflement. Ne pas allonger, mettre demi-assis.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Poids + Taille + Périmètre crânien :</b> À chaque visite, sur la courbe de croissance. C'est l'examen le plus important en pédiatrie.</p>
+<p><b>Température :</b> Rectale chez le nourrisson, la plus fiable.</p>
+<p><b>Test du verre :</b> On appuie un verre transparent sur la tache violette. Si elle ne s'efface pas = purpura = méningite possible = urgence.</p>
+<p><b>PL (Ponction Lombaire) :</b> Pour méningite, analyse du liquide céphalo-rachidien.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Diarrhée + Déshydratation :</b> SRO : 1 sachet dans 1 litre d'eau propre, donner petite gorgée toutes les 5 min. Continuer l'allaitement. Ne pas donner de jus, de soda, d'antidiarrhéique. Zinc 10 jours. Si sévère = perfusion aux urgences.</p>
+<p><b>Fièvre :</b> Paracétamol 15 mg/kg toutes les 6h. Ne pas donner d'aspirine chez l'enfant. Découvrir, donner à boire, ne pas trop couvrir. Bains froids = non, ça fait frissonner.</p>
+<p><b>Exemple de dose :</b> Enfant 10 kg : Paracétamol 15 x 10 = 150 mg par dose. Enfant 20 kg : 300 mg par dose. Toujours vérifier le poids.</p>
+<p><b>Vaccins - Calendrier de base :</b> Naissance : BCG + Hépatite B. 2, 4, 6 mois : DTC + Polio + Pneumocoque. 9 mois : Rougeole. 12 mois : ROR. 18 mois : Rappel. Vaccin = protection collective, il ne donne pas la maladie.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Déshydratation non traitée = choc = mort en 24h.</p>
+<p>Méningite non traitée = mort en quelques heures ou surdité, retard mental.</p>
+<p>Fièvre chez nourrisson {'<'} 3 mois non traitée = infection grave manquée.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Bébé Youssef, 10 mois, 8 kg, a une diarrhée depuis 2 jours, 6 selles liquides par jour, il vomit, il a de la fièvre 38,5°C. Sa maman dit qu'il ne tète plus, qu'il ne pleure plus avec des larmes, qu'il a les yeux creux, qu'il fait peu pipi. Fontanelle creusée, bouche sèche, pli cutané.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quel est le degré de déshydratation ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Diarrhée aiguë + Déshydratation modérée à sévère.</b> Pourquoi ? Diarrhée + vomissements + fièvre + yeux creux + pas de larmes + peu d'urines + fontanelle creusée + pli cutané + refus de téter = déshydratation.</p>
+<p><b>R2 : Modérée à sévère, car plusieurs signes : yeux creux + pas de larmes + peu d'urines + fontanelle creusée + somnolence. C'est une urgence.</b></p>
+<p><b>R3 : 1) Urgences immédiates 2) SRO : petite gorgée toutes les 5 min, si il vomit, attendre 10 min et reprendre 3) Continuer l'allaitement 4) Paracétamol 15 mg/kg = 8 x 15 = 120 mg pour la fièvre 5) Zinc 6) Ne pas donner de jus, de soda 7) Surveiller : urines, larmes, fontanelle 8) Si aggravation = perfusion IV. Expliquer à la maman : laver les mains, eau propre, allaitement exclusif 6 mois.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Enfant = pas un petit adulte, tout est au poids.</p>
+<p>✅ Paracétamol = 15 mg/kg.</p>
+<p>✅ Déshydratation = fontanelle creusée + pas de larmes + peu d'urines.</p>
+<p>✅ Diarrhée = SRO, pas de jus, pas de soda.</p>
+<p>✅ Fièvre {'<'} 3 mois = urgence.</p>
+<p>✅ Purpura qui ne s'efface pas = méningite possible.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Dose paracétamol enfant : A) 1g B) 15 mg/kg C) 500 mg. Réponse : B</p>
+<p><b>Q2 :</b> Déshydratation = : A) Yeux creux + pas de larmes B) Yeux brillants C) Beaucoup pipi. Réponse : A</p>
+<p><b>Q3 :</b> Diarrhée enfant = : A) Soda B) SRO C) Jus. Réponse : B</p>
+<p><b>Q4 :</b> Fièvre nourrisson {'<'} 3 mois = : A) Banal B) Urgence C) Attendre. Réponse : B</p>
+<p><b>Q5 :</b> Bébé marche à : A) 3 mois B) 12 mois C) 2 ans. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°20 : LA GÉRIATRIE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>👴 COURS N°20 : LA GÉRIATRIE</h1>
+<p style={{ textAlign: "center" }}>Module : Gériatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer le vieillissement normal et pathologique</p>
+<p>2. Expliquer la fragilité et le risque de chute</p>
+<p>3. Différencier Alzheimer, démence, dépression du sujet âgé</p>
+<p>4. Reconnaître une confusion, une dénutrition, un escarre</p>
+<p>5. Savoir adapter les médicaments chez la personne âgée</p>
+<p>6. Répondre à un cas clinique de chute chez la personne âgée</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>On vit de plus en plus longtemps. En Tunisie, comme partout, il y a de plus en plus de personnes de plus de 65 ans. Vieillir, ce n'est pas une maladie. Mais avec l'âge, le corps se fragilise, les maladies s'accumulent, les médicaments aussi. Une chute qui est banale à 20 ans peut tuer à 80 ans. Une infection qui est banale peut donner une confusion. En gériatrie, on ne soigne pas une maladie, on soigne une personne, avec son coeur, son cerveau, ses muscles, sa famille.</p>
+<p>Dans ce cours, on va apprendre à prendre soin de nos aînés.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La gériatrie = la médecine de la personne âgée, à partir de 65 ans.</b> Le vieillissement = diminution progressive des réserves de l'organisme. La fragilité = l'état où une petite agression (infection, chute, médicament) provoque une grosse décompensation. La polypathologie = plusieurs maladies en même temps. La polymédication = plus de 5 médicaments, avec risque d'interactions.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - CE QUI CHANGE AVEC L'ÂGE</h2>
+<p><b>Le Cerveau :</b> Il perd 10% de son volume, il est plus lent, la mémoire immédiate diminue, mais la mémoire ancienne reste. Ce n'est pas normal d'oublier où on habite.</p>
+<p><b>Les Muscles :</b> Sarcopénie = fonte musculaire, 1% par an après 50 ans. Moins de muscles = plus de chutes, plus de dépendance. Le sport, même à 80 ans, refait du muscle.</p>
+<p><b>Les Os :</b> Ostéoporose, surtout chez la femme. Os plus poreux = fracture pour un petit choc.</p>
+<p><b>Le Coeur et les Poumons :</b> Coeur plus rigide, poumons moins efficaces, on s'essouffle plus vite.</p>
+<p><b>Le Rein :</b> Il filtre moins bien, les médicaments s'éliminent plus lentement = risque de surdosage.</p>
+<p><b>L'Immunité :</b> Moins forte, infections plus graves, vaccins moins efficaces mais toujours nécessaires.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 La Chute :</b></p>
+<p>1ère cause de mort accidentelle chez les plus de 65 ans. Causes : muscles faibles + vision floue + médicaments (somnifères) + tension qui chute quand on se lève + maison dangereuse (tapis, salle de bain). Conséquences : fracture du col du fémur + peur de tomber + perte d'autonomie + alitement = mort.</p>
+<p><b>3.2 La Maladie d'Alzheimer :</b></p>
+<p>Le cerveau accumule des plaques qui tuent les neurones. On oublie les choses récentes, puis on se perd, puis on ne reconnaît plus ses proches, puis on ne peut plus manger seul. C'est progressif, irréversible, mais on peut ralentir et accompagner.</p>
+<p><b>3.3 La Confusion (Délirium) :</b></p>
+<p>C'est brutal, en quelques heures. La personne ne sait plus où elle est, elle voit des choses, elle est agitée la nuit. Causes : infection urinaire, déshydratation, médicament, douleur, hospitalisation. C'est une urgence, il faut chercher la cause, ce n'est pas Alzheimer.</p>
+<p><b>3.4 La Dénutrition :</b></p>
+<p>La personne âgée mange moins : moins de faim, dents qui manquent, solitude, dépression, médicaments qui coupent l'appétit. Résultat : fonte musculaire, chutes, infections, escarres.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Fragilité :</b> Perte de poids + Fatigue + Faiblesse (difficulté à ouvrir un bocal) + Marche lente + Peu d'activité. Si 3 de ces signes = fragile = risque de chute et d'hospitalisation.</p>
+<p><b>Alzheimer :</b> Oublis récents qui se répètent + Se perd dans des endroits connus + Difficulté à trouver les mots + Changement de personnalité + Puis perte d'autonomie. C'est progressif, sur des mois, des années.</p>
+<p><b>Confusion :</b> Brutal, en heures + Ne sait plus où elle est + Agitée la nuit, somnolente le jour + Voit des choses + Fluctue. Cause à chercher en urgence : infection, déshydratation, médicament.</p>
+<p><b>Escarre :</b> Rougeur qui ne s'efface pas à la pression sur talon, fesses, sacrum + Puis plaie + Puis noir. Chez personne alitée. C'est évitable : changer de position toutes les 2h.</p>
+<p><b>Dénutrition :</b> Perte de poids + Vêtements qui flottent + Fonte musculaire + Fatigue + Chutes + Infections à répétition.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Test de marche :</b> Timed Up and Go : se lever, marcher 3m, revenir, s'asseoir. Si {'>'} 20 secondes = risque de chute élevé.</p>
+<p><b>MMSE :</b> Test de mémoire sur 30 points. {'<'} 24 = trouble cognitif.</p>
+<p><b>Bilan :</b> NFS, Albumine (nutrition), Calcium, Vitamine D, Créatinine (rein), TSH, Glycémie.</p>
+<p><b>Évaluation des médicaments :</b> Lister tous les médicaments, supprimer ceux qui sont inutiles ou dangereux (somnifères, anti-inflammatoires).</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Prévention des chutes :</b> 1) Enlever tapis, câbles 2) Lumière la nuit 3) Chaussures fermées 4) Barres dans salle de bain 5) Lunettes à jour 6) Musculation + Marche 7) Revoir médicaments (arrêter somnifères) 8) Calcium + Vitamine D.</p>
+<p><b>Alzheimer :</b> Pas de guérison, mais on peut ralentir + accompagner. Médicaments (Donepezil) + Stimulation cognitive + Routine + Aide aux aidants. Ne jamais attacher, ne jamais crier, parler doucement, expliquer.</p>
+<p><b>Confusion :</b> Chercher la cause : infection ? déshydratation ? médicament ? douleur ? Traiter la cause + Hydrater + Rassurer + Lumière le jour, calme la nuit. Éviter les somnifères qui aggravent.</p>
+<p><b>Dénutrition :</b> Manger plus souvent, en petites quantités, enrichi (fromage, oeufs, huile) + Protéines + Suivi du poids + Manger en compagnie, ne pas manger seul.</p>
+<p><b>Médicaments chez âgé :</b> Commencer bas, aller lentement, moins de médicaments, vérifier le rein. Un médicament peut faire plus de mal que la maladie.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Chute = fracture du col du fémur = alitement = phlébite + pneumonie + escarre = mort.</p>
+<p>Confusion non traitée = chute + déshydratation + mort.</p>
+<p>Dénutrition non traitée = infections + chutes + mort.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Madame Fatma, 82 ans, vit seule, tombe dans sa salle de bain la nuit. Elle a une douleur très forte à la hanche droite, elle ne peut pas se lever, sa jambe est raccourcie et tournée vers l'extérieur. Elle prend 8 médicaments, dont un somnifère. Elle a perdu 6 kg en 3 mois, elle mange peu, elle est fatiguée, elle a du mal à marcher depuis 6 mois.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ? Pourquoi ?</p>
+<p>Q2 : Quels examens tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Fracture du col du fémur + Fragilité + Dénutrition.</b> Pourquoi ? Chute + douleur hanche + impossibilité de se lever + jambe raccourcie et en rotation externe = fracture du col du fémur, classique chez la personne âgée ostéoporotique. Perte de poids + fatigue + marche lente = fragilité + dénutrition.</p>
+<p><b>R2 : Radio hanche + Bilan : NFS, Calcium, Vitamine D, Créatinine, Albumine + ECG + Évaluation des médicaments.</b></p>
+<p><b>R3 : 1) Urgences, ne pas bouger, antidouleur 2) Chirurgie rapide (prothèse) car alitement = danger 3) Kiné dès le lendemain 4) Revoir médicaments : arrêter somnifère 5) Calcium + Vitamine D + Protéines 6) Prévention des chutes : barres, lumière, chaussures 7) Suivi à domicile, aide sociale, ne pas laisser seule.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Vieillir = pas une maladie, mais fragilité = risque.</p>
+<p>✅ Chute = 1ère cause de mort accidentelle chez âgé.</p>
+<p>✅ Alzheimer = progressif, mois/années. Confusion = brutal, heures = urgence, chercher la cause.</p>
+<p>✅ Escarre = évitable, changer de position toutes les 2h.</p>
+<p>✅ Médicaments chez âgé = moins, plus bas, vérifier le rein.</p>
+<p>✅ Fragilité = perte de poids + fatigue + marche lente.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Chute chez âgé = : A) Banal B) 1ère cause de mort accidentelle C) Rien. Réponse : B</p>
+<p><b>Q2 :</b> Confusion = : A) Brutal, heures B) Progressif, années C) Normal. Réponse : A</p>
+<p><b>Q3 :</b> Alzheimer = : A) Brutal B) Progressif C) Réversible. Réponse : B</p>
+<p><b>Q4 :</b> Escarre = : A) Changer de position toutes les 2h B) Laisser C) Masser. Réponse : A</p>
+<p><b>Q5 :</b> Fracture col du fémur = jambe : A) Longue B) Raccourcie et en rotation externe C) Normale. Réponse : B</p>
+</div>
+
+<p style={{ textAlign: "center", marginTop: 20 }}>Cours N°21 : Les Antibiotiques - en cours d'ajout...</p>
+</div>
+);
+}
   if (page === "anatomie") {
   const planches = [
     { titre: "🦴 Squelette", desc: "Crâne, Côtes, Fémur, Tibia...", img: "/anatomie/squelette.jpg" },
