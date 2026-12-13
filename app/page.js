@@ -3215,7 +3215,901 @@ return (
 <p><b>Q5 :</b> Asthme vs BPCO, asthme = : A) Vieux fumeur B) Jeune allergique, réversible C) Infection. Réponse : B</p>
 </div>
 
-<p style={{ textAlign: "center", marginTop: 20 }}>Cours N°26 : L'Anémie - en cours d'ajout...</p>
+{/* ============ COURS N°26 : L'ANÉMIE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🩸 COURS N°26 : L'ANÉMIE</h1>
+<p style={{ textAlign: "center" }}>Module : Hématologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est l'anémie : manque d'hémoglobine</p>
+<p>2. Expliquer le rôle du fer, de la B12, des folates</p>
+<p>3. Différencier anémie ferriprive, B12, hémolytique, drépanocytose</p>
+<p>4. Reconnaître les signes d'anémie</p>
+<p>5. Savoir interpréter une NFS : Hb, VGM, ferritine</p>
+<p>6. Répondre à un cas clinique d'anémie ferriprive</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>1 personne sur 4 dans le monde est anémique. Chez les femmes et les enfants, c'est 1 sur 2. L'anémie ne tue pas d'un coup, elle fatigue lentement, elle fait mal au coeur, elle empêche l'enfant d'apprendre, elle rend la grossesse dangereuse. Pourtant, la cause la plus fréquente, le manque de fer, se traite avec des comprimés à quelques dinars. Il faut juste savoir la reconnaître.</p>
+<p>Dans ce cours, on va apprendre à voir la pâleur.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>L'anémie = diminution de l'hémoglobine dans le sang, donc moins d'oxygène transporté.</b> Hémoglobine normale : Homme 13-17 g/dl, Femme 12-15 g/dl, Enfant 11-14 g/dl. Anémie : Homme {'<'} 13 g/dl, Femme {'<'} 12 g/dl. L'hémoglobine est dans les globules rouges, elle porte l'oxygène grâce au fer. Sans fer, pas d'hémoglobine. Sans hémoglobine, pas d'oxygène.</p>
+<p>L'anémie n'est pas une maladie, c'est un signe. Il faut toujours chercher la cause : manque de fer ? saignement ? maladie ?</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE GLOBULE ROUGE</h2>
+<p>Le globule rouge naît dans la moelle osseuse, il vit 120 jours, il meurt dans la rate. Pour le fabriquer, il faut : Fer (pour l'hème) + Vitamine B12 + Folates (B9) (pour l'ADN) + EPO (hormone du rein qui dit à la moelle de fabriquer). Si un des 4 manque, pas de globules rouges. Le globule rouge n'a pas de noyau, il est rempli d'hémoglobine, il est rouge grâce au fer.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Anémie Ferriprive - La plus fréquente :</b></p>
+<p>Manque de fer. Causes : saignement (règles abondantes, ulcère, hémorroïdes), pas assez de fer dans l'alimentation (pas de viande, pas de lentilles), besoin augmenté (grossesse, croissance), malabsorption (maladie coeliaque). Globules petits (microcytaires) et pâles (hypochromes), VGM bas.</p>
+<p><b>3.2 Anémie B12 / Folates :</b></p>
+<p>Globules très gros (macrocytaires), VGM haut. Causes B12 : végétalien strict, maladie de Biermer, gastrectomie. Causes folates : grossesse, alcool, médicaments. Symptômes neuro : fourmillements, troubles de la mémoire.</p>
+<p><b>3.3 Anémie Hémolytique :</b></p>
+<p>Les globules sont détruits trop vite. Causes : drépanocytose, thalassémie, paludisme, auto-immune. Signes : jaunisse + rate grosse + urines foncées.</p>
+<p><b>3.4 Drépanocytose :</b> Globules en forme de faucille, qui bouchent les vaisseaux = crises douloureuses + anémie + infections. Maladie génétique, fréquente en Afrique. Diagnostic : électrophorèse de l'hémoglobine.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Signes généraux - Manque d'oxygène :</b> Pâleur (conjonctives, paumes, ongles) + Fatigue + Essoufflement à l'effort + Palpitations + Maux de tête + Vertiges + Ongles cassants + Chute de cheveux.</p>
+<p><b>Signes ferriprive :</b> Envie de manger de la terre, de la glace (pica) + Langue lisse + Coins de la bouche fissurés.</p>
+<p><b>Signes B12 :</b> Fourmillements + Engourdissement + Troubles de la mémoire + Langue rouge douloureuse.</p>
+<p><b>Signes hémolyse :</b> Jaunisse + Urines foncées + Rate grosse + Calculs biliaires.</p>
+<p><b>Signes de gravité :</b> Hb {'<'} 7 g/dl + Douleur thoracique + Essoufflement au repos + Insuffisance cardiaque = transfusion urgente.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>NFS :</b> Hb basse + Globules rouges bas. VGM : petit {'<'} 80 = ferriprive, normal 80-100, gros {'>'} 100 = B12/folates.</p>
+<p><b>Ferritine :</b> Stock de fer. Basse {'<'} 30 = manque de fer. C'est l'examen qui confirme la ferriprive.</p>
+<p><b>Fer sérique + Coefficient de saturation :</b> Bas dans la ferriprive.</p>
+<p><b>B12 + Folates :</b> Bas si carence.</p>
+<p><b>Bilirubine + LDH + Réticulocytes :</b> Élevés si hémolyse.</p>
+<p><b>Électrophorèse de l'hémoglobine :</b> Pour drépanocytose, thalassémie.</p>
+<p><b>Rechercher la cause :</b> Selles (sang occulte), règles, gastroscopie si saignement digestif suspecté.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Anémie ferriprive :</b> Fer par voie orale 3-6 mois, même si on se sent mieux après 1 mois, car il faut reconstituer les stocks. Prendre à jeun, avec vitamine C (jus d'orange), pas avec thé, café, lait qui bloquent l'absorption. Effets : selles noires (normal), constipation, nausées. Manger : viande rouge, lentilles, épinards, foie. Traiter la cause : règles, ulcère.</p>
+<p><b>Anémie B12 :</b> Injections de B12 à vie si Biermer, sinon comprimés. Folates : comprimés, surtout en grossesse.</p>
+<p><b>Anémie hémolytique / Drépanocytose :</b> Acide folique + Vaccins + Éviter infections + Transfusions si crise sévère + Hydroxyurée pour drépanocytose.</p>
+<p><b>Transfusion :</b> Seulement si Hb très basse ou signes de gravité, pas pour un chiffre seul.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Anémie sévère non traitée = insuffisance cardiaque + retard de croissance chez l'enfant + accouchement prématuré + mort.</p>
+<p>Drépanocytose = crises vaso-occlusives douloureuses + AVC + infections graves.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Fatima, 22 ans, vient pour fatigue depuis 4 mois, essoufflement quand elle monte les escaliers, palpitations, chute de cheveux, ongles cassants. Elle a des règles très abondantes depuis 1 an, elle ne mange presque pas de viande. Examen : pâle, conjonctives pâles, tachycardie 105/min. Bilan : Hb 8,5 g/dl, VGM 68, Ferritine 12, Fer bas.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quelle est la cause ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Anémie ferriprive sévère.</b> Pourquoi ? Hb 8,5 {'<'} 12 + VGM 68 petit + Ferritine 12 basse + signes de manque d'oxygène = ferriprive.</p>
+<p><b>R2 : Règles abondantes + alimentation pauvre en fer.</b> Il faut aussi chercher un saignement digestif si pas de cause évidente, mais ici les règles expliquent.</p>
+<p><b>R3 : 1) Fer oral 3-6 mois, à jeun, avec jus d'orange, pas de thé 2) Alimentation : viande, lentilles, épinards 3) Traiter les règles : gynécologue, pilule ou traitement 4) Contrôle NFS à 1 mois : Hb doit remonter de 1 g/dl 5) Éducation : ne pas arrêter le fer dès qu'on se sent mieux, continuer pour les stocks 6) Pas de transfusion ici, car pas de signes de gravité au repos, elle supporte.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Anémie = Hb {'<'} 13 homme, {'<'} 12 femme.</p>
+<p>✅ VGM petit = fer. VGM gros = B12/folates. VGM normal = hémolyse ou autre.</p>
+<p>✅ Ferritine basse = manque de fer, c'est l'examen qui confirme.</p>
+<p>✅ Fer = 3-6 mois, à jeun, avec vitamine C, pas avec thé.</p>
+<p>✅ Selles noires sous fer = normal, ne pas s'inquiéter.</p>
+<p>✅ Anémie = signe, toujours chercher la cause : saignement ?</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Anémie femme = Hb : A) 14 B) Moins de 12 C) 16. Réponse : B</p>
+<p><b>Q2 :</b> VGM petit = : A) B12 B) Fer C) Rien. Réponse : B</p>
+<p><b>Q3 :</b> Ferritine basse = : A) Manque de fer B) Trop de fer C) Rien. Réponse : A</p>
+<p><b>Q4 :</b> Fer, on le prend : A) Avec thé B) À jeun, avec jus d'orange C) Avec lait. Réponse : B</p>
+<p><b>Q5 :</b> Selles noires sous fer = : A) Hémorragie B) Normal C) Allergie. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°27 : LA DÉSHYDRATATION - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>💧 COURS N°27 : LA DÉSHYDRATATION</h1>
+<p style={{ textAlign: "center" }}>Module : Urgences / Pédiatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la déshydratation et les pertes hydro-électrolytiques</p>
+<p>2. Reconnaître les signes de déshydratation chez l'enfant et l'adulte</p>
+<p>3. Évaluer la gravité : légère, modérée, sévère</p>
+<p>4. Différencier déshydratation et choc hypovolémique</p>
+<p>5. Savoir réhydrater : SRO, perfusion, règles</p>
+<p>6. Répondre à un cas clinique de gastro-entérite avec déshydratation</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un nourrisson qui a la diarrhée peut mourir en 24 heures, pas de la diarrhée elle-même, mais de la déshydratation. Le corps, c'est 60% d'eau. Si on perd 10% de son poids en eau, c'est l'urgence. Si on perd 15%, c'est la mort. Pourtant, on peut sauver avec un sachet de SRO à quelques dinars et de l'eau propre. La déshydratation, c'est la 1ère urgence à savoir évaluer en pédiatrie.</p>
+<p>Dans ce cours, on va apprendre à voir l'eau qui manque.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La déshydratation = perte excessive d'eau et de sels (sodium, potassium) par rapport aux apports.</b> Causes : diarrhée + vomissements (la plus fréquente) + fièvre + transpiration + pas assez de boisson + diabète décompensé + diurétiques + brûlures. Le nourrisson est le plus vulnérable : il a beaucoup d'eau, il perd vite, il ne peut pas demander à boire.</p>
+<p>On évalue en % de perte de poids : {'<'} 5% = légère, 5-10% = modérée, {'>'} 10% = sévère = urgence.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - L'EAU DANS LE CORPS</h2>
+<p>Eau totale = 60% du poids. 2/3 dans les cellules (intracellulaire), 1/3 hors des cellules (extracellulaire, dont le sang). Le sodium retient l'eau hors des cellules. Le potassium retient l'eau dans les cellules. Quand on a la diarrhée, on perd eau + sodium + potassium. Le sang devient plus épais, le coeur pompe plus vite, la tension chute, les reins ne filtrent plus.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Déshydratation Isonatrémique :</b></p>
+<p>On perd eau + sel en même temps, la plus fréquente, diarrhée. Le volume du sang baisse = choc hypovolémique.</p>
+<p><b>3.2 Déshydratation Hypernatrémique :</b></p>
+<p>On perd plus d'eau que de sel. Causes : pas assez de boisson, fièvre, diabète insipide. Le sodium monte, l'eau sort des cellules, le cerveau se dessèche = convulsions, coma.</p>
+<p><b>3.3 Déshydratation Hyponatrémique :</b></p>
+<p>On perd plus de sel que d'eau, ou on boit trop d'eau pure sans sel. Le sodium baisse, l'eau entre dans les cellules, le cerveau gonfle = convulsions, coma.</p>
+<p><b>3.4 Le Choc Hypovolémique :</b> Quand la perte est trop importante, le sang n'arrive plus aux organes = tension qui chute + pouls rapide + organes qui lâchent. C'est le stade final de la déshydratation sévère.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Chez le nourrisson - Les signes à chercher :</b> Fontanelle déprimée + Yeux cernés, enfoncés + Pli cutané qui reste (on pince la peau du ventre, elle reste plissée) + Bouche sèche + Pas de larmes quand il pleure + Pas d'urines depuis 6h + Somnolence ou agitation + Extrémités froides.</p>
+<p><b>Chez l'adulte :</b> Soif intense + Bouche sèche + Peau sèche + Fatigue + Vertiges + Pouls rapide + Tension basse + Urines foncées, peu abondantes + Confusion si sévère.</p>
+<p><b>Gravité :</b> Légère : soif, bouche sèche, urines foncées. Modérée : pli cutané + yeux enfoncés + pas d'urines + tachycardie. Sévère : pli cutané persistant + fontanelle très déprimée + somnolence + extrémités froides + tension très basse + choc = urgence vitale.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Clinique d'abord :</b> Peser l'enfant (perte de poids = meilleur signe), pli cutané, fontanelle, diurèse, tension, pouls, conscience.</p>
+<p><b>Ionogramme sanguin :</b> Sodium + Potassium + Chlore + Bicarbonates. Sodium haut = hypernatrémie, bas = hyponatrémie, potassium bas = hypokaliémie.</p>
+<p><b>Créatinine + Urée :</b> Élevées si reins souffrent.</p>
+<p><b>Glycémie :</b> Pour éliminer diabète décompensé.</p>
+<p><b>Coproculture / Selles :</b> Si diarrhée, chercher la cause.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Règle d'or : Ne jamais réhydrater avec de l'eau pure seule, ni avec du Coca, ni avec du jus, il faut du sel + du sucre.</b></p>
+<p><b>Légère à modérée - SRO (Sels de Réhydratation Orale) :</b> 1 sachet dans 1 litre d'eau propre + boire par petites gorgées, souvent. Après chaque selle liquide : 10 ml/kg chez l'enfant, 200 ml chez l'adulte. Continuer à allaiter, continuer à manger.</p>
+<p><b>Sévère - Perfusion :</b> Sérum physiologique ou Ringer Lactate en IV, rapide, en urgence, puis SRO dès qu'il boit. Hospitalisation, surveillance diurèse, ionogramme, poids.</p>
+<p><b>Ne jamais :</b> Donner un anti-diarrhéique chez l'enfant (bloque les toxines), arrêter de boire, donner de l'eau pure seule en grande quantité.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Déshydratation sévère non traitée = choc hypovolémique + insuffisance rénale + convulsions (si sodium anormal) + coma + mort.</p>
+<p>Réhydratation trop rapide ou avec mauvaise concentration = oedème cérébral.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Adam, 18 mois, 10 kg, vient aux urgences. Depuis 2 jours, diarrhée 8 fois/jour + vomissements 3 fois/jour + fièvre 38,5°C. Il ne boit presque plus. Examen : yeux enfoncés, fontanelle déprimée, pli cutané persistant 2 secondes, bouche sèche, pas de larmes, pas d'urines depuis 8h, pouls 140/min, somnolent, extrémités froides. Bilan : Sodium 135, Potassium 3,0, Créatinine élevée.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic et la gravité ?</p>
+<p>Q2 : Quels examens tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Déshydratation sévère isonatrémique sur gastro-entérite.</b> Pourquoi ? Diarrhée + vomissements + pli cutané + fontanelle déprimée + yeux enfoncés + pas d'urines 8h + somnolence + extrémités froides = sévère, {'>'} 10% de perte de poids, environ 1 kg. Sodium 135 = normal = isonatrémique.</p>
+<p><b>R2 : Poids + Diurèse + Ionogramme + Créatinine + Glycémie + Coproculture.</b></p>
+<p><b>R3 : 1) Urgences, hospitalisation 2) Perfusion Sérum physiologique 20 ml/kg en 30 min, à répéter si pas d'amélioration 3) Puis SRO dès qu'il boit 4) Ne pas donner d'anti-diarrhéique 5) Surveiller poids, diurèse, conscience, ionogramme 6) Éducation maman : SRO après chaque selle, continuer allaitement, revenir si pas d'urines, somnolence, pli cutané.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Déshydratation = perte d'eau + sels, pas d'eau seule.</p>
+<p>✅ Nourrisson = fontanelle + pli cutané + pas d'urines + pas de larmes.</p>
+<p>✅ Sévère = {'>'} 10% de perte de poids = perfusion, urgence.</p>
+<p>✅ SRO = 1 sachet dans 1 litre d'eau propre, par petites gorgées.</p>
+<p>✅ Ne jamais : eau pure seule, Coca, anti-diarrhéique chez l'enfant.</p>
+<p>✅ Peser = meilleur signe de suivi.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Déshydratation sévère = : A) 2% B) Plus de 10% de perte de poids C) 1%. Réponse : B</p>
+<p><b>Q2 :</b> Signe nourrisson = : A) Fontanelle bombée B) Fontanelle déprimée C) Rien. Réponse : B</p>
+<p><b>Q3 :</b> SRO = : A) 1 sachet dans 1 litre B) 1 sachet dans 1 verre C) Eau pure. Réponse : A</p>
+<p><b>Q4 :</b> Anti-diarrhéique chez l'enfant = : A) Oui B) Non, interdit C) Parfois. Réponse : B</p>
+<p><b>Q5 :</b> Déshydratation sévère = : A) SRO à domicile B) Perfusion + hospitalisation C) Attendre. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°28 : LES BRÛLURES - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🔥 COURS N°28 : LES BRÛLURES</h1>
+<p style={{ textAlign: "center" }}>Module : Urgences / Chirurgie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est une brûlure et ses 3 degrés</p>
+<p>2. Calculer la surface brûlée avec la règle des 9 de Wallace</p>
+<p>3. Évaluer la gravité d'une brûlure</p>
+<p>4. Donner les 1ers secours : refroidir, couvrir, ne pas percer</p>
+<p>5. Savoir quand hospitaliser et quand transférer en centre de brûlés</p>
+<p>6. Répondre à un cas clinique de brûlure chez l'enfant</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Chaque année, des milliers d'enfants se brûlent avec de l'eau chaude, du thé, de l'huile. En 10 secondes, une mauvaise réaction peut aggraver la brûlure : mettre du beurre, percer les cloques, arracher les vêtements collés. En 10 secondes, une bonne réaction peut la sauver : de l'eau froide, 15 minutes, un linge propre. La brûlure, c'est l'urgence où le 1er geste compte plus que le médicament.</p>
+<p>Dans ce cours, on va apprendre le bon 1er geste.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La brûlure = destruction de la peau et parfois des tissus profonds par la chaleur, le feu, l'électricité, un produit chimique, ou le soleil.</b> La peau est la barrière qui protège contre les microbes et qui retient l'eau. Quand elle est brûlée, on perd de l'eau, on s'infecte, on a mal. Plus la brûlure est profonde et étendue, plus c'est grave.</p>
+<p>Causes : eau bouillante (la plus fréquente chez l'enfant), flamme, huile, électricité, acide, soleil.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LA PEAU</h2>
+<p>Épiderme (superficiel, sans vaisseaux) → Derme (avec vaisseaux, nerfs, poils) → Hypoderme (graisse). 1er degré = épiderme seul. 2ème degré = épiderme + derme. 3ème degré = toute la peau + parfois muscles, os. Plus c'est profond, moins ça fait mal, car les nerfs sont détruits. Une brûlure qui ne fait pas mal est plus grave qu'une brûlure qui fait très mal.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Les 3 Degrés :</b></p>
+<p>1er degré : Rouge, douloureux, sans cloque, comme un coup de soleil. Guérit en 3-5 jours, sans cicatrice. 2ème degré superficiel : Cloques + rouge + très douloureux. Guérit en 10-15 jours. 2ème degré profond : Cloques + pâle + moins douloureux. Guérit en 3 semaines, cicatrice. 3ème degré : Blanc, marron, cartonné, insensible, pas de cloque. Ne guérit pas seul, greffe.</p>
+<p><b>3.2 La Règle des 9 de Wallace - Adulte :</b></p>
+<p>Tête + cou = 9%, Chaque bras = 9%, Chaque jambe = 18%, Tronc devant = 18%, Tronc dos = 18%, Périnée = 1%. Total = 100%. Chez l'enfant, la tête est plus grande : tête = 18%, chaque jambe = 13,5%.</p>
+<p><b>3.3 Gravité :</b></p>
+<p>Grave si : surface {'>'} 10% chez l'enfant, {'>'} 15% chez l'adulte + 3ème degré + visage, mains, pieds, périnée, articulations + électrique + chimique + inhalation de fumée + nourrisson, personne âgée, diabétique.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>1er degré :</b> Rouge + Douloureux + Pas de cloque.</p>
+<p><b>2ème degré :</b> Cloques + Rouge ou pâle + Très douloureux (superficiel) ou moins douloureux (profond).</p>
+<p><b>3ème degré :</b> Blanc / marron / cartonné + Insensible + Pas de cloque = le plus grave.</p>
+<p><b>Signes de gravité - Inhalation :</b> Poils du nez brûlés + Suie dans la bouche + Voix rauque + Toux noire + Difficulté à respirer = brûlure des voies respiratoires = intubation urgente.</p>
+<p><b>Brûlure électrique :</b> Petite brûlure en surface, mais dégâts profonds + Risque de trouble du rythme cardiaque = ECG obligatoire, même si ça a l'air petit.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Évaluation clinique :</b> Degré + Surface avec règle des 9 + Localisation + Cause + Circonstances.</p>
+<p><b>Surveillance :</b> Tension + Pouls + Diurèse + Température + Poids. La brûlure fait perdre de l'eau, comme la déshydratation.</p>
+<p><b>Examens si grave :</b> Ionogramme + NFS + Gaz du sang + ECG si électrique + Radiographie thorax si inhalation.</p>
+
+<h2>6. TRAITEMENT - LES 1ERS SECOURS</h2>
+<p><b>Règle des 15 :</b> Eau tiède, pas froide, pas glacée, 15 minutes, 15 cm de distance, dans les 15 minutes après la brûlure. L'eau froide arrête la brûlure qui continue en profondeur.</p>
+<p><b>Ensuite :</b> 1) Retirer vêtements non collés, bijoux, montre 2) Ne jamais arracher les vêtements collés 3) Ne jamais percer les cloques 4) Couvrir avec un linge propre, humide, ou film alimentaire propre 5) Ne jamais mettre : beurre, dentifrice, huile, farine, glace 6) Antalgique : paracétamol 7) Vaccin antitétanique si pas à jour.</p>
+<p><b>Brûlure chimique :</b> Rincer abondamment à l'eau 15 min, retirer vêtements, ne pas neutraliser avec un autre produit.</p>
+<p><b>Brûlure électrique :</b> Couper le courant d'abord, ne pas toucher la victime avec les mains nues, appeler secours, ECG.</p>
+<p><b>Hospitalisation si :</b> Surface grave + 3ème degré + Visage, mains, pieds, périnée + Électrique + Chimique + Inhalation + Nourrisson, âgé, diabétique.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Infection (la peau ne protège plus) + Déshydratation + Choc hypovolémique + Cicatrices rétractiles qui bloquent les articulations + Séquelles esthétiques + Troubles psychologiques.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Lina, 3 ans, renverse une casserole d'eau bouillante sur sa jambe droite et son tronc devant. Elle crie, elle pleure. Examen : jambe droite rouge, avec des cloques, très douloureuse + tronc devant rouge, avec cloques. Pas de brûlure du visage. Elle pèse 14 kg.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le degré et la surface ?</p>
+<p>Q2 : Est-ce grave ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : 2ème degré superficiel, surface = jambe droite enfant 13,5% + tronc devant 18% = environ 31,5%, mais en réalité on compte seulement la partie brûlée, ici jambe entière + tronc devant = environ 25-30%.</b> Pourquoi ? Cloques + rouge + très douloureux = 2ème degré.</p>
+<p><b>R2 : Oui, très grave.</b> Pourquoi ? Enfant 3 ans + surface {'>'} 10% + 2ème degré = hospitalisation, centre de brûlés. Risque déshydratation + infection.</p>
+<p><b>R3 : 1) Eau tiède 15 min, ne pas arracher vêtements collés 2) Couvrir linge propre, ne pas percer cloques 3) Urgences, perfusion, antalgique, vaccin antitétanique 4) Pansements stériles, surveillance diurèse, température 5) Éducation parents : ne jamais laisser casserole à portée, ne pas mettre de beurre, ne pas percer.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Brûlure qui ne fait pas mal = plus grave, nerfs détruits.</p>
+<p>✅ Règle des 15 : eau tiède, 15 min, dans les 15 min.</p>
+<p>✅ Ne jamais : percer cloques, arracher vêtements collés, mettre beurre / dentifrice / glace.</p>
+<p>✅ Règle des 9 : tête 9%, bras 9%, jambe 18%, tronc devant 18%, tronc dos 18%.</p>
+<p>✅ Grave si : {'>'} 10% enfant, {'>'} 15% adulte, 3ème degré, visage, mains, pieds, électrique.</p>
+<p>✅ Électrique = ECG obligatoire, même si petite brûlure.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> 3ème degré = : A) Rouge douloureux B) Blanc cartonné insensible C) Cloques douloureuses. Réponse : B</p>
+<p><b>Q2 :</b> 1er secours = : A) Beurre B) Eau tiède 15 min C) Glace. Réponse : B</p>
+<p><b>Q3 :</b> On perce les cloques ? A) Oui B) Non, jamais C) Parfois. Réponse : B</p>
+<p><b>Q4 :</b> Règle des 9, un bras = : A) 18% B) 9% C) 5%. Réponse : B</p>
+<p><b>Q5 :</b> Brûlure électrique = : A) Rien B) ECG obligatoire C) Pansement seul. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°29 : L'INSUFFISANCE CARDIAQUE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>💔 COURS N°29 : L'INSUFFISANCE CARDIAQUE</h1>
+<p style={{ textAlign: "center" }}>Module : Cardiologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est l'insuffisance cardiaque : pompe fatiguée</p>
+<p>2. Différencier insuffisance gauche, droite, globale</p>
+<p>3. Reconnaître les signes : essoufflement, oedèmes, fatigue</p>
+<p>4. Expliquer la classification NYHA</p>
+<p>5. Savoir traiter et éduquer : sel, poids, médicaments</p>
+<p>6. Répondre à un cas clinique d'insuffisance cardiaque</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le coeur, c'est une pompe qui bat 100 000 fois par jour. Quand elle se fatigue, elle n'arrive plus à pousser le sang. Le sang stagne en amont, l'eau s'accumule dans les poumons et dans les jambes. Le malade est essoufflé pour monter 2 marches, il se réveille la nuit pour respirer, ses chevilles gonflent. C'est l'insuffisance cardiaque, la 1ère cause d'hospitalisation après 65 ans. Elle ne se guérit pas, mais elle se contrôle, si on respecte le sel, le poids, et les médicaments.</p>
+<p>Dans ce cours, on va apprendre à écouter un coeur fatigué.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>L'insuffisance cardiaque = le coeur ne pompe plus assez fort pour apporter l'oxygène à tout le corps.</b> Le coeur est fatigué, il se dilate, il bat plus vite pour compenser, mais il s'épuise. Le sang qui n'est pas pompé stagne : dans les poumons si c'est le coeur gauche, dans les jambes et le foie si c'est le coeur droit.</p>
+<p>Causes : hypertension + infarctus (les 2 plus fréquentes) + valvulopathie + diabète + alcool + anémie + arythmie.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE COEUR FATIGUÉ</h2>
+<p>Coeur gauche : reçoit le sang des poumons, l'envoie au corps. S'il est fatigué, le sang stagne dans les poumons = oedème pulmonaire = essoufflement. Coeur droit : reçoit le sang du corps, l'envoie aux poumons. S'il est fatigué, le sang stagne dans le corps = oedèmes des jambes + foie gros + jugulaires gonflées. Le plus souvent, les 2 côtés sont touchés = insuffisance globale.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Insuffisance Gauche :</b></p>
+<p>Essoufflement d'effort + Essoufflement allongé (orthopnée) + Réveils nocturnes pour respirer (dyspnée paroxystique nocturne) + Toux + Crépitants aux poumons + Fatigue.</p>
+<p><b>3.2 Insuffisance Droite :</b></p>
+<p>Oedèmes des chevilles le soir + Prise de poids rapide + Foie gros, douloureux + Jugulaires gonflées + Reflux hépato-jugulaire + Épanchement pleural.</p>
+<p><b>3.3 Classification NYHA :</b></p>
+<p>Classe I : Pas de symptômes, effort normal. Classe II : Essoufflement pour un effort important. Classe III : Essoufflement pour un petit effort, pour s'habiller. Classe IV : Essoufflement au repos, ne peut pas rester allongé.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Gauche :</b> Essoufflement d'effort + Ne peut pas s'allonger (orthopnée, dort avec 2-3 oreillers) + Réveils nocturnes pour respirer + Toux + Crépitants + Fatigue + Pouls rapide.</p>
+<p><b>Droite :</b> Oedèmes des chevilles le soir, qui laissent une marque quand on appuie + Prise de poids rapide (2 kg en 2 jours = eau, pas graisse) + Foie gros + Jugulaires gonflées + Ventre gonflé (ascite).</p>
+<p><b>Signes de gravité - Oedème Aigu du Poumon (OAP) :</b> Essoufflement brutal + Ne peut plus parler + Mousse blanche / rose à la bouche + Lèvres bleues + Sueurs + Panique = urgence, appeler secours, position assise, jambes pendantes.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Clinique :</b> Poids tous les jours (meilleur suivi), tension, pouls, saturation, auscultation (crépitants), oedèmes.</p>
+<p><b>BNP :</b> Hormone qui monte quand le coeur est fatigué. BNP élevée = insuffisance cardiaque.</p>
+<p><b>Radiographie thorax :</b> Coeur gros + Eau dans les poumons.</p>
+<p><b>ECG :</b> Chercher infarctus, arythmie.</p>
+<p><b>Échographie coeur :</b> L'examen clé. Mesure la FEVG (fraction d'éjection). Normale 55-70%. Basse {'<'} 40% = coeur qui pompe mal. Elle montre aussi les valves, la taille du coeur.</p>
+<p><b>Ionogramme + Créatinine :</b> Pour surveiller reins et potassium sous diurétiques.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>OAP - Urgence :</b> 1) Position assise, jambes pendantes 2) Oxygène 3) Diurétique IV (Furosémide) pour éliminer l'eau 4) Ne pas allonger le malade, ça aggrave.</p>
+<p><b>Traitement de fond :</b> 1) Moins de sel : moins de 5g/jour 2) Peser tous les jours, noter 3) Diurétiques (Furosémide) : font uriner, enlèvent l'eau 4) IEC + Bêtabloquants + Anti-aldostérone : protègent le coeur, à prendre tous les jours, à vie 5) Marcher doucement, ne pas rester alité 6) Vaccins grippe + pneumocoque.</p>
+<p><b>Éducation :</b> Si +2 kg en 2 jours ou essoufflement qui augmente = consulter vite, ne pas attendre. Ne jamais arrêter les médicaments même si on se sent mieux.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>OAP + Insuffisance rénale + Arythmie + Mort subite + Thrombose.</p>
+<p>Arrêt du traitement ou excès de sel = décompensation = hospitalisation.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Monsieur Ali, 68 ans, hypertendu, ancien infarctus, vient pour essoufflement depuis 2 semaines. Il est essoufflé pour monter 1 étage, il dort avec 3 oreillers, il se réveille la nuit pour respirer, ses chevilles gonflent le soir, il a pris 4 kg en 1 semaine. Examen : tension 150/90, pouls 105, crépitants aux 2 poumons, oedèmes des chevilles, jugulaires gonflées. Bilan : BNP très élevée, Radiographie : coeur gros + eau dans les poumons, Échographie : FEVG 35%.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Gauche, droite ou globale ? Pourquoi ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Insuffisance cardiaque décompensée, NYHA III.</b> Pourquoi ? Essoufflement + orthopnée + réveils nocturnes + oedèmes + prise de poids + BNP élevée + FEVG 35% basse = coeur fatigué. NYHA III car essoufflement pour petit effort.</p>
+<p><b>R2 : Globale.</b> Pourquoi ? Gauche : essoufflement + orthopnée + crépitants. Droite : oedèmes + jugulaires + prise de poids. Les 2 côtés = globale.</p>
+<p><b>R3 : 1) Hospitalisation, position assise, oxygène 2) Furosémide IV pour éliminer l'eau 3) Moins de sel, peser tous les jours 4) Reprendre / adapter IEC + Bêtabloquant + Anti-aldostérone 5) Traiter hypertension 6) Éducation : sel, poids, médicaments à vie, consulter si +2 kg en 2 jours.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Insuffisance cardiaque = pompe fatiguée, sang qui stagne.</p>
+<p>✅ Gauche = poumons = essoufflement. Droite = jambes = oedèmes.</p>
+<p>✅ Orthopnée = ne peut pas s'allonger, dort avec oreillers.</p>
+<p>✅ Poids tous les jours = meilleur suivi, +2 kg en 2 jours = alerte.</p>
+<p>✅ OAP = assis, jambes pendantes, oxygène, diurétique, ne jamais allonger.</p>
+<p>✅ FEVG normale 55-70%, basse {'<'} 40% = coeur qui pompe mal.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Insuffisance gauche = : A) Oedèmes B) Essoufflement + orthopnée C) Rien. Réponse : B</p>
+<p><b>Q2 :</b> Insuffisance droite = : A) Essoufflement B) Oedèmes des chevilles C) Toux. Réponse : B</p>
+<p><b>Q3 :</b> OAP, on met le malade : A) Allongé B) Assis, jambes pendantes C) Debout. Réponse : B</p>
+<p><b>Q4 :</b> +2 kg en 2 jours = : A) Graisse B) Eau, alerte C) Muscle. Réponse : B</p>
+<p><b>Q5 :</b> FEVG normale = : A) 20% B) 55-70% C) 10%. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°30 : L'AVC - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧠 COURS N°30 : L'AVC</h1>
+<p style={{ textAlign: "center" }}>Module : Neurologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est un AVC : ischémique et hémorragique</p>
+<p>2. Reconnaître un AVC avec le test FAST en 1 minute</p>
+<p>3. Expliquer pourquoi chaque minute compte : time is brain</p>
+<p>4. Citer les facteurs de risque et la prévention</p>
+<p>5. Savoir agir devant un AVC : ne pas donner à boire, appeler secours, noter l'heure</p>
+<p>6. Répondre à un cas clinique d'AVC</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Chaque année, 1 personne sur 4 fera un AVC. En Tunisie, c'est la 1ère cause de handicap. Un AVC, c'est un cerveau qui ne reçoit plus de sang, qui meurt, minute par minute. En 1 minute, 1,9 million de neurones meurent. En 1 heure, c'est tout un territoire qui est perdu. Mais si on agit vite, dans les 4 premières heures, on peut déboucher l'artère et sauver le cerveau. La différence entre marcher et rester en fauteuil, c'est souvent 30 minutes.</p>
+<p>Dans ce cours, on va apprendre à ne pas perdre une minute.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>L'AVC = Accident Vasculaire Cérébral = arrêt brutal de la circulation du sang dans une partie du cerveau.</b> 2 types : AVC ischémique (85%) : un caillot bouche une artère, le sang n'arrive plus. AVC hémorragique (15%) : une artère éclate, le sang inonde le cerveau, il comprime les neurones. Les 2 tuent des neurones, les 2 sont des urgences, mais le traitement est opposé : déboucher pour l'ischémique, arrêter le saignement pour l'hémorragique. C'est pour ça qu'on fait un scanner avant de traiter.</p>
+<p>AIT = Accident Ischémique Transitoire : les signes durent moins de 1 heure et disparaissent. Ce n'est pas guéri, c'est un avertissement : 1 AIT sur 3 fera un AVC dans les jours qui suivent.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE CERVEAU</h2>
+<p>Le cerveau est nourri par 4 artères : 2 carotides devant, 2 vertébrales derrière. Chaque zone du cerveau commande une fonction : côté droit du cerveau = côté gauche du corps, côté gauche = côté droit du corps + langage. Si l'artère droite est bouchée, le bras gauche ne bouge plus. Si l'artère gauche est bouchée, le bras droit ne bouge plus + on ne parle plus. C'est pour ça qu'un AVC d'un côté paralyse l'autre côté.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 AVC Ischémique :</b></p>
+<p>Un caillot se forme sur une plaque de cholestérol (athérosclérose) ou vient du coeur (fibrillation auriculaire). Il bouche une artère cérébrale. Les neurones sans oxygène meurent en 4-5 minutes. Autour, il y a une zone de pénombre : des neurones en souffrance, mais encore vivants, qu'on peut sauver si on débouche vite.</p>
+<p><b>3.2 AVC Hémorragique :</b></p>
+<p>Hypertension + artère fragile = rupture. Le sang sort, forme un hématome qui écrase le cerveau, la pression dans le crâne monte, le cerveau s'engage. Plus mortel que l'ischémique, mais moins fréquent.</p>
+<p><b>3.3 Facteurs de risque :</b></p>
+<p>Hypertension (le 1er) + Diabète + Cholestérol + Tabac + Alcool + Obésité + Fibrillation auriculaire + Âge. Tous modifiables, sauf l'âge.</p>
+<h2>4. SIGNES CLINIQUES - LE TEST FAST</h2>
+<p><b>FAST = Face, Arms, Speech, Time :</b></p>
+<p><b>F - Face :</b> Demande de sourire. Un côté de la bouche tombe ?</p>
+<p><b>A - Arms :</b> Demande de lever les 2 bras. Un bras tombe ?</p>
+<p><b>S - Speech :</b> Demande de répéter une phrase. Parole bizarre, incompréhensible ?</p>
+<p><b>T - Time :</b> Noter l'heure exacte du début. C'est l'info la plus importante pour le traitement.</p>
+<p><b>Autres signes :</b> Perte de vision d'un oeil + Vertige brutal + Maux de tête le plus violent de la vie + Confusion + Perte d'équilibre.</p>
+<p><b>Si 1 seul signe FAST = AVC jusqu'à preuve du contraire = appeler secours.</b></p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Scanner cérébral :</b> En urgence, dans les minutes. Il différencie ischémique (noir) et hémorragique (blanc). Sans scanner, on ne peut pas traiter.</p>
+<p><b>IRM :</b> Plus précise, montre les petits AVC.</p>
+<p><b>Glycémie :</b> Une hypoglycémie imite un AVC. Il faut la vérifier avant tout.</p>
+<p><b>ECG :</b> Chercher fibrillation auriculaire, cause du caillot.</p>
+<p><b>Tension + Bilan :</b> Tension, cholestérol, glycémie, bilan cardiaque.</p>
+
+<h2>6. TRAITEMENT - TIME IS BRAIN</h2>
+<p><b>Devant un AVC :</b> 1) Appeler secours immédiatement 2) Noter l'heure du début 3) Ne rien donner à boire ni à manger, risque de fausse route 4) Ne pas donner d'aspirine seul, si c'est hémorragique, ça aggrave 5) Allonger, tête légèrement surélevée à 30°, ne pas allonger à plat 6) Ne pas laisser seul, surveiller conscience et respiration.</p>
+<p><b>AVC Ischémique - Moins de 4h30 :</b> Thrombolyse IV (médicament qui dissout le caillot) + Thrombectomie (on retire le caillot avec un cathéter) si gros vaisseau. Plus on est tôt, plus on sauve de neurones.</p>
+<p><b>AVC Hémorragique :</b> Baisser la tension doucement + Neurochirurgie si gros hématome + Arrêter anticoagulants.</p>
+<p><b>Après AVC :</b> Aspirine + Statine (cholestérol) + Traiter hypertension + Diabète + Rééducation : kiné, orthophonie, ergothérapie. La rééducation doit commencer dès les 1ers jours.</p>
+<p><b>Prévention :</b> Contrôler tension + Arrêter tabac + Bouger + Manger moins salé + Traiter fibrillation.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Paralysie + Aphasie (ne plus parler) + Troubles de la déglutition (fausse route) + Dépression + Épilepsie + Récidive d'AVC.</p>
+<p>AIT non traité = AVC dans les jours qui suivent.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Madame Salma, 65 ans, hypertendue, diabétique, se réveille à 8h avec la bouche qui tombe à droite, le bras droit qui ne bouge plus, elle ne peut pas parler, elle dit des mots incompréhensibles. Son mari appelle les secours à 8h15. Glycémie 1,20 g/l, Tension 170/95. Scanner : AVC ischémique gauche, sans hémorragie.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Que fais-tu en 1er ?</p>
+<p>Q3 : Quel est le traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : AVC ischémique gauche, FAST positif.</b> Pourquoi ? Bouche qui tombe + bras droit qui tombe + parole incompréhensible = FAST 3/3. Côté droit du corps touché = cerveau gauche. Glycémie normale, donc ce n'est pas une hypoglycémie.</p>
+<p><b>R2 : Appeler secours + noter heure 8h + ne rien donner à boire + allonger tête à 30° + scanner en urgence.</b></p>
+<p><b>R3 : 1) Thrombolyse possible, car moins de 4h30 depuis le début (8h → arrivée 9h) + thrombectomie si gros vaisseau 2) Puis aspirine + statine + traiter hypertension + diabète 3) Rééducation précoce : kiné + orthophonie 4) Éducation : tension, sel, tabac, signes d'alerte.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ FAST = Face, Arms, Speech, Time.</p>
+<p>✅ 1 signe FAST = AVC = secours.</p>
+<p>✅ Noter l'heure du début, c'est l'info la plus importante.</p>
+<p>✅ Ne jamais donner à boire, ni aspirine seul devant un AVC.</p>
+<p>✅ Scanner avant de traiter, ischémique ≠ hémorragique.</p>
+<p>✅ Time is brain : 1 minute = 1,9 million de neurones.</p>
+<p>✅ AIT = avertissement, 1 sur 3 fera un AVC.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> AVC ischémique = : A) Artère qui éclate B) Caillot qui bouche C) Infection. Réponse : B</p>
+<p><b>Q2 :</b> FAST, T = : A) Téléphone B) Time, heure du début C) Tête. Réponse : B</p>
+<p><b>Q3 :</b> Devant un AVC, on : A) Donne à boire B) Ne donne rien à boire, appelle secours C) Donne aspirine. Réponse : B</p>
+<p><b>Q4 :</b> Thrombolyse, limite = : A) 24h B) 4h30 C) 1 semaine. Réponse : B</p>
+<p><b>Q5 :</b> AIT = : A) Guéri B) Avertissement, risque d'AVC C) Rien. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°31 : LA FIÈVRE TYPHOÏDE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🦠 COURS N°31 : LA FIÈVRE TYPHOÏDE</h1>
+<p style={{ textAlign: "center" }}>Module : Infectieux | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la typhoïde : Salmonella Typhi, péril fécal</p>
+<p>2. Reconnaître les signes : fièvre prolongée + tuphos + dissociation pouls-température</p>
+<p>3. Différencier typhoïde et paludisme, gastro-entérite</p>
+<p>4. Savoir confirmer : hémoculture, Widal, sérologie</p>
+<p>5. Savoir traiter et prévenir : antibiotiques + hygiène</p>
+<p>6. Répondre à un cas clinique de typhoïde</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un enfant boit de l'eau contaminée, 2 semaines après, il a 40°C depuis 10 jours, il est prostré, il a mal au ventre, il est constipé. Ce n'est pas le paludisme, ce n'est pas une simple gastro. C'est la typhoïde, la maladie des mains sales, de l'eau sale, des aliments de rue. Elle tue encore des milliers de personnes, surtout les enfants, alors qu'elle se prévient avec du savon et de l'eau propre.</p>
+<p>Dans ce cours, on va apprendre à la démasquer.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La fièvre typhoïde = infection généralisée par Salmonella Typhi, transmise par voie féco-orale.</b> On l'attrape en mangeant ou en buvant ce qui a été souillé par les selles d'un malade ou d'un porteur sain. Incubation : 10-15 jours. La bactérie traverse l'intestin, va dans le sang, puis dans la rate, le foie, la moelle. C'est une septicémie à point de départ digestif.</p>
+<p>Péril fécal = mains sales + eau non traitée + aliments mal lavés + mouches.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE TRAJET DE LA BACTÉRIE</h2>
+<p>Bouche → Intestin grêle (plaques de Peyer) → Ganglions → Sang (bactériémie) → Rate + Foie + Moelle (multiplication) → Retour dans l'intestin → Selles. C'est pour ça qu'on trouve la bactérie dans le sang la 1ère semaine (hémoculture) et dans les selles la 2ème-3ème semaine (coproculture).</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Les 3 Semaines Classiques :</b></p>
+<p>Semaine 1 : Fièvre qui monte en escalier, 39-40°C, maux de tête, insomnie. Semaine 2 : Tuphos (prostration, confusion, somnolence) + Douleurs abdominales + Constipation ou diarrhée + Rate grosse + Taches rosées sur le ventre. Semaine 3 : Risque de complications : perforation intestinale + hémorragie + péritonite.</p>
+<p><b>3.2 Dissociation Pouls-Température :</b></p>
+<p>Normalement, quand la fièvre monte, le pouls monte. Dans la typhoïde, fièvre à 40°C mais pouls à 70/min, lent. C'est un signe très évocateur.</p>
+<p><b>3.3 Le Porteur Sain :</b></p>
+<p>Après guérison, 5% des gens gardent la bactérie dans la vésicule biliaire et la rejettent dans les selles pendant des mois, sans être malades. Ils contaminent les autres. C'est pour ça qu'il faut contrôler les selles après traitement.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Fièvre prolongée :</b> 39-40°C depuis plus de 7 jours, qui monte en escalier, qui ne tombe pas avec le paracétamol.</p>
+<p><b>Tuphos :</b> Prostration + Confusion + Somnolence + Regard vague + Langue saburrale (blanche) = le malade est comme dans un brouillard.</p>
+<p><b>Douleurs abdominales + Constipation (plus fréquente que diarrhée) + Maux de tête + Insomnie.</b></p>
+<p><b>Dissociation pouls-température :</b> Fièvre 40°C mais pouls 70/min.</p>
+<p><b>Taches rosées lenticulaires :</b> Petites taches roses sur le ventre et le thorax, qui disparaissent quand on appuie.</p>
+<p><b>Rate grosse (splénomégalie) + Foie gros.</b></p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Hémoculture :</b> L'examen de référence, 1ère semaine. On trouve Salmonella Typhi dans le sang. Il faut la faire avant les antibiotiques.</p>
+<p><b>Coproculture :</b> 2ème-3ème semaine, dans les selles. Aussi pour contrôler le porteur sain après traitement.</p>
+<p><b>Widal :</b> Test sérologique, moins fiable, beaucoup de faux positifs. On ne doit pas traiter sur un Widal seul.</p>
+<p><b>NFS :</b> Globules blancs bas ou normaux (leucopénie), pas élevés comme dans une infection bactérienne classique. Plaquettes basses.</p>
+<p><b>Goutte épaisse :</b> Pour éliminer le paludisme, qui donne aussi fièvre prolongée.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Antibiotiques :</b> Ceftriaxone IV ou Azithromycine ou Ciprofloxacine, selon la résistance, 7-14 jours. Ne pas arrêter dès que la fièvre tombe, finir le traitement, sinon rechute et porteur sain.</p>
+<p><b>Symptomatique :</b> Paracétamol, hydratation, repos, alimentation légère.</p>
+<p><b>Ne jamais :</b> Donner un anti-diarrhéique qui bloque, donner des antibiotiques au hasard sans hémoculture.</p>
+<p><b>Prévention :</b> 1) Se laver les mains avec du savon, surtout après toilettes et avant de manger 2) Boire de l'eau traitée, bouillie ou en bouteille 3) Laver fruits et légumes, peler 4) Éviter aliments de rue, glaçons douteux 5) Vaccin typhoïde si voyage en zone endémique 6) Ne pas être porteur sain : contrôler les selles après traitement.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Perforation intestinale (3ème semaine) = ventre en bois + péritonite = urgence chirurgicale + Hémorragie digestive + Choc septique + Myocardite + Encéphalite.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Karim, 12 ans, vient pour fièvre 40°C depuis 10 jours, maux de tête, insomnie, douleurs abdominales, constipation. Il a mangé des aliments de rue et bu de l'eau du robinet non traitée. Examen : prostré, langue blanche, pouls 72/min malgré fièvre 40°C, ventre sensible, rate palpable, petites taches roses sur le ventre. Goutte épaisse négative. Bilan : NFS leucopénie, Widal positif.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quel examen confirme ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Fièvre typhoïde.</b> Pourquoi ? Fièvre prolongée 10 jours + tuphos + dissociation pouls-température (40°C mais pouls 72) + douleurs abdominales + constipation + rate grosse + taches rosées + péril fécal (aliments de rue, eau non traitée) + goutte épaisse négative (pas paludisme) = typhoïde.</p>
+<p><b>R2 : Hémoculture avant antibiotiques + Coproculture.</b> Le Widal seul ne suffit pas, il y a trop de faux positifs.</p>
+<p><b>R3 : 1) Hospitalisation, hydratation, paracétamol 2) Ceftriaxone 7-14 jours, finir le traitement 3) Surveiller perforation : ventre en bois, douleur brutale = urgence 4) Contrôle des selles après traitement pour éliminer porteur sain 5) Éducation : mains, eau bouillie, fruits lavés, éviter aliments de rue.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Typhoïde = Salmonella Typhi, péril fécal, mains sales + eau sale.</p>
+<p>✅ Fièvre prolongée + tuphos + dissociation pouls-température = typhoïde.</p>
+<p>✅ Hémoculture = référence, avant antibiotiques. Widal seul = pas fiable.</p>
+<p>✅ Constipation plus fréquente que diarrhée dans la typhoïde.</p>
+<p>✅ Perforation 3ème semaine = ventre en bois = urgence chirurgicale.</p>
+<p>✅ Prévention = savon + eau propre + fruits lavés.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Typhoïde = : A) Virus B) Salmonella Typhi C) Parasite. Réponse : B</p>
+<p><b>Q2 :</b> Dissociation = : A) Fièvre 40°C, pouls 120 B) Fièvre 40°C, pouls 70 C) Fièvre 37°C, pouls 70. Réponse : B</p>
+<p><b>Q3 :</b> Examen de référence = : A) Widal B) Hémoculture C) NFS. Réponse : B</p>
+<p><b>Q4 :</b> Typhoïde, on a plutôt : A) Diarrhée B) Constipation C) Rien. Réponse : B</p>
+<p><b>Q5 :</b> Perforation = : A) Ventre souple B) Ventre en bois, urgence C) Rien. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°32 : LA TUBERCULOSE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🫁 COURS N°32 : LA TUBERCULOSE</h1>
+<p style={{ textAlign: "center" }}>Module : Infectieux / Pneumologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la tuberculose : Bacille de Koch, transmission aérienne</p>
+<p>2. Reconnaître les signes : toux > 3 semaines + sueurs nocturnes + amaigrissement</p>
+<p>3. Savoir confirmer : BK crachats, GeneXpert, radiographie</p>
+<p>4. Expliquer le traitement : 6 mois, 4 médicaments, ne jamais arrêter</p>
+<p>5. Savoir prévenir : BCG, isolement, masque, aération</p>
+<p>6. Répondre à un cas clinique de tuberculose</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>La tuberculose tue encore 1,5 million de personnes par an. C'est la 1ère cause de mort par un seul microbe, devant le VIH. Elle se transmet en toussant, en parlant, en respirant. Un malade non traité contamine 10 à 15 personnes par an. Pourtant, elle se guérit, avec des médicaments gratuits, en 6 mois, si on ne les arrête pas. La tuberculose, c'est la maladie de la pauvreté, de la promiscuité, mais aussi de l'abandon du traitement.</p>
+<p>Dans ce cours, on va apprendre à la dépister.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La tuberculose = infection chronique par Mycobacterium tuberculosis, le Bacille de Koch (BK).</b> Elle touche surtout les poumons (tuberculose pulmonaire), mais aussi les ganglions, les os, les méninges, le rein. Transmission : gouttelettes aériennes, quand un malade tousse, éternue, parle. Il faut un contact prolongé, en milieu fermé, mal aéré. Incubation : 2-3 mois. La plupart des gens infectés ne tombent pas malades, c'est l'infection latente. Ceux qui tombent malades, c'est quand l'immunité baisse : VIH, diabète, malnutrition, corticoïdes.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE POUMON</h2>
+<p>Le BK entre par les voies respiratoires, arrive dans les alvéoles, les macrophages essaient de le tuer, mais il résiste, il se multiplie lentement. Le corps l'entoure d'un granulome, une sorte de prison. Si l'immunité tient, le BK dort. Si elle faiblit, le granulome casse, le BK se réveille, il creuse une caverne dans le poumon, il tousse, il crache du sang.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Primo-infection :</b></p>
+<p>1er contact, souvent chez l'enfant, souvent silencieuse, le test IDR devient positif. Elle guérit seule, mais le BK reste dormant.</p>
+<p><b>3.2 Tuberculose Maladie :</b></p>
+<p>Le BK se réveille, il détruit le poumon, il se transmet. C'est la forme contagieuse.</p>
+<p><b>3.3 Tuberculose Extra-pulmonaire :</b></p>
+<p>Ganglions (scrofules) + Méningite tuberculeuse (la plus grave chez l'enfant) + Mal de Pott (colonne vertébrale) + Tuberculose rénale. Ces formes ne sont pas contagieuses.</p>
+<p><b>3.4 Résistance :</b> Si on arrête le traitement trop tôt, ou si on prend mal, le BK devient résistant. La tuberculose multi-résistante (MDR) se traite en 18-24 mois, avec des médicaments toxiques. C'est pour ça qu'il ne faut jamais arrêter.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Les 3 A + Toux :</b> Amaigrissement + Asthénie (fatigue) + Anorexie (perte d'appétit) + Toux {' > '} 3 semaines + Sueurs nocturnes + Fièvre le soir (37,5-38,5°C) + Hémoptysie (cracher du sang) + Douleur thoracique.</p>
+<p><b>Chez l'enfant :</b> Toux persistante + Fièvre prolongée + Ne grossit plus + Ganglions au cou + Contact avec un tuberculeux.</p>
+<p><b>Signes de gravité :</b> Hémoptysie massive + Essoufflement + Méningite (maux de tête + raideur + confusion).</p>
+<p><b>La règle :</b> Toute toux qui dure plus de 3 semaines = penser tuberculose, faire BK crachats.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>BK Crachats (BAAR) :</b> On crache 3 matins de suite, on cherche le BK au microscope. Positif = contagieux. Simple, gratuit, mais manque de sensibilité.</p>
+<p><b>GeneXpert :</b> Test rapide, 2 heures, détecte le BK et la résistance à la Rifampicine. C'est le test de référence maintenant.</p>
+<p><b>Radiographie thorax :</b> Caverne + Infiltrats aux sommets + Épanchement. Elle oriente, mais ne confirme pas seule.</p>
+<p><b>IDR (Test tuberculinique) :</b> Injection dans la peau, lecture à 72h. Positif = contact avec BK, pas forcément maladie. Positif aussi si BCG.</p>
+<p><b>Test VIH :</b> Obligatoire, car VIH + TB = association mortelle, il faut traiter les 2.</p>
+
+<h2>6. TRAITEMENT - 6 MOIS, NE JAMAIS ARRÊTER</h2>
+<p><b>Phase 1 - 2 mois :</b> 4 médicaments : Isoniazide + Rifampicine + Pyrazinamide + Éthambutol (HRZE).</p>
+<p><b>Phase 2 - 4 mois :</b> 2 médicaments : Isoniazide + Rifampicine (HR).</p>
+<p><b>Règles :</b> 1) Prendre tous les jours, à jeun, sans oublier 2) Traitement gratuit, sous supervision (DOT) 3) Ne jamais arrêter même si on se sent mieux après 1 mois, sinon résistance 4) Effets : urines orange (Rifampicine, normal), nausées, troubles de la vue (Éthambutol), hépatite (Isoniazide) 5) Contrôle : BK crachats à 2 mois, 5 mois, 6 mois.</p>
+<p><b>Prévention :</b> BCG à la naissance + Isolement les 2 premières semaines de traitement + Masque + Aérer la chambre + Dépister l'entourage (famille, surtout enfants) + Ne pas cracher par terre.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Hémoptysie massive + Insuffisance respiratoire + Méningite tuberculeuse + Mal de Pott (paralysie) + Tuberculose multi-résistante si arrêt du traitement.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Monsieur Hassen, 35 ans, ouvrier, vit à 6 dans 2 pièces, vient pour toux depuis 2 mois, avec crachats, parfois du sang, fièvre le soir, sueurs la nuit, il a perdu 8 kg en 2 mois, il ne mange plus. Son frère a eu la tuberculose il y a 1 an. Examen : amaigri, pâle, crépitants au sommet droit. Radiographie : caverne au sommet droit. BK crachats positif, GeneXpert positif, sensible à la Rifampicine. VIH négatif.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quels examens tu demandes ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Tuberculose pulmonaire contagieuse.</b> Pourquoi ? Toux {'>'} 3 semaines + sueurs nocturnes + amaigrissement + hémoptysie + caverne + BK positif + contact tuberculeux = TB.</p>
+<p><b>R2 : GeneXpert déjà fait + VIH + Bilan hépatique + Dépistage de l'entourage.</b></p>
+<p><b>R3 : 1) Isolement 2 semaines, masque, aérer 2) HRZE 2 mois, puis HR 4 mois, tous les jours, DOT, gratuit 3) Ne jamais arrêter, expliquer résistance 4) Contrôle BK à 2, 5, 6 mois 5) Dépister famille, surtout enfants, BCG 6) Éducation : ne pas cracher par terre, tousser dans le coude.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Toux {'>'} 3 semaines = penser TB, faire BK.</p>
+<p>✅ BK = Bacille de Koch, transmission aérienne, toux, éternuement.</p>
+<p>✅ Traitement = 6 mois, 4 médicaments puis 2, ne jamais arrêter.</p>
+<p>✅ Urines orange sous Rifampicine = normal.</p>
+<p>✅ Contagieux = forme pulmonaire, pas extra-pulmonaire.</p>
+<p>✅ BCG = à la naissance, protège contre les formes graves de l'enfant.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Toux TB = : A) 2 jours B) Plus de 3 semaines C) 1 jour. Réponse : B</p>
+<p><b>Q2 :</b> BK = : A) Virus B) Bacille de Koch C) Parasite. Réponse : B</p>
+<p><b>Q3 :</b> Traitement TB = : A) 3 jours B) 6 mois C) 1 semaine. Réponse : B</p>
+<p><b>Q4 :</b> Urines orange = : A) Danger B) Normal, Rifampicine C) Allergie. Réponse : B</p>
+<p><b>Q5 :</b> Contagieux = : A) TB ganglionnaire B) TB pulmonaire C) Aucune. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°33 : LE PALUDISME - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🦟 COURS N°33 : LE PALUDISME</h1>
+<p style={{ textAlign: "center" }}>Module : Infectieux / Parasitologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est le paludisme : Plasmodium, moustique Anophèle</p>
+<p>2. Reconnaître les signes : fièvre en accès + frissons + sueurs</p>
+<p>3. Différencier paludisme simple et paludisme grave</p>
+<p>4. Savoir confirmer : goutte épaisse, TDR</p>
+<p>5. Savoir traiter et prévenir : CTA, moustiquaire, répulsif</p>
+<p>6. Répondre à un cas clinique de paludisme grave</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le paludisme tue encore 600 000 personnes par an, surtout des enfants de moins de 5 ans en Afrique. Un enfant meurt toutes les minutes. Pourtant, il se prévient avec une moustiquaire à 5 dinars, et il se guérit avec 3 jours de comprimés, si on traite vite. Le paludisme, c'est la maladie qui montre que la prévention vaut plus que le traitement.</p>
+<p>Dans ce cours, on va apprendre à le reconnaître avant qu'il ne tue.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Le paludisme = infection par un parasite, Plasmodium, transmis par la piqûre d'un moustique femelle Anophèle, qui pique la nuit.</b> 4 espèces : Plasmodium falciparum (le plus grave, 90% des morts), vivax, ovale, malariae. Le moustique injecte le parasite dans le sang, il va dans le foie, il se multiplie, puis il détruit les globules rouges, par vagues, d'où les accès de fièvre tous les 2 jours. Incubation : 10-15 jours après la piqûre.</p>
+<p>Ce n'est pas l'eau sale, ce n'est pas contagieux d'homme à homme, sauf transfusion et grossesse. C'est le moustique.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE CYCLE DU PARASITE</h2>
+<p>Moustique pique → Sporozoïtes dans le sang → Foie (multiplication silencieuse) → Mérozoïtes dans le sang → Globules rouges (ils éclatent, par vagues) → Fièvre + Frissons + Anémie. Les globules éclatés bouchent les petits vaisseaux du cerveau, du rein, du poumon = paludisme grave. Le parasite se cache aussi dans le foie (vivax, ovale) et peut se réveiller des mois après = rechute.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Paludisme Simple :</b></p>
+<p>Fièvre + Frissons + Sueurs + Maux de tête + Douleurs musculaires, sans signe de gravité. On peut le traiter à domicile, si on traite vite.</p>
+<p><b>3.2 Paludisme Grave - Falciparum :</b></p>
+<p>Neuropaludisme : convulsions + coma + confusion. Anémie sévère : Hb {'<'} 5 g/dl. Insuffisance rénale. Détresse respiratoire. Hypoglycémie. Ictère. C'est une urgence vitale, hospitalisation, traitement IV.</p>
+<p><b>3.3 Pourquoi les enfants et les femmes enceintes :</b></p>
+<p>Pas d'immunité chez l'enfant de moins de 5 ans, immunité qui baisse en grossesse. Le paludisme en grossesse = anémie + accouchement prématuré + mort du bébé.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Accès palustre classique :</b> Frissons (1h, tremblements, claquement de dents) + Chaleur (fièvre 40-41°C, 3-4h) + Sueurs (sueurs abondantes, fièvre qui tombe). Puis calme, jusqu'au prochain accès 48h après.</p>
+<p><b>Signes généraux :</b> Fièvre + Maux de tête + Douleurs musculaires + Nausées + Anémie + Rate grosse + Jaunisse légère.</p>
+<p><b>Signes de gravité - Neuropaludisme :</b> Convulsions + Coma + Confusion + Agitation + Anémie sévère (pâleur extrême) + Essoufflement + Urines foncées (noires) + Hypoglycémie + Insuffisance rénale (pas d'urines) = urgence vitale, hospitalisation.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Goutte épaisse :</b> L'examen de référence. Une goutte de sang, on cherche le Plasmodium au microscope. Elle dit aussi la densité parasitaire.</p>
+<p><b>Frottis sanguin :</b> Identifie l'espèce : falciparum, vivax, etc.</p>
+<p><b>TDR (Test de Diagnostic Rapide) :</b> Bandelette, 15 min, positif si antigène. Utile en zone rurale, sans microscope.</p>
+<p><b>NFS :</b> Anémie + Plaquettes basses.</p>
+<p><b>Glycémie :</b> Hypoglycémie fréquente dans le paludisme grave, surtout chez l'enfant.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Paludisme simple :</b> CTA (Combinaison à base d'Artémisinine) : Artéméther-Luméfantrine, 3 jours, 2 fois par jour. Prendre avec un peu de gras (lait) pour mieux absorber. Ne pas arrêter après 1 jour même si fièvre tombe. Paracétamol pour la fièvre. Ne pas donner d'aspirine chez l'enfant.</p>
+<p><b>Paludisme grave :</b> Artésunate IV en urgence, hospitalisation, puis CTA quand il peut avaler. Transfusion si anémie sévère. Glucose si hypoglycémie. Ne pas attendre.</p>
+<p><b>Prévention :</b> 1) Moustiquaire imprégnée, dormir dessous tous les soirs 2) Vêtements longs le soir 3) Répulsif 4) Éliminer les eaux stagnantes 5) Pulvérisation intra-domiciliaire 6) Traitement préventif chez la femme enceinte 7) Voyageur : chimioprophylaxie + moustiquaire.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Neuropaludisme = coma + mort. Anémie sévère = insuffisance cardiaque. Insuffisance rénale. Détresse respiratoire. Hypoglycémie. Mort, surtout chez l'enfant de moins de 5 ans si traitement tardif.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Moussa, 4 ans, vit en zone rurale, pas de moustiquaire, vient pour fièvre 40°C depuis 3 jours, frissons, sueurs, vomissements, il est somnolent, il a convulsé 1 fois ce matin. Examen : pâle, rate palpable, température 40,5°C, glycémie 0,45 g/l, conscience trouble. Goutte épaisse : Plasmodium falciparum, forte densité. NFS : Hb 4,5 g/dl.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quels sont les signes de gravité ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Paludisme grave à Plasmodium falciparum.</b> Pourquoi ? Fièvre + frissons + sueurs + goutte épaisse positive falciparum + convulsions + coma + anémie sévère + hypoglycémie = grave.</p>
+<p><b>R2 : Convulsions + troubles de la conscience + Hb 4,5 + glycémie 0,45 = 4 signes de gravité.</b></p>
+<p><b>R3 : 1) Urgences, hospitalisation, ne pas traiter à domicile 2) Artésunate IV immédiatement 3) Glucose IV pour hypoglycémie 4) Transfusion pour anémie 4,5 5) Surveiller conscience, diurèse, glycémie 6) Puis CTA quand il avale 7) Éducation : moustiquaire tous les soirs, éliminer eaux stagnantes.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Paludisme = Plasmodium, moustique Anophèle, pique la nuit.</p>
+<p>✅ Accès = Frissons + Chaleur + Sueurs.</p>
+<p>✅ Falciparum = le plus grave, le plus mortel.</p>
+<p>✅ Goutte épaisse = référence. TDR = 15 min.</p>
+<p>✅ Simple = CTA 3 jours. Grave = Artésunate IV, urgence.</p>
+<p>✅ Moustiquaire = la prévention la plus efficace.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Paludisme = : A) Bactérie B) Plasmodium, parasite C) Virus. Réponse : B</p>
+<p><b>Q2 :</b> Transmis par : A) Eau sale B) Moustique Anophèle C) Mains sales. Réponse : B</p>
+<p><b>Q3 :</b> Accès = : A) Fièvre seule B) Frissons + Chaleur + Sueurs C) Toux. Réponse : B</p>
+<p><b>Q4 :</b> Paludisme grave = : A) CTA à domicile B) Artésunate IV, hospitalisation C) Attendre. Réponse : B</p>
+<p><b>Q5 :</b> Prévention = : A) Savon B) Moustiquaire C) Vaccin BCG. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°34 : LA MÉNINGITE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧠 COURS N°34 : LA MÉNINGITE</h1>
+<p style={{ textAlign: "center" }}>Module : Neurologie / Infectieux | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la méningite : inflammation des méninges</p>
+<p>2. Différencier méningite bactérienne et virale</p>
+<p>3. Reconnaître la triade : fièvre + raideur de nuque + maux de tête</p>
+<p>4. Savoir que la méningite bactérienne = urgence, antibiotiques immédiats</p>
+<p>5. Savoir faire le diagnostic : ponction lombaire</p>
+<p>6. Répondre à un cas clinique de méningite</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un enfant a 40°C, il a mal à la tête, il ne peut plus bouger son cou, il vomit, il a des taches violettes qui ne disparaissent pas quand on appuie. En 6 heures, il peut mourir. C'est la méningite bactérienne, l'urgence la plus rapide en infectieux. Chaque heure de retard des antibiotiques augmente la mortalité de 10%. Il ne faut jamais attendre les résultats pour traiter, si on suspecte une méningite bactérienne, on traite.</p>
+<p>Dans ce cours, on va apprendre à ne pas attendre.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La méningite = inflammation des méninges, les membranes qui entourent le cerveau et la moelle épinière.</b> 2 grandes causes : Bactérienne (méningocoque, pneumocoque, Haemophilus) : grave, mortelle, urgence. Virale : plus fréquente, moins grave, guérit seule. La bactérie arrive par le nez, la gorge, elle passe dans le sang, puis elle traverse la barrière vers le cerveau. Les méninges gonflent, le cerveau est comprimé, il souffre.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LES MÉNINGES</h2>
+<p>Dure-mère (épaisse, externe) → Arachnoïde → Pie-mère (fine, collée au cerveau). Entre l'arachnoïde et la pie-mère, il y a le liquide céphalo-rachidien (LCR), qui protège le cerveau. Dans la méningite, le LCR est infecté, il devient trouble, plein de globules blancs. La ponction lombaire, c'est prélever ce LCR dans le bas du dos, pour l'analyser.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Méningite Bactérienne :</b></p>
+<p>Début brutal, fièvre 40°C + raideur de nuque + troubles de la conscience + purpura (taches violettes). LCR : trouble, beaucoup de polynucléaires, protéines élevées, sucre bas. Mortalité 10-20% même traitée, séquelles : surdité, retard, épilepsie.</p>
+<p><b>3.2 Méningite Virale :</b></p>
+<p>Début plus lent, fièvre + maux de tête + raideur légère, mais état général conservé, pas de purpura, pas de troubles de la conscience. LCR : clair, lymphocytes, protéines normales, sucre normal. Guérit seule en 7-10 jours.</p>
+<p><b>3.3 Le Purpura Fulminans :</b></p>
+<p>Taches violettes qui ne disparaissent pas quand on appuie avec un verre (test du verre). C'est le signe que la bactérie est dans le sang, qu'elle détruit les vaisseaux. C'est une urgence absolue, antibiotiques dans l'heure, même avant l'hôpital.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Triade classique :</b> Fièvre 39-40°C + Raideur de nuque (ne peut pas mettre le menton sur la poitrine) + Maux de tête violents + Vomissements en jet + Photophobie (ne supporte pas la lumière) + Confusion, somnolence.</p>
+<p><b>Chez le nourrisson :</b> Fièvre + Fontanelle bombée + Pleurs aigus + Refuse de téter + Somnolence + Convulsions. La raideur est souvent absente chez le nourrisson, c'est la fontanelle qui parle.</p>
+<p><b>Purpura :</b> Taches violettes qui ne disparaissent pas au test du verre = méningocoque = urgence absolue.</p>
+<p><b>Signes de Kernig et Brudzinski :</b> Douleur quand on étend la jambe (Kernig) ou flexion des genoux quand on fléchit la nuque (Brudzinski) = méninges irritées.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Ponction lombaire (PL) :</b> L'examen clé. On prélève le LCR dans le bas du dos. Bactérienne : LCR trouble, polynucléaires élevés, protéines élevées, sucre bas. Virale : LCR clair, lymphocytes, protéines normales, sucre normal.</p>
+<p><b>Hémoculture :</b> Chercher la bactérie dans le sang, avant antibiotiques si possible, mais ne pas retarder les antibiotiques pour la PL si purpura.</p>
+<p><b>NFS + CRP :</b> Globules blancs élevés, CRP élevée si bactérienne.</p>
+<p><b>Scanner :</b> Seulement si troubles de la conscience ou signes de hypertension intracrânienne, avant la PL, sinon la PL d'abord.</p>
+<p><b>Règle :</b> Si purpura + suspicion méningite = antibiotiques immédiatement, ne pas attendre la PL.</p>
+
+<h2>6. TRAITEMENT - NE JAMAIS ATTENDRE</h2>
+<p><b>Méningite bactérienne :</b> 1) Antibiotiques IV immédiatement : Ceftriaxone + Vancomycine, dans l'heure 2) Corticoïdes (Dexaméthasone) avant ou avec les antibiotiques, pour protéger le cerveau 3) Hospitalisation en réanimation 4) Isolement respiratoire 24h 5) Traitement des contacts : antibiotiques préventifs (Rifampicine) pour la famille proche.</p>
+<p><b>Méningite virale :</b> Repos + Paracétamol + Hydratation, pas d'antibiotiques, guérit seule.</p>
+<p><b>Prévention :</b> Vaccins : Méningocoque + Pneumocoque + Haemophilus (Hib) + BCG. Ces vaccins ont fait chuter la méningite. Éviter contacts proches avec un malade, se laver les mains.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Mort en quelques heures si bactérienne non traitée + Surdité + Retard mental + Épilepsie + Hydrocéphalie + Amputation si purpura fulminans.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Youssef, 6 ans, vient aux urgences. Depuis ce matin, fièvre 40°C, maux de tête violents, vomissements en jet, il ne supporte pas la lumière, il ne peut pas mettre son menton sur sa poitrine, il est somnolent. Sur les jambes, des taches violettes qui ne disparaissent pas quand on appuie avec un verre. Il n'est pas vacciné contre le méningocoque.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Que fais-tu en 1er ?</p>
+<p>Q3 : Quel est le traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Méningite bactérienne à méningocoque, purpura fulminans.</b> Pourquoi ? Fièvre + raideur + maux de tête + vomissements + photophobie + purpura qui ne disparaît pas au test du verre = méningocoque.</p>
+<p><b>R2 : Antibiotiques IV immédiatement, dans l'heure, ne pas attendre la PL.</b> Purpura = urgence absolue.</p>
+<p><b>R3 : 1) Ceftriaxone IV + Vancomycine + Dexaméthasone 2) Réanimation, surveillance 3) PL dès que possible, après antibiotiques 4) Isolement 24h 5) Traitement des contacts familiaux : Rifampicine 6) Vaccination des contacts si méningocoque.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Triade = Fièvre + Raideur + Maux de tête.</p>
+<p>✅ Purpura qui ne disparaît pas au verre = méningocoque = antibiotiques dans l'heure.</p>
+<p>✅ Bactérienne = LCR trouble, sucre bas. Virale = LCR clair, sucre normal.</p>
+<p>✅ Nourrisson = fontanelle bombée, pas de raideur.</p>
+<p>✅ Ne jamais attendre les résultats pour traiter une méningite bactérienne.</p>
+<p>✅ Vaccins = méningocoque + pneumocoque + Hib.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Méningite = : A) Inflammation du cerveau B) Inflammation des méninges C) Infection du poumon. Réponse : B</p>
+<p><b>Q2 :</b> Purpura = : A) Taches qui disparaissent B) Taches violettes qui ne disparaissent pas au verre C) Rien. Réponse : B</p>
+<p><b>Q3 :</b> Bactérienne, LCR = : A) Clair B) Trouble, sucre bas C) Normal. Réponse : B</p>
+<p><b>Q4 :</b> Devant purpura, on : A) Attend la PL B) Antibiotiques immédiatement C) Donne paracétamol seul. Réponse : B</p>
+<p><b>Q5 :</b> Nourrisson, signe = : A) Raideur B) Fontanelle bombée C) Rien. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°35 : LA ROUGEOLE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🔴 COURS N°35 : LA ROUGEOLE</h1>
+<p style={{ textAlign: "center" }}>Module : Infectieux / Pédiatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la rougeole : virus, très contagieuse</p>
+<p>2. Reconnaître les signes : fièvre + toux + conjonctivite + éruption</p>
+<p>3. Reconnaître le signe de Koplik</p>
+<p>4. Différencier rougeole, rubéole, varicelle, scarlatine</p>
+<p>5. Savoir traiter et prévenir : vitamine A, vaccin ROR</p>
+<p>6. Répondre à un cas clinique de rougeole</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>La rougeole est la maladie la plus contagieuse au monde. Un seul malade dans une salle contamine 15 à 18 personnes. Elle tue encore 100 000 enfants par an, surtout les malnutris, les non vaccinés. Pourtant, un vaccin à quelques dinars la prévient à 97%. La rougeole, c'est la preuve que la vaccination sauve des vies.</p>
+<p>Dans ce cours, on va apprendre à la reconnaître avant l'éruption.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La rougeole = infection virale très contagieuse, par voie aérienne, par le virus de la rougeole (Morbillivirus).</b> Transmission : toux, éternuement, respiration, le virus reste 2 heures dans l'air. Incubation : 10-12 jours. Contagiosité : 4 jours avant l'éruption à 4 jours après. Elle touche surtout les enfants non vaccinés, mais aussi les adultes non immunisés. Une fois qu'on l'a eue, on est immunisé à vie.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE TRAJET DU VIRUS</h2>
+<p>Nez / Bouche → Poumons → Ganglions → Sang → Peau + Conjonctives + Muqueuses. Le virus détruit les défenses, il ouvre la porte aux surinfections : pneumonie, otite, diarrhée. C'est pour ça qu'on donne de la vitamine A, pour protéger les yeux et les muqueuses.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Les 3 Phases :</b></p>
+<p>Phase 1 - Invasion (3-4 jours) : Fièvre 39-40°C + Toux + Rhume + Conjonctivite (yeux rouges, larmoyants) + Signe de Koplik. Phase 2 - Éruption (5-6 jours) : Boutons rouges qui commencent derrière les oreilles et sur le visage, puis descendent sur tout le corps. Phase 3 - Desquamation : Les boutons s'effacent, la peau pèle, la fièvre tombe.</p>
+<p><b>3.2 Signe de Koplik :</b></p>
+<p>Petits grains de sel blancs sur la muqueuse de la joue, 1-2 jours avant l'éruption. C'est le signe qui permet de diagnostiquer la rougeole avant les boutons. Si tu vois Koplik, c'est la rougeole.</p>
+<p><b>3.3 Rougeole vs Autres Éruptions :</b></p>
+<p>Rougeole : Fièvre forte + Toux + Conjonctivite + Koplik + Éruption qui descend. Rubéole : Fièvre légère + Ganglions derrière les oreilles + Éruption rose, courte. Varicelle : Vésicules avec de l'eau, qui grattent, partout, par vagues. Scarlatine : Angine + Langue framboise + Éruption qui gratte, en nappe.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Phase d'invasion :</b> Fièvre 39-40°C + Toux sèche + Rhume + Conjonctivite (yeux rouges, larmes) + Signe de Koplik (grains de sel blancs dans la joue).</p>
+<p><b>Phase d'éruption :</b> Boutons rouges, qui commencent derrière les oreilles et sur le visage, puis descendent cou → tronc → bras → jambes. Les boutons se rejoignent, la peau entre les boutons est normale. Pas de démangeaison forte.</p>
+<p><b>Signes de gravité :</b> Essoufflement (pneumonie) + Convulsions + Confusion + Yeux qui ne voient plus (kératite) + Diarrhée avec déshydratation + Malnutrition.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Clinique d'abord :</b> Koplik + fièvre + toux + conjonctivite + éruption qui descend = rougeole. On n'a pas besoin d'examen pour diagnostiquer.</p>
+<p><b>Sérologie IgM :</b> Pour confirmer, surtout en cas d'épidémie.</p>
+<p><b>PCR gorge / urines :</b> Détecte le virus.</p>
+<p><b>Vitamine A :</b> Dosage si malnutrition.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Pas d'antibiotiques pour le virus, on traite les complications :</b> 1) Repos + Isolement 5 jours après éruption 2) Paracétamol pour fièvre 3) Hydratation, continuer à manger 4) Vitamine A : 2 doses à 24h d'intervalle, protège les yeux, diminue la mortalité 5) Laver les yeux au sérum physiologique 6) Antibiotiques seulement si surinfection : pneumonie, otite.</p>
+<p><b>Prévention :</b> Vaccin ROR (Rougeole-Oreillons-Rubéole) : 1ère dose à 12 mois, 2ème dose à 18 mois. Efficacité 97% avec 2 doses. Isolement du malade, aérer la chambre, masque pour l'entourage.</p>
+<p><b>Ne jamais :</b> Donner de l'aspirine chez l'enfant, donner des antibiotiques systématiques, exposer un enfant malnutri ou immunodéprimé.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Pneumonie (1ère cause de mort) + Otite + Diarrhée + Cécité par kératite + Encéphalite (1/1000, mort ou séquelles) + PESS (encéphalite des années après, très rare).</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Salim, 3 ans, non vacciné, malnutri, vient pour fièvre 40°C depuis 4 jours, toux, rhume, yeux rouges qui coulent. Hier, des boutons rouges sont apparus derrière les oreilles, puis sur le visage, puis sur le tronc. Dans la bouche, des petits grains blancs sur la joue. Sa soeur a eu la rougeole il y a 2 semaines.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quel est le signe qui confirme avant l'éruption ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Rougeole.</b> Pourquoi ? Fièvre + toux + conjonctivite + Koplik + éruption qui descend + contact + non vacciné = rougeole.</p>
+<p><b>R2 : Signe de Koplik, grains de sel blancs dans la joue.</b></p>
+<p><b>R3 : 1) Isolement 5 jours, hydratation, paracétamol 2) Vitamine A 2 doses, car malnutri, protège les yeux 3) Laver les yeux 4) Surveiller pneumonie, essoufflement = urgence 5) Vacciner l'entourage, rattrapage ROR 6) Éducation : vaccin ROR à 12 et 18 mois, ne pas attendre.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Rougeole = virus, très contagieuse, 1 malade = 15 contaminés.</p>
+<p>✅ Triade = Fièvre + Toux + Conjonctivite + Koplik.</p>
+<p>✅ Koplik = grains de sel blancs dans la joue, avant l'éruption.</p>
+<p>✅ Éruption = commence derrière les oreilles, descend.</p>
+<p>✅ Vitamine A = protège les yeux, diminue la mortalité.</p>
+<p>✅ Vaccin ROR = 12 mois + 18 mois, 97% efficace.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Rougeole = : A) Bactérie B) Virus C) Parasite. Réponse : B</p>
+<p><b>Q2 :</b> Koplik = : A) Boutons sur la peau B) Grains blancs dans la joue C) Ganglions. Réponse : B</p>
+<p><b>Q3 :</b> Éruption commence : A) Jambes B) Derrière les oreilles, visage C) Ventre. Réponse : B</p>
+<p><b>Q4 :</b> Vaccin = : A) BCG B) ROR C) DTC. Réponse : B</p>
+<p><b>Q5 :</b> Vitamine A = : A) Rien B) Protège les yeux C) Donne fièvre. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°36 : LA VARICELLE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🟢 COURS N°36 : LA VARICELLE</h1>
+<p style={{ textAlign: "center" }}>Module : Infectieux / Pédiatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la varicelle : virus VZV, très contagieuse</p>
+<p>2. Reconnaître les vésicules : en goutte de rosée, par vagues</p>
+<p>3. Différencier varicelle et zona</p>
+<p>4. Savoir les dangers : ne jamais donner d'aspirine, ni d'anti-inflammatoire</p>
+<p>5. Savoir traiter et prévenir : isolement, vaccin</p>
+<p>6. Répondre à un cas clinique de varicelle</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Presque tous les enfants ont eu la varicelle. Des boutons qui grattent, de la fièvre, 10 jours à la maison. La plupart du temps, c'est bénin. Mais parfois, si on donne le mauvais médicament, si la maman est enceinte, si l'enfant est immunodéprimé, la varicelle devient grave : pneumonie, encéphalite, surinfection. La varicelle, c'est la maladie où le traitement, c'est surtout de ne pas se tromper.</p>
+<p>Dans ce cours, on va apprendre à ne pas gratter.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La varicelle = infection virale très contagieuse par le virus Varicelle-Zona (VZV).</b> Transmission : voie aérienne (toux) + contact direct avec les vésicules. Incubation : 14-16 jours. Contagiosité : 2 jours avant l'éruption à la chute de la dernière croûte. Une fois qu'on l'a eue, le virus reste dormant dans les ganglions nerveux, et peut se réveiller des années après = zona.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE VIRUS QUI DORT</h2>
+<p>Nez / Bouche → Sang → Peau (vésicules) → Ganglions nerveux (dort). Des années après, stress, âge, immunité qui baisse → le virus se réveille dans un seul territoire nerveux → zona : douleur + vésicules sur une bande, d'un seul côté. Varicelle = tout le corps, 2 côtés. Zona = une bande, 1 côté.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Les Vagues :</b></p>
+<p>Les boutons n'arrivent pas tous en même temps. Ils arrivent par vagues, pendant 3-4 jours. Sur la même peau, on voit en même temps : des boutons rouges + des vésicules avec de l'eau (goutte de rosée) + des croûtes. C'est le signe qui fait le diagnostic : 3 stades en même temps.</p>
+<p><b>3.2 Varicelle vs Rougeole :</b></p>
+<p>Varicelle : Vésicules avec de l'eau, qui grattent, par vagues, partout, fièvre légère. Rougeole : Boutons rouges sans eau, qui ne grattent pas, qui descendent, fièvre forte + toux + conjonctivite.</p>
+<p><b>3.3 Les Dangers :</b></p>
+<p>Aspirine + varicelle = syndrome de Reye (encéphalopathie + insuffisance hépatique, mortel). Anti-inflammatoire (Ibuprofène) + varicelle = surinfection grave de la peau. Varicelle chez la femme enceinte = malformations + varicelle du nouveau-né, mortelle. Varicelle chez l'immunodéprimé = varicelle généralisée, mortelle.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Début :</b> Fièvre légère 38-38,5°C + Fatigue + Maux de tête.</p>
+<p><b>Éruption :</b> Boutons rouges → Vésicules en goutte de rosée (avec de l'eau claire) → Croûtes. Par vagues, 3-4 jours. Partout : visage, tronc, cuir chevelu, bouche, même parties génitales. Ça gratte beaucoup.</p>
+<p><b>Diagnostic :</b> 3 stades en même temps sur la même peau = varicelle.</p>
+<p><b>Signes de gravité :</b> Fièvre {'>'} 39°C qui persiste + Vésicules qui deviennent purulentes (surinfection) + Essoufflement + Maux de tête + Confusion + Convulsions + Douleurs abdominales chez la femme enceinte.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Clinique :</b> Vésicules + 3 stades en même temps = varicelle. Pas besoin d'examen en routine.</p>
+<p><b>PCR vésicule :</b> Si doute, ou chez l'immunodéprimé, la femme enceinte.</p>
+<p><b>Sérologie :</b> Pour savoir si on est immunisé (femme enceinte en contact).</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Traitement de base :</b> 1) Repos + Isolement jusqu'à chute de la dernière croûte 2) Paracétamol pour fièvre 3) Couper les ongles courts, ne pas gratter, pour éviter cicatrices et surinfection 4) Bains tièdes, savon doux 5) Lotion apaisante (Calamine) pour démangeaisons 6) Hydratation.</p>
+<p><b>INTERDIT :</b> Aspirine = syndrome de Reye, mortel. Ibuprofène et anti-inflammatoires = surinfection grave. Ne jamais donner.</p>
+<p><b>Aciclovir :</b> Seulement si : immunodéprimé, nouveau-né, femme enceinte, varicelle grave, ou adulte avec pneumonie. Pas en routine chez l'enfant en bonne santé.</p>
+<p><b>Prévention :</b> Vaccin varicelle, 2 doses. Isolement. Éviter contact avec femme enceinte non immunisée et immunodéprimés.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Surinfection de la peau (staphylocoque) + Pneumonie + Encéphalite + Syndrome de Reye si aspirine + Cicatrices si grattage + Zona des années après.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Léa, 5 ans, vient pour fièvre 38,5°C depuis 2 jours, boutons qui grattent partout. Examen : sur le visage, le tronc, le cuir chevelu, on voit des boutons rouges, des vésicules avec de l'eau, et des croûtes, en même temps. Sa maman lui a donné de l'ibuprofène hier pour la fièvre. Elle n'est pas vaccinée contre la varicelle.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quelle est l'erreur de la maman ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Varicelle.</b> Pourquoi ? Fièvre + vésicules en goutte de rosée + 3 stades en même temps + démangeaisons + par vagues = varicelle.</p>
+<p><b>R2 : Ibuprofène = interdit.</b> Il augmente le risque de surinfection grave de la peau. Il faut l'arrêter, donner paracétamol.</p>
+<p><b>R3 : 1) Arrêter ibuprofène, paracétamol seul 2) Couper ongles, ne pas gratter, bains tièdes 3) Isolement jusqu'à chute des croûtes 4) Surveiller surinfection : vésicules purulentes, fièvre qui remonte = urgence 5) Vacciner l'entourage non immunisé, éviter contact avec femme enceinte.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Varicelle = VZV, vésicules en goutte de rosée, par vagues.</p>
+<p>✅ 3 stades en même temps = varicelle.</p>
+<p>✅ Varicelle = tout le corps, 2 côtés. Zona = une bande, 1 côté.</p>
+<p>✅ Aspirine = syndrome de Reye, mortel. Ibuprofène = surinfection, interdit.</p>
+<p>✅ Paracétamol seul pour la fièvre.</p>
+<p>✅ Isolement jusqu'à chute de la dernière croûte.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Varicelle = : A) Bactérie B) Virus VZV C) Parasite. Réponse : B</p>
+<p><b>Q2 :</b> Vésicules = : A) Boutons rouges secs B) Goutte de rosée, avec de l'eau C) Ganglions. Réponse : B</p>
+<p><b>Q3 :</b> Interdit = : A) Paracétamol B) Aspirine + Ibuprofène C) Bains. Réponse : B</p>
+<p><b>Q4 :</b> Zona = : A) Tout le corps B) Une bande, 1 côté C) Rien. Réponse : B</p>
+<p><b>Q5 :</b> Isolement = : A) 1 jour B) Jusqu'à chute de la dernière croûte C) Pas besoin. Réponse : B</p>
+</div>
+
+<p style={{ textAlign: "center", marginTop: 20 }}>Cours N°37 : La Rubéole - en cours d'ajout...</p>
 </div>
 );
 }
