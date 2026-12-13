@@ -4504,7 +4504,86 @@ return (
 <p><b>Q5 :</b> Sans traitement streptocoque = : A) Rien B) RAA + reins C) Guérison. Réponse : B</p>
 </div>
 
-<p style={{ textAlign: "center", marginTop: 20 }}>Cours N°42 : La Bronchiolite - en cours d'ajout...</p>
+{/* ============ COURS N°42 : LA BRONCHIOLITE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🫁 COURS N°42 : LA BRONCHIOLITE</h1>
+<p style={{ textAlign: "center" }}>Module : Pneumologie / Pédiatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la bronchiolite : infection virale des petites bronches du nourrisson</p>
+<p>2. Reconnaître les signes : rhume + toux + sifflement + difficulté à respirer</p>
+<p>3. Savoir évaluer la gravité : tirage, battement des ailes du nez, refus de boire</p>
+<p>4. Savoir traiter : lavage de nez, hydratation, pas d'antibiotiques</p>
+<p>5. Savoir quand hospitaliser</p>
+<p>6. Répondre à un cas clinique de bronchiolite</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un bébé de 6 mois a un rhume depuis 2 jours, puis il commence à tousser, à siffler, à respirer vite, il ne veut plus boire. C'est la bronchiolite, la 1ère cause d'hospitalisation du nourrisson en hiver. C'est un virus, le VRS, qui bouche les toutes petites bronches. La plupart du temps, ça guérit en 10 jours avec un lavage de nez. Mais parfois, le bébé s'épuise, il ne mange plus, il manque d'oxygène, il faut l'hospitaliser.</p>
+<p>Dans ce cours, on va apprendre à écouter un bébé qui siffle.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La bronchiolite = infection virale aiguë des bronchioles, les toutes petites bronches, chez le nourrisson de moins de 2 ans.</b> Virus : VRS (virus respiratoire syncytial) dans 80% des cas. Épidémie en hiver, d'octobre à mars. Le virus fait gonfler les bronchioles, il bouche l'air, l'air rentre mais ne sort plus, le bébé siffle, il respire vite. 1er épisode = bronchiolite. 2ème, 3ème épisode = asthme du nourrisson.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LES BRONCHES</h2>
+<p>Trachée → Grosses bronches → Petites bronches → Bronchioles (très fines, comme des pailles) → Alvéoles. Chez le nourrisson, les bronchioles sont très fines, un peu de gonflement les bouche complètement. C'est pour ça que la bronchiolite est grave chez le bébé, et bénigne chez l'adulte.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Le Rhume :</b></p>
+<p>Jours 1-2 : Rhume, nez qui coule, toux sèche, fièvre modérée 38°C, l'enfant mange moins.</p>
+<p><b>3.2 La Gêne Respiratoire :</b></p>
+<p>Jours 2-4 : Toux + Sifflement (wheezing) + Respiration rapide + Tirage (les côtes se creusent) + Battement des ailes du nez + Refus de boire. C'est le pic de la maladie.</p>
+<p><b>3.3 La Guérison :</b></p>
+<p>Jours 5-10 : La toux diminue, le sifflement disparaît, le bébé recommence à boire. La toux peut durer 2-3 semaines, c'est normal.</p>
+<p><b>3.4 Pourquoi Pas D'Antibiotiques ?</b></p>
+<p>La bronchiolite est virale. Les antibiotiques ne tuent pas les virus. Ils ne servent à rien, ils créent des résistances. On ne donne des antibiotiques que si surinfection bactérienne : otite, fièvre haute persistante.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Début :</b> Rhume + Nez qui coule + Toux sèche + Fièvre 38°C + Mange moins.</p>
+<p><b>Pic J2-J4 :</b> Toux + Sifflement + Respiration rapide + Tirage (côtes qui se creusent) + Battement des ailes du nez + Refus de boire + Pleure, s'épuise.</p>
+<p><b>Signes de gravité - Hospitalisation :</b> Moins de 3 mois + Prématuré + Cardiopathie + Refus total de boire + Somnolence + Cyanose (lèvres bleues) + Saturation { '<' } 92% + Apnées + Épuisement.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Clinique :</b> C'est le diagnostic. Toux + sifflement + tirage + nourrisson en hiver = bronchiolite. Pas besoin de radio en routine.</p>
+<p><b>Saturation :</b> Mesure l'oxygène. Normale { '>' } 95%. Hospitalisation si { '<' } 92%.</p>
+<p><b>Radio de poumon :</b> Seulement si doute, fièvre haute, ou pas d'amélioration. Elle montre des poumons gonflés.</p>
+<p><b>Test VRS :</b> Prélèvement de nez, pas obligatoire.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>À la maison :</b> 1) Lavage de nez au sérum physiologique, avant chaque tétée, plusieurs fois par jour 2) Hydratation : petites tétées fréquentes 3) Paracétamol si fièvre 4) Ne pas fumer près du bébé 5) Surélever la tête du lit 6) Revoir à 48h.</p>
+<p><b>INTERDIT :</b> Pas d'antibiotiques, pas de sirop contre la toux, pas de corticoïdes en routine, pas de kiné respiratoire systématique.</p>
+<p><b>À l'hôpital :</b> Oxygène si saturation { '<' } 92% + Hydratation par sonde ou perfusion + Surveillance respiration + Alimentation adaptée.</p>
+<p><b>Prévention :</b> Se laver les mains, éviter les bisous si on a un rhume, éviter la crèche en hiver, allaitement, pas de tabac.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Déshydratation (ne boit plus) + Épuisement respiratoire + Surinfection (otite, pneumonie) + Asthme du nourrisson si récidives + Apnées chez le prématuré.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Adam, 6 mois, vient pour toux depuis 3 jours, sifflement, respiration rapide, il ne veut plus boire. Il a eu un rhume il y a 2 jours. Examen : température 38,2°C, respiration 60/min, tirage, sifflement aux 2 poumons, saturation 94%. Il boit encore un peu.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Faut-il l'hospitaliser ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Bronchiolite.</b> Pourquoi ? Nourrisson + rhume + toux + sifflement + tirage en hiver = bronchiolite.</p>
+<p><b>R2 : Non, surveillance à domicile + revoir à 48h.</b> Pourquoi ? Il boit encore, saturation 94% { '>' } 92%, pas de cyanose, pas d'épuisement, pas de moins de 3 mois. On hospitalise si : refus total de boire, saturation { '<' } 92%, cyanose, épuisement.</p>
+<p><b>R3 : 1) Lavage de nez avant chaque tétée 2) Petites tétées fréquentes 3) Paracétamol 4) Ne pas fumer 5) Revoir à 48h, revenir aux urgences si : ne boit plus, lèvres bleues, respiration très rapide, somnolence.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Bronchiolite = nourrisson moins de 2 ans, virus VRS, hiver.</p>
+<p>✅ Rhume + toux + sifflement + tirage = bronchiolite.</p>
+<p>✅ Traitement = lavage de nez + hydratation, pas d'antibiotiques.</p>
+<p>✅ Hospitalisation si : saturation { '<' } 92% + refus de boire + cyanose + épuisement.</p>
+<p>✅ Guérit en 10 jours, toux peut durer 3 semaines.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Bronchiolite = : A) Adulte B) Nourrisson moins de 2 ans C) Personne âgée. Réponse : B</p>
+<p><b>Q2 :</b> Virus = : A) Streptocoque B) VRS C) Grippe. Réponse : B</p>
+<p><b>Q3 :</b> Traitement = : A) Antibiotiques B) Lavage de nez + hydratation C) Rien. Réponse : B</p>
+<p><b>Q4 :</b> Hospitalisation si saturation = : A) 98% B) { '<' } 92% C) 95%. Réponse : B</p>
+<p><b>Q5 :</b> Sirop contre la toux = : A) Oui B) Non, interdit C) Parfois. Réponse : B</p>
+</div>
+
+<p style={{ textAlign: "center", marginTop: 20 }}>Cours N°43 : La Varicelle - en cours d'ajout...</p>
 </div>
 );
 }
