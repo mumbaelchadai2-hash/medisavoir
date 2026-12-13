@@ -4109,7 +4109,402 @@ return (
 <p><b>Q5 :</b> Isolement = : A) 1 jour B) Jusqu'à chute de la dernière croûte C) Pas besoin. Réponse : B</p>
 </div>
 
-<p style={{ textAlign: "center", marginTop: 20 }}>Cours N°37 : La Rubéole - en cours d'ajout...</p>
+{/* ============ COURS N°37 : LA RUBÉOLE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🩷 COURS N°37 : LA RUBÉOLE</h1>
+<p style={{ textAlign: "center" }}>Module : Infectieux / Pédiatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la rubéole : virus, bénigne chez l'enfant, grave en grossesse</p>
+<p>2. Reconnaître les signes : éruption rose + ganglions derrière les oreilles</p>
+<p>3. Différencier rubéole et rougeole</p>
+<p>4. Expliquer le syndrome de rubéole congénitale</p>
+<p>5. Savoir prévenir : vaccin ROR, vacciner avant la grossesse</p>
+<p>6. Répondre à un cas clinique de rubéole en grossesse</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Chez l'enfant, la rubéole, c'est 3 jours de petits boutons roses, un peu de fièvre, et c'est fini. Chez la femme enceinte, c'est un drame : le virus traverse le placenta, il abîme le coeur, les yeux, les oreilles du bébé, pour toute sa vie. La rubéole, c'est la maladie où le vaccin ne protège pas seulement celui qu'on vaccine, il protège les bébés qui ne sont pas encore nés.</p>
+<p>Dans ce cours, on va apprendre à protéger les grossesses.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La rubéole = infection virale bénigne, très contagieuse, par le virus de la rubéole (Rubivirus).</b> Transmission : voie aérienne, toux, éternuement. Incubation : 14-21 jours. Contagiosité : 7 jours avant l'éruption à 7 jours après. Chez l'enfant, elle est bénigne. Chez la femme enceinte, surtout au 1er trimestre, elle est catastrophique : 90% de malformations si infection au 1er trimestre.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE PLACENTA</h2>
+<p>Le placenta est la barrière entre la maman et le bébé. Normalement, il protège. Le virus de la rubéole le traverse. Il infecte le bébé pendant que ses organes se forment : coeur (1er mois), yeux (2ème mois), oreilles (3ème mois). Le bébé naît avec des malformations qu'on ne peut pas réparer.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Rubéole de l'Enfant :</b></p>
+<p>Fièvre légère 37,5-38,5°C + Ganglions derrière les oreilles et dans le cou (adénopathies occipitales) + Éruption rose, qui commence au visage, descend en 24h, disparaît en 3 jours. C'est la maladie des 3 jours. Elle guérit seule.</p>
+<p><b>3.2 Rubéole Congénitale :</b></p>
+<p>Triade de Gregg : Cataracte (yeux blancs) + Surdité + Cardiopathie (persistance du canal artériel, sténose pulmonaire). + Retard mental + Petit poids de naissance + Purpura. Le bébé peut aussi excréter le virus pendant 1 an, il est contagieux.</p>
+<p><b>3.3 Rubéole vs Rougeole :</b></p>
+<p>Rubéole : Fièvre légère + Ganglions derrière les oreilles + Éruption rose, courte, 3 jours, pas de toux, pas de conjonctivite, pas de Koplik. Rougeole : Fièvre forte 40°C + Toux + Conjonctivite + Koplik + Éruption rouge, qui descend, 6 jours.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Chez l'enfant :</b> Fièvre légère 37,5-38,5°C + Ganglions derrière les oreilles et dans le cou, douloureux + Éruption rose, pâle, qui commence au visage, descend en 24h, disparaît en 3 jours + Parfois douleurs articulaires chez l'adolescente.</p>
+<p><b>Chez la femme enceinte :</b> Souvent aucun symptôme ou fièvre légère + éruption discrète. C'est pour ça qu'on la rate, et que le bébé est atteint sans qu'on s'en rende compte.</p>
+<p><b>Rubéole congénitale :</b> Cataracte (yeux blancs) + Surdité + Cardiopathie + Retard mental + Petit poids + Purpura à la naissance.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Sérologie rubéole :</b> IgM = infection récente, IgG = immunité ancienne. C'est l'examen clé, surtout en grossesse.</p>
+<p><b>Sérologie en grossesse :</b> Au 1er trimestre, pour savoir si la femme est immunisée. Si IgG négative = non immunisée = à vacciner après l'accouchement, pas pendant la grossesse (vaccin vivant).</p>
+<p><b>Avidité des IgG :</b> Pour dater l'infection si IgM positive en grossesse.</p>
+<p><b>PCR :</b> Sur sang, urines, LCR si besoin.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Chez l'enfant :</b> Pas de traitement spécifique, guérit seule. Repos + Paracétamol + Isolement 7 jours après éruption.</p>
+<p><b>En grossesse :</b> Pas de traitement qui guérit le bébé. Surveillance échographique, conseil génétique. C'est pour ça que la prévention est tout.</p>
+<p><b>Prévention :</b> Vaccin ROR : 1ère dose à 12 mois, 2ème dose à 18 mois. Vacciner toutes les filles avant la grossesse. Ne jamais vacciner une femme enceinte (vaccin vivant). Vacciner après l'accouchement si non immunisée.</p>
+<p><b>Si femme enceinte non immunisée en contact avec rubéole :</b> Sérologie en urgence + surveillance, ne pas vacciner pendant la grossesse.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Enfant : Arthrite + Encéphalite (très rare). Grossesse : fausse couche + mort foetale + rubéole congénitale.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Madame Rim, 28 ans, enceinte de 8 semaines, non vaccinée, vient car sa fille de 4 ans a eu une éruption rose, de la fièvre légère, des ganglions derrière les oreilles, il y a 1 semaine. Rim n'a jamais eu la rubéole. Elle a peur pour son bébé. Sérologie : IgM positive, IgG positive.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quel est le risque pour le bébé ?</p>
+<p>Q3 : Que fais-tu ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Rubéole en grossesse, 8 semaines, infection récente.</b> Pourquoi ? Contact + fille avec éruption rose + ganglions + IgM positive = infection récente.</p>
+<p><b>R2 : Risque très élevé de rubéole congénitale.</b> Pourquoi ? 8 semaines = 1er trimestre = 90% de malformations : cataracte + surdité + cardiopathie + retard mental.</p>
+<p><b>R3 : 1) Ne pas vacciner pendant la grossesse 2) Surveillance échographique spécialisée, conseil génétique 3) Expliquer les risques, accompagnement 4) Après accouchement : vacciner Rim, pour protéger la prochaine grossesse 5) Éducation : vacciner toutes les filles avant la grossesse, vérifier sérologie au 1er trimestre.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Rubéole = bénigne chez l'enfant, catastrophique en grossesse.</p>
+<p>✅ Ganglions derrière les oreilles + éruption rose 3 jours = rubéole.</p>
+<p>✅ Triade de Gregg = Cataracte + Surdité + Cardiopathie.</p>
+<p>✅ 1er trimestre = 90% de malformations.</p>
+<p>✅ Vaccin ROR = 12 mois + 18 mois, jamais pendant la grossesse.</p>
+<p>✅ Vérifier sérologie au 1er trimestre, vacciner après accouchement si négative.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Rubéole = : A) Bactérie B) Virus C) Parasite. Réponse : B</p>
+<p><b>Q2 :</b> Ganglions = : A) Devant les oreilles B) Derrière les oreilles C) Dans le ventre. Réponse : B</p>
+<p><b>Q3 :</b> Triade Gregg = : A) Fièvre + Toux + Boutons B) Cataracte + Surdité + Cardiopathie C) Rien. Réponse : B</p>
+<p><b>Q4 :</b> Vaccin en grossesse = : A) Oui B) Non, jamais, vaccin vivant C) Parfois. Réponse : B</p>
+<p><b>Q5 :</b> Risque 1er trimestre = : A) 10% B) 90% C) 0%. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°38 : LA SCARLATINE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🔴 COURS N°38 : LA SCARLATINE</h1>
+<p style={{ textAlign: "center" }}>Module : Infectieux / Pédiatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la scarlatine : streptocoque, angine + éruption</p>
+<p>2. Reconnaître les signes : angine + langue framboise + éruption qui gratte</p>
+<p>3. Différencier scarlatine et rougeole, rubéole</p>
+<p>4. Savoir traiter : pénicilline 10 jours, ne jamais arrêter</p>
+<p>5. Savoir prévenir le rhumatisme articulaire aigu</p>
+<p>6. Répondre à un cas clinique de scarlatine</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un enfant a mal à la gorge, 40°C, la langue comme une framboise, et une éruption qui gratte partout. Ce n'est pas la rougeole, c'est la scarlatine. Elle se traite avec de la pénicilline, en 10 jours. Si on ne la traite pas, le streptocoque peut attaquer le coeur et les reins, des semaines après. La scarlatine, c'est l'angine qui laisse une trace sur la peau, pour nous dire de la traiter.</p>
+<p>Dans ce cours, on va apprendre à voir la framboise.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La scarlatine = angine à streptocoque bêta-hémolytique du groupe A, qui produit une toxine, qui donne une éruption.</b> Transmission : gouttelettes, toux, contact proche, surtout à l'école. Incubation : 2-4 jours. Elle touche surtout les enfants de 5 à 10 ans. C'est la seule éruption fébrile qui se traite par antibiotiques, car c'est une bactérie, pas un virus.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LA GORGE</h2>
+<p>Le streptocoque s'installe dans la gorge, dans les amygdales, il produit une toxine érythrogène qui va dans le sang et qui donne l'éruption. La langue devient d'abord blanche, puis rouge framboise, avec des papilles gonflées. Les ganglions du cou gonflent.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 L'Angine :</b></p>
+<p>Fièvre 39-40°C + Mal de gorge + Amygdales rouges avec des points blancs + Ganglions douloureux. C'est l'angine streptococcique.</p>
+<p><b>3.2 L'Éruption :</b></p>
+<p>24-48h après l'angine, éruption en nappe, rouge, qui gratte, qui commence au cou et au tronc, puis tout le corps, sauf autour de la bouche (pâleur péri-buccale). Au toucher, c'est comme du papier de verre. Après 7 jours, la peau pèle, surtout les mains et les pieds.</p>
+<p><b>3.3 Les Complications Tardives :</b></p>
+<p>Si on ne traite pas : 2-3 semaines après, Rhumatisme Articulaire Aigu (RAA) : coeur + articulations + chorée. 1-2 semaines après, Glomérulonéphrite : reins + oedèmes + urines rouges. C'est pour ça qu'on traite 10 jours, même si l'enfant va mieux après 2 jours.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Angine :</b> Fièvre 39-40°C + Mal de gorge + Amygdales rouges avec points blancs + Ganglions du cou douloureux + Haleine fétide.</p>
+<p><b>Langue :</b> D'abord blanche, puis rouge framboise, avec des papilles gonflées, comme une framboise. C'est le signe qui fait le diagnostic.</p>
+<p><b>Éruption :</b> En nappe, rouge, qui gratte, comme du papier de verre, commence cou + tronc, puis tout le corps, sauf autour de la bouche (pâleur péri-buccale). Après 7 jours, desquamation, la peau pèle, surtout mains et pieds.</p>
+<p><b>Signes de gravité :</b> Déshydratation + Vomissements + Douleurs articulaires + Urines rouges + Oedèmes.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Test rapide streptocoque (TDR) :</b> Prélèvement de gorge, 5 min, positif = streptocoque. C'est l'examen de référence pour décider des antibiotiques.</p>
+<p><b>Prélèvement de gorge :</b> Culture, plus lent, confirme.</p>
+<p><b>NFS :</b> Globules blancs élevés.</p>
+<p><b>ASLO :</b> Anticorps anti-streptocoque, élevés 2-3 semaines après, pour le diagnostic de RAA, pas pour la scarlatine aiguë.</p>
+
+<h2>6. TRAITEMENT - 10 JOURS, NE JAMAIS ARRÊTER</h2>
+<p><b>Antibiotiques :</b> Amoxicilline 10 jours, ou Pénicilline V 10 jours. Si allergie : Macrolide. Il faut finir les 10 jours, même si l'enfant va mieux après 2 jours, pour éviter RAA et glomérulonéphrite.</p>
+<p><b>Symptomatique :</b> Paracétamol pour fièvre et mal de gorge, hydratation, repos, alimentation molle, froide.</p>
+<p><b>Isolement :</b> 24-48h après début des antibiotiques, puis retour à l'école. Sans antibiotiques, 10 jours.</p>
+<p><b>Dépister l'entourage :</b> Fratrie avec angine = TDR + traitement.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>RAA (2-3 semaines après) : coeur + articulations + chorée. Glomérulonéphrite (1-2 semaines après) : reins + oedèmes + urines rouges. Abcès de la gorge. Otite. Sinusite.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Adam, 7 ans, vient pour fièvre 40°C depuis 2 jours, mal de gorge, il ne veut plus manger. Hier, une éruption rouge qui gratte est apparue sur le cou et le tronc. Examen : amygdales rouges avec points blancs, ganglions douloureux, langue rouge framboise, éruption en nappe, comme du papier de verre, pâleur autour de la bouche. TDR streptocoque positif.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quel examen confirme ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Scarlatine.</b> Pourquoi ? Angine + fièvre + langue framboise + éruption en nappe qui gratte + pâleur péri-buccale + TDR positif = scarlatine.</p>
+<p><b>R2 : TDR streptocoque positif.</b></p>
+<p><b>R3 : 1) Amoxicilline 10 jours, finir même si mieux après 2 jours 2) Paracétamol, hydratation, repos 3) Isolement 48h après début antibiotiques 4) Surveiller RAA et glomérulonéphrite : douleurs articulaires, urines rouges, oedèmes dans les 2-3 semaines 5) Dépister fratrie.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Scarlatine = angine streptocoque + toxine + éruption.</p>
+<p>✅ Langue framboise = signe qui fait le diagnostic.</p>
+<p>✅ Éruption = en nappe, papier de verre, qui gratte, pâleur autour de la bouche.</p>
+<p>✅ Traitement = Amoxicilline 10 jours, ne jamais arrêter.</p>
+<p>✅ Sans traitement = RAA (coeur) + glomérulonéphrite (reins).</p>
+<p>✅ Seule éruption fébrile qui se traite par antibiotiques.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Scarlatine = : A) Virus B) Streptocoque C) Parasite. Réponse : B</p>
+<p><b>Q2 :</b> Langue = : A) Blanche B) Framboise C) Noire. Réponse : B</p>
+<p><b>Q3 :</b> Traitement = : A) 3 jours B) 10 jours C) 1 jour. Réponse : B</p>
+<p><b>Q4 :</b> Sans traitement = : A) Rien B) RAA + glomérulonéphrite C) Guérison. Réponse : B</p>
+<p><b>Q5 :</b> Éruption = : A) Vésicules B) Nappe, papier de verre C) Rien. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°39 : L'OTITE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>👂 COURS N°39 : L'OTITE</h1>
+<p style={{ textAlign: "center" }}>Module : ORL / Pédiatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est l'otite : infection de l'oreille moyenne</p>
+<p>2. Différencier otite moyenne aiguë et otite séreuse</p>
+<p>3. Reconnaître les signes : douleur d'oreille + fièvre + baisse d'audition</p>
+<p>4. Savoir examiner avec l'otoscope : tympan rouge, bombé</p>
+<p>5. Savoir traiter : paracétamol, antibiotiques si besoin</p>
+<p>6. Répondre à un cas clinique d'otite</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un enfant se réveille en pleine nuit, en pleurant, il se tient l'oreille, il a 39°C. C'est l'otite, la 1ère cause de consultation et de prescription d'antibiotiques chez l'enfant. Elle fait très mal, elle fait peur, mais elle guérit souvent seule en 2-3 jours. Le problème, c'est de savoir quand donner des antibiotiques et quand attendre, pour ne pas créer des résistances.</p>
+<p>Dans ce cours, on va apprendre à écouter l'oreille.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>L'otite moyenne aiguë = infection de l'oreille moyenne, derrière le tympan, avec du pus.</b> Elle suit souvent un rhume : le nez est bouché, la trompe d'Eustache qui relie le nez à l'oreille se bouche, le pus s'accumule derrière le tympan, il pousse, il fait mal, il peut percer le tympan. Elle touche surtout les enfants de 6 mois à 3 ans, car leur trompe d'Eustache est courte, horizontale, elle se bouche facilement.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - L'OREILLE</h2>
+<p>Oreille externe : pavillon + conduit. Oreille moyenne : tympan + 3 osselets (marteau, enclume, étrier) + trompe d'Eustache. Oreille interne : cochlée + vestibule. Dans l'otite, c'est l'oreille moyenne qui est pleine de pus. Le tympan devient rouge, bombé, il ne vibre plus. Si le pus perce le tympan, il s'écoule dehors, la douleur tombe d'un coup.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Otite Moyenne Aiguë :</b></p>
+<p>Rhume → Trompe bouchée → Pus derrière le tympan → Fièvre + Douleur + Tympan rouge, bombé. Germes : pneumocoque, Haemophilus, Moraxella. Guérit souvent seule en 2-3 jours.</p>
+<p><b>3.2 Otite Séreuse :</b></p>
+<p>Pas d'infection, pas de fièvre, juste du liquide derrière le tympan, qui reste des semaines. L'enfant entend moins bien, il parle moins bien, il est distrait à l'école. C'est la cause la plus fréquente de baisse d'audition chez l'enfant.</p>
+<p><b>3.3 Otite Externe :</b></p>
+<p>Infection du conduit externe, après baignade, otite du nageur. Douleur quand on touche le pavillon, pas de fièvre, pas de tympan bombé. On la traite avec des gouttes, pas des antibiotiques par la bouche.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Otite Moyenne Aiguë :</b> Douleur d'oreille brutale, la nuit + Fièvre 38-39°C + Baisse d'audition + L'enfant se tient l'oreille, pleure, ne dort pas + Parfois écoulement de pus si tympan percé (la douleur tombe d'un coup).</p>
+<p><b>Otite Séreuse :</b> Pas de fièvre, pas de douleur, juste baisse d'audition + L'enfant parle fort, demande de répéter, est distrait à l'école + Sensation d'oreille bouchée.</p>
+<p><b>Otite Externe :</b> Douleur quand on touche le pavillon + Démangeaisons + Écoulement + Pas de fièvre.</p>
+<p><b>Signes de gravité :</b> Fièvre {'>'} 40°C + Vomissements + Raideur de nuque + Paralysie faciale + Douleur derrière l'oreille + Gonflement derrière l'oreille (mastoïdite) = urgence.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Otoscope :</b> L'examen clé. Tympan normal : gris, brillant. Otite aiguë : tympan rouge, bombé, sans reflets. Otite séreuse : tympan mat, avec du liquide derrière, parfois des bulles.</p>
+<p><b>Tympanométrie :</b> Mesure la mobilité du tympan, pour l'otite séreuse.</p>
+<p><b>Audiométrie :</b> Si baisse d'audition persistante.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>1ère ligne - Paracétamol :</b> Pour la douleur et la fièvre, c'est le traitement le plus important. L'otite guérit souvent seule en 2-3 jours.</p>
+<p><b>Antibiotiques - Quand ? :</b> Enfant de moins de 2 ans + Fièvre {'>'} 39°C + Douleur intense + Otite des 2 côtés + Pas d'amélioration après 48-72h. Amoxicilline 8-10 jours. Sinon, on attend 48h, on revoit l'enfant.</p>
+<p><b>Ne jamais :</b> Mettre des gouttes dans l'oreille si le tympan est percé, donner des antibiotiques systématiques, mettre de l'huile chaude.</p>
+<p><b>Otite séreuse :</b> Surveillance, traiter le rhume, éviter tabagisme passif. Si elle dure plus de 3 mois avec baisse d'audition = yoyo (drain transtympanique) par l'ORL.</p>
+<p><b>Otite externe :</b> Gouttes antibiotiques + corticoïdes, ne pas se baigner, sécher l'oreille.</p>
+<p><b>Prévention :</b> Allaitement, vaccins (pneumocoque, Hib), éviter tabagisme passif, ne pas donner le biberon allongé.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Perforation du tympan (guérit souvent seule) + Mastoïdite (infection de l'os derrière l'oreille) + Méningite + Surdité si otite séreuse non traitée + Retard de langage.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Yasmine, 2 ans, vient pour fièvre 39°C depuis 1 jour, elle pleure, elle se tient l'oreille droite, elle a un rhume depuis 3 jours. Examen : tympan droit rouge, bombé, pas d'écoulement. Tympan gauche normal.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Donnes-tu des antibiotiques tout de suite ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Otite moyenne aiguë droite.</b> Pourquoi ? Douleur + fièvre + rhume + tympan rouge, bombé = otite aiguë.</p>
+<p><b>R2 : Oui, car moins de 2 ans + fièvre 39°C + douleur intense.</b> Chez un enfant de plus de 2 ans, avec fièvre modérée, on pourrait attendre 48h.</p>
+<p><b>R3 : 1) Paracétamol pour douleur et fièvre 2) Amoxicilline 8-10 jours 3) Revoir à 48-72h, si pas mieux, changer d'antibiotique 4) Éducation : ne pas mettre de gouttes si tympan percé, éviter tabac, allaitement, vaccins.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Otite = pus derrière le tympan, après un rhume.</p>
+<p>✅ Tympan rouge, bombé = otite aiguë. Tympan mat, liquide = otite séreuse.</p>
+<p>✅ Paracétamol = 1er traitement, l'otite guérit souvent seule.</p>
+<p>✅ Antibiotiques si : moins de 2 ans + fièvre forte + pas d'amélioration à 48h.</p>
+<p>✅ Ne jamais mettre de gouttes si tympan percé.</p>
+<p>✅ Otite séreuse = pas de fièvre, baisse d'audition, distrait à l'école.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Otite = : A) Infection du nez B) Infection de l'oreille moyenne C) Infection du poumon. Réponse : B</p>
+<p><b>Q2 :</b> Tympan otite aiguë = : A) Gris B) Rouge, bombé C) Normal. Réponse : B</p>
+<p><b>Q3 :</b> 1er traitement = : A) Antibiotiques B) Paracétamol C) Gouttes. Réponse : B</p>
+<p><b>Q4 :</b> Otite séreuse = : A) Fièvre + douleur B) Pas de fièvre, baisse d'audition C) Rien. Réponse : B</p>
+<p><b>Q5 :</b> Gouttes si tympan percé = : A) Oui B) Non, interdit C) Parfois. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°40 : LA CONJONCTIVITE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>👁️ COURS N°40 : LA CONJONCTIVITE</h1>
+<p style={{ textAlign: "center" }}>Module : Ophtalmologie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la conjonctivite : inflammation de la conjonctive</p>
+<p>2. Différencier bactérienne, virale, allergique</p>
+<p>3. Reconnaître les signes d'alerte : baisse de vision, douleur, corps étranger</p>
+<p>4. Savoir traiter : lavage, collyre, ne pas donner de corticoïdes seul</p>
+<p>5. Savoir prévenir : hygiène, ne pas partager la serviette</p>
+<p>6. Répondre à un cas clinique de conjonctivite</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un enfant se réveille avec les yeux collés, rouges, qui coulent. C'est la conjonctivite, la maladie des yeux rouges la plus fréquente. La plupart du temps, c'est bénin, ça guérit en quelques jours avec un lavage. Mais parfois, un oeil rouge, c'est un glaucome, un ulcère, un corps étranger, qui peut faire perdre la vision en quelques heures. Il faut savoir différencier le bénin du grave.</p>
+<p>Dans ce cours, on va apprendre à regarder un oeil rouge.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La conjonctivite = inflammation de la conjonctive, la membrane transparente qui recouvre le blanc de l'oeil et l'intérieur des paupières.</b> 3 causes : Bactérienne (pus, yeux collés le matin), Virale (larmes claires, très contagieuse, souvent avec un rhume), Allergique (démangeaisons, les 2 yeux, avec éternuements, au printemps). La conjonctive devient rouge, elle gonfle, elle sécrète. La vision, elle, reste normale. Si la vision baisse, ce n'est plus une conjonctivite.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - L'OEIL</h2>
+<p>Conjonctive (membrane externe) → Cornée (transparente, devant) → Iris → Pupille → Cristallin → Rétine. Dans la conjonctivite, seule la conjonctive est atteinte, la cornée est normale, la vision est normale. Dans un ulcère, une kératite, un glaucome, la cornée ou l'intérieur de l'oeil est atteint, la vision baisse, ça fait mal.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Conjonctivite Bactérienne :</b></p>
+<p>Sécrétions purulentes, jaunes-verdâtres, yeux collés le matin, souvent 1 oeil puis les 2. Germes : staphylocoque, streptocoque. Elle se traite avec des collyres antibiotiques.</p>
+<p><b>3.2 Conjonctivite Virale :</b></p>
+<p>Larmes claires, très contagieuse, souvent avec un rhume, un oeil puis l'autre en 1-2 jours. Elle guérit seule en 7-10 jours, pas d'antibiotiques.</p>
+<p><b>3.3 Conjonctivite Allergique :</b></p>
+<p>Démangeaisons intenses, les 2 yeux en même temps, larmes claires, avec éternuements, nez qui coule, au printemps, pollen. Elle se traite avec des antihistaminiques, pas d'antibiotiques.</p>
+<p><b>3.4 Les Faux Amis - Oeil Rouge Grave :</b></p>
+<p>Douleur + Baisse de vision + Halo + Nausées = glaucome aigu. Douleur + Baisse de vision + Oeil rouge localisé = kératite, ulcère. Corps étranger + Douleur = urgence. Ces 3 ne sont pas des conjonctivites, ce sont des urgences ophtalmo.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Bactérienne :</b> Sécrétions jaunes-verdâtres, épaisses + Yeux collés le matin + Rougeur + Souvent 1 oeil puis les 2 + Pas de baisse de vision.</p>
+<p><b>Virale :</b> Larmes claires, abondantes + Rougeur + Très contagieuse + Souvent avec rhume + 1 oeil puis l'autre en 1-2 jours + Pas de baisse de vision.</p>
+<p><b>Allergique :</b> Démangeaisons intenses + Les 2 yeux en même temps + Larmes claires + Éternuements + Nez qui coule + Printemps + Pas de baisse de vision.</p>
+<p><b>Signes d'alerte - Pas une conjonctivite :</b> Baisse de vision + Douleur intense + Halo autour des lumières + Nausées + Corps étranger + Oeil rouge localisé = urgence ophtalmo.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Clinique :</b> Couleur des sécrétions + Démangeaisons + 1 ou 2 yeux + Vision = le diagnostic. On n'a pas besoin d'examen en routine.</p>
+<p><b>Test de vision :</b> Toujours vérifier la vision. Si elle baisse, ce n'est pas une conjonctivite.</p>
+<p><b>Prélèvement conjonctival :</b> Seulement si récidive, nouveau-né, ou résistance.</p>
+<p><b>Lampe à fente :</b> Chez l'ophtalmo, pour voir la cornée.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Toutes les conjonctivites :</b> 1) Lavage au sérum physiologique, plusieurs fois par jour 2) Se laver les mains, ne pas partager serviette, oreiller, collyre 3) Ne pas se frotter les yeux 4) Ne pas porter de lentilles pendant la conjonctivite.</p>
+<p><b>Bactérienne :</b> Collyre antibiotique 7 jours. Amélioration en 48h, sinon revoir.</p>
+<p><b>Virale :</b> Lavage seul, guérit en 7-10 jours. Pas d'antibiotiques, ils ne servent à rien sur un virus.</p>
+<p><b>Allergique :</b> Antihistaminique par voie orale + Collyre antihistaminique + Éviter l'allergène, ne pas se frotter.</p>
+<p><b>INTERDIT :</b> Ne jamais donner de collyre corticoïde seul, sans avis ophtalmo. Il peut aggraver un ulcère, une kératite, et faire perdre la vision.</p>
+<p><b>Nouveau-né :</b> Conjonctivite du nouveau-né = urgence, prélèvement + antibiotiques + hospitalisation, risque de cécité.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Surinfection + Kératite si corticoïdes à tort + Cécité si oeil rouge grave pris pour une conjonctivite + Épidémie en crèche si pas d'hygiène.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Karim, 6 ans, vient pour yeux rouges depuis 2 jours, avec des sécrétions jaunes, les yeux collés le matin, il se frotte les yeux. Il n'a pas de baisse de vision, pas de douleur intense. Il a un rhume. Son frère a la même chose.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Bactérienne, virale ou allergique ? Pourquoi ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Conjonctivite.</b> Pourquoi ? Yeux rouges + sécrétions + yeux collés + pas de baisse de vision = conjonctivite.</p>
+<p><b>R2 : Bactérienne.</b> Pourquoi ? Sécrétions jaunes-verdâtres, épaisses, yeux collés le matin = bactérienne. Virale = larmes claires. Allergique = démangeaisons, les 2 yeux, éternuements.</p>
+<p><b>R3 : 1) Lavage au sérum physiologique plusieurs fois par jour 2) Collyre antibiotique 7 jours 3) Hygiène : mains, serviette personnelle, ne pas partager collyre 4) Ne pas donner de corticoïdes 5) Revoir à 48h, si pas mieux, ophtalmo 6) Éviter l'école 2 jours.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Conjonctivite = oeil rouge, vision normale. Vision qui baisse = pas une conjonctivite.</p>
+<p>✅ Bactérienne = pus jaune, yeux collés. Virale = larmes claires, très contagieuse. Allergique = démangeaisons, 2 yeux, éternuements.</p>
+<p>✅ Lavage au sérum = pour toutes les conjonctivites.</p>
+<p>✅ Corticoïdes seuls = interdit, peut faire perdre la vision.</p>
+<p>✅ Nouveau-né = urgence, risque de cécité.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Conjonctivite = : A) Inflammation de la cornée B) Inflammation de la conjonctive C) Infection du cristallin. Réponse : B</p>
+<p><b>Q2 :</b> Bactérienne = : A) Larmes claires B) Pus jaune, yeux collés C) Démangeaisons. Réponse : B</p>
+<p><b>Q3 :</b> Allergique = : A) Pus B) Démangeaisons, 2 yeux C) Fièvre. Réponse : B</p>
+<p><b>Q4 :</b> Vision qui baisse = : A) Conjonctivite B) Pas une conjonctivite, urgence C) Rien. Réponse : B</p>
+<p><b>Q5 :</b> Corticoïdes seuls = : A) Oui B) Non, interdit C) Parfois. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°41 : L'ANGINE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🗣️ COURS N°41 : L'ANGINE</h1>
+<p style={{ textAlign: "center" }}>Module : ORL / Infectieux | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est l'angine : infection de la gorge, des amygdales</p>
+<p>2. Différencier angine virale et angine bactérienne (streptocoque)</p>
+<p>3. Savoir faire le TDR streptocoque, et pourquoi il change tout</p>
+<p>4. Reconnaître les signes : mal de gorge, fièvre, amygdales rouges</p>
+<p>5. Savoir traiter : quand donner des antibiotiques, quand ne pas en donner</p>
+<p>6. Répondre à un cas clinique d'angine</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Mal de gorge, 39°C, on ne peut plus avaler. C'est l'angine, la 1ère cause de consultation en hiver. 80% des angines sont virales, elles guérissent seules, sans antibiotiques. 20% sont à streptocoque, elles se traitent avec de la pénicilline, sinon le streptocoque peut attaquer le coeur et les reins. Le problème, c'est qu'à l'oeil nu, on ne peut pas différencier virale et streptocoque. C'est le test rapide qui décide.</p>
+<p>Dans ce cours, on va apprendre à ne pas donner d'antibiotiques pour rien.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>L'angine = inflammation aiguë de la gorge, surtout des amygdales, avec mal de gorge + fièvre + difficulté à avaler.</b> 2 causes : Virale (80%) : rhinovirus, adénovirus, avec toux, rhume, voix enrouée, conjonctivite. Bactérienne (20%) : streptocoque bêta-hémolytique du groupe A, avec fièvre haute, amygdales avec points blancs, ganglions douloureux, sans toux, sans rhume. La scarlatine, c'est une angine streptococcique + éruption.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LA GORGE</h2>
+<p>Gorge = pharynx + amygdales (2, à gauche et à droite) + luette. Les amygdales, ce sont des ganglions qui protègent l'entrée de la gorge, ils attrapent les microbes. Dans l'angine, ils deviennent rouges, gonflés, avec des points blancs (pus). Les ganglions du cou gonflent aussi, ils font mal quand on les touche.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Angine Virale :</b></p>
+<p>Virus dans la gorge → Inflammation → Mal de gorge + Toux + Rhume + Voix enrouée + Conjonctivite. Pas de pus, pas de ganglions très douloureux. Guérit seule en 5-7 jours. Antibiotiques = inutiles, ils créent des résistances.</p>
+<p><b>3.2 Angine Streptococcique :</b></p>
+<p>Streptocoque dans les amygdales → Toxine → Fièvre 39-40°C + Amygdales rouges avec points blancs + Ganglions douloureux + Pas de toux, pas de rhume. Si on ne traite pas : RAA (coeur) 2-3 semaines après + Glomérulonéphrite (reins) 1-2 semaines après. C'est pour ça qu'on fait le TDR.</p>
+<p><b>3.3 Le TDR - Le Test Qui Décide :</b></p>
+<p>Prélèvement de gorge avec un écouvillon, résultat en 5 min. Positif = streptocoque = antibiotiques. Négatif = viral = pas d'antibiotiques. C'est simple, rapide, gratuit, et ça évite 80% des antibiotiques inutiles.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Angine Virale :</b> Mal de gorge modéré + Toux + Rhume + Voix enrouée + Conjonctivite + Fièvre modérée 38°C + Amygdales rouges, sans points blancs + Petits ganglions.</p>
+<p><b>Angine Streptococcique :</b> Fièvre haute 39-40°C + Mal de gorge intense, difficulté à avaler + Amygdales rouges avec points blancs (pus) + Gros ganglions du cou, douloureux + Pas de toux, pas de rhume + Haleine fétide.</p>
+<p><b>Signes de gravité :</b> Difficulté à ouvrir la bouche + Difficulté à respirer + Bavage, ne peut plus avaler sa salive + Voix de patate chaude + Gonflement du cou = phlegmon, urgence ORL.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>TDR Streptocoque :</b> L'examen de référence. Prélèvement de gorge, 5 min. Positif = streptocoque = antibiotiques. Négatif = viral = pas d'antibiotiques.</p>
+<p><b>Score de McIsaac :</b> Fièvre + Pas de toux + Ganglions + Amygdales avec points blancs + Âge 3-14 ans. Plus le score est haut, plus c'est streptocoque, plus on fait le TDR.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Angine Virale :</b> Pas d'antibiotiques. Paracétamol pour fièvre et douleur, hydratation, repos, alimentation molle, froide, miel + citron. Guérit seule en 5-7 jours.</p>
+<p><b>Angine Streptococcique :</b> Amoxicilline 6 jours. Si allergie : Macrolide. Il faut finir les 6 jours pour éviter RAA et glomérulonéphrite. + Paracétamol, hydratation, repos.</p>
+<p><b>INTERDIT :</b> Ne jamais donner d'antibiotiques sans TDR, ne jamais donner d'anti-inflammatoires seuls, ne jamais faire de bains de bouche agressifs.</p>
+<p><b>Amygdalectomie :</b> On enlève les amygdales seulement si angines à répétition, plus de 6 fois par an, ou apnées du sommeil.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>RAA (coeur) + Glomérulonéphrite (reins) + Phlegmon de l'amygdale (abcès) + Otite + Sinusite + Scarlatine si toxine.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Lina, 8 ans, vient pour mal de gorge depuis 2 jours, fièvre 39,5°C, elle ne peut plus avaler. Pas de toux, pas de rhume. Examen : amygdales rouges avec points blancs, gros ganglions du cou douloureux. TDR streptocoque positif.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Viral ou streptococcique ? Pourquoi ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Angine.</b> Pourquoi ? Mal de gorge + fièvre + amygdales rouges = angine.</p>
+<p><b>R2 : Streptococcique.</b> Pourquoi ? Fièvre haute + points blancs + ganglions douloureux + pas de toux + pas de rhume + TDR positif = streptocoque.</p>
+<p><b>R3 : 1) Amoxicilline 6 jours, finir même si mieux après 2 jours 2) Paracétamol, hydratation, repos, alimentation molle 3) Surveiller RAA et glomérulonéphrite : douleurs articulaires, urines rouges dans les 2-3 semaines 4) Ne pas donner d'antibiotiques à l'entourage sans TDR.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Angine = 80% virale, 20% streptocoque.</p>
+<p>✅ TDR = le test qui décide, 5 min, positif = antibiotiques.</p>
+<p>✅ Streptocoque = fièvre haute + points blancs + ganglions + pas de toux.</p>
+<p>✅ Viral = toux + rhume + voix enrouée, pas d'antibiotiques.</p>
+<p>✅ Traitement streptocoque = Amoxicilline 6 jours, pour éviter RAA + reins.</p>
+<p>✅ Sans TDR, on ne peut pas différencier à l'oeil nu.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Angine = : A) 80% bactérienne B) 80% virale C) 50/50. Réponse : B</p>
+<p><b>Q2 :</b> TDR positif = : A) Viral B) Streptocoque, antibiotiques C) Rien. Réponse : B</p>
+<p><b>Q3 :</b> Streptocoque = : A) Toux + rhume B) Pas de toux + points blancs C) Rien. Réponse : B</p>
+<p><b>Q4 :</b> Traitement streptocoque = : A) 6 jours B) 1 jour C) 20 jours. Réponse : A</p>
+<p><b>Q5 :</b> Sans traitement streptocoque = : A) Rien B) RAA + reins C) Guérison. Réponse : B</p>
+</div>
+
+<p style={{ textAlign: "center", marginTop: 20 }}>Cours N°42 : La Bronchiolite - en cours d'ajout...</p>
 </div>
 );
 }
