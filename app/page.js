@@ -4583,7 +4583,615 @@ return (
 <p><b>Q5 :</b> Sirop contre la toux = : A) Oui B) Non, interdit C) Parfois. Réponse : B</p>
 </div>
 
-<p style={{ textAlign: "center", marginTop: 20 }}>Cours N°43 : La Varicelle - en cours d'ajout...</p>
+{/* ============ COURS N°43 : LA VARICELLE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🔴 COURS N°43 : LA VARICELLE</h1>
+<p style={{ textAlign: "center" }}>Module : Infectieux / Pédiatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la varicelle : infection virale, très contagieuse, boutons</p>
+<p>2. Reconnaître les lésions : à différents âges, sur tout le corps, qui grattent</p>
+<p>3. Savoir les 2 interdits : pas d'aspirine, pas d'anti-inflammatoires</p>
+<p>4. Savoir traiter : paracétamol, ne pas gratter, couper les ongles</p>
+<p>5. Reconnaître les complications : surinfection, pneumonie, encéphalite</p>
+<p>6. Répondre à un cas clinique de varicelle</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un enfant revient de l'école avec de la fièvre, des boutons qui grattent partout, sur le visage, le ventre, le dos, même dans les cheveux. C'est la varicelle, la maladie de l'enfance la plus contagieuse. 9 enfants sur 10 l'attrapent avant 10 ans. La plupart du temps, ça guérit en 10 jours avec un peu de paracétamol. Mais si on donne de l'aspirine ou des anti-inflammatoires, si l'enfant se gratte, ça peut devenir grave. Et chez la femme enceinte, le nouveau-né, l'immunodéprimé, c'est une urgence.</p>
+<p>Dans ce cours, on va apprendre à reconnaître les boutons qui grattent.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La varicelle = infection virale aiguë, très contagieuse, due au virus varicelle-zona (VZV).</b> Elle touche surtout les enfants de 2 à 10 ans. Transmission par l'air, par les gouttelettes, par contact avec les boutons. Incubation 14-21 jours. Contagieux 2 jours avant les boutons jusqu'à ce que tous les boutons soient secs, croûtes. 1 fois dans la vie, on est immunisé. Mais le virus reste dans le corps, il peut revenir à l'âge adulte = zona.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LA PEAU</h2>
+<p>Peau = Épiderme (surface) + Derme. Dans la varicelle, le virus attaque l'épiderme, il fait des vésicules : des petites bulles remplies de liquide clair, sur fond rouge, qui grattent. Elles éclatent, elles font des croûtes, elles tombent, sans cicatrices si on ne se gratte pas. Les boutons sont à différents âges en même temps : des rouges, des bulles, des croûtes. C'est le signe de la varicelle.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 La Contagion :</b></p>
+<p>Virus dans l'air → Il entre par le nez, la bouche → Il se multiplie → Il va dans le sang → Il va dans la peau → Boutons.</p>
+<p><b>3.2 Les Boutons :</b></p>
+<p>Jour 1 : Petits boutons rouges, comme des piqûres de moustique. Jour 1-2 : Ils deviennent des bulles claires, qui grattent. Jour 2-3 : Ils éclatent, croûtes. Jour 7-10 : Toutes les croûtes tombent, guérison. Nouvelles poussées tous les 2-3 jours, donc on a des boutons de tous les âges.</p>
+<p><b>3.3 Les 2 Interdits - À Retenir Par Coeur :</b></p>
+<p>INTERDIT 1 : Aspirine = syndrome de Reye, encéphalite mortelle. INTERDIT 2 : Anti-inflammatoires (ibuprofène, diclofénac) = surinfection grave de la peau, fasciite nécrosante. Seul le paracétamol est autorisé.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Début :</b> Fièvre 38-39°C + Fatigue + Mal de tête + Perte d'appétit, 1-2 jours avant les boutons.</p>
+<p><b>Boutons :</b> Partout : visage, cuir chevelu, tronc, bras, jambes, bouche + Qui grattent très fort + À différents âges en même temps : rouges, bulles claires, croûtes + Nouvelles poussées tous les 2-3 jours.</p>
+<p><b>Signes de gravité :</b> Fièvre {'>'} 40°C + Boutons qui deviennent purulents, très douloureux + Difficulté à respirer + Somnolence, convulsions + Femme enceinte + Nouveau-né + Immunodéprimé = urgence.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Clinique :</b> C'est le diagnostic. Boutons à différents âges + qui grattent + partout = varicelle. Pas besoin d'examen en routine.</p>
+<p><b>Sérologie VZV :</b> Seulement si doute, femme enceinte, nouveau-né.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>À la maison :</b> 1) Paracétamol seul pour fièvre et démangeaisons 2) Couper les ongles courts, ne pas gratter 3) Douche tiède, savon doux, sécher en tapotant 4) Vêtements en coton, amples 5) Lotion calmante si démangeaisons 6) Éviction scolaire jusqu'à ce que tous les boutons soient secs, croûtes.</p>
+<p><b>INTERDIT ABSOLU :</b> Aspirine = syndrome de Reye, mortel. Anti-inflammatoires (ibuprofène) = surinfection grave de la peau. Talc, pommade grasse = macération.</p>
+<p><b>Aciclovir :</b> Seulement si immunodéprimé, nouveau-né, femme enceinte, dans les 24h, à l'hôpital. Pas en routine chez l'enfant en bonne santé.</p>
+<p><b>Prévention :</b> Vaccin varicelle, 2 doses. Éviter le contact avec femme enceinte non immunisée, nouveau-né, immunodéprimé.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Surinfection de la peau (grattage) + Cicatrices + Pneumonie + Encéphalite + Syndrome de Reye si aspirine + Zona à l'âge adulte + Varicelle congénitale si femme enceinte.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Nour, 5 ans, vient pour fièvre 38,5°C depuis 2 jours, avec des boutons qui grattent partout : visage, ventre, dos, cuir chevelu. Certains sont rouges, d'autres des bulles claires, d'autres des croûtes. Sa mère lui a donné de l'ibuprofène pour la fièvre. Elle a un frère de 3 ans à la maison.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quelle erreur a fait la mère ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Varicelle.</b> Pourquoi ? Fièvre + boutons qui grattent + partout + à différents âges en même temps = varicelle.</p>
+<p><b>R2 : Ibuprofène = interdit.</b> Pourquoi ? Anti-inflammatoires = surinfection grave de la peau, fasciite. Seul le paracétamol est autorisé. Aspirine aussi interdite = syndrome de Reye.</p>
+<p><b>R3 : 1) Arrêter ibuprofène, paracétamol seul 2) Couper les ongles, ne pas gratter, douche tiède 3) Éviction scolaire jusqu'à croûtes sèches 4) Surveiller : boutons purulents, fièvre {'>'} 40°C, difficulté à respirer 5) Protéger le frère de 3 ans, femme enceinte, nouveau-né : éviter le contact, vaccin.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Varicelle = boutons qui grattent, partout, à différents âges.</p>
+<p>✅ Paracétamol seul. Aspirine et ibuprofène = interdits.</p>
+<p>✅ Ne pas gratter, couper les ongles, douche tiède.</p>
+<p>✅ Contagieux jusqu'à ce que tous les boutons soient secs.</p>
+<p>✅ Virus reste dans le corps = zona à l'âge adulte.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Varicelle = : A) Bactérie B) Virus VZV C) Allergie. Réponse : B</p>
+<p><b>Q2 :</b> Boutons = : A) Même âge B) À différents âges C) Que sur le visage. Réponse : B</p>
+<p><b>Q3 :</b> Interdit = : A) Paracétamol B) Aspirine + Ibuprofène C) Douche. Réponse : B</p>
+<p><b>Q4 :</b> Contagieux jusqu'à : A) 1 jour B) Boutons secs, croûtes C) Jamais. Réponse : B</p>
+<p><b>Q5 :</b> Zona = : A) Autre virus B) Même virus, réactivation C) Rien. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°44 : LA ROUGEOLE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🔴 COURS N°44 : LA ROUGEOLE</h1>
+<p style={{ textAlign: "center" }}>Module : Infectieux / Pédiatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la rougeole : infection virale, très contagieuse, mortelle si non vacciné</p>
+<p>2. Reconnaître les 3 C : toux, coryza, conjonctivite + taches de Koplik</p>
+<p>3. Reconnaître l'éruption : de la tête vers les pieds, qui descend</p>
+<p>4. Savoir traiter : vitamine A, paracétamol, hydratation, pas d'antibiotiques</p>
+<p>5. Reconnaître les complications : pneumonie, encéphalite, cécité</p>
+<p>6. Répondre à un cas clinique de rougeole</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un enfant non vacciné a 40°C, il tousse, il a le nez qui coule, les yeux rouges qui pleurent, puis des boutons rouges qui commencent au visage et descendent sur tout le corps. C'est la rougeole, la maladie la plus contagieuse au monde. 1 malade contamine 15 à 20 personnes. Elle tue encore 100 000 enfants par an dans le monde, surtout par pneumonie. Et elle se prévient avec un vaccin, 2 doses, gratuit, qui protège à vie. C'est une maladie à déclaration obligatoire.</p>
+<p>Dans ce cours, on va apprendre à reconnaître la rougeole avant l'éruption.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La rougeole = infection virale aiguë, extrêmement contagieuse, due au virus de la rougeole (morbillivirus).</b> Transmission par l'air, elle reste 2h dans l'air d'une pièce. Incubation 10-12 jours. Contagieux 4 jours avant l'éruption jusqu'à 4 jours après. 1 fois dans la vie, on est immunisé. Vaccin ROR : rougeole, oreillons, rubéole, 2 doses, à 12 mois et 18 mois. Maladie à déclaration obligatoire.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LA PEAU ET LES MUQUEUSES</h2>
+<p>Le virus attaque d'abord le nez, la gorge, les yeux, puis il va dans le sang, puis dans la peau. Dans la bouche, il fait des taches de Koplik : des petits grains de sel blancs sur fond rouge, à l'intérieur des joues, c'est le signe de la rougeole, avant l'éruption. Sur la peau, il fait des plaques rouges qui se rejoignent, qui commencent au visage, derrière les oreilles, puis descendent sur le cou, le tronc, les bras, les jambes, en 3-4 jours.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 La Phase Catarrhale - Les 3 C :</b></p>
+<p>Jours 1-3 : Fièvre 39-40°C + Toux sèche + Coryza (nez qui coule) + Conjonctivite (yeux rouges, qui pleurent) + Taches de Koplik dans la bouche. C'est la phase la plus contagieuse.</p>
+<p><b>3.2 L'Éruption :</b></p>
+<p>Jour 4 : Éruption rouge, qui commence au visage, derrière les oreilles, puis descend sur le cou, le tronc, les bras, les jambes. Les plaques se rejoignent. La fièvre reste haute. En 3-4 jours, tout le corps est couvert.</p>
+<p><b>3.3 La Guérison :</b></p>
+<p>Jour 7-10 : La fièvre tombe, l'éruption pâlit, elle desquame, elle disparaît dans l'ordre où elle est apparue. La toux peut durer 2 semaines. Le système immunitaire est affaibli pendant 1 mois, risque de surinfection.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Phase Catarrhale J1-J3 :</b> Fièvre 39-40°C + Toux sèche + Coryza (nez qui coule) + Conjonctivite (yeux rouges, qui pleurent) + Taches de Koplik dans la bouche (grains de sel blancs).</p>
+<p><b>Éruption J4 :</b> Plaques rouges qui se rejoignent + Commence au visage, derrière les oreilles + Descend sur cou, tronc, bras, jambes en 3-4 jours + Fièvre haute persistante.</p>
+<p><b>Signes de gravité :</b> Difficulté à respirer + Somnolence, convulsions + Déshydratation + Cécité + Enfant malnutri, non vacciné = hospitalisation.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Clinique :</b> C'est le diagnostic. 3 C + Koplik + éruption de la tête vers les pieds = rougeole.</p>
+<p><b>Sérologie IgM :</b> Confirme le diagnostic, déclaration obligatoire.</p>
+<p><b>Vitamine A :</b> Dosage si malnutrition.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>À la maison :</b> 1) Paracétamol pour fièvre 2) Hydratation, alimentation 3) Vitamine A, 2 doses à 24h d'intervalle, elle protège les yeux, elle diminue la mortalité 4) Lavage des yeux au sérum, ne pas se frotter 5) Isolement 4 jours après l'éruption, masque, aérer la chambre.</p>
+<p><b>INTERDIT :</b> Pas d'antibiotiques en routine, pas d'aspirine, pas de corticoïdes.</p>
+<p><b>À l'hôpital :</b> Oxygène si pneumonie + Antibiotiques si surinfection bactérienne + Vitamine A + Hydratation.</p>
+<p><b>Prévention :</b> Vaccin ROR, 2 doses, à 12 mois et 18 mois, protège à vie. Déclaration obligatoire. Vacciner l'entourage non immunisé dans les 72h.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Pneumonie (1ère cause de décès) + Encéphalite + Cécité (carence en vitamine A) + Otite + Diarrhée, déshydratation + Panencéphalite sclérosante subaiguë, des années après.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Youssef, 4 ans, non vacciné, vient pour fièvre 40°C depuis 3 jours, toux sèche, nez qui coule, yeux rouges qui pleurent. Dans sa bouche, des petits points blancs sur fond rouge. Aujourd'hui, des plaques rouges sur le visage, derrière les oreilles, qui descendent sur le cou.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quel est le signe pathognomonique ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Rougeole.</b> Pourquoi ? Fièvre 40°C + 3 C : toux, coryza, conjonctivite + éruption de la tête vers les pieds + non vacciné = rougeole.</p>
+<p><b>R2 : Taches de Koplik.</b> Pourquoi ? Grains de sel blancs dans la bouche, avant l'éruption, c'est le signe de la rougeole.</p>
+<p><b>R3 : 1) Paracétamol + hydratation 2) Vitamine A, 2 doses à 24h 3) Lavage des yeux 4) Isolement 4 jours après éruption 5) Déclaration obligatoire 6) Vacciner l'entourage dans les 72h 7) Surveiller : respiration, somnolence, cécité.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Rougeole = 3 C + Koplik + éruption tête vers pieds.</p>
+<p>✅ 1 malade contamine 15-20 personnes, virus reste 2h dans l'air.</p>
+<p>✅ Traitement = paracétamol + vitamine A + hydratation.</p>
+<p>✅ Pneumonie = 1ère cause de décès.</p>
+<p>✅ Vaccin ROR, 2 doses, protège à vie. Déclaration obligatoire.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Rougeole = : A) Bactérie B) Virus C) Allergie. Réponse : B</p>
+<p><b>Q2 :</b> 3 C = : A) Toux, coryza, conjonctivite B) Fièvre, douleur, vomissements C) Rien. Réponse : A</p>
+<p><b>Q3 :</b> Koplik = : A) Boutons B) Grains de sel blancs dans la bouche C) Rien. Réponse : B</p>
+<p><b>Q4 :</b> Éruption = : A) Pieds vers tête B) Tête vers pieds C) Que visage. Réponse : B</p>
+<p><b>Q5 :</b> Traitement = : A) Antibiotiques B) Vitamine A + paracétamol C) Rien. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°45 : LA RUBÉOLE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🌸 COURS N°45 : LA RUBÉOLE</h1>
+<p style={{ textAlign: "center" }}>Module : Infectieux / Pédiatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la rubéole : infection virale bénigne chez l'enfant, grave chez la femme enceinte</p>
+<p>2. Reconnaître les signes : fièvre légère, ganglions derrière les oreilles, éruption rose</p>
+<p>3. Différencier rubéole et rougeole</p>
+<p>4. Expliquer pourquoi c'est une urgence chez la femme enceinte : malformations</p>
+<p>5. Savoir traiter : paracétamol, repos, isolement</p>
+<p>6. Répondre à un cas clinique de rubéole</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Une petite fille a un peu de fièvre, des ganglions derrière les oreilles, puis des petits boutons roses qui disparaissent en 3 jours. C'est la rubéole, la petite soeur de la rougeole, beaucoup plus douce. Chez l'enfant, elle est bénigne. Mais chez la femme enceinte, elle traverse le placenta, elle attaque le bébé, elle fait des malformations du coeur, des yeux, des oreilles. C'est pour ça qu'on vaccine toutes les filles avec le ROR, avant la grossesse.</p>
+<p>Dans ce cours, on va apprendre à ne pas confondre rubéole et rougeole.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La rubéole = infection virale aiguë, contagieuse, due au virus de la rubéole.</b> Elle touche surtout les enfants de 5 à 10 ans. Transmission par l'air, par les gouttelettes. Incubation 14-21 jours. Contagieux 7 jours avant l'éruption jusqu'à 7 jours après. 1 fois dans la vie, on est immunisé. Vaccin ROR : rougeole, oreillons, rubéole, 2 doses. Maladie à déclaration obligatoire. Danger = femme enceinte, surtout au 1er trimestre.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LA PEAU ET LES GANGLIONS</h2>
+<p>Le virus va d'abord dans les ganglions, surtout derrière les oreilles, sous l'occiput, ils gonflent, ils font mal. Puis il va dans la peau, il fait une éruption rose pâle, fine, qui commence au visage, puis descend sur le tronc, en 1-2 jours, puis disparaît en 3 jours. D'où le surnom : la rougeole de 3 jours. Chez la femme enceinte, le virus traverse le placenta, il attaque le bébé.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Chez L'Enfant :</b></p>
+<p>Virus → Ganglions derrière les oreilles → Éruption rose, fièvre légère 38°C → Guérison en 3-5 jours, sans complications.</p>
+<p><b>3.2 Chez La Femme Enceinte - Rubéole Congénitale :</b></p>
+<p>Virus → Placenta → Bébé → Malformations : Coeur (persistance du canal artériel) + Yeux (cataracte) + Oreilles (surdité) + Cerveau (retard mental). Risque maximal au 1er trimestre : 90% de malformations. C'est pour ça qu'on fait la sérologie rubéole avant la grossesse.</p>
+<p><b>3.3 Rubéole VS Rougeole - Le Tableau :</b></p>
+<p>Rougeole : Fièvre 40°C, 3 C, Koplik, éruption rouge qui se rejoint, 7-10 jours, grave. Rubéole : Fièvre 38°C, ganglions derrière les oreilles, éruption rose fine, 3 jours, bénigne. Le point commun : les 2 se préviennent avec le ROR.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Chez L'Enfant :</b> Fièvre légère 38°C + Ganglions derrière les oreilles, douloureux + Éruption rose pâle, fine + Commence au visage, descend sur le tronc en 1-2 jours + Disparaît en 3 jours + Parfois douleurs articulaires chez l'adolescente.</p>
+<p><b>Chez La Femme Enceinte :</b> Souvent sans symptômes, mais le bébé est en danger. Malformations si 1er trimestre.</p>
+<p><b>Signes de gravité :</b> Femme enceinte non immunisée + contact avec rubéole = urgence, sérologie en urgence.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Clinique :</b> Ganglions derrière les oreilles + éruption rose, 3 jours = rubéole.</p>
+<p><b>Sérologie Rubéole :</b> IgM = infection récente. IgG = immunisé. Obligatoire avant la grossesse, et en cas de contact chez la femme enceinte.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Chez L'Enfant :</b> Paracétamol + Repos + Hydratation + Isolement 7 jours après l'éruption. Pas d'antibiotiques. Guérit seul en 3-5 jours.</p>
+<p><b>Chez La Femme Enceinte :</b> Sérologie en urgence + Immunoglobulines si non immunisée + Surveillance échographique + Avis spécialiste. Ne jamais vacciner une femme enceinte, vaccin vivant.</p>
+<p><b>Prévention :</b> Vaccin ROR, 2 doses, avant la grossesse. Déclaration obligatoire. Éviter le contact avec femme enceinte.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Chez l'enfant : rares, douleurs articulaires, encéphalite très rare. Chez la femme enceinte : rubéole congénitale : coeur, yeux, oreilles, cerveau + fausse couche.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Sara, 7 ans, vient pour fièvre 38°C depuis 2 jours, ganglions derrière les oreilles, puis des petits boutons roses sur le visage, qui descendent sur le tronc. Sa mère est enceinte de 2 mois, elle n'a jamais eu la rubéole, elle n'est pas vaccinée.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Pourquoi c'est une urgence pour la mère ?</p>
+<p>Q3 : Que fais-tu pour la mère et pour Sara ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Rubéole.</b> Pourquoi ? Fièvre légère + ganglions derrière les oreilles + éruption rose, 3 jours = rubéole. Rougeole = fièvre 40°C, 3 C, Koplik, éruption rouge 7-10 jours.</p>
+<p><b>R2 : Rubéole congénitale.</b> Pourquoi ? Mère enceinte de 2 mois, 1er trimestre, non immunisée = risque 90% de malformations : coeur, cataracte, surdité, retard mental.</p>
+<p><b>R3 : Pour Sara : 1) Paracétamol + repos + isolement 7 jours. Pour la mère : 1) Sérologie rubéole en urgence 2) Immunoglobulines si non immunisée 3) Échographie + avis spécialiste 4) Isoler Sara de sa mère, ne pas la toucher, masque 5) Vaccin ROR après l'accouchement.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Rubéole = fièvre légère + ganglions derrière les oreilles + éruption rose, 3 jours.</p>
+<p>✅ Rougeole = fièvre 40°C + 3 C + Koplik + éruption rouge, 7-10 jours.</p>
+<p>✅ Danger = femme enceinte, 1er trimestre, malformations.</p>
+<p>✅ Sérologie avant la grossesse, vaccin ROR avant la grossesse.</p>
+<p>✅ Ne jamais vacciner une femme enceinte.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Rubéole = : A) Fièvre 40°C B) Fièvre 38°C + ganglions C) Rien. Réponse : B</p>
+<p><b>Q2 :</b> Éruption rubéole = : A) 7 jours B) 3 jours C) 20 jours. Réponse : B</p>
+<p><b>Q3 :</b> Danger = : A) Enfant B) Femme enceinte C) Personne âgée. Réponse : B</p>
+<p><b>Q4 :</b> Malformations = : A) Coeur, yeux, oreilles B) Poumons C) Rien. Réponse : A</p>
+<p><b>Q5 :</b> Vaccin femme enceinte = : A) Oui B) Non, interdit C) Parfois. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°46 : LES OREILLONS - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🐹 COURS N°46 : LES OREILLONS</h1>
+<p style={{ textAlign: "center" }}>Module : Infectieux / Pédiatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est les oreillons : infection virale des glandes salivaires</p>
+<p>2. Reconnaître les signes : joues gonflées, douleur à la mastication</p>
+<p>3. Savoir les complications : méningite, orchite, stérilité</p>
+<p>4. Savoir traiter : paracétamol, repos, hydratation, isolement</p>
+<p>5. Savoir prévenir : vaccin ROR, 2 doses</p>
+<p>6. Répondre à un cas clinique d'oreillons</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un enfant a les joues gonflées des 2 côtés, comme un hamster, il a mal quand il mange, il a de la fièvre. C'est les oreillons, la maladie des joues gonflées. Chez l'enfant, c'est bénin. Chez l'adolescent, l'adulte, ça peut attaquer les testicules, les ovaires, le cerveau. C'est pour ça qu'on vaccine avec le ROR, avant la puberté.</p>
+<p>Dans ce cours, on va apprendre à reconnaître les joues de hamster.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Les oreillons = infection virale aiguë, contagieuse, due au virus ourlien, qui attaque les glandes parotides, les glandes salivaires devant les oreilles.</b> Elle touche surtout les enfants de 5 à 15 ans. Transmission par l'air, par les gouttelettes, par la salive. Incubation 16-18 jours. Contagieux 7 jours avant le gonflement jusqu'à 9 jours après. 1 fois dans la vie, on est immunisé. Vaccin ROR, 2 doses. Maladie à déclaration obligatoire.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LES GLANDES SALIVAIRES</h2>
+<p>Glandes parotides : 2, devant les oreilles, sous les joues. Glandes sous-maxillaires : sous la mâchoire. Glandes sublinguales : sous la langue. Dans les oreillons, les parotides gonflent, elles font les joues de hamster, elles font mal quand on mange, quand on ouvre la bouche. Le canal de Sténon, qui sort dans la bouche, devient rouge, gonflé.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Le Gonflement :</b></p>
+<p>Virus dans la salive → Il attaque les parotides → Elles gonflent, elles font mal → 1 côté, puis les 2 côtés en 1-2 jours → Fièvre 38-39°C → Guérison en 7-10 jours.</p>
+<p><b>3.2 Les Complications - Après La Puberté :</b></p>
+<p>Orchite : testicule gonflé, douloureux, chez le garçon après la puberté, risque de stérilité si les 2 côtés. Ovarite : ovaire douloureux, chez la fille. Méningite : maux de tête, vomissements, raideur de nuque. Pancréatite : douleur abdominale. C'est pour ça qu'on vaccine avant la puberté.</p>
+<p><b>3.3 ROR - Le Trio :</b></p>
+<p>Rougeole + Oreillons + Rubéole = 1 vaccin, 2 doses, à 12 mois et 18 mois. Il protège contre les 3 maladies, à vie.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Début :</b> Fièvre 38-39°C + Fatigue + Mal de tête + Douleur à la mastication.</p>
+<p><b>Gonflement :</b> Joues gonflées, comme un hamster + 1 côté, puis les 2 côtés en 1-2 jours + Douleur quand on mange, quand on ouvre la bouche + Oreille repoussée en dehors + Canal de Sténon rouge dans la bouche.</p>
+<p><b>Signes de gravité :</b> Maux de tête intenses + Vomissements + Raideur de nuque = méningite. Testicule gonflé, douloureux = orchite. Douleur abdominale = pancréatite.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Clinique :</b> C'est le diagnostic. Joues gonflées des 2 côtés + douleur à la mastication = oreillons.</p>
+<p><b>Sérologie :</b> Seulement si doute, ou complication.</p>
+<p><b>Amylasémie :</b> Augmentée, elle confirme l'atteinte des parotides.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>À la maison :</b> 1) Paracétamol pour fièvre et douleur 2) Repos, au lit 3) Hydratation, alimentation molle, liquide, froide 4) Éviter les aliments acides : citron, jus d'orange, ils font mal aux parotides 5) Isolement 9 jours après le gonflement, éviction scolaire.</p>
+<p><b>INTERDIT :</b> Pas d'antibiotiques, pas d'aspirine, pas d'anti-inflammatoires.</p>
+<p><b>Orchite :</b> Repos, paracétamol, glace, suspensoir, avis urologue. Ne pas donner de corticoïdes sans avis.</p>
+<p><b>Prévention :</b> Vaccin ROR, 2 doses, avant la puberté. Déclaration obligatoire.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Orchite + stérilité si 2 côtés + Ovarite + Méningite + Pancréatite + Surdité + Encéphalite.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Adam, 14 ans, non vacciné, vient pour joues gonflées des 2 côtés depuis 2 jours, fièvre 38,5°C, il a mal quand il mange, surtout avec du citron. Il a aussi mal au testicule droit depuis ce matin, il est gonflé, douloureux.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quelle est la complication ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Oreillons.</b> Pourquoi ? Joues gonflées des 2 côtés + douleur à la mastication + fièvre + douleur avec citron = oreillons.</p>
+<p><b>R2 : Orchite droite.</b> Pourquoi ? Testicule gonflé, douloureux, après la puberté, c'est la complication des oreillons. Risque de stérilité si les 2 côtés.</p>
+<p><b>R3 : 1) Paracétamol + repos + hydratation + alimentation molle, éviter citron 2) Glace, suspensoir, repos pour le testicule 3) Isolement 9 jours 4) Avis urologue 5) Déclaration obligatoire 6) Vacciner l'entourage, ROR.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Oreillons = joues de hamster, douleur à la mastication, douleur avec citron.</p>
+<p>✅ 1 côté, puis les 2 côtés en 1-2 jours.</p>
+<p>✅ Complications après la puberté : orchite, méningite, pancréatite.</p>
+<p>✅ Traitement = paracétamol + repos + éviter acides + isolement 9 jours.</p>
+<p>✅ Vaccin ROR, 2 doses, avant la puberté.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Oreillons = : A) Glandes salivaires B) Poumons C) Coeur. Réponse : A</p>
+<p><b>Q2 :</b> Joues = : A) Normales B) Gonflées, hamster C) Rouges. Réponse : B</p>
+<p><b>Q3 :</b> Douleur avec = : A) Eau B) Citron C) Pain. Réponse : B</p>
+<p><b>Q4 :</b> Complication garçon = : A) Orchite B) Otite C) Rien. Réponse : A</p>
+<p><b>Q5 :</b> Isolement = : A) 1 jour B) 9 jours C) 20 jours. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°47 : LA SCARLATINE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🔴 COURS N°47 : LA SCARLATINE</h1>
+<p style={{ textAlign: "center" }}>Module : Infectieux / Pédiatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la scarlatine : angine streptococcique + éruption</p>
+<p>2. Reconnaître les signes : langue framboise, éruption en papier de verre</p>
+<p>3. Savoir faire le TDR, et pourquoi il faut traiter</p>
+<p>4. Savoir traiter : amoxicilline 6 jours, paracétamol</p>
+<p>5. Reconnaître les complications : RAA, glomérulonéphrite</p>
+<p>6. Répondre à un cas clinique de scarlatine</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un enfant a mal à la gorge, 40°C, puis le lendemain, il devient tout rouge, comme un coup de soleil, avec une langue rouge comme une framboise. C'est la scarlatine, c'est une angine à streptocoque + une toxine qui fait rougir la peau. C'est la seule éruption qui se traite avec des antibiotiques. Si on ne traite pas, le streptocoque peut attaquer le coeur et les reins. Si on traite, ça guérit en 6 jours.</p>
+<p>Dans ce cours, on va apprendre à reconnaître la langue framboise.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La scarlatine = angine à streptocoque bêta-hémolytique du groupe A + toxine érythrogène qui fait une éruption rouge.</b> Elle touche surtout les enfants de 5 à 10 ans. Transmission par l'air, par les gouttelettes. Incubation 2-5 jours. Contagieux jusqu'à 48h après le début des antibiotiques. Maladie à déclaration obligatoire. 1 fois, on est immunisé contre la toxine, mais on peut refaire une angine streptococcique.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LA GORGE ET LA PEAU</h2>
+<p>Gorge : amygdales rouges, avec points blancs, comme une angine. Langue : d'abord blanche, saburrale, puis rouge, avec des papilles gonflées, comme une framboise, c'est le signe de la scarlatine. Peau : éruption rouge, en papier de verre, qui gratte, qui commence au cou, aux plis, puis sur tout le corps, sauf autour de la bouche, qui reste pâle.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 L'Angine :</b></p>
+<p>Streptocoque dans la gorge → Angine : mal de gorge + fièvre 39-40°C + amygdales avec points blancs + ganglions.</p>
+<p><b>3.2 La Toxine :</b></p>
+<p>Le streptocoque fabrique une toxine → Elle va dans le sang → Elle fait rougir la peau → Éruption en papier de verre + Langue framboise.</p>
+<p><b>3.3 Les Complications - Si Pas Traité :</b></p>
+<p>RAA (coeur) 2-3 semaines après + Glomérulonéphrite (reins) 1-2 semaines après. C'est pour ça qu'on donne des antibiotiques, 6 jours, même si l'enfant va mieux après 2 jours.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Angine :</b> Mal de gorge intense + Fièvre 39-40°C + Amygdales rouges avec points blancs + Ganglions douloureux.</p>
+<p><b>Éruption :</b> Rouge, en papier de verre, qui gratte + Commence au cou, aux plis (aisselles, aine), puis tout le corps + Visage rouge sauf autour de la bouche, pâle + Desquamation en lambeaux après 1 semaine.</p>
+<p><b>Langue :</b> D'abord blanche, saburrale, puis rouge, framboise, avec papilles gonflées.</p>
+<p><b>Signes de gravité :</b> Difficulté à respirer + Déshydratation + Douleurs articulaires + Urines rouges = complications.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>TDR Streptocoque :</b> Positif = streptocoque = antibiotiques. C'est l'examen de référence.</p>
+<p><b>Prélèvement de gorge :</b> Si TDR négatif mais doute.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Antibiotiques :</b> Amoxicilline 6 jours, à finir même si mieux après 2 jours, pour éviter RAA + reins. Si allergie : Macrolide.</p>
+<p><b>Symptomatique :</b> Paracétamol + Hydratation + Repos + Alimentation molle + Éviction scolaire 48h après le début des antibiotiques.</p>
+<p><b>INTERDIT :</b> Ne jamais arrêter les antibiotiques avant 6 jours, ne jamais donner d'anti-inflammatoires seuls.</p>
+<p><b>Prévention :</b> Déclaration obligatoire, éviction 48h après antibiotiques, hygiène, se laver les mains.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>RAA (coeur) + Glomérulonéphrite (reins) + Phlegmon de l'amygdale + Otite + Sinusite.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Lina, 6 ans, vient pour mal de gorge depuis 2 jours, fièvre 40°C, puis éruption rouge sur tout le corps, qui gratte, comme du papier de verre. Langue rouge, framboise. Amygdales avec points blancs. TDR streptocoque positif.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Pourquoi faut-il traiter avec des antibiotiques ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Scarlatine.</b> Pourquoi ? Angine + fièvre 40°C + éruption en papier de verre + langue framboise + TDR positif = scarlatine.</p>
+<p><b>R2 : Pour éviter RAA et glomérulonéphrite.</b> Pourquoi ? Streptocoque non traité = coeur + reins attaqués 2-3 semaines après.</p>
+<p><b>R3 : 1) Amoxicilline 6 jours, finir même si mieux 2) Paracétamol + hydratation + repos 3) Éviction scolaire 48h après antibiotiques 4) Surveiller : douleurs articulaires, urines rouges 5) Déclaration obligatoire.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Scarlatine = angine streptocoque + toxine + éruption.</p>
+<p>✅ Langue framboise + éruption papier de verre + visage pâle autour de la bouche.</p>
+<p>✅ TDR positif = antibiotiques.</p>
+<p>✅ Amoxicilline 6 jours, à finir, pour éviter coeur + reins.</p>
+<p>✅ Éviction 48h après antibiotiques.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Scarlatine = : A) Angine virale B) Angine streptocoque + toxine C) Allergie. Réponse : B</p>
+<p><b>Q2 :</b> Langue = : A) Normale B) Framboise C) Blanche. Réponse : B</p>
+<p><b>Q3 :</b> Éruption = : A) Lisse B) Papier de verre C) Bulles. Réponse : B</p>
+<p><b>Q4 :</b> Traitement = : A) 1 jour B) 6 jours C) 20 jours. Réponse : B</p>
+<p><b>Q5 :</b> Sans traitement = : A) Rien B) Coeur + reins C) Guérison. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°48 : LA COQUELUCHE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>😮‍💨 COURS N°48 : LA COQUELUCHE</h1>
+<p style={{ textAlign: "center" }}>Module : Infectieux / Pédiatrie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la coqueluche : infection bactérienne, toux en quintes</p>
+<p>2. Reconnaître la quinte : toux + reprise inspiratoire, chant du coq</p>
+<p>3. Savoir que c'est mortel chez le nourrisson de moins de 3 mois</p>
+<p>4. Savoir traiter : macrolide, isolement, hospitalisation si nourrisson</p>
+<p>5. Savoir prévenir : vaccin DTC, cocooning</p>
+<p>6. Répondre à un cas clinique de coqueluche</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un bébé de 2 mois tousse par quintes, il devient tout bleu, il vomit après la toux, il n'arrive plus à respirer. C'est la coqueluche, la toux des 100 jours. Chez l'adulte, c'est une toux qui dure 3 semaines. Chez le nourrisson, c'est une urgence vitale, il peut mourir d'apnée. C'est pour ça qu'on vaccine la femme enceinte, pour protéger le bébé avant sa naissance.</p>
+<p>Dans ce cours, on va apprendre à écouter le chant du coq.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La coqueluche = infection bactérienne aiguë, très contagieuse, due à Bordetella pertussis, qui attaque les bronches.</b> Elle touche surtout les nourrissons non vaccinés, et les adolescents, adultes dont le vaccin s'est estompé. Transmission par l'air, par la toux. Incubation 7-10 jours. Contagieux 3 semaines sans traitement, 5 jours avec macrolide. Maladie à déclaration obligatoire. Vaccin DTC : diphtérie, tétanos, coqueluche, à 2, 4, 11 mois, puis rappels.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LES BRONCHES</h2>
+<p>Trachée → Bronches → Bronchioles. La bactérie se colle sur les cils des bronches, elle les paralyse, elle fabrique une toxine qui fait tousser. Le mucus ne peut plus sortir, il bouche les bronches, le bébé tousse pour l'expulser, en quintes, jusqu'à vomir, jusqu'à manquer d'air.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Phase Catarrhale - J1-J7 :</b></p>
+<p>Rhume + Toux sèche + Fièvre légère. On croit que c'est un rhume, mais c'est déjà contagieux.</p>
+<p><b>3.2 Phase Des Quintes - J7-J30 :</b></p>
+<p>Quintes de toux : 10-20 secousses de toux d'affilée, sans respirer, puis reprise inspiratoire bruyante, le chant du coq, puis vomissements. Visage rouge, puis bleu. Le bébé s'épuise, il ne mange plus.</p>
+<p><b>3.3 Phase De Convalescence - J30-J90 :</b></p>
+<p>Les quintes diminuent, la toux dure encore 2-3 mois, d'où le nom : la toux des 100 jours.</p>
+<p><b>3.4 Pourquoi C'Est Mortel Chez Le Nourrisson ?</b></p>
+<p>Le nourrisson ne sait pas tousser fort, il fait des apnées, il devient bleu, il manque d'oxygène, il peut mourir. C'est pour ça qu'on vaccine la femme enceinte au 3ème trimestre, les anticorps passent au bébé.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Phase Catarrhale :</b> Rhume + Toux sèche + Fièvre légère, 1 semaine.</p>
+<p><b>Phase Des Quintes :</b> Quintes de toux : 10-20 secousses sans respirer + Reprise inspiratoire bruyante, chant du coq + Vomissements après la quinte + Visage rouge, puis bleu + La nuit, plus fréquentes.</p>
+<p><b>Signes de gravité :</b> Nourrisson moins de 3 mois + Apnées + Cyanose (bleu) + Refus de boire + Épuisement + Convulsions = hospitalisation en urgence.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Clinique :</b> Quintes + chant du coq + vomissements = coqueluche.</p>
+<p><b>PCR Coqueluche :</b> Prélèvement de nez, confirme le diagnostic.</p>
+<p><b>NFS :</b> Lymphocytes augmentés.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>Macrolide :</b> Azithromycine 5 jours, ou Clarithromycine 7 jours. Il diminue la contagion, il ne guérit pas la toux si on le donne tard. Il faut le donner vite, dans les 3 premières semaines.</p>
+<p><b>À la maison :</b> Repos + Hydratation + Petits repas fréquents + Éviter la fumée, la poussière + Isolement 5 jours après le début du macrolide, sinon 3 semaines.</p>
+<p><b>Nourrisson :</b> Hospitalisation systématique si moins de 3 mois + Oxygène + Surveillance des apnées + Alimentation par sonde.</p>
+<p><b>Prévention :</b> Vaccin DTC à 2, 4, 11 mois + Rappels + Vaccin femme enceinte au 3ème trimestre + Cocooning : vacciner l'entourage du nouveau-né + Déclaration obligatoire.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Apnées + Cyanose + Pneumonie + Convulsions + Encéphalopathie + Décès chez le nourrisson + Hernie, fracture de côte chez l'adulte à force de tousser.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Léo, 2 mois, non vacciné, vient pour toux par quintes depuis 5 jours, il devient bleu pendant la toux, il vomit après, il ne boit plus. Il a eu un rhume il y a 1 semaine. Sa mère tousse depuis 3 semaines.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Pourquoi faut-il l'hospitaliser ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Coqueluche.</b> Pourquoi ? Quintes + chant du coq + vomissements + cyanose + nourrisson = coqueluche.</p>
+<p><b>R2 : Nourrisson moins de 3 mois + apnées + cyanose + refus de boire.</b> Pourquoi ? Risque de décès par apnée, il faut surveiller l'oxygène, l'alimentation.</p>
+<p><b>R3 : 1) Hospitalisation en urgence 2) Macrolide 3) Oxygène + surveillance apnées 4) Alimentation par sonde 5) Isolement 5 jours 6) Traiter la mère et l'entourage avec macrolide 7) Déclaration obligatoire 8) Vaccin femme enceinte pour la prochaine grossesse.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Coqueluche = quintes + chant du coq + vomissements.</p>
+<p>✅ Mortel chez le nourrisson moins de 3 mois, apnées, cyanose.</p>
+<p>✅ Traitement = macrolide, vite, pour diminuer la contagion.</p>
+<p>✅ Toux dure 100 jours, même avec traitement.</p>
+<p>✅ Vaccin femme enceinte + cocooning = protège le bébé.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Coqueluche = : A) Virus B) Bactérie Bordetella C) Allergie. Réponse : B</p>
+<p><b>Q2 :</b> Quinte = : A) 1 toux B) 10-20 secousses + chant du coq C) Rien. Réponse : B</p>
+<p><b>Q3 :</b> Mortel chez = : A) Adulte B) Nourrisson moins de 3 mois C) Enfant. Réponse : B</p>
+<p><b>Q4 :</b> Traitement = : A) Amoxicilline B) Macrolide C) Rien. Réponse : B</p>
+<p><b>Q5 :</b> Toux dure = : A) 3 jours B) 100 jours C) 1 jour. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°49 : LA MÉNINGITE - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧠 COURS N°49 : LA MÉNINGITE</h1>
+<p style={{ textAlign: "center" }}>Module : Neurologie / Infectieux | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est la méningite : inflammation des méninges, autour du cerveau</p>
+<p>2. Reconnaître la triade : fièvre + maux de tête + raideur de nuque</p>
+<p>3. Différencier virale (bénigne) et bactérienne (mortelle en heures)</p>
+<p>4. Reconnaître le purpura : taches violettes qui ne disparaissent pas = urgence</p>
+<p>5. Savoir que la ponction lombaire fait le diagnostic, mais on traite avant</p>
+<p>6. Répondre à un cas clinique de méningite</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un enfant a 40°C, il a très mal à la tête, il vomit, il ne supporte plus la lumière, son cou est raide, il ne peut plus toucher son menton avec sa poitrine, et il a des petites taches violettes sur la peau. C'est la méningite bactérienne, une urgence vitale. En quelques heures, elle peut tuer, ou laisser des séquelles : surdité, retard, amputation. Chaque minute compte. Il ne faut jamais attendre la ponction lombaire pour traiter.</p>
+<p>Dans ce cours, on va apprendre à ne jamais rater une méningite.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>La méningite = inflammation aiguë des méninges, les membranes qui entourent le cerveau et la moelle épinière.</b> 2 causes : Virale (80%) : entérovirus, bénigne, guérit en 7 jours, sans antibiotiques. Bactérienne (20%) : méningocoque, pneumocoque, Hib, mortelle en quelques heures, avec antibiotiques en urgence, hospitalisation en réanimation. Maladie à déclaration obligatoire. Vaccins : méningocoque, pneumocoque, Hib.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LES MÉNINGES</h2>
+<p>Cerveau → Dure-mère (épaisse) → Arachnoïde → Pie-mère (fine, collée au cerveau) → Liquide céphalo-rachidien (LCR) entre les 2. Dans la méningite, les méninges gonflent, le LCR devient purulent, le cerveau est comprimé, ça fait mal à la tête, ça fait vomir, ça fait raidir le cou.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 Méningite Virale :</b></p>
+<p>Virus dans les méninges → Inflammation légère → Fièvre + maux de tête + vomissements + raideur légère → Guérison en 7 jours, sans séquelles.</p>
+<p><b>3.2 Méningite Bactérienne :</b></p>
+<p>Bactérie dans le sang → Elle traverse dans les méninges → Pus dans le LCR → Fièvre 40°C + maux de tête intenses + vomissements en jet + raideur de nuque + photophobie + purpura + troubles de conscience → Mort en quelques heures si pas traité.</p>
+<p><b>3.3 Le Purpura - Le Signe Qui Tue :</b></p>
+<p>Taches violettes, qui ne disparaissent pas quand on appuie dessus avec un verre, test du verre. C'est le sang qui sort des vaisseaux, c'est la septicémie à méningocoque. Si purpura + fièvre = antibiotiques tout de suite, on n'attend pas la ponction lombaire.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Triade :</b> Fièvre 39-40°C + Maux de tête intenses + Raideur de nuque (ne peut pas toucher le menton avec la poitrine).</p>
+<p><b>Autres signes :</b> Vomissements en jet + Photophobie (ne supporte pas la lumière) + Somnolence, confusion + Convulsions + Chez le nourrisson : fontanelle bombée + pleurs + refus de boire.</p>
+<p><b>Purpura :</b> Taches violettes qui ne disparaissent pas au test du verre = méningocoque = antibiotiques tout de suite, on n'attend pas.</p>
+<p><b>Signes de Kernig et Brudzinski :</b> Douleur quand on étend la jambe, flexion des jambes quand on fléchit le cou = méninges irritées.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Ponction Lombaire :</b> L'examen de référence. On prélève du LCR dans le bas du dos. Bactérienne : LCR trouble, purulent, beaucoup de polynucléaires, protéines hautes, sucre bas. Virale : LCR clair, lymphocytes, protéines normales, sucre normal.</p>
+<p><b>ATTENTION :</b> Si purpura + troubles de conscience + instable, on donne les antibiotiques avant la ponction lombaire, on ne perd pas de temps.</p>
+<p><b>Hémocultures + NFS + CRP :</b> Pour trouver la bactérie dans le sang.</p>
+
+<h2>6. TRAITEMENT - URGENCE VITALE</h2>
+<p><b>Antibiotiques en urgence :</b> Ceftriaxone IV, tout de suite, sans attendre la ponction si purpura ou instable. Puis 7-14 jours selon la bactérie.</p>
+<p><b>Corticoïdes :</b> Dexaméthasone, pour diminuer l'inflammation, avant ou avec les antibiotiques.</p>
+<p><b>Réanimation :</b> Hospitalisation en réanimation, oxygène, hydratation, surveillance conscience, convulsions.</p>
+<p><b>Entourage :</b> Prophylaxie antibiotique pour les contacts proches + Vaccination + Déclaration obligatoire + Isolement.</p>
+<p><b>Méningite virale :</b> Repos + paracétamol + hydratation, guérit en 7 jours, pas d'antibiotiques.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Décès + Surdité + Retard mental + Épilepsie + Amputation (purpura fulminans) + Hydrocéphalie.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Karim, 5 ans, vient pour fièvre 40°C depuis 6h, maux de tête intenses, vomissements en jet, il ne supporte pas la lumière, son cou est raide. Sur sa peau, des taches violettes qui ne disparaissent pas quand on appuie avec un verre.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Que fais-tu en urgence ?</p>
+<p>Q3 : Que montre la ponction lombaire ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Méningite bactérienne à méningocoque.</b> Pourquoi ? Triade + purpura + vomissements + photophobie = méningite bactérienne.</p>
+<p><b>R2 : Antibiotiques tout de suite, sans attendre la ponction.</b> Pourquoi ? Purpura + fièvre = septicémie à méningocoque, chaque minute compte. Ceftriaxone IV + dexaméthasone + réanimation.</p>
+<p><b>R3 : LCR trouble, purulent, polynucléaires, protéines hautes, sucre bas.</b> Pourquoi ? C'est le LCR bactérien. Virale = LCR clair, lymphocytes, sucre normal.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Méningite = fièvre + maux de tête + raideur de nuque.</p>
+<p>✅ Purpura = antibiotiques tout de suite, on n'attend pas.</p>
+<p>✅ Bactérienne = mortelle en heures. Virale = bénigne, 7 jours.</p>
+<p>✅ Ponction lombaire = diagnostic, mais on traite avant si purpura.</p>
+<p>✅ Vaccins : méningocoque, pneumocoque, Hib.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Méningite = : A) Poumons B) Méninges C) Coeur. Réponse : B</p>
+<p><b>Q2 :</b> Triade = : A) Fièvre, maux de tête, raideur B) Toux, rhume, fièvre C) Rien. Réponse : A</p>
+<p><b>Q3 :</b> Purpura = : A) Attendre B) Antibiotiques tout de suite C) Paracétamol. Réponse : B</p>
+<p><b>Q4 :</b> LCR bactérien = : A) Clair B) Trouble, purulent C) Normal. Réponse : B</p>
+<p><b>Q5 :</b> LCR viral = : A) Trouble B) Clair, lymphocytes C) Purulent. Réponse : B</p>
+</div>
+
+{/* ============ COURS N°50 : L'HÉPATITE A - PARTIE 1 ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🟡 COURS N°50 : L'HÉPATITE A</h1>
+<p style={{ textAlign: "center" }}>Module : Gastro / Infectieux | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer ce qu'est l'hépatite A : infection virale du foie, par l'eau sale</p>
+<p>2. Reconnaître les signes : jaunisse + urines foncées + selles claires</p>
+<p>3. Savoir que c'est bénin chez l'enfant, grave chez l'adulte</p>
+<p>4. Savoir traiter : repos, hydratation, pas d'alcool, pas de paracétamol en excès</p>
+<p>5. Savoir prévenir : eau propre, se laver les mains, vaccin</p>
+<p>6. Répondre à un cas clinique d'hépatite A</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un enfant revient de l'école avec de la fièvre, il vomit, il ne veut plus manger, puis ses yeux deviennent jaunes, ses urines deviennent marron, ses selles deviennent blanches. C'est l'hépatite A, la maladie des mains sales. Le virus est dans l'eau, dans la nourriture, il attaque le foie. Chez l'enfant, ça guérit en 2-3 semaines, sans séquelles, et on est immunisé à vie. Chez l'adulte, ça peut être grave. Et ça se prévient avec de l'eau propre, des mains propres, un vaccin.</p>
+<p>Dans ce cours, on va apprendre à reconnaître les yeux jaunes.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>L'hépatite A = infection virale aiguë du foie, due au virus de l'hépatite A (VHA).</b> Transmission féco-orale : mains sales, eau contaminée, fruits de mer, crudités. Incubation 15-50 jours. Contagieux 2 semaines avant la jaunisse jusqu'à 1 semaine après. 1 fois dans la vie, on est immunisé. Pas de passage à la chronicité, contrairement à l'hépatite B et C. Vaccin hépatite A, 2 doses.</p>
+
+<h2>2. ANATOMIE DÉTAILLÉE - LE FOIE</h2>
+<p>Foie : à droite, sous les côtes. Il fabrique la bile, il filtre le sang, il élimine la bilirubine. Dans l'hépatite A, le virus attaque les cellules du foie, elles gonflent, elles ne peuvent plus éliminer la bilirubine, elle s'accumule dans le sang, elle jaunit les yeux, la peau. La bile ne passe plus dans l'intestin, les selles deviennent claires. La bilirubine passe dans les urines, elles deviennent foncées, comme du coca.</p>
+
+<h2>3. PHYSIOPATHOLOGIE - EN DÉTAIL</h2>
+<p><b>3.1 La Contamination :</b></p>
+<p>Mains sales / Eau contaminée → Virus dans la bouche → Il va dans l'intestin → Il va dans le foie → Il attaque les cellules du foie.</p>
+<p><b>3.2 La Jaunisse :</b></p>
+<p>Foie malade → Bilirubine non éliminée → Yeux jaunes + Peau jaune + Urines foncées + Selles claires + Démangeaisons.</p>
+<p><b>3.3 La Guérison :</b></p>
+<p>En 2-3 semaines, le foie guérit, la jaunisse disparaît, on est immunisé à vie. Pas de chronicité. Chez l'adulte, risque d'hépatite fulminante, rare, mais grave.</p>
+<h2>4. SIGNES CLINIQUES</h2>
+<p><b>Phase Pré-Ictérique :</b> Fièvre 38-39°C + Fatigue + Nausées, vomissements + Douleur sous les côtes à droite + Perte d'appétit + Urines foncées.</p>
+<p><b>Phase Ictérique :</b> Yeux jaunes + Peau jaune + Urines foncées, comme du coca + Selles claires, blanches + Démangeaisons + Foie gros, douloureux.</p>
+<p><b>Signes de gravité :</b> Somnolence + Confusion + Saignements + Hépatite fulminante = urgence, réanimation.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Bilan Hépatique :</b> Transaminases très hautes (1000-2000) + Bilirubine haute + TP bas si grave.</p>
+<p><b>Sérologie Hépatite A :</b> IgM = infection aiguë. IgG = immunisé, ancienne infection ou vaccin.</p>
+<p><b>Échographie :</b> Foie gros, normal, pas de calcul.</p>
+
+<h2>6. TRAITEMENT</h2>
+<p><b>À la maison :</b> 1) Repos, au lit 2) Hydratation, alimentation légère, sans graisses 3) Paracétamol à petites doses, pas d'excès, il fatigue le foie 4) Pas d'alcool, pas de médicaments inutiles 5) Isolement, se laver les mains, ne pas préparer à manger pour les autres pendant 1 semaine après la jaunisse.</p>
+<p><b>INTERDIT :</b> Pas d'antibiotiques, pas d'alcool, pas de paracétamol en excès.</p>
+<p><b>Prévention :</b> Eau propre, se laver les mains, laver les fruits, légumes, vaccin hépatite A, 2 doses, immunoglobulines si contact.</p>
+
+<h2>7. COMPLICATIONS</h2>
+<p>Hépatite fulminante (rare, adulte) + Cholestase prolongée + Rechute + Pas de chronicité, contrairement à B et C.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Yasmine, 7 ans, vient pour fièvre 38,5°C depuis 3 jours, vomissements, elle ne veut plus manger, puis ses yeux sont devenus jaunes, ses urines marron foncé, ses selles blanches. Elle a bu de l'eau du puits pendant les vacances.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quelle est la voie de transmission ?</p>
+<p>Q3 : Quel est ton traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Hépatite A.</b> Pourquoi ? Fièvre + vomissements + jaunisse + urines foncées + selles claires + eau du puits = hépatite A.</p>
+<p><b>R2 : Féco-orale, mains sales, eau contaminée.</b> Pourquoi ? Virus dans les selles, il passe dans l'eau, dans la bouche.</p>
+<p><b>R3 : 1) Repos + hydratation + alimentation légère 2) Paracétamol à petites doses 3) Pas d'alcool, pas de médicaments inutiles 4) Isolement, mains propres, ne pas préparer à manger 5) Vaccin pour l'entourage, eau propre.</b></p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Hépatite A = foie + jaunisse + urines foncées + selles claires.</p>
+<p>✅ Transmission féco-orale, mains sales, eau contaminée.</p>
+<p>✅ Bénigne chez l'enfant, guérit en 2-3 semaines, immunisé à vie.</p>
+<p>✅ Pas de chronicité, contrairement à B et C.</p>
+<p>✅ Traitement = repos + hydratation, pas d'antibiotiques.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Hépatite A = : A) Sang B) Féco-orale C) Air. Réponse : B</p>
+<p><b>Q2 :</b> Jaunisse = : A) Yeux bleus B) Yeux jaunes C) Yeux rouges. Réponse : B</p>
+<p><b>Q3 :</b> Urines = : A) Claires B) Foncées, coca C) Rouges. Réponse : B</p>
+<p><b>Q4 :</b> Selles = : A) Noires B) Claires, blanches C) Normales. Réponse : B</p>
+<p><b>Q5 :</b> Chronicité = : A) Oui B) Non, jamais C) Parfois. Réponse : B</p>
+</div>
+
+<p style={{ textAlign: "center", marginTop: 20 }}>Cours N°51 : La Mononucléose - en cours d'ajout...</p>
 </div>
 );
 }
