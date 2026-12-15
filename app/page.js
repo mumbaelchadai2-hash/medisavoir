@@ -1032,7 +1032,7 @@ return (
 <p><b>Correction détaillée :</b></p>
 <p><b>R1 : Infarctus du myocarde.</b> Pourquoi ? Homme 58 ans + facteurs de risque (diabète + tabac) + douleur typique (poids, irradiation bras gauche, mâchoire, {'>'} 20 min, sueurs, nausées) + douleur il y a 3 jours = angor d'effort = signe avant-coureur. C'est un infarctus jusqu'à preuve du contraire.</p>
 <p><b>R2 : ECG en moins de 10 min + Troponine + Bilan (glycémie, ionogramme) + Voie veineuse + Scope.</b> L'ECG va montrer un sus-décalage ST. La troponine va monter après 3-4h.</p>
-<p><b>R3 : Appeler cardiologue + Aspirine 300mg à croquer + Oxygène si saturation {'<'} 90% + Morphine si douleur + Aller vite en salle de cathétérisme pour déboucher la coronaire. Temps = muscle. Chaque minute perdue = muscle perdu.</b></p>
+<p><b>R3 : Appeler cardiologue + Aspirine 300mg à croquer + Oxygène si saturation moins de 90% + Morphine si douleur + Aller vite en salle de cathétérisme pour déboucher la coronaire. Temps = muscle. Chaque minute perdue = muscle perdu.</b></p>
 
 <h2>9. POINTS CLÉS À RETENIR</h2>
 <p>✅ Le coeur = 4 cavités, 4 valves, ne jamais mélanger sang rouge et bleu.</p>
@@ -1113,7 +1113,7 @@ return (
 <p><b>Doigts en baguettes de tambour :</b> Ongles bombés = manque d'O2 chronique.</p>
 
 <h2>5. EXAMENS</h2>
-<p><b>Saturation SpO2 :</b> Petit appareil sur le doigt. Normale {'>'}= 95%. Si {'<'} 90% = urgence, besoin d'oxygène.</p>
+<p><b>Saturation SpO2 :</b> Petit appareil sur le doigt. Normale plus de 95%. Si moins de 90% = urgence, besoin d'oxygène.</p>
 <p><b>Radio thorax :</b> On voit les poumons. Pneumonie = opacité blanche. Pneumothorax = poumon décollé, noir. Pleurésie = liquide en bas.</p>
 <p><b>Gaz du sang :</b> Prise de sang artérielle. Mesure O2, CO2, pH. pH normal = 7,38 - 7,42.</p>
 <p><b>Spirométrie (EFR) :</b> Le patient souffle dans un appareil. Asthme = trouble obstructif : on a du mal à souffler vite.</p>
@@ -1140,20 +1140,20 @@ return (
 <p><b>Correction détaillée :</b></p>
 <p><b>R1 : Pneumonie droite.</b> Pourquoi ? Fièvre + toux avec crachats purulents + essoufflement + douleur qui augmente à l'inspiration + crépitants localisés à droite + saturation basse + âgée + diabétique = terrain à risque. C'est une pneumonie jusqu'à preuve du contraire.</p>
 <p><b>R2 : Radio thorax (va montrer opacité droite) + Saturation + Gaz du sang + Prise de sang (CRP, NFS) + ECBC (crachat) + Glycémie.</b></p>
-<p><b>R3 : Hospitalisation (âgée + saturation 91% + diabète) + Oxygène pour monter saturation {'>'}= 95% + Antibiotique Amoxicilline vite + Paracétamol + Boire beaucoup + Surveillance respiration et saturation.</b></p>
+<p><b>R3 : Hospitalisation (âgée + saturation 91% + diabète) + Oxygène pour monter saturation à plus de 95% + Antibiotique Amoxicilline vite + Paracétamol + Boire beaucoup + Surveillance respiration et saturation.</b></p>
 
 <h2>9. POINTS CLÉS À RETENIR</h2>
 <p>✅ 300 millions d'alvéoles = 70 m2 d'échanges.</p>
 <p>✅ Inspiration = active, expiration = passive au repos.</p>
 <p>✅ Le cerveau contrôle la respiration par le CO2, pas par l'O2.</p>
-<p>✅ Saturation normale {'>'}= 95%, {'<'} 90% = urgence.</p>
+<p>✅ Saturation normale à plus de 95%, moins de 90% = urgence.</p>
 <p>✅ Crépitants = liquide dans alvéoles. Sibilants = bronches rétrécies.</p>
 <p>✅ Corps étranger va plus souvent à droite (bronche droite plus large).</p>
 
 <h2>10. QCM D'ENTRAÎNEMENT</h2>
 <p><b>Q1 :</b> Le muscle principal de la respiration est : A) Intercostaux B) Diaphragme C) Abdominaux. Réponse : B</p>
 <p><b>Q2 :</b> Les échanges gazeux se font dans : A) Les bronches B) La trachée C) Les alvéoles. Réponse : C</p>
-<p><b>Q3 :</b> Saturation normale : A) {'<'} 85% B) {'>'}= 95% C) 70%. Réponse : B</p>
+<p><b>Q3 :</b> Saturation normale : A) moins de 85% B) plus de 95% C) 70%. Réponse : B</p>
 <p><b>Q4 :</b> Sibilants = : A) Liquide B) Bronches rétrécies C) Pneumothorax. Réponse : B</p>
 <p><b>Q5 :</b> Corps étranger va plus souvent : A) À gauche B) À droite C) Pareil. Réponse : B</p>
 </div>
@@ -1310,7 +1310,7 @@ return (
 <p>Étape 1 : Vaisseau se casse. Étape 2 : Plaquettes se collent = clou plaquettaire. Étape 3 : Fibrinogène devient Fibrine = filet qui solidifie le caillot. Étape 4 : Caillot bouche le trou. Étape 5 : Après réparation, le caillot se dissout. Les anticoagulants (Sintrom, Héparine) bloquent cette cascade. Les hémophiles manquent d'un facteur = ils saignent longtemps.</p>
 <h2>4. SIGNES CLINIQUES</h2>
 <p><b>Anémie - Pas assez de globules rouges :</b> Pâleur (conjonctives, paumes), fatigue, essoufflement à l'effort, vertiges, maux de tête, coeur qui bat vite, ongles cassants, cheveux qui tombent.</p>
-<p><b>Infection - Globules blancs hauts :</b> Fièvre + globules blancs {'>'} 10 000 = infection bactérienne. Si globules blancs très bas {'<'} 1 500 = danger, pas de défense.</p>
+<p><b>Infection - Globules blancs hauts :</b> Fièvre + globules blancs à plus de 10 000 = infection bactérienne. Si globules blancs très bas moins de 1 500 = danger, pas de défense.</p>
 <p><b>Trouble de coagulation :</b> Saignement de nez répété, bleus sans raison, saignement des gencives, règles très abondantes, plaie qui saigne longtemps.</p>
 <p><b>Drépanocytose :</b> Globules rouges en faucille = crises de douleurs très fortes dans les os, anémie chronique, ictère (yeux jaunes).</p>
 
@@ -1324,7 +1324,7 @@ return (
 <h2>6. TRAITEMENT - SELON LA CAUSE</h2>
 <p><b>Anémie par manque de fer :</b> Fer (Tardyferon) 3 mois + manger viande, lentilles, épinards + vitamine C pour absorber. Chercher la cause : règles abondantes, saignement digestif.</p>
 <p><b>Anémie par manque de B12 :</b> Injection de B12 à vie si maladie de Biermer.</p>
-<p><b>Anémie sévère (Hb {'<'} 7) :</b> Transfusion de sang + chercher la cause en urgence.</p>
+<p><b>Anémie sévère (Hb moins de 7) :</b> Transfusion de sang + chercher la cause en urgence.</p>
 <p><b>Drépanocytose :</b> Acide folique + boire beaucoup + vaccins + éviter froid, infection. Transfusion si crise grave.</p>
 <p><b>Hémophilie :</b> Injection du facteur manquant (Facteur VIII).</p>
 
@@ -1412,7 +1412,7 @@ return (
 <p><b>Douleur en haut au milieu :</b> Estomac, Pancréas. Brûlure après manger = reflux / ulcère. Douleur en ceinture, très forte = pancréatite.</p>
 <p><b>Douleur en bas à droite :</b> Appendice. Douleur qui commence autour du nombril puis va en bas à droite + fièvre + vomissements = appendicite.</p>
 <p><b>Douleur en bas à gauche :</b> Colon, Diverticulite.</p>
-<p><b>Diarrhée :</b> Selles liquides {'>'} 3x/jour. Aiguë = infection, gastro. Chronique = maladie inflammatoire, intolérance.</p>
+<p><b>Diarrhée :</b> Selles liquides plus de 3x/jour. Aiguë = infection, gastro. Chronique = maladie inflammatoire, intolérance.</p>
 <p><b>Constipation :</b> Moins de 3 selles par semaine, selles dures. Causes : pas d'eau, pas de fibres, pas de mouvement, médicaments.</p>
 <p><b>Vomissement avec sang :</b> Ulcère qui saigne = urgence. Selles noires = sang digéré = saignement en haut.</p>
 <p><b>Ictère - Yeux jaunes :</b> Foie malade ou vésicule bouchée.</p>
