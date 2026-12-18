@@ -3468,6 +3468,103 @@ return (
 <p><b>Q4 :</b> Le cyanure bloque : A) Le complexe I B) Le complexe IV C) L'ATP synthase seule. Réponse : B</p>
 <p><b>Q5 :</b> L'ADN mitochondrial se transmet : A) Par le père B) Par la mère C) Par les deux également. Réponse : B</p>
 </div> 
+ {/* ============ BIOCHIMIE MODULE 5 : LIPIDES ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🥑 BIOCHIMIE - MODULE 5 : LES LIPIDES ET LE CHOLESTEROL</h1>
+<p style={{ textAlign: "center" }}>Module : Biochimie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Classer les lipides : triglycérides, phospholipides, cholestérol, acides gras</p>
+<p>2. Expliquer la bêta-oxydation et la fabrication des corps cétoniques</p>
+<p>3. Expliquer la lipogenèse et sa régulation par l'insuline</p>
+<p>4. Décrire les lipoprotéines : chylomicrons, VLDL, LDL, HDL</p>
+<p>5. Expliquer la synthèse du cholestérol et l'action des statines</p>
+<p>6. Répondre à un cas clinique d'hypercholestérolémie familiale</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Les lipides sont les molécules hydrophobes du corps. Ils stockent l'énergie de façon très dense, 9 kilocalories par gramme, ils forment les membranes, ils isolent, ils protègent, ils sont les précurseurs d'hormones et de messagers. Mais insolubles dans l'eau, ils posent un problème de transport dans le sang, résolu par les lipoprotéines, et un problème de dépôt dans les artères quand ils sont en excès, l'athérosclérose, première cause de mortalité dans le monde.</p>
+<p>Comprendre les lipides, c'est comprendre l'obésité, le diabète, l'infarctus, l'AVC, et les médicaments les plus prescrits, les statines.</p>
+
+<h2>1. CLASSIFICATION DES LIPIDES</h2>
+<p>Un <b>acide gras</b> est une longue chaîne de carbones avec un groupe carboxyle acide à une extrémité. Saturé : pas de double liaison, chaîne droite, graisses solides à température ambiante, beurre, graisses animales. Mono-insaturé : une double liaison, qui coude la chaîne, huile d'olive, acide oléique. Poly-insaturé : plusieurs doubles liaisons, huiles végétales, poissons gras. Parmi eux, les oméga 3 et oméga 6 sont essentiels, nous ne savons pas les fabriquer, ils donnent des messagers, prostaglandines, leucotriènes, qui modulent inflammation, coagulation, douleur.</p>
+<p>Les acides gras <b>trans</b>, fabriqués industriellement par hydrogénation partielle des huiles, sont particulièrement athérogènes, ils augmentent le LDL et baissent le HDL, ils sont de plus en plus interdits.</p>
+<p>Un <b>triglycéride</b> est un glycérol lié à 3 acides gras. C'est la forme de stockage dans le tissu adipeux, et de transport dans les lipoprotéines. Hydrophobe, il se stocke sans eau, d'où sa densité énergétique.</p>
+<p>Un <b>phospholipide</b> est un glycérol lié à 2 acides gras hydrophobes et à une tête phosphate hydrophile, molécule amphiphile, qui forme spontanément une double couche en milieu aqueux, base des membranes. La sphingomyéline, dans la myéline, est un autre lipide membranaire.</p>
+<p>Le <b>cholestérol</b> est un stérol, 4 anneaux rigides avec une chaîne latérale, un groupe hydroxyle. Il rigidifie et stabilise les membranes animales, il est le précurseur des hormones stéroïdes, cortisol, aldostérone, testostérone, oestrogènes, progestérone, de la vitamine D, et des sels biliaires. Il est indispensable, mais en excès dans le sang, surtout dans les LDL, il se dépose dans la paroi artérielle.</p>
+<p>Les <b>eicosanoïdes</b>, prostaglandines, prostacycline, thromboxane, leucotriènes, sont fabriqués à partir de l'acide arachidonique, un acide gras poly-insaturé des membranes, par les cyclooxygénases, bloquées par l'aspirine et les anti-inflammatoires, et les lipoxygénases. Ils agissent localement, inflammation, douleur, fièvre, agrégation plaquettaire, bronchoconstriction.</p>
+
+<h2>2. DIGESTION ET TRANSPORT INTESTINAL</h2>
+<p>On l'a vu en physiologie : émulsion par les sels biliaires, lipase pancréatique, micelles, absorption, réassemblage en triglycérides dans la cellule intestinale, emballage en <b>chylomicrons</b>, grosses lipoprotéines riches en triglycérides alimentaires, qui partent par la lymphe, rejoignent le sang, distribuent leurs triglycérides aux muscles et au tissu adipeux grâce à une enzyme à la surface des capillaires, la lipoprotéine lipase, activée par l'insuline, puis les restes, remnants, sont captés par le foie.</p>
+
+<h2>3. LA BÊTA-OXYDATION - BRÛLER LES ACIDES GRAS</h2>
+<p>En jeûne, en effort prolongé, le tissu adipeux libère des acides gras, sous l'action de l'adrénaline, du glucagon, et de la baisse de l'insuline, qui normalement freine la lipolyse. Les acides gras voyagent dans le sang liés à l'albumine, car ils sont insolubles, ils entrent dans les cellules musculaires, cardiaques, hépatiques.</p>
+<p>Ils sont activés en acyl-CoA dans le cytosol, puis transportés dans la mitochondrie par la navette carnitine, étape régulée et bloquée quand on fabrique des graisses, pour ne pas brûler ce qu'on vient de fabriquer. Un déficit en carnitine ou en son transporteur donne faiblesse musculaire, hypoglycémie en jeûne, car le muscle et le foie ne peuvent pas brûler les graisses.</p>
+<p>Dans la matrice mitochondriale, la <b>bêta-oxydation</b> coupe l'acide gras par tranches de 2 carbones, à chaque tour : 1 acétyl-CoA, 1 NADH, 1 FADH2. Un acide gras à 16 carbones, palmitate, donne 8 acétyl-CoA, 7 NADH, 7 FADH2, soit, après cycle de Krebs et chaîne respiratoire, plus de 100 ATP. C'est un carburant très rentable, mais il exige de l'oxygène, il ne peut pas fonctionner en anaérobie, et il ne peut pas donner de glucose net.</p>
+<p>Les acides gras à très longue chaîne sont d'abord raccourcis dans les peroxysomes, organites qui font aussi de l'oxydation avec production de peroxyde d'hydrogène, détruit par la catalase.</p>
+
+<h2>4. LES CORPS CÉTONIQUES</h2>
+<p>Dans le foie, en jeûne prolongé, en régime très pauvre en glucides, ou dans le diabète de type 1 sans insuline, la bêta-oxydation produit énormément d'acétyl-CoA, plus que le cycle de Krebs ne peut en brûler, car l'oxaloacétate est détourné vers la néoglucogenèse. Le foie transforme alors l'acétyl-CoA en <b>corps cétoniques</b> : acétoacétate, bêta-hydroxybutyrate, acétone, volatile, haleine fruitée.</p>
+<p>Le foie les libère dans le sang, il ne peut pas les utiliser lui-même. Les muscles, le coeur, le rein, et, après adaptation, le cerveau, les captent, les retransformer en acétyl-CoA et les brûlent dans le cycle de Krebs. C'est un carburant soluble dans l'eau, transportable sans albumine, qui épargne le glucose et les protéines en jeûne prolongé.</p>
+<p>En jeûne physiologique, les corps cétoniques montent modérément, le pH reste normal car l'insuline, même basse, freine la lipolyse et la cétogenèse. Dans l'acidocétose diabétique, sans insuline, lipolyse et cétogenèse s'emballent, les corps cétoniques, qui sont des acides, s'accumulent, acidose métabolique grave, on l'a vu en physiologie rénale.</p>
+
+<h2>5. LA LIPOGENÈSE - FABRIQUER DES GRAISSES</h2>
+<p>Après un repas riche en glucides, l'excès de glucose, au-delà des besoins et du glycogène, est transformé en graisses, surtout dans le foie, puis exporté vers le tissu adipeux, et dans le tissu adipeux lui-même.</p>
+<p>Le glucose donne du pyruvate, puis de l'acétyl-CoA mitochondrial, qui sort vers le cytosol sous forme de citrate, puis est recoupé en acétyl-CoA cytosolique. L'acétyl-CoA carboxylase, enzyme clé régulée, activée par l'insuline et le citrate, inhibée par le glucagon, l'adrénaline et le palmitate, produit du malonyl-CoA. Le malonyl-CoA bloque aussi l'entrée des acides gras dans la mitochondrie, donc on ne brûle pas ce qu'on fabrique.</p>
+<p>Le complexe acide gras synthase assemble les unités de 2 carbones, avec du NADPH venu de la voie des pentoses et d'autres réactions, jusqu'au palmitate, 16 carbones, qui peut être allongé et désaturé en d'autres acides gras, sauf les essentiels oméga 3 et 6.</p>
+<p>Les acides gras sont estérifiés en triglycérides, stockés en gouttelettes lipidiques dans les adipocytes, qui peuvent grossir énormément, hypertrophie, et se multiplier, hyperplasie, dans l'obésité. Le tissu adipeux n'est pas inerte, c'est un organe endocrine : leptine, qui signale les réserves au cerveau, adiponectine, qui améliore la sensibilité à l'insuline, cytokines inflammatoires quand il est en excès, surtout le tissu adipeux viscéral abdominal, associé au syndrome métabolique.</p>
+
+<h2>6. LE CHOLESTÉROL - SYNTHÈSE ET RÉGULATION</h2>
+<p>Le cholestérol vient de l'alimentation, environ un tiers, et de la synthèse par le corps, surtout le foie, environ deux tiers, à partir de l'acétyl-CoA, en une longue voie dont l'étape clé régulée est la <b>HMG-CoA réductase</b>, qui produit du mévalonate. C'est l'enzyme bloquée par les <b>statines</b>, médicaments qui baissent le cholestérol LDL et le risque d'infarctus et d'AVC chez les patients à risque.</p>
+<p>La synthèse est régulée par le cholestérol intracellulaire lui-même : quand il est abondant, il freine la transcription du gène de la HMG-CoA réductase et des récepteurs aux LDL, et accélère la dégradation de l'enzyme. Quand il manque, par exemple sous statine, la cellule fabrique plus de récepteurs aux LDL à sa surface, elle capte plus de LDL du sang, le cholestérol sanguin baisse. C'est le mécanisme principal des statines, au-delà du blocage de la synthèse.</p>
+<p>Le cholestérol ne peut pas être dégradé par le corps, son anneau ne peut pas être ouvert. Il est éliminé par le foie dans la bile, tel quel ou transformé en sels biliaires, dont une partie est perdue dans les selles, le reste recyclé. Un excès de cholestérol dans la bile, ou un manque de sels biliaires, favorise les calculs biliaires de cholestérol.</p>
+
+<h2>7. LES LIPOPROTÉINES</h2>
+<p>Pour transporter les lipides hydrophobes dans le sang aqueux, on les emballe dans des particules sphériques, coeur de triglycérides et d'esters de cholestérol, surface de phospholipides, de cholestérol libre et de protéines spécifiques, les apolipoprotéines, qui servent d'étiquettes de reconnaissance pour les récepteurs et d'activateurs d'enzymes.</p>
+<p>On les classe par densité, qui augmente quand la proportion de protéines augmente et que les triglycérides diminuent.</p>
+<p><b>Les Chylomicrons :</b> Les plus gros, les moins denses, riches en triglycérides alimentaires, apolipoprotéine B48, de l'intestin vers les tissus, puis remnants vers le foie. Normalement absents à jeun, leur présence rend le sérum lactescent.</p>
+<p><b>Les VLDL :</b> Fabriquées par le foie, riches en triglycérides endogènes, apolipoprotéine B100, elles distribuent les triglycérides aux tissus par la lipoprotéine lipase, elles deviennent des IDL puis des LDL.</p>
+<p><b>Les LDL :</b> Riches en cholestérol, apolipoprotéine B100, elles apportent le cholestérol aux tissus périphériques et au foie, par le récepteur aux LDL qui les capte par endocytose. C'est le mauvais cholestérol, car en excès, elles pénètrent dans la paroi artérielle, s'oxydent, sont avalées par les macrophages qui deviennent des cellules spumeuses, plaque d'athérome, qui grossit, se fissure, caillot, infarctus, AVC. Le risque cardiovasculaire est proportionnel au taux de LDL et à la durée d'exposition, baisser le LDL baisse le risque, quel que soit le moyen, statines, ézétimibe qui bloque l'absorption intestinale, anticorps anti-PCSK9 qui augmentent les récepteurs aux LDL.</p>
+<p><b>Les HDL :</b> Les plus petites, les plus denses, riches en protéines, apolipoprotéine A1, elles récupèrent le cholestérol en excès des tissus et des macrophages de la plaque, et le ramènent au foie pour élimination, transport inverse du cholestérol. C'est le bon cholestérol, un taux élevé est associé à un risque plus bas, un taux bas, tabac, sédentarité, syndrome métabolique, à un risque plus haut, mais augmenter le HDL par des médicaments n'a pas montré le même bénéfice que baisser le LDL.</p>
+<p>Les triglycérides élevés, surtout avec HDL bas, syndrome métabolique, diabète, alcool, sont aussi un facteur de risque, et à très haut niveau, au-dessus de 10 grammes par litre, risque de pancréatite aiguë par obstruction des capillaires pancréatiques par les chylomicrons.</p>
+
+<h2>8. SIGNES CLINIQUES</h2>
+<p><b>L'Hypercholestérolémie Familiale :</b> Maladie génétique fréquente, environ 1 personne sur 250, par mutation du récepteur aux LDL, ou de l'apolipoprotéine B, ou gain de fonction de PCSK9 qui détruit les récepteurs. LDL très élevé dès la naissance, dépôts de cholestérol dans les tendons, xanthomes, autour des yeux, arc cornéen précoce, athérosclérose prématurée, infarctus avant 50 ans. Dépistage en cascade dans la famille, traitement par statines fortes doses dès l'enfance, plus autres médicaments.</p>
+<p><b>Le Syndrome Métabolique et la Stéatose Hépatique :</b> Excès de graisses viscérales, résistance à l'insuline, triglycérides élevés, HDL bas, hypertension, glycémie élevée, foie gras non alcoolique, qui peut évoluer vers inflammation, fibrose, cirrhose, cancer du foie. Traitement : perte de poids, activité, alimentation, contrôle des facteurs de risque.</p>
+<p><b>Les Déficits de la Bêta-oxydation :</b> Hypoglycémie en jeûne sans corps cétoniques, car on ne peut ni brûler les graisses ni fabriquer de corps cétoniques, faiblesse musculaire, cardiomyopathie, mort subite du nourrisson parfois, dépistage néonatal pour certains.</p>
+
+<h2>9. EXAMENS</h2>
+<p><b>Bilan lipidique à jeun ou non :</b> Cholestérol total, LDL calculé ou dosé, HDL, triglycérides. On interprète selon le risque cardiovasculaire global, âge, sexe, tabac, tension, diabète, antécédents, pas seulement un chiffre isolé.</p>
+<p><b>Apolipoprotéine B, lipoprotéine a :</b> Facteurs de risque supplémentaires, la lipoprotéine a est génétique, élevée chez certains, risque d'infarctus et de rétrécissement aortique.</p>
+<p><b>Échographie hépatique, élastométrie :</b> Pour le foie gras et la fibrose.</p>
+<p><b>Génétique :</b> Pour l'hypercholestérolémie familiale.</p>
+
+<h2>10. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un homme de 38 ans fait un infarctus du myocarde. Il ne fume pas, il n'est pas diabétique, sa tension est normale, il est sportif. Son bilan lipidique montre un cholestérol LDL à 2,8 grammes par litre, très élevé, triglycérides normaux, HDL normal. À l'examen, on trouve des nodules durs sur les tendons d'Achille et les tendons des doigts, et un arc blanc autour de la cornée. Son père est mort d'un infarctus à 45 ans, sa soeur de 35 ans a un LDL à 2,5.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ?</p>
+<p>Q2 : Explique le mécanisme moléculaire et les dépôts tendineux.</p>
+<p>Q3 : Quel est le traitement et le dépistage familial ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Hypercholestérolémie familiale hétérozygote.</b> LDL très élevé isolé, athérosclérose prématurée avec infarctus à 38 ans sans autre facteur de risque, xanthomes tendineux, arc cornéen précoce, antécédents familiaux d'hypercholestérolémie et de mort cardiovasculaire précoce, transmission autosomique dominante, un parent sur deux transmet.</p>
+<p><b>R2 : Mutation d'un des deux gènes du récepteur aux LDL, le plus souvent, donc moitié de récepteurs fonctionnels à la surface des cellules hépatiques.</b> Les LDL sont captées et éliminées du sang deux fois moins vite, elles s'accumulent dès la naissance, le cholestérol se dépose dans la paroi des artères, plaque d'athérome précoce, et dans les tissus, tendons, xanthomes, cornée, paupières, xanthélasma. Le risque est lié à l'exposition cumulée au LDL élevé pendant des décennies, d'où l'importance d'un traitement précoce, dès l'enfance.</p>
+<p><b>R3 : Traitement hypolipémiant intensif à vie, statine à forte dose, qui bloque la HMG-CoA réductase, la cellule hépatique, en manque de cholestérol, fabrique plus de récepteurs aux LDL restants et capte plus de LDL sanguin, plus ézétimibe, et si LDL reste élevé, anticorps anti-PCSK9 en injection, qui empêchent la destruction des récepteurs.</b> Objectif LDL très bas après un infarctus, en dessous de 0,55 gramme par litre. Hygiène de vie, ne pas fumer, activité, alimentation pauvre en graisses saturées, contrôle tension et glycémie. Dépistage en cascade : tester tous les apparentés au premier degré, parents, frères et soeurs, enfants, par bilan lipidique et génétique, traiter tôt ceux qui sont atteints, avant les complications. Sa soeur et ses enfants doivent être dépistés en priorité.</p>
+
+<h2>11. POINTS CLÉS À RETENIR</h2>
+<p>✅ Acides gras saturés droits solides, insaturés coudés liquides, trans industriels très athérogènes, oméga 3 et 6 essentiels. Triglycérides stockage, phospholipides membranes, cholestérol membranes, hormones, sels biliaires, vitamine D.</p>
+<p>✅ Bêta-oxydation mitochondriale coupe les acides gras en acétyl-CoA, NADH, FADH2, beaucoup d'ATP, exige oxygène, entrée par la carnitine. Corps cétoniques fabriqués par le foie en jeûne, carburant pour muscle et cerveau, acidose si excès sans insuline.</p>
+<p>✅ Lipogenèse après repas, insuline active l'acétyl-CoA carboxylase, malonyl-CoA bloque la bêta-oxydation. Tissu adipeux organe endocrine, leptine.</p>
+<p>✅ Lipoprotéines : chylomicrons intestin, VLDL foie triglycérides, LDL cholestérol vers les tissus, athérogènes, HDL retour du cholestérol vers le foie. ApoB étiquette des particules athérogènes.</p>
+<p>✅ Cholestérol synthèse par HMG-CoA réductase, bloquée par les statines, qui augmentent les récepteurs hépatiques aux LDL et baissent le LDL sanguin.</p>
+<p>✅ Hypercholestérolémie familiale : récepteur aux LDL muté, LDL très élevé dès la naissance, xanthomes, infarctus précoce, dépistage familial en cascade.</p>
+
+<h2>12. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La lipoprotéine la plus athérogène est : A) HDL B) LDL C) Chylomicron à jeun. Réponse : B</p>
+<p><b>Q2 :</b> Les statines bloquent : A) La lipase B) La HMG-CoA réductase C) Le récepteur aux LDL. Réponse : B</p>
+<p><b>Q3 :</b> La bêta-oxydation se fait : A) Dans le cytosol B) Dans la mitochondrie C) Dans le noyau. Réponse : B</p>
+<p><b>Q4 :</b> Les corps cétoniques sont fabriqués par : A) Le muscle B) Le foie C) Le cerveau. Réponse : B</p>
+<p><b>Q5 :</b> L'apolipoprotéine des LDL est : A) ApoA1 B) ApoB100 C) ApoB48. Réponse : B</p>
+</div> 
 </div>
 
 
