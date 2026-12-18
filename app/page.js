@@ -1130,6 +1130,96 @@ return (
 <p><b>Q4 :</b> On grandit grâce : A) Au périoste B) Au cartilage de croissance C) À la moelle jaune. Réponse : B</p>
 <p><b>Q5 :</b> Le plus grand os du corps est : A) Le tibia B) L'humérus C) Le fémur. Réponse : C</p>
 </div>
+  {/* ============ ANATOMIE MODULE 3 : LES ARTICULATIONS ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🦴 ANATOMIE - MODULE 3 : LES ARTICULATIONS</h1>
+<p style={{ textAlign: "center" }}>Module : Anatomie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Définir une articulation et expliquer à quoi elle sert</p>
+<p>2. Différencier les 3 types d'articulations : fibreuse, cartilagineuse, synoviale</p>
+<p>3. Décrire une articulation synoviale : cartilage, capsule, liquide synovial, ligaments</p>
+<p>4. Citer les grandes articulations et leurs mouvements</p>
+<p>5. Différencier entorse, luxation et arthrose</p>
+<p>6. Répondre à un cas clinique d'entorse de cheville</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Les os sont durs et rigides. Si le corps n'était fait que d'os d'un seul bloc, on ne pourrait pas bouger, comme une statue. Ce sont les articulations qui permettent le mouvement : plier le coude, tourner la tête, marcher, saisir un objet. Il y a plus de 300 articulations dans le corps.</p>
+<p>Mais une articulation, ce n'est pas juste un endroit où 2 os se touchent. C'est une mécanique de précision, avec du cartilage lisse comme de la glace, un liquide qui lubrifie comme de l'huile, des ligaments qui tiennent comme des cordes. Quand elle s'use, quand elle se déchire, quand elle sort de sa place, on ne peut plus bouger sans douleur. Dans ce cours, on va comprendre cette mécanique.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>Une articulation est la jonction entre 2 os, ou plus, qui permet un mouvement, ou qui les soude solidement.</b> Toutes les articulations ne bougent pas. Certaines sont faites pour ne jamais bouger, pour protéger. D'autres sont faites pour bouger dans tous les sens.</p>
+<p>On les classe selon leur structure, et selon leur mobilité. Plus une articulation est mobile, moins elle est stable. Plus elle est stable, moins elle est mobile. C'est toujours un compromis. L'épaule bouge dans tous les sens, mais elle se luxe facilement. La hanche bouge moins, mais elle est très stable, elle porte tout le poids du corps.</p>
+
+<h2>2. LES 3 TYPES D'ARTICULATIONS</h2>
+<p><b>Les Articulations Fibreuses, immobiles :</b> Les os sont soudés par du tissu fibreux, il n'y a presque aucun mouvement. Exemple : les sutures du crâne. Chez le bébé, elles sont ouvertes pour laisser le cerveau grandir et pour passer à l'accouchement, c'est la fontanelle. Chez l'adulte, elles se ferment et protègent le cerveau comme un casque.</p>
+<p><b>Les Articulations Cartilagineuses, peu mobiles :</b> Les os sont reliés par du cartilage, il y a un petit mouvement, mais pas beaucoup. Exemples : les disques entre les vertèbres, qui permettent de se pencher un peu, et la symphyse pubienne, entre les 2 os du bassin, qui s'écarte un peu à l'accouchement.</p>
+<p><b>Les Articulations Synoviales, très mobiles :</b> C'est la majorité des articulations des membres : épaule, coude, poignet, hanche, genou, cheville. Elles ont une cavité remplie de liquide synovial, du cartilage, une capsule, des ligaments. C'est elles qu'on va détailler, car c'est elles qui font mal, qui se luxent, qui font de l'arthrose.</p>
+
+<h2>3. L'ARTICULATION SYNOVIALE EN DÉTAIL</h2>
+<p><b>Le Cartilage Articulaire :</b> Il recouvre les extrémités des os, il est blanc, lisse, élastique, de 2 à 4 millimètres d'épaisseur. Il n'a ni vaisseaux, ni nerfs. Il amortit les chocs et il permet de glisser sans frotter. Quand il s'use, c'est l'arthrose, l'os frotte sur l'os, ça fait très mal.</p>
+<p><b>La Capsule Articulaire :</b> C'est un manchon fibreux qui entoure toute l'articulation, comme une poche fermée. Elle tient les os ensemble et elle contient le liquide.</p>
+<p><b>La Membrane Synoviale :</b> Elle tapisse l'intérieur de la capsule. Elle fabrique le liquide synovial.</p>
+<p><b>Le Liquide Synovial :</b> C'est un liquide clair, visqueux, comme du blanc d'oeuf. Il lubrifie l'articulation, comme l'huile dans un moteur, et il nourrit le cartilage, qui n'a pas de vaisseaux. Quand l'articulation est infectée ou inflammée, le liquide augmente, l'articulation gonfle.</p>
+<p><b>Les Ligaments :</b> Ce sont des cordes très solides, de part et d'autre de l'articulation, qui relient un os à l'autre. Ils empêchent l'articulation d'aller trop loin. Quand on se tord la cheville, ce sont les ligaments qui se déchirent, c'est l'entorse.</p>
+<p><b>Les Ménisques et les Bourrelets :</b> Dans le genou, il y a 2 ménisques, des croissants de cartilage qui améliorent le contact entre le fémur et le tibia et qui amortissent. Dans l'épaule et la hanche, il y a un bourrelet qui creuse la cavité pour mieux tenir la tête de l'os.</p>
+<p><b>Les Bourses Séreuses :</b> Ce sont des petits coussins remplis de liquide, entre un tendon et un os, pour éviter les frottements. Quand elles s'enflamment, c'est une bursite, par exemple à l'épaule ou au coude.</p>
+
+<h2>4. LES MOUVEMENTS</h2>
+<p><b>Flexion et Extension :</b> Plier et déplier. Plier le coude, c'est une flexion. Le déplier, c'est une extension. Plier le genou, flexion. Le tendre, extension.</p>
+<p><b>Abduction et Adduction :</b> Écarter du corps et rapprocher du corps. Lever le bras sur le côté, c'est une abduction. Le ramener contre le corps, c'est une adduction.</p>
+<p><b>Rotation :</b> Tourner autour d'un axe. Tourner la tête à gauche et à droite. Tourner l'avant-bras pour mettre la paume en haut, c'est la supination, paume en bas, c'est la pronation.</p>
+<p><b>Circumduction :</b> Décrire un cercle, comme quand on fait tourner le bras entier. C'est la combinaison de tous les mouvements.</p>
+
+<h2>5. LES GRANDES ARTICULATIONS</h2>
+<p><b>L'Épaule :</b> La plus mobile du corps, elle bouge dans tous les sens, mais c'est aussi celle qui se luxe le plus facilement. La tête de l'humérus est grosse, la cavité de l'omoplate est petite et plate, comme une balle de golf sur un tee.</p>
+<p><b>Le Coude :</b> Une charnière, il ne fait que flexion et extension, comme une porte. Très stable.</p>
+<p><b>Le Poignet :</b> Il permet flexion, extension, inclinaison à gauche et à droite. Très précis pour la main.</p>
+<p><b>La Hanche :</b> Une boule dans une cavité profonde, elle bouge dans tous les sens, mais elle est très stable, elle porte tout le poids du corps quand on marche.</p>
+<p><b>Le Genou :</b> La plus grosse articulation du corps. Une charnière modifiée, flexion et extension, avec 2 ligaments croisés au milieu qui empêchent le tibia d'avancer et de reculer, et 2 ménisques qui amortissent. C'est elle qui souffre le plus de l'arthrose et des blessures sportives.</p>
+<p><b>La Cheville :</b> Une charnière entre le tibia, le péroné et l'astragale. C'est elle qui se tord le plus souvent, l'entorse de cheville est la blessure la plus fréquente en sport.</p>
+<p><b>La Colonne Vertébrale :</b> 33 vertèbres, avec des disques entre elles. Chaque disque bouge un peu, l'ensemble permet de se pencher, de tourner, de se redresser.</p>
+
+<h2>6. SIGNES CLINIQUES - QUAND UNE ARTICULATION EST MALADE</h2>
+<p><b>L'Entorse :</b> Un ligament est étiré ou déchiré, mais l'articulation reste en place. Douleur, gonflement, bleu, mais on peut encore bouger un peu. Exemple classique : entorse de cheville en marchant sur un trottoir.</p>
+<p><b>La Luxation :</b> Les os ne sont plus en face, l'articulation est sortie de sa place. Douleur très forte, déformation visible, impossibilité totale de bouger. Exemple : luxation d'épaule après une chute. C'est une urgence, il faut la remettre en place, sous anesthésie, après une radio pour vérifier qu'il n'y a pas de fracture.</p>
+<p><b>L'Arthrose :</b> Le cartilage s'use avec l'âge, le surpoids, les traumatismes. Douleur quand on bouge, raideur le matin qui dure moins de 30 minutes, craquements, déformation. Elle touche surtout le genou, la hanche, les doigts. Il n'y a pas de fièvre.</p>
+<p><b>L'Arthrite :</b> L'articulation est inflammée, rouge, chaude, gonflée, douloureuse même au repos, avec parfois de la fièvre. Causes : infection, goutte, polyarthrite rhumatoïde. Une articulation rouge, chaude, avec fièvre, c'est une urgence, il faut éliminer une infection.</p>
+<p><b>L'Épanchement :</b> Du liquide en trop dans l'articulation, elle gonfle. Si c'est du sang après un traumatisme, on pense fracture ou déchirure de ligament croisé.</p>
+
+<h2>7. EXAMENS DES ARTICULATIONS</h2>
+<p><b>L'Examen Clinique :</b> On regarde la forme, on touche pour chercher un gonflement, une chaleur, on bouge doucement pour mesurer la mobilité, on compare avec l'autre côté.</p>
+<p><b>La Radiographie :</b> Elle montre les os, l'espace entre les os. Si l'espace est pincé, rétréci, c'est que le cartilage a disparu, c'est l'arthrose. Elle montre aussi les luxations et les fractures.</p>
+<p><b>L'IRM :</b> Elle montre ce que la radio ne voit pas : cartilage, ligaments, ménisques, tendons. C'est l'examen du genou sportif.</p>
+<p><b>La Ponction Articulaire :</b> On pique dans l'articulation avec une aiguille pour prélever le liquide et l'analyser. Si le liquide est purulent, c'est une infection, urgence.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Karim, 20 ans, joue au football, il se tord la cheville droite en retombant d'un saut. Il a une douleur très forte sur le côté externe de la cheville, elle gonfle en quelques minutes, un bleu apparaît. Il peut encore poser le pied, mais il boite. La radio ne montre pas de fracture.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ?</p>
+<p>Q2 : Quelle structure anatomique est blessée ?</p>
+<p>Q3 : Quel est le traitement immédiat ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Entorse de cheville.</b> Pourquoi ? Traumatisme en torsion, douleur externe, gonflement rapide, bleu, mais pas de fracture à la radio, et il peut encore poser le pied.</p>
+<p><b>R2 : Les ligaments latéraux de la cheville, surtout le ligament latéral externe, qui empêche le pied de partir vers l'intérieur.</b></p>
+<p><b>R3 : Le protocole RICE, en anglais, ou GREC en français.</b> Glace 15 minutes, plusieurs fois par jour, pour diminuer le gonflement. Repos, ne pas courir, béquilles si besoin. Élévation, pied surélevé sur un coussin. Compression, bandage élastique. Plus paracétamol pour la douleur. Puis rééducation pour renforcer les muscles et éviter que la cheville se torde encore. Si douleur persiste, ou si la cheville reste instable, avis spécialisé.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Une articulation est la jonction entre 2 os. Plus elle est mobile, moins elle est stable.</p>
+<p>✅ 3 types : fibreuse immobile, cartilagineuse peu mobile, synoviale très mobile.</p>
+<p>✅ Articulation synoviale : cartilage, capsule, membrane synoviale, liquide synovial, ligaments.</p>
+<p>✅ Entorse : ligament déchiré, articulation en place. Luxation : os déplacés, articulation sortie, urgence.</p>
+<p>✅ Arthrose : cartilage usé, douleur à l'effort, pas de fièvre. Arthrite : articulation rouge, chaude, gonflée, parfois fièvre, urgence si infection.</p>
+<p>✅ L'épaule est la plus mobile et la plus luxable. La hanche est mobile et très stable. Le genou est la plus grosse.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Les sutures du crâne sont des articulations : A) Synoviales B) Fibreuses C) Cartilagineuses. Réponse : B</p>
+<p><b>Q2 :</b> Le liquide qui lubrifie l'articulation s'appelle : A) Liquide céphalo-rachidien B) Liquide synovial C) Plasma. Réponse : B</p>
+<p><b>Q3 :</b> Une entorse est : A) Un os cassé B) Un ligament déchiré C) Un os déplacé. Réponse : B</p>
+<p><b>Q4 :</b> L'articulation la plus mobile du corps est : A) La hanche B) Le genou C) L'épaule. Réponse : C</p>
+<p><b>Q5 :</b> L'arthrose est : A) Une infection B) L'usure du cartilage C) Une luxation. Réponse : B</p>
+</div>
 </div>
 
 
