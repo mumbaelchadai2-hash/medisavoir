@@ -2253,6 +2253,99 @@ return (
 <p><b>Q4 :</b> Le meilleur examen pour un ligament du genou est : A) La radio B) L'IRM C) L'échographie abdominale. Réponse : B</p>
 <p><b>Q5 :</b> Le signe de Murphy évoque : A) Une appendicite B) Une cholécystite C) Une cystite. Réponse : B</p>
 </div>
+ {/* ============ PHYSIOLOGIE MODULE 1 : CELLULE ET HOMEOSTASIE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🔬 PHYSIOLOGIE - MODULE 1 : LA CELLULE ET L'HOMEOSTASIE</h1>
+<p style={{ textAlign: "center" }}>Module : Physiologie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Définir l'homéostasie et expliquer le rétrocontrôle négatif</p>
+<p>2. Décrire la membrane cellulaire et ses protéines</p>
+<p>3. Différencier diffusion, osmose, transport actif et transport vésiculaire</p>
+<p>4. Expliquer les compartiments liquidiens : intracellulaire et extracellulaire</p>
+<p>5. Expliquer le potentiel de membrane et le potentiel d'action</p>
+<p>6. Répondre à un cas clinique de déshydratation</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>L'anatomie nous a dit comment le corps est construit. La physiologie nous dit comment il fonctionne, comment il reste en équilibre alors que tout change autour de lui et en lui : température, repas, effort, infection, stress.</p>
+<p>Le mot clé de toute la physiologie est <b>homéostasie</b> : le maintien d'un milieu intérieur stable. Notre température reste autour de 37 degrés, le sucre autour de 1 gramme par litre, le pH autour de 7,4, le sodium, le potassium, le calcium dans des limites étroites. Si ces valeurs sortent trop, les cellules ne peuvent plus fonctionner, on est malade, on peut mourir. Tout le corps, nerfs, hormones, reins, poumons, coeur, travaille en permanence à corriger les écarts. Dans ce cours, on commence par la base : la cellule et sa membrane.</p>
+
+<h2>1. L'HOMÉOSTASIE ET LE RÉTROCONTRÔLE</h2>
+<p>Un système de régulation a toujours 3 éléments. Un <b>capteur</b>, qui mesure la valeur, par exemple des récepteurs de température dans la peau et le cerveau. Un <b>centre de contrôle</b>, qui compare à la valeur de consigne et décide, par exemple l'hypothalamus pour la température. Et un <b>effecteur</b>, qui corrige, par exemple les muscles qui frissonnent pour produire de la chaleur, ou les glandes sudoripares qui transpirent pour refroidir.</p>
+<p>La plupart des régulations sont en <b>rétrocontrôle négatif</b> : quand une valeur monte trop, le système agit pour la faire baisser, et inversement, comme un thermostat. Température qui monte : transpiration, vaisseaux de la peau dilatés, on refroidit. Sucre qui monte après un repas : insuline, le sucre entre dans les cellules et est stocké, la glycémie baisse. Tension qui baisse : coeur qui accélère, vaisseaux qui se resserrent, rein qui garde le sel et l'eau, la tension remonte.</p>
+<p>Il existe aussi un <b>rétrocontrôle positif</b>, plus rare, où la réponse amplifie le stimulus, jusqu'à un événement qui l'arrête. Exemple : l'accouchement, les contractions poussent le bébé sur le col, cela libère de l'ocytocine, qui fait contracter encore plus fort, jusqu'à la naissance. Et la coagulation, où chaque étape en active beaucoup d'autres, en cascade.</p>
+<p>Quand l'homéostasie échoue, c'est la maladie. Fièvre : la consigne de température est montée. Diabète : la régulation du sucre est cassée. Insuffisance rénale : l'eau, les sels, l'acidité ne sont plus régulés.</p>
+
+<h2>2. LA CELLULE ET SES ORGANITES</h2>
+<p>La cellule est la plus petite unité vivante. Il y en a environ 37 000 milliards dans le corps, de plus de 200 types différents, neurones, cellules musculaires, globules rouges, cellules du foie, mais elles ont un plan commun.</p>
+<p>La <b>membrane cellulaire</b> l'entoure et la sépare de l'extérieur. Le <b>cytoplasme</b> est le gel intérieur, avec le <b>cytosquelette</b>, des fibres qui donnent la forme et permettent le mouvement. Le <b>noyau</b> contient l'ADN, le plan de fabrication des protéines. Les <b>ribosomes</b> fabriquent les protéines en lisant l'ARN messager. Le <b>réticulum endoplasmique</b> et l'<b>appareil de Golgi</b> plient, modifient, emballent et expédient les protéines et les lipides. Les <b>mitochondries</b> fabriquent l'énergie, l'ATP, en brûlant le glucose avec l'oxygène, c'est la respiration cellulaire. Les cellules qui dépensent beaucoup d'énergie, muscle, coeur, neurone, en ont des milliers. Les <b>lysosomes</b> contiennent des enzymes digestives qui détruisent les déchets et les microbes avalés.</p>
+<p>L'ATP, adénosine triphosphate, est la monnaie d'énergie de la cellule. On le fabrique surtout dans les mitochondries, et on le dépense pour tout : contracter un muscle, pomper des ions, fabriquer des molécules, faire circuler des vésicules. Sans oxygène, la fabrication d'ATP chute, les cellules souffrent vite, surtout cerveau et coeur.</p>
+
+<h2>3. LA MEMBRANE CELLULAIRE</h2>
+<p>La membrane est une double couche de phospholipides, comme un sandwich : les têtes hydrophiles, qui aiment l'eau, vers l'extérieur et l'intérieur, les queues hydrophobes, qui fuient l'eau, au milieu. Elle est fluide, les molécules bougent dedans, comme une mer d'huile avec des bateaux, les protéines.</p>
+<p>Elle est <b>semi-perméable</b> : elle laisse passer facilement les petites molécules liposolubles, oxygène, dioxyde de carbone, alcool, hormones stéroïdes, qui traversent directement la couche de graisse. Mais elle bloque les ions, sodium, potassium, calcium, et les grosses molécules polaires, glucose, acides aminés, qui ont besoin de portes spécifiques.</p>
+<p>Ces portes sont les <b>protéines membranaires</b>. Les <b>canaux</b>, des tunnels qui s'ouvrent et se ferment, pour les ions, selon le voltage, un messager chimique, ou l'étirement. Les <b>transporteurs</b>, qui changent de forme pour faire passer une molécule précise, comme le glucose. Les <b>pompes</b>, qui utilisent l'ATP pour déplacer des ions contre leur gradient. Les <b>récepteurs</b>, qui reçoivent les hormones et les neurotransmetteurs et déclenchent une réponse dans la cellule. Les protéines d'adhésion, qui collent les cellules entre elles et à la matrice.</p>
+<p>La membrane contient aussi du cholestérol, qui la stabilise, et des sucres à l'extérieur, qui servent de carte d'identité, c'est là que sont les antigènes des groupes sanguins.</p>
+
+<h2>4. LES TRANSPORTS À TRAVERS LA MEMBRANE</h2>
+<p><b>La Diffusion Simple :</b> Les molécules vont toujours du plus concentré vers le moins concentré, jusqu'à l'équilibre, sans énergie, à travers la membrane ou un canal ouvert. L'oxygène entre dans la cellule car il y en a plus dehors que dedans, où il est consommé. Le dioxyde de carbone sort pour la raison inverse. Plus la surface est grande, plus la membrane est fine, plus le gradient est fort, plus la diffusion est rapide. C'est pour ça que les alvéoles et les villosités intestinales ont une surface immense et une paroi très fine.</p>
+<p><b>L'Osmose :</b> C'est la diffusion de l'eau à travers une membrane semi-perméable, du côté le moins concentré en solutés vers le côté le plus concentré, pour diluer. L'eau suit toujours le sel. Si on met une cellule dans de l'eau pure, hypotonique, l'eau entre, la cellule gonfle et peut éclater. Dans une solution très salée, hypertonique, l'eau sort, la cellule se ratatine. Dans une solution isotonique, comme le sérum physiologique à 0,9 pour cent de sel, pas de mouvement net, la cellule garde sa taille. C'est pour ça qu'on perfuse des solutions isotoniques, et que boire de l'eau de mer déshydrate, car elle est hypertonique, elle attire l'eau hors des cellules.</p>
+<p><b>La Diffusion Facilitée :</b> La molécule va dans le sens du gradient, sans énergie, mais elle a besoin d'un transporteur, car elle ne peut pas traverser la graisse. Exemple : le glucose entre dans beaucoup de cellules par des transporteurs GLUT. Dans le muscle et le tissu graisseux, ces transporteurs sont mis en place sous l'action de l'insuline.</p>
+<p><b>Le Transport Actif :</b> La molécule va contre son gradient, du moins concentré vers le plus concentré, et cela coûte de l'ATP. L'exemple le plus important est la <b>pompe sodium-potassium</b>, présente dans toutes les cellules : elle fait sortir 3 sodiums et entrer 2 potassiums, contre leurs gradients, en consommant de l'ATP. Résultat : beaucoup de potassium dedans, beaucoup de sodium dehors, et l'intérieur de la cellule est négatif par rapport à l'extérieur. Cette pompe consomme une grande partie de notre énergie au repos, elle maintient le volume cellulaire, le potentiel de membrane, et les gradients qui serviront à d'autres transports et aux signaux nerveux.</p>
+<p>Il y a aussi le transport actif secondaire, qui utilise le gradient du sodium créé par la pompe pour faire entrer autre chose contre son gradient, par exemple le glucose dans l'intestin et le rein, couplé au sodium.</p>
+<p><b>Le Transport Vésiculaire :</b> Pour les grosses molécules et les particules. L'endocytose : la membrane s'invagine et avale, phagocytose pour les grosses particules, bactéries, par les macrophages, pinocytose pour les liquides. L'exocytose : une vésicule fusionne avec la membrane et libère son contenu dehors, hormones, neurotransmetteurs, enzymes digestives.</p>
+
+<h2>5. LES COMPARTIMENTS LIQUIDIENS</h2>
+<p>L'eau représente environ 60 pour cent du poids du corps chez l'adulte, plus chez le bébé, moins chez la personne âgée et en cas d'obésité, car la graisse contient peu d'eau.</p>
+<p>Elle est répartie en 2 grands compartiments. Le <b>liquide intracellulaire</b>, dans les cellules, environ deux tiers de l'eau totale. Riche en potassium, en phosphates, en protéines. Le <b>liquide extracellulaire</b>, hors des cellules, environ un tiers. Il comprend le plasma sanguin, dans les vaisseaux, et le liquide interstitiel, entre les cellules, qui les baigne. Riche en sodium et en chlorure. Le plasma contient en plus des protéines, surtout l'albumine, qui retiennent l'eau dans les vaisseaux.</p>
+<p>Les membranes séparent ces compartiments, mais l'eau circule librement par osmose pour équilibrer les concentrations. Le sodium est le principal déterminant de l'eau extracellulaire : quand on garde du sodium, on garde de l'eau, le volume extracellulaire augmente, la tension monte, on peut avoir des oedèmes. Quand on perd du sodium et de l'eau, déshydratation, tension qui baisse.</p>
+<p>Quand l'albumine baisse, par maladie du foie, perte de protéines dans l'urine, dénutrition, l'eau n'est plus retenue dans les vaisseaux, elle fuit dans les tissus, oedèmes, ventre gonflé d'eau, ascite.</p>
+
+<h2>6. LE POTENTIEL DE MEMBRANE ET LE POTENTIEL D'ACTION</h2>
+<p>Au repos, l'intérieur de la cellule est négatif par rapport à l'extérieur, environ moins 70 millivolts pour un neurone. C'est le <b>potentiel de repos</b>, dû surtout au potassium qui a tendance à sortir par des canaux toujours ouverts, laissant des charges négatives dedans, et à la pompe sodium-potassium qui entretient les gradients.</p>
+<p>Dans les cellules excitables, neurones et muscles, un stimulus peut déclencher un <b>potentiel d'action</b>, un signal électrique qui se propage sans diminuer. D'abord, des canaux sodium s'ouvrent brutalement, le sodium entre en masse, l'intérieur devient positif, c'est la dépolarisation. Puis les canaux sodium se ferment, des canaux potassium s'ouvrent, le potassium sort, l'intérieur redevient négatif, c'est la repolarisation. Tout cela en quelques millisecondes.</p>
+<p>Le potentiel d'action est en tout ou rien : soit il se déclenche complètement si le seuil est atteint, soit pas du tout. L'intensité du stimulus est codée par la fréquence des potentiels d'action, pas par leur taille. La myéline accélère la propagation, le signal saute de noeud en noeud.</p>
+<p>Les anesthésiques locaux, comme chez le dentiste, bloquent les canaux sodium, donc le signal de douleur ne peut plus se propager. Certains poisons et médicaments agissent aussi sur ces canaux, dans le coeur, le cerveau.</p>
+
+<h2>7. SIGNES CLINIQUES - QUAND L'ÉQUILIBRE SE ROMPT</h2>
+<p><b>La Déshydratation :</b> Perte d'eau supérieure aux apports, diarrhée, vomissements, fièvre, chaleur, pas assez boire. Soif, bouche sèche, urines rares et foncées, peau qui garde le pli, yeux creux chez le bébé, tension basse, pouls rapide, confusion chez la personne âgée. Grave chez le bébé et le vieillard. Traitement : réhydratation, par la bouche avec eau et sels si possible, sinon perfusion.</p>
+<p><b>L'Hyperhydratation et les Oedèmes :</b> Trop d'eau et de sel retenus, insuffisance cardiaque, rénale, hépatique. Jambes gonflées, le doigt laisse une marque, essoufflement si l'eau va dans les poumons, oedème pulmonaire, urgence.</p>
+<p><b>Les Troubles du Potassium :</b> Trop de potassium dans le sang, hyperkaliémie, insuffisance rénale, médicaments, peut arrêter le coeur, ECG modifié. Trop peu, hypokaliémie, diarrhée, diurétiques, vomissements, faiblesse musculaire, troubles du rythme aussi. Le potassium est vital et dangereux, on le dose souvent.</p>
+<p><b>Les Troubles du Sodium :</b> Trop peu, hyponatrémie, trop d'eau par rapport au sel, confusion, convulsions, car l'eau entre dans les cellules du cerveau et les fait gonfler dans la boîte crânienne rigide. Trop de sodium, hypernatrémie, manque d'eau, soif intense, confusion.</p>
+
+<h2>8. EXAMENS EN PHYSIOLOGIE</h2>
+<p><b>Le Ionogramme Sanguin :</b> Sodium, potassium, chlorure, bicarbonates, urée, créatinine, glucose. C'est l'examen de base de l'équilibre hydro-électrolytique.</p>
+<p><b>L'Osmolarité :</b> Concentration totale des solutés dans le sang et l'urine, pour comprendre les troubles de l'eau et du sodium.</p>
+<p><b>Les Gaz du Sang :</b> Oxygène, dioxyde de carbone, pH, bicarbonates, pour l'équilibre acide-base et la respiration.</p>
+<p><b>L'ECG :</b> Il montre les conséquences des troubles du potassium et du calcium sur le coeur.</p>
+
+<h2>9. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un bébé de 9 mois a une gastro-entérite depuis 2 jours, diarrhée abondante, vomissements, fièvre à 38 degrés 5. Il boit peu. Il est somnolent, ses yeux sont creux, sa bouche est sèche, il n'a pas uriné depuis 8 heures, sa peau garde le pli quand on la pince, son pouls est rapide, ses extrémités sont froides. Il a perdu 800 grammes, il pesait 9 kilos.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic, et sa gravité ?</p>
+<p>Q2 : Explique les signes par la physiologie des compartiments liquidiens.</p>
+<p>Q3 : Quel est le traitement, et pourquoi l'eau pure ne suffit pas ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Déshydratation aiguë grave, par pertes digestives.</b> Pourquoi ? Diarrhée et vomissements, apports insuffisants, perte de poids importante, près de 9 pour cent, signes cliniques : yeux creux, bouche sèche, pli cutané, absence d'urine, somnolence, pouls rapide, extrémités froides, signes de mauvaise perfusion.</p>
+<p><b>R2 : Il a perdu de l'eau et des sels du liquide extracellulaire, dans les selles et les vomissements.</b> Le volume extracellulaire, donc le volume sanguin, baisse, le coeur accélère pour compenser, les extrémités sont froides car les vaisseaux se resserrent pour garder le sang pour les organes vitaux, le rein ne fabrique plus d'urine pour économiser l'eau, sous l'action de l'ADH et de l'aldostérone, la peau perd son élasticité, pli cutané, les muqueuses sont sèches, les yeux creux par perte d'eau des tissus. La somnolence traduit la souffrance du cerveau par mauvaise perfusion et troubles des sels.</p>
+<p><b>R3 : Réhydratation urgente, à l'hôpital, perfusion intraveineuse de sérum physiologique isotonique pour restaurer vite le volume sanguin, puis relais par solution de réhydratation orale dès que possible, surveillance du poids, des urines, du ionogramme.</b> L'eau pure ne suffit pas, car il a perdu aussi du sodium et du potassium. Donner seulement de l'eau diluerait le sodium restant, l'eau entrerait dans les cellules par osmose, surtout dans le cerveau, risque d'oedème cérébral et de convulsions. La solution de réhydratation orale contient de l'eau, du sel et du glucose, le glucose aide l'absorption du sodium dans l'intestin, et l'eau suit, c'est une application directe du transport couplé sodium-glucose.</p>
+
+<h2>10. POINTS CLÉS À RETENIR</h2>
+<p>✅ Homéostasie : milieu intérieur stable, capteur, centre, effecteur, rétrocontrôle négatif comme un thermostat.</p>
+<p>✅ Membrane : double couche de phospholipides semi-perméable, protéines canaux, transporteurs, pompes, récepteurs.</p>
+<p>✅ Diffusion du plus concentré vers le moins, sans énergie. Osmose : l'eau suit le sel. Transport actif contre le gradient, avec ATP, pompe sodium-potassium 3 sodiums dehors, 2 potassiums dedans.</p>
+<p>✅ Eau du corps 60 pour cent, deux tiers intracellulaire riche en potassium, un tiers extracellulaire riche en sodium. Albumine retient l'eau dans les vaisseaux.</p>
+<p>✅ Potentiel de repos intérieur négatif, environ moins 70 millivolts. Potentiel d'action : entrée brutale de sodium, puis sortie de potassium, tout ou rien, myéline accélère.</p>
+<p>✅ Déshydratation du bébé : perte de poids, pli cutané, yeux creux, pas d'urine, urgence. Réhydratation eau plus sels plus glucose, pas eau pure seule.</p>
+
+<h2>11. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'homéostasie est maintenue surtout par : A) Rétrocontrôle positif B) Rétrocontrôle négatif C) Hasard. Réponse : B</p>
+<p><b>Q2 :</b> La pompe sodium-potassium fait : A) Entrer 3 sodiums B) Sortir 3 sodiums et entrer 2 potassiums C) Sortir le glucose. Réponse : B</p>
+<p><b>Q3 :</b> Dans une solution hypertonique, la cellule : A) Gonfle B) Se ratatine C) Ne change pas. Réponse : B</p>
+<p><b>Q4 :</b> Le liquide intracellulaire est riche en : A) Sodium B) Potassium C) Albumine. Réponse : B</p>
+<p><b>Q5 :</b> Le potentiel d'action commence par : A) Entrée de sodium B) Sortie de sodium C) Entrée de protéines. Réponse : A</p>
+</div> 
 </div>
 
 
