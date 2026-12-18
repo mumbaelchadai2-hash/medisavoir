@@ -1864,6 +1864,106 @@ return (
 <p><b>Q4 :</b> L'adrénaline est fabriquée par : A) La médulla surrénale B) La thyroïde C) L'ovaire. Réponse : A</p>
 <p><b>Q5 :</b> Le diabète de type 2 est surtout dû à : A) Un manque total d'insuline B) Une résistance à l'insuline C) Trop d'insuline. Réponse : B</p>
 </div>
+  {/* ============ ANATOMIE MODULE 11 : LE SYSTEME REPRODUCTEUR ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>👶 ANATOMIE - MODULE 11 : LE SYSTEME REPRODUCTEUR</h1>
+<p style={{ textAlign: "center" }}>Module : Anatomie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire l'appareil reproducteur masculin : testicules, voies, prostate, pénis</p>
+<p>2. Décrire l'appareil reproducteur féminin : ovaires, trompes, utérus, vagin</p>
+<p>3. Expliquer le cycle menstruel et l'ovulation, avec FSH, LH, oestrogènes, progestérone</p>
+<p>4. Expliquer la fécondation, l'implantation et les grandes étapes de la grossesse</p>
+<p>5. Expliquer la puberté, la ménopause et l'andropause</p>
+<p>6. Répondre à un cas clinique de grossesse extra-utérine</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Tous les systèmes que nous avons vus servent à maintenir l'individu en vie. Le système reproducteur est le seul qui ne sert pas à la survie de l'individu, mais à la survie de l'espèce : fabriquer des cellules reproductrices, les gamètes, permettre leur rencontre, la fécondation, et chez la femme, porter et nourrir le bébé pendant 9 mois, puis l'allaiter.</p>
+<p>Il est différent chez l'homme et chez la femme, il est commandé par les hormones de l'hypophyse, FSH et LH, et il change au cours de la vie : silencieux dans l'enfance, il s'éveille à la puberté, il fonctionne pendant l'âge adulte, puis il s'arrête chez la femme à la ménopause. Dans ce cours, on va décrire les deux appareils et le cycle.</p>
+
+<h2>1. L'APPAREIL REPRODUCTEUR MASCULIN</h2>
+<p><b>Les Testicules :</b> Il y en a 2, dans le scrotum, la poche de peau à l'extérieur du corps. Ils sont à l'extérieur car la fabrication des spermatozoïdes a besoin d'une température un peu plus basse que celle du corps, environ 34 degrés au lieu de 37. Quand il fait froid, le scrotum se resserre et les remonte. Quand il fait chaud, il se relâche et les descend.</p>
+<p>Les testicules ont 2 fonctions. Fabriquer les <b>spermatozoïdes</b>, les gamètes mâles, dans des tubes très fins et très longs, les tubes séminifères. On en fabrique environ 100 millions par jour, de la puberté jusqu'à la vieillesse. Un spermatozoïde a une tête qui contient l'ADN, et une queue, le flagelle, qui le fait nager. Et fabriquer la <b>testostérone</b>, l'hormone mâle, par des cellules entre les tubes.</p>
+<p><b>Les Voies Spermatiques :</b> Les spermatozoïdes passent dans l'épididyme, un tube pelotonné sur le testicule, où ils mûrissent et sont stockés. Puis dans le canal déférent, qui remonte dans l'abdomen, passe derrière la vessie, et se jette dans l'urètre. C'est ce canal qu'on coupe dans la vasectomie, la contraception masculine définitive.</p>
+<p><b>Les Glandes Annexes :</b> Les vésicules séminales et la <b>prostate</b> fabriquent le liquide séminal, qui nourrit et transporte les spermatozoïdes. Le sperme, c'est les spermatozoïdes plus ce liquide. La prostate est une glande de la taille d'une noix, sous la vessie, autour de l'urètre. Avec l'âge, elle grossit souvent et gêne pour uriner. Elle peut aussi être le siège d'un cancer fréquent chez l'homme âgé.</p>
+<p><b>Le Pénis :</b> Il contient l'urètre, pour uriner et pour éjaculer, et des tissus érectiles, pleins de vaisseaux, qui se remplissent de sang lors de l'excitation, c'est l'érection, commandée par le système nerveux parasympathique. L'éjaculation est commandée par le sympathique.</p>
+
+<h2>2. L'APPAREIL REPRODUCTEUR FÉMININ</h2>
+<p><b>Les Ovaires :</b> Il y en a 2, dans le bassin, de la taille d'une amande. Contrairement à l'homme, la femme naît avec tous ses ovocytes, environ 1 million, et elle n'en fabrique pas de nouveaux. À la puberté, il en reste environ 300 000. Chaque mois, un seul arrive à maturité et est expulsé, c'est l'ovulation, environ 400 ovulations dans une vie.</p>
+<p>Les ovaires fabriquent aussi les hormones féminines : les <b>oestrogènes</b> et la <b>progestérone</b>.</p>
+<p><b>Les Trompes de Fallope, ou Trompes Utérines :</b> Ce sont 2 tubes d'environ 10 centimètres, qui relient les ovaires à l'utérus. Leur extrémité, en forme d'entonnoir avec des franges, capte l'ovocyte au moment de l'ovulation. C'est dans la trompe, dans son tiers externe, que se fait normalement la fécondation. Ensuite, l'oeuf fécondé voyage pendant quelques jours vers l'utérus, poussé par les cils et les contractions de la trompe. Si la trompe est bouchée, par une infection par exemple, l'ovocyte et les spermatozoïdes ne peuvent pas se rencontrer, c'est une cause d'infertilité. Si l'oeuf s'implante dans la trompe au lieu de l'utérus, c'est la grossesse extra-utérine, dangereuse.</p>
+<p><b>L'Utérus :</b> C'est un organe musculaire creux, en forme de poire renversée, dans le bassin, entre la vessie devant et le rectum derrière. Il a 3 parties : le corps, en haut, le fond, et le col, en bas, qui s'ouvre dans le vagin. Sa paroi a 3 couches : l'endomètre, dedans, la muqueuse qui se prépare chaque mois à recevoir un oeuf, et qui tombe lors des règles si pas de grossesse. Le myomètre, au milieu, un muscle très épais, qui se contractera très fort à l'accouchement. Et la séreuse, dehors.</p>
+<p>Pendant la grossesse, l'utérus grandit énormément, d'environ 7 centimètres et 50 grammes, à plus de 30 centimètres et 1 kilo, sans compter le bébé.</p>
+<p><b>Le Vagin :</b> C'est un canal musculaire élastique, de l'utérus vers l'extérieur, pour les rapports, l'écoulement des règles, et la sortie du bébé à l'accouchement. Son milieu est acide, grâce à des bactéries normales, les lactobacilles, qui protègent contre les infections.</p>
+<p><b>La Vulve :</b> C'est l'ensemble des organes génitaux externes : grandes lèvres, petites lèvres, clitoris, organe très sensible, équivalent du pénis pour l'érection, et l'orifice du vagin et de l'urètre, séparés.</p>
+<p><b>Les Seins, ou Glandes Mammaires :</b> Ce sont des glandes exocrines modifiées, qui fabriquent le lait après l'accouchement, sous l'action de la prolactine, et l'éjectent sous l'action de l'ocytocine quand le bébé tète. Ils se développent à la puberté sous l'action des oestrogènes. Le cancer du sein est le cancer le plus fréquent chez la femme, d'où l'importance du dépistage par mammographie.</p>
+
+<h2>3. LE CYCLE MENSTRUEL</h2>
+<p>Le cycle menstruel dure en moyenne 28 jours, mais il peut varier de 21 à 35 jours normalement. Le premier jour des règles est le jour 1 du cycle. Il est commandé par l'hypothalamus, l'hypophyse avec FSH et LH, et les ovaires avec oestrogènes et progestérone, par rétrocontrôles.</p>
+<p><b>Phase Folliculaire, jours 1 à 14 :</b> La FSH stimule plusieurs follicules dans l'ovaire, des petites poches contenant chacune un ovocyte. Un seul devient dominant et grandit. Il fabrique de plus en plus d'oestrogènes. Les oestrogènes font épaissir l'endomètre, qui se prépare, et rendent la glaire du col de l'utérus transparente et filante, pour laisser passer les spermatozoïdes.</p>
+<p><b>L'Ovulation, vers le jour 14 :</b> Quand les oestrogènes sont très élevés, au lieu de freiner l'hypophyse, ils la stimulent brutalement, c'est le seul moment de rétrocontrôle positif. L'hypophyse libère une grande quantité de LH, le pic de LH. Environ 36 heures après, le follicule se rompt et expulse l'ovocyte, qui est capté par la trompe. L'ovocyte ne vit que 24 heures. Les spermatozoïdes peuvent vivre jusqu'à 5 jours dans les voies génitales. C'est pour ça que la période fertile est de quelques jours avant l'ovulation jusqu'au lendemain.</p>
+<p>Certaines femmes sentent une petite douleur d'un côté au moment de l'ovulation. La température du corps augmente d'environ un demi-degré après l'ovulation, à cause de la progestérone.</p>
+<p><b>Phase Lutéale, jours 15 à 28 :</b> Le follicule rompu devient le corps jaune, qui fabrique de la progestérone et des oestrogènes. La progestérone rend l'endomètre épais, riche en vaisseaux et en glandes, prêt à nourrir un oeuf, et rend la glaire épaisse, fermée. Elle augmente aussi la température.</p>
+<p>Si l'ovocyte n'est pas fécondé, le corps jaune dégénère au bout d'environ 14 jours, les oestrogènes et la progestérone chutent brutalement, l'endomètre n'est plus soutenu, il se détache et saigne, ce sont les règles, et un nouveau cycle commence.</p>
+<p>Si l'ovocyte est fécondé et s'implante, l'oeuf fabrique une hormone, la bêta-hCG, celle qu'on dose dans le test de grossesse, qui maintient le corps jaune en vie, donc la progestérone reste élevée, l'endomètre reste, il n'y a pas de règles. C'est le premier signe de grossesse.</p>
+
+<h2>4. FÉCONDATION, GROSSESSE ET ACCOUCHEMENT</h2>
+<p>Lors d'un rapport, des centaines de millions de spermatozoïdes sont déposés dans le vagin. La plupart meurent, l'acidité, les défenses, le trajet. Quelques centaines arrivent jusqu'à la trompe. Un seul pénètre dans l'ovocyte, et immédiatement, la membrane de l'ovocyte se bloque pour empêcher les autres d'entrer.</p>
+<p>La <b>fécondation</b> unit les 23 chromosomes du spermatozoïde et les 23 de l'ovocyte, pour former une cellule à 46 chromosomes, le zygote, avec un nouveau patrimoine génétique, moitié père, moitié mère. Le sexe est déterminé par le spermatozoïde : X donne une fille, XX, Y donne un garçon, XY.</p>
+<p>L'oeuf se divise en voyageant dans la trompe, 2, 4, 8, 16 cellules, puis il arrive dans l'utérus vers le 5ème jour, et s'implante dans l'endomètre vers le 7ème jour, c'est la nidation. Il fabrique le placenta, l'organe d'échange entre la mère et le bébé : oxygène et nutriments de la mère vers le bébé, déchets du bébé vers la mère, sans que les sangs se mélangent directement. Le placenta fabrique aussi des hormones qui maintiennent la grossesse.</p>
+<p>La grossesse dure environ 9 mois, 40 semaines d'aménorrhée, comptées à partir du premier jour des dernières règles. Les 3 premiers mois, l'embryon forme tous ses organes, c'est la période la plus sensible aux médicaments, à l'alcool, aux infections comme la rubéole. Ensuite, le foetus grandit, mûrit, surtout les poumons à la fin.</p>
+<p>L'accouchement est déclenché par des contractions de plus en plus fortes et régulières du myomètre, sous l'action de l'ocytocine, le col de l'utérus se dilate jusqu'à 10 centimètres, le bébé descend et sort par le vagin, puis le placenta est expulsé, c'est la délivrance. Si l'accouchement par voie basse est impossible ou dangereux, on fait une césarienne, une opération par l'abdomen.</p>
+
+<h2>5. PUBERTÉ, MÉNOPAUSE, VIEILLISSEMENT</h2>
+<p>La <b>puberté</b> est le réveil du système, sous commande de l'hypothalamus et de l'hypophyse. Chez la fille, vers 10 à 13 ans : seins, poils, croissance rapide, premières règles. Chez le garçon, vers 12 à 15 ans : testicules qui grossissent, poils, voix qui mue, muscles, premières éjaculations. Les hormones sexuelles ferment aussi les cartilages de croissance, donc on arrête de grandir après la puberté.</p>
+<p>La <b>ménopause</b>, vers 50 ans, est l'arrêt définitif des ovaires : plus d'ovocytes fonctionnels, plus d'oestrogènes ni de progestérone, plus de règles. Bouffées de chaleur, sueurs nocturnes, sécheresse vaginale, troubles du sommeil et de l'humeur, et à long terme, ostéoporose et risque cardiovasculaire augmenté. Ce n'est pas une maladie, c'est une étape naturelle, mais on peut traiter les symptômes gênants.</p>
+<p>Chez l'homme, il n'y a pas d'arrêt brutal. La testostérone baisse lentement avec l'âge, c'est parfois appelé andropause, avec fatigue, baisse de libido, perte de muscle, mais la fabrication de spermatozoïdes continue souvent jusqu'à un âge avancé.</p>
+
+<h2>6. SIGNES CLINIQUES - QUAND LE SYSTÈME REPRODUCTEUR EST MALADE</h2>
+<p><b>La Grossesse Extra-Utérine :</b> L'oeuf s'implante hors de l'utérus, le plus souvent dans la trompe. Retard de règles, test de grossesse positif, douleur d'un côté du bas-ventre, petits saignements noirs. La trompe ne peut pas grandir comme l'utérus, elle risque de se rompre et de saigner gravement dans l'abdomen. Urgence.</p>
+<p><b>Les Infections Sexuellement Transmissibles, IST :</b> Chlamydia, gonocoque, syphilis, VIH, hépatites, papillomavirus. Elles peuvent être sans symptôme, mais abîmer les trompes et rendre stérile, ou provoquer un cancer du col de l'utérus pour le papillomavirus, contre lequel il existe un vaccin. Le préservatif protège.</p>
+<p><b>L'Endométriose :</b> Du tissu d'endomètre se trouve hors de l'utérus, sur les ovaires, le péritoine. Douleurs très fortes pendant les règles, douleurs pendant les rapports, infertilité. Fréquente, souvent diagnostiquée tard.</p>
+<p><b>Les Fibromes Utérins :</b> Tumeurs bénignes du muscle utérin, fréquentes après 35 ans. Règles très abondantes, anémie, sensation de pesanteur, parfois aucun symptôme.</p>
+<p><b>Le Cancer du Col de l'Utérus :</b> Dû au papillomavirus, dépisté par le frottis, qui cherche des cellules anormales avant le cancer. Vaccin préventif chez les jeunes.</p>
+<p><b>Le Cancer de la Prostate :</b> Fréquent chez l'homme âgé, souvent lent. Difficultés à uriner, ou aucun symptôme au début. Dépistage discuté par dosage du PSA et toucher rectal.</p>
+<p><b>L'Infertilité :</b> Pas de grossesse après 1 an de rapports réguliers sans contraception. Causes chez la femme, chez l'homme, chez les deux, ou inexpliquée. Examens : spermogramme, ovulation, trompes, hormones. Traitements : stimulation, insémination, fécondation in vitro.</p>
+
+<h2>7. EXAMENS DU SYSTÈME REPRODUCTEUR</h2>
+<p><b>L'Examen Clinique :</b> Seins, abdomen, examen gynécologique avec spéculum pour voir le col, toucher vaginal, chez l'homme examen des testicules, toucher rectal pour la prostate.</p>
+<p><b>Le Test de Grossesse :</b> Dosage de la bêta-hCG dans l'urine ou le sang.</p>
+<p><b>L'Échographie Pelvienne :</b> Ovaires, utérus, grossesse, localisation de l'oeuf, fibromes, kystes.</p>
+<p><b>Le Frottis Cervico-Vaginal :</b> Dépistage du cancer du col.</p>
+<p><b>Le Spermogramme :</b> Nombre, mobilité et forme des spermatozoïdes.</p>
+<p><b>Le Bilan Hormonal :</b> FSH, LH, oestrogènes, progestérone, testostérone, prolactine, selon le jour du cycle.</p>
+<p><b>La Mammographie :</b> Radiographie des seins, dépistage du cancer du sein.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Meryem, 30 ans, a 10 jours de retard de règles. Son test de grossesse est positif. Depuis 2 jours, elle a une douleur dans le bas-ventre à droite, et de petits saignements noirs. Ce matin, la douleur devient très forte, elle est pâle, elle a des vertiges, son pouls est rapide. L'échographie ne montre pas de grossesse dans l'utérus, mais du liquide dans l'abdomen.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ?</p>
+<p>Q2 : Où l'oeuf s'est-il probablement implanté, et pourquoi est-ce dangereux ?</p>
+<p>Q3 : Que faut-il faire en urgence ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Grossesse extra-utérine rompue.</b> Pourquoi ? Retard de règles, test positif, douleur pelvienne d'un côté, saignements noirs, puis signes d'hémorragie interne : pâleur, vertiges, pouls rapide, liquide, probablement du sang, dans l'abdomen, et pas de grossesse visible dans l'utérus.</p>
+<p><b>R2 : Dans la trompe droite, le lieu le plus fréquent.</b> La trompe est un tube fin, elle ne peut pas se distendre comme l'utérus pour laisser l'oeuf grandir. En grandissant, l'oeuf rompt la paroi de la trompe et ses vaisseaux, provoquant une hémorragie interne grave, qui peut tuer si on ne l'arrête pas.</p>
+<p><b>R3 : Urgence chirurgicale absolue.</b> Appeler les secours, ne pas manger ni boire, voie veineuse, bilan sanguin, groupe sanguin, puis chirurgie en urgence, le plus souvent par coelioscopie, pour arrêter le saignement et enlever la trompe abîmée ou l'oeuf, et transfuser si nécessaire. Si la grossesse extra-utérine est diagnostiquée tôt, avant rupture, on peut parfois la traiter par un médicament, le méthotrexate, sans chirurgie, avec surveillance étroite.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Homme : testicules dans le scrotum au frais, spermatozoïdes et testostérone, prostate, canal déférent. Femme : ovaires, ovocytes et hormones, trompes lieu de fécondation, utérus lieu d'implantation et de grossesse.</p>
+<p>✅ Cycle de 28 jours : FSH fait grandir le follicule, oestrogènes préparent l'endomètre, pic de LH déclenche l'ovulation vers le jour 14, corps jaune fabrique la progestérone, chute des hormones égale règles.</p>
+<p>✅ Fécondation dans la trompe, 23 plus 23 égale 46 chromosomes, implantation dans l'utérus vers le 7ème jour, bêta-hCG égale test de grossesse positif.</p>
+<p>✅ Puberté : réveil par FSH et LH. Ménopause vers 50 ans : arrêt des ovaires, chute des oestrogènes, ostéoporose.</p>
+<p>✅ Grossesse extra-utérine : retard, douleur d'un côté, saignements noirs, test positif, pas de grossesse dans l'utérus. Rupture égale hémorragie interne, urgence chirurgicale.</p>
+<p>✅ Frottis et vaccin contre le papillomavirus préviennent le cancer du col. Mammographie dépiste le cancer du sein.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La fécondation se fait normalement dans : A) L'utérus B) La trompe C) L'ovaire. Réponse : B</p>
+<p><b>Q2 :</b> L'ovulation est déclenchée par le pic de : A) FSH B) LH C) Progestérone. Réponse : B</p>
+<p><b>Q3 :</b> L'hormone du test de grossesse est : A) La testostérone B) La bêta-hCG C) L'insuline. Réponse : B</p>
+<p><b>Q4 :</b> Les testicules sont dans le scrotum car : A) Il y fait plus froid B) Il y fait plus chaud C) Pour uriner. Réponse : A</p>
+<p><b>Q5 :</b> Les règles sont dues à : A) Une montée des hormones B) Une chute des oestrogènes et de la progestérone C) L'ovulation. Réponse : B</p>
+</div>
 </div>
 
 
