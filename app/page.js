@@ -1220,6 +1220,96 @@ return (
 <p><b>Q4 :</b> L'articulation la plus mobile du corps est : A) La hanche B) Le genou C) L'épaule. Réponse : C</p>
 <p><b>Q5 :</b> L'arthrose est : A) Une infection B) L'usure du cartilage C) Une luxation. Réponse : B</p>
 </div>
+ {/* ============ ANATOMIE MODULE 4 : LES MUSCLES ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>💪 ANATOMIE - MODULE 4 : LES MUSCLES</h1>
+<p style={{ textAlign: "center" }}>Module : Anatomie | Niveau : 1ère Année | Durée : 50 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Différencier les 3 types de muscles : squelettique, cardiaque, lisse</p>
+<p>2. Expliquer la structure d'un muscle : fibres, faisceaux, tendons, origine et insertion</p>
+<p>3. Expliquer comment un muscle se contracte : actine, myosine, calcium, ATP</p>
+<p>4. Citer les grands muscles du corps et leur action</p>
+<p>5. Différencier agoniste, antagoniste et synergiste</p>
+<p>6. Répondre à un cas clinique de déchirure musculaire</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Les os sont la charpente, les articulations sont les charnières, mais sans muscles, rien ne bouge. Ce sont les muscles qui tirent sur les os pour marcher, courir, parler, sourire, respirer. Il y a plus de 600 muscles dans le corps, et ils représentent environ 40 pour cent de notre poids.</p>
+<p>Mais les muscles ne font pas que bouger les bras et les jambes. Le coeur est un muscle qui bat 100 000 fois par jour sans jamais s'arrêter. Les muscles lisses des intestins font avancer la nourriture. Le diaphragme, un muscle, nous fait respirer 20 000 fois par jour. Dans ce cours, on va comprendre comment ces moteurs vivants fonctionnent.</p>
+
+<h2>1. LES 3 TYPES DE MUSCLES</h2>
+<p><b>Le Muscle Squelettique, strié volontaire :</b> Il est attaché aux os par des tendons. On le commande volontairement, on décide de plier le bras. Au microscope, il a des stries, des bandes claires et foncées. Exemples : biceps, quadriceps, mollet. Il se contracte vite et fort, mais il se fatigue.</p>
+<p><b>Le Muscle Cardiaque, strié involontaire :</b> On ne le trouve que dans le coeur. Il est strié comme le muscle squelettique, mais on ne le commande pas, il bat tout seul, automatiquement, toute la vie. Il ne se fatigue jamais.</p>
+<p><b>Le Muscle Lisse, involontaire :</b> On le trouve dans les parois des organes : estomac, intestins, vessie, vaisseaux sanguins, bronches. On ne le commande pas. Il se contracte lentement, mais longtemps, sans se fatiguer. C'est lui qui fait avancer la nourriture dans les intestins, par des vagues de contraction appelées péristaltisme.</p>
+
+<h2>2. LA STRUCTURE D'UN MUSCLE SQUELETTIQUE</h2>
+<p>Un muscle, c'est comme un câble électrique, avec des fils de plus en plus petits dedans.</p>
+<p><b>Le Muscle entier</b> est entouré d'une enveloppe, l'épimysium. Dedans, il y a des <b>faisceaux</b>, des paquets de fibres. Dans chaque faisceau, il y a des <b>fibres musculaires</b>, ce sont les cellules musculaires, très longues, avec plusieurs noyaux. Dans chaque fibre, il y a des <b>myofibrilles</b>, et dans les myofibrilles, il y a les <b>sarcomères</b>, la plus petite unité qui se contracte.</p>
+<p><b>Le Tendon :</b> Aux 2 extrémités du muscle, le tissu devient un tendon, une corde blanche très solide, faite de collagène, qui s'attache à l'os. Le tendon d'Achille, derrière la cheville, est le plus gros tendon du corps. Quand un muscle se contracte, il tire sur son tendon, qui tire sur l'os.</p>
+<p><b>L'Origine et l'Insertion :</b> L'origine, c'est l'attache qui ne bouge pas, en général la plus proche du centre du corps. L'insertion, c'est l'attache qui bouge. Exemple, le biceps : origine sur l'omoplate, insertion sur le radius, dans l'avant-bras. Quand il se contracte, il tire le radius, et le coude se plie.</p>
+<p><b>Le Ventre du muscle :</b> C'est la partie charnue, rouge, au milieu, qui se gonfle quand on contracte. Le biceps qui gonfle, c'est le ventre.</p>
+
+<h2>3. COMMENT UN MUSCLE SE CONTRACTE</h2>
+<p>Dans le sarcomère, il y a 2 types de filaments. Les filaments fins d'<b>actine</b>, et les filaments épais de <b>myosine</b>, qui ont des petites têtes, comme des rames.</p>
+<p>Au repos, le muscle est relâché. Quand le cerveau décide de bouger, il envoie un signal électrique par un nerf moteur. Le signal arrive au muscle, à la jonction neuromusculaire. Là, le nerf libère un messager chimique, l'<b>acétylcholine</b>. Ce messager provoque la libération de <b>calcium</b> à l'intérieur de la fibre musculaire.</p>
+<p>Le calcium débloque l'actine. Les têtes de myosine s'accrochent à l'actine, tirent, se décrochent, s'accrochent plus loin, tirent encore, comme une équipe qui tire une corde main après main. Les filaments glissent les uns sur les autres, le sarcomère raccourcit, la fibre raccourcit, le muscle entier raccourcit, et l'os est tiré.</p>
+<p>Pour tirer, il faut de l'énergie, l'<b>ATP</b>. Sans ATP, les têtes de myosine ne peuvent pas se décrocher. C'est pour ça qu'après la mort, le corps devient rigide, c'est la rigidité cadavérique : il n'y a plus d'ATP pour relâcher les muscles.</p>
+<p>Quand le signal s'arrête, le calcium est repompé, l'actine se rebloque, le muscle se relâche.</p>
+<p>Résumé : Cerveau, nerf, acétylcholine, calcium, actine et myosine glissent avec de l'ATP, muscle raccourcit.</p>
+
+<h2>4. AGONISTE, ANTAGONISTE, SYNERGISTE</h2>
+<p>Un muscle ne peut que tirer, il ne peut pas pousser. Donc pour bouger dans les 2 sens, il faut des paires de muscles opposés.</p>
+<p><b>L'Agoniste :</b> C'est le muscle principal qui fait le mouvement. Pour plier le coude, l'agoniste est le biceps.</p>
+<p><b>L'Antagoniste :</b> C'est le muscle opposé, qui fait le mouvement inverse, et qui doit se relâcher pendant que l'agoniste se contracte. Pour plier le coude, l'antagoniste est le triceps, derrière le bras. Pour déplier le coude, les rôles s'inversent : triceps agoniste, biceps antagoniste.</p>
+<p><b>Le Synergiste :</b> C'est un muscle qui aide l'agoniste, qui stabilise l'articulation. Pour plier le coude, le brachial aide le biceps.</p>
+
+<h2>5. LES GRANDS MUSCLES DU CORPS</h2>
+<p><b>Tête et cou :</b> Le masséter, pour mâcher, c'est un des muscles les plus forts par rapport à sa taille. Le sterno-cléido-mastoïdien, sur le côté du cou, pour tourner la tête. Les muscles de la face, pour les expressions, le sourire, fermer les yeux.</p>
+<p><b>Tronc :</b> Le diaphragme, le muscle principal de la respiration, entre le thorax et l'abdomen. Les intercostaux, entre les côtes, pour respirer. Les abdominaux, devant, pour se pencher en avant et protéger les organes. Les muscles du dos, pour se tenir droit.</p>
+<p><b>Membre supérieur :</b> Le deltoïde, sur l'épaule, pour lever le bras sur le côté, c'est là qu'on fait beaucoup de vaccins. Le biceps, devant le bras, flexion du coude. Le triceps, derrière le bras, extension du coude. Les muscles de l'avant-bras, pour bouger le poignet et les doigts.</p>
+<p><b>Membre inférieur :</b> Le quadriceps, devant la cuisse, le plus gros muscle du corps, il déplie le genou, il nous tient debout. Les ischio-jambiers, derrière la cuisse, ils plient le genou. Le grand fessier, la fesse, le muscle le plus puissant, pour se lever d'une chaise, monter les escaliers, c'est là aussi qu'on peut faire des injections. Le triceps sural, le mollet, pour se mettre sur la pointe des pieds, marcher, courir, son tendon est le tendon d'Achille.</p>
+
+<h2>6. SIGNES CLINIQUES - QUAND UN MUSCLE EST MALADE</h2>
+<p><b>La Crampe :</b> Contraction involontaire, très forte, douloureuse, qui dure quelques secondes à quelques minutes. Souvent au mollet, la nuit, ou pendant le sport. Causes : fatigue, déshydratation, manque de sels minéraux. On étire doucement le muscle pour la faire passer.</p>
+<p><b>La Contracture :</b> Le muscle reste contracté, dur, douloureux, mais sans déchirure. Après un effort inhabituel.</p>
+<p><b>L'Élongation et le Claquage :</b> Des fibres musculaires sont déchirées. Douleur brutale pendant un sprint, comme un coup de poignard dans la cuisse, on doit s'arrêter. Bleu, gonflement. Plus la déchirure est grande, plus la guérison est longue, de quelques jours à plusieurs semaines.</p>
+<p><b>La Tendinite :</b> Inflammation d'un tendon, par surutilisation, gestes répétés. Douleur quand on utilise le tendon. Exemples : coude du joueur de tennis, épaule, tendon d'Achille.</p>
+<p><b>La Rupture du Tendon d'Achille :</b> Douleur brutale derrière la cheville, comme un coup de fouet, impossibilité de se mettre sur la pointe des pieds. Souvent chez l'homme de 40 ans qui reprend le sport. Urgence, souvent chirurgie.</p>
+<p><b>L'Atrophie Musculaire :</b> Le muscle fond, diminue de volume, quand on ne l'utilise pas, par exemple sous un plâtre, ou quand le nerf est coupé. C'est pour ça qu'après un plâtre, il faut de la rééducation pour remuscler.</p>
+
+<h2>7. EXAMENS DES MUSCLES</h2>
+<p><b>L'Examen Clinique :</b> On regarde le volume, on touche le tonus, mou ou dur, on teste la force contre résistance, on compare les 2 côtés. On cote la force de 0, aucune contraction, à 5, force normale.</p>
+<p><b>Le Bilan Sanguin :</b> Les CPK, créatine phosphokinase, augmentent quand le muscle est détruit, par exemple après un gros traumatisme ou un infarctus du myocarde.</p>
+<p><b>L'Électromyogramme, EMG :</b> On enregistre l'activité électrique du muscle et du nerf, pour savoir si le problème vient du muscle ou du nerf.</p>
+<p><b>L'Échographie et l'IRM :</b> Pour voir une déchirure musculaire, un hématome, une rupture de tendon.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Yassine, 25 ans, sprinte pendant un match de football, il ressent une douleur brutale derrière la cuisse droite, comme un coup de poignard. Il doit s'arrêter immédiatement, il boite. Le lendemain, un gros bleu apparaît derrière la cuisse, la zone est gonflée et douloureuse quand on touche et quand il essaie de plier le genou contre résistance.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel muscle est probablement blessé ?</p>
+<p>Q2 : Quel est le diagnostic ?</p>
+<p>Q3 : Quel est le traitement immédiat, et que ne faut-il pas faire ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Les ischio-jambiers, derrière la cuisse, qui plient le genou et qui sont très sollicités en sprint.</b></p>
+<p><b>R2 : Claquage, déchirure musculaire.</b> Pourquoi ? Douleur brutale pendant un effort violent, arrêt immédiat, bleu le lendemain, douleur à la contraction contre résistance.</p>
+<p><b>R3 : Glace, repos, compression, élévation, comme pour l'entorse. Arrêt du sport. Paracétamol.</b> Il ne faut pas masser fort, ne pas mettre de chaleur, ne pas reprendre le sport trop tôt, sinon la déchirure s'aggrave. Reprise progressive avec rééducation, étirements doux après quelques jours, renforcement. Guérison en 3 à 6 semaines selon la taille de la déchirure. Échographie si gros hématome ou doute.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ 3 types de muscles : squelettique volontaire, cardiaque involontaire, lisse involontaire.</p>
+<p>✅ Un muscle tire sur un os par un tendon. Il ne peut que tirer, jamais pousser, donc il travaille en paires agoniste et antagoniste.</p>
+<p>✅ Contraction : nerf, acétylcholine, calcium, actine et myosine glissent, avec de l'ATP.</p>
+<p>✅ Le plus gros muscle est le quadriceps. Le plus puissant est le grand fessier. Le diaphragme fait respirer.</p>
+<p>✅ Claquage : douleur brutale en sprint, bleu, arrêt. Glace et repos, pas de chaleur, pas de massage fort.</p>
+<p>✅ Sans ATP, le muscle ne se relâche pas, c'est la rigidité cadavérique.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le muscle du coeur est : A) Lisse B) Squelettique C) Cardiaque. Réponse : C</p>
+<p><b>Q2 :</b> Pour plier le coude, l'agoniste est : A) Triceps B) Biceps C) Deltoïde. Réponse : B</p>
+<p><b>Q3 :</b> La contraction musculaire a besoin de : A) Calcium et ATP B) Fer C) Vitamine D. Réponse : A</p>
+<p><b>Q4 :</b> Le muscle principal de la respiration est : A) Le quadriceps B) Le diaphragme C) Le masséter. Réponse : B</p>
+<p><b>Q5 :</b> Un claquage est : A) Un os cassé B) Une déchirure musculaire C) Une luxation. Réponse : B</p>
+</div> 
 </div>
 
 
