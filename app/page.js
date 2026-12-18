@@ -1032,9 +1032,105 @@ return (
 <p><b>Q4 :</b> L'appendice se trouve normalement : A) En haut à gauche B) En bas à droite C) Au milieu du thorax. Réponse : B</p>
 <p><b>Q5 :</b> Le scanner montre le corps en coupe : A) Sagittale B) Frontale C) Transversale. Réponse : C</p>
 </div>
+{/* ============ ANATOMIE MODULE 2 : LES OS ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🦴 ANATOMIE - MODULE 2 : LES OS</h1>
+<p style={{ textAlign: "center" }}>Module : Anatomie | Niveau : 1ère Année | Durée : 45 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer les 5 fonctions du squelette</p>
+<p>2. Citer les 206 os et les diviser en squelette axial et squelette appendiculaire</p>
+<p>3. Décrire la structure d'un os long : diaphyse, épiphyses, périoste, moelle</p>
+<p>4. Différencier os long, os court, os plat, os irrégulier</p>
+<p>5. Expliquer comment un os grandit et comment il se répare après une fracture</p>
+<p>6. Répondre à un cas clinique de fracture</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Sans os, on serait comme une méduse, incapable de tenir debout, de marcher, de protéger notre cerveau. Le squelette, c'est la charpente de la maison. Il y a 206 os chez l'adulte. À la naissance, on en a plus de 300, puis certains fusionnent en grandissant, par exemple dans le crâne et dans le bassin.</p>
+<p>Mais l'os n'est pas une pierre morte. C'est un tissu vivant, qui grandit, qui se renouvelle, qui se répare tout seul après une fracture, qui fabrique le sang, qui stocke le calcium. Dans ce cours, on va apprendre à connaître cette charpente vivante.</p>
+
+<h2>1. LES 5 FONCTIONS DU SQUELETTE</h2>
+<p><b>1. Soutien :</b> Les os tiennent le corps debout, ils donnent la forme et la taille.</p>
+<p><b>2. Protection :</b> Le crâne protège le cerveau. Les côtes protègent le coeur et les poumons. La colonne vertébrale protège la moelle épinière. Le bassin protège la vessie et les organes génitaux.</p>
+<p><b>3. Mouvement :</b> Les muscles tirent sur les os comme des cordes sur des leviers. Sans os, les muscles ne pourraient rien bouger.</p>
+<p><b>4. Fabrication du sang :</b> Dans la moelle osseuse rouge, à l'intérieur des os, on fabrique les globules rouges, les globules blancs et les plaquettes, 200 milliards de globules rouges par jour.</p>
+<p><b>5. Réserve de minéraux :</b> Les os stockent 99 pour cent du calcium du corps, et du phosphore. Quand le sang manque de calcium, il en prend dans l'os. Quand il y en a trop, il le stocke dans l'os.</p>
+
+<h2>2. LES 206 OS - LA DIVISION</h2>
+<p>On divise le squelette en 2 grandes parties.</p>
+<p><b>Le Squelette Axial, 80 os, l'axe du corps :</b> Le crâne, 22 os. Les osselets de l'oreille, 6 os. L'os hyoïde dans le cou, 1 os. La colonne vertébrale, 26 os. Le thorax, le sternum et les 24 côtes, 25 os.</p>
+<p><b>Le Squelette Appendiculaire, 126 os, les membres :</b> Les épaules, les bras, les avant-bras, les mains, 64 os pour les 2 membres supérieurs. Le bassin, les cuisses, les jambes, les pieds, 62 os pour les 2 membres inférieurs.</p>
+<p>Le plus grand os est le fémur, dans la cuisse, il fait un quart de notre taille. Le plus petit os est l'étrier, dans l'oreille, il fait 3 millimètres.</p>
+
+<h2>3. LES 4 TYPES D'OS</h2>
+<p><b>Les Os Longs :</b> Plus longs que larges, avec un corps et 2 extrémités. Exemples : fémur, tibia, humérus, radius. Ils servent de leviers pour le mouvement.</p>
+<p><b>Les Os Courts :</b> Aussi longs que larges, en forme de cube. Exemples : les os du poignet, les os de la cheville. Ils permettent des petits mouvements précis.</p>
+<p><b>Les Os Plats :</b> Minces et plats, comme des plaques. Exemples : les os du crâne, les côtes, le sternum, l'omoplate. Ils protègent les organes et donnent une grande surface pour les muscles.</p>
+<p><b>Les Os Irréguliers :</b> De forme compliquée, qui ne rentre dans aucune autre catégorie. Exemples : les vertèbres, les os du bassin, certains os du visage.</p>
+
+<h2>4. LA STRUCTURE D'UN OS LONG</h2>
+<p>Prenons le fémur comme exemple, tous les os longs sont construits pareil.</p>
+<p><b>La Diaphyse :</b> C'est le corps, au milieu, le tube. Elle est faite d'os compact, très dur, très dense. Au centre, il y a un canal, le canal médullaire, rempli de moelle jaune, qui est de la graisse.</p>
+<p><b>Les Épiphyses :</b> Ce sont les 2 extrémités, les bouts. Elles sont faites d'os spongieux, comme une éponge, avec plein de petits trous remplis de moelle rouge. Elles sont recouvertes de cartilage articulaire, lisse, qui permet de glisser dans l'articulation sans frotter.</p>
+<p><b>Le Périoste :</b> C'est la membrane qui entoure l'os, sauf sur le cartilage. Elle contient les vaisseaux et les nerfs. C'est elle qui fait mal quand on se cogne le tibia. C'est elle qui fabrique le nouvel os pour réparer une fracture.</p>
+<p><b>La Moelle Osseuse :</b> Rouge, elle fabrique le sang, on la trouve dans les épiphyses, les côtes, le sternum, le bassin. Jaune, c'est de la graisse, on la trouve dans la diaphyse des os longs chez l'adulte.</p>
+<p><b>La Composition de l'os :</b> Un tiers de collagène, une protéine souple, qui donne l'élasticité. Deux tiers de calcium et de phosphore, des minéraux durs, qui donnent la solidité. Sans collagène, l'os casse comme du verre. Sans calcium, l'os devient mou comme du caoutchouc.</p>
+
+<h2>5. COMMENT UN OS GRANDIT</h2>
+<p>Un enfant ne grandit pas parce que ses os s'étirent. Il grandit parce que du nouvel os se fabrique aux extrémités.</p>
+<p>Entre la diaphyse et l'épiphyse, il y a le cartilage de croissance, aussi appelé plaque de croissance. C'est là que les cellules se multiplient, puis se transforment en os. Tant que ce cartilage est ouvert, on grandit.</p>
+<p>À la fin de la puberté, vers 18 ans chez la fille et 21 ans chez le garçon, le cartilage se ferme, il devient de l'os, et on arrête de grandir. C'est pour ça qu'une fracture qui touche le cartilage de croissance chez un enfant est grave : elle peut arrêter la croissance de ce membre.</p>
+<p>Pour bien grandir, il faut du calcium, de la vitamine D, des protéines, du sommeil, car l'hormone de croissance est fabriquée la nuit, et de l'activité physique.</p>
+
+<h2>6. COMMENT UN OS SE RÉPARE APRÈS UNE FRACTURE</h2>
+<p>Une fracture, c'est un os cassé. L'os a la capacité unique de se réparer sans cicatrice, en refabriquant de l'os neuf. Cela se fait en 4 étapes.</p>
+<p><b>Étape 1, l'Hématome, jours 1 à 3 :</b> Le sang coule autour de la fracture, ça gonfle, ça fait mal, ça fait un bleu.</p>
+<p><b>Étape 2, le Cal Mou, semaines 2 à 3 :</b> Le périoste fabrique du cartilage qui colle les 2 bouts, comme de la colle molle.</p>
+<p><b>Étape 3, le Cal Dur, mois 1 à 3 :</b> Le cartilage se transforme en os dur. On peut enlever le plâtre, en général après 6 semaines pour un bras, plus longtemps pour une jambe.</p>
+<p><b>Étape 4, le Remodelage, mois 3 à 12 :</b> L'os reprend sa forme normale, il enlève l'excès, il renforce là où il faut. Chez l'enfant, le remodelage est tellement bon qu'un os tordu peut se redresser tout seul.</p>
+<p>C'est pour ça qu'on immobilise avec un plâtre : pour que les 2 bouts ne bougent pas pendant que le cal se forme. Si ça bouge trop, le cal ne se forme pas, c'est une pseudarthrose.</p>
+
+<h2>7. SIGNES CLINIQUES - LES OS MALADES</h2>
+<p><b>La Fracture :</b> Douleur très forte, gonflement, déformation, impossibilité de bouger, parfois craquement. Si l'os sort par la peau, c'est une fracture ouverte, c'est une urgence, risque d'infection.</p>
+<p><b>L'Ostéoporose :</b> L'os perd du calcium, il devient poreux, fragile, comme une éponge. Elle touche surtout la femme après la ménopause. Elle ne fait pas mal, jusqu'au jour où on casse le poignet, la hanche ou une vertèbre pour une petite chute. On la prévient avec du calcium, de la vitamine D, et de la marche.</p>
+<p><b>Le Rachitisme :</b> Chez l'enfant, manque de vitamine D, les os sont mous, les jambes se déforment en arc.</p>
+<p><b>L'Ostéomyélite :</b> Infection de l'os, par une bactérie, avec fièvre et douleur osseuse. Urgence, antibiotiques.</p>
+
+<h2>8. EXAMENS DES OS</h2>
+<p><b>La Radiographie :</b> L'examen de base. Les os apparaissent en blanc. On voit la fracture, le déplacement. On fait toujours 2 vues, de face et de profil, car une fracture peut être cachée sur une seule vue.</p>
+<p><b>Le Scanner :</b> Pour les fractures compliquées, le bassin, la colonne, le crâne.</p>
+<p><b>L'IRM :</b> Pour la moelle, les ligaments, les tendons, les infections de l'os.</p>
+<p><b>L'Ostéodensitométrie :</b> Elle mesure la densité de l'os pour diagnostiquer l'ostéoporose.</p>
+<p><b>Le Bilan Sanguin :</b> Calcium, phosphore, vitamine D, phosphatases alcalines.</p>
+
+<h2>9. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Madame Amina, 72 ans, tombe dans la rue sur sa main droite. Elle a une douleur très forte au poignet, qui est gonflé et déformé. Elle ne peut plus bouger sa main. Elle est ménopausée depuis 20 ans, elle ne prend pas de calcium, elle ne sort presque plus marcher. La radio montre une fracture de l'extrémité du radius, déplacée.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel type d'os est le radius ?</p>
+<p>Q2 : Pourquoi une petite chute a-t-elle cassé son os ?</p>
+<p>Q3 : Comment son os va-t-il se réparer, et en combien de temps ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Le radius est un os long de l'avant-bras, avec une diaphyse au milieu et 2 épiphyses aux extrémités.</b></p>
+<p><b>R2 : Ostéoporose probable.</b> Pourquoi ? Femme âgée, ménopausée, pas de calcium, pas d'activité, fracture pour un traumatisme faible. Son os a perdu du calcium, il est devenu poreux et fragile.</p>
+<p><b>R3 : En 4 étapes : hématome, cal mou, cal dur, remodelage.</b> On va remettre l'os en place, mettre un plâtre pour 6 semaines, puis rééducation. Après, il faudra traiter l'ostéoporose : calcium, vitamine D, marche, prévention des chutes, sinon elle cassera la hanche la prochaine fois.</p>
+
+<h2>10. POINTS CLÉS À RETENIR</h2>
+<p>✅ 206 os chez l'adulte, 80 axiaux et 126 appendiculaires.</p>
+<p>✅ 5 fonctions : soutien, protection, mouvement, fabrication du sang, réserve de calcium.</p>
+<p>✅ Os long : diaphyse au milieu, épiphyses aux bouts, périoste autour, moelle dedans.</p>
+<p>✅ On grandit par le cartilage de croissance. Quand il se ferme, on arrête de grandir.</p>
+<p>✅ Fracture : hématome, cal mou, cal dur, remodelage. Plâtre en général 6 semaines.</p>
+<p>✅ Le plus grand os est le fémur. Le plus petit est l'étrier, dans l'oreille.</p>
+
+<h2>11. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Combien d'os chez l'adulte : A) 106 B) 206 C) 306. Réponse : B</p>
+<p><b>Q2 :</b> Le corps d'un os long s'appelle : A) Épiphyse B) Diaphyse C) Périoste. Réponse : B</p>
+<p><b>Q3 :</b> La moelle rouge fabrique : A) Le calcium B) Le sang C) Le cartilage. Réponse : B</p>
+<p><b>Q4 :</b> On grandit grâce : A) Au périoste B) Au cartilage de croissance C) À la moelle jaune. Réponse : B</p>
+<p><b>Q5 :</b> Le plus grand os du corps est : A) Le tibia B) L'humérus C) Le fémur. Réponse : C</p>
 </div>
-
-
+</div>
 
 
 );
