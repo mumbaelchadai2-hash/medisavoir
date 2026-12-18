@@ -3014,6 +3014,97 @@ return (
 <p><b>Q4 :</b> La prolactine sert à : A) Éjecter le lait B) Fabriquer le lait C) Déclencher l'ovulation. Réponse : B</p>
 <p><b>Q5 :</b> La prééclampsie associe après 20 semaines : A) Tension basse et anémie B) Hypertension et protéinurie C) Fièvre et douleur pelvienne. Réponse : B</p>
 </div> 
+  {/* ============ PHYSIOLOGIE MODULE 9 : INTEGRATION ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧠 PHYSIOLOGIE - MODULE 9 : INTEGRATION, STRESS, SOMMEIL ET DOULEUR</h1>
+<p style={{ textAlign: "center" }}>Module : Physiologie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer comment les systèmes coopèrent : exemple de l'effort, du repas, de l'infection</p>
+<p>2. Expliquer la réponse au stress, sympathique et axe hypothalamus hypophyse surrénales</p>
+<p>3. Décrire les stades du sommeil, les rythmes circadiens et leur régulation</p>
+<p>4. Expliquer les voies de la douleur et son contrôle, théorie du portillon</p>
+<p>5. Expliquer la fièvre, l'inflammation et la réponse immunitaire intégrée</p>
+<p>6. Répondre à un cas clinique de sepsis</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Nous avons étudié les systèmes un par un, mais dans le corps, rien ne fonctionne seul. Manger mobilise digestion, hormones, circulation, reins. Courir mobilise muscles, coeur, poumons, vaisseaux, température, hormones. Une infection mobilise immunité, cerveau, fièvre, appétit, sommeil, métabolisme.</p>
+<p>Ce dernier module est celui de l'intégration : comment le cerveau, surtout l'hypothalamus, et les hormones coordonnent l'ensemble pour maintenir l'homéostasie et s'adapter aux défis, stress, douleur, manque de sommeil, infection. C'est aussi là que se rejoignent le corps et l'esprit : les émotions modifient le coeur, l'intestin, l'immunité, et l'état du corps modifie l'humeur, la cognition.</p>
+
+<h2>1. EXEMPLE D'INTÉGRATION : L'EFFORT, LE REPAS, LE JEÛNE</h2>
+<p>À l'<b>effort</b>, le cortex moteur commande les muscles et, en parallèle, anticipe : sympathique augmenté, parasympathique retiré, coeur accélère, bronches dilatées, vaisseaux musculaires dilatés, vaisseaux digestifs resserrés, foie libère du glucose, tissu adipeux libère des acides gras, ventilation augmente, température monte puis transpiration. Les capteurs musculaires, les barorécepteurs, les chémorécepteurs ajustent en permanence. Après l'effort, tout revient progressivement, on reconstitue les réserves, on répare les fibres.</p>
+<p>Après un <b>repas</b>, phase céphalique, vue et odeur, salive et suc gastrique, puis distension gastrique, gastrine, acide, puis arrivée dans le duodénum, sécrétine et CCK, bile et enzymes pancréatiques, absorption, insuline, stockage, satiété par signaux intestinaux et cérébraux, débit sanguin digestif augmenté, on se sent un peu somnolent. Le rein élimine l'excès de sel, d'eau, d'acide du repas.</p>
+<p>En <b>jeûne</b> prolongé, insuline basse, glucagon, cortisol, hormone de croissance, adrénaline mobilisent les réserves, foie fabrique du glucose, puis corps cétoniques, métabolisme de base baisse un peu pour économiser, faim d'abord forte puis atténuée par les corps cétoniques, attention tournée vers la recherche de nourriture.</p>
+
+<h2>2. LA RÉPONSE AU STRESS</h2>
+<p>Le stress, au sens physiologique, est toute menace pour l'homéostasie, réelle ou perçue : danger, douleur, infection, froid, effort, examen, deuil, manque de sommeil. Le cerveau évalue, surtout l'amygdale pour la menace émotionnelle, l'hypothalamus pour l'intégration corporelle.</p>
+<p>La réponse immédiate, en secondes, est <b>sympathique et adrénaline</b> de la médulla surrénale : coeur rapide et fort, tension monte, bronches dilatées, pupilles dilatées, sang vers les muscles, glucose libéré, digestion et reproduction mises en pause, vigilance maximale. C'est la réaction de fuite ou de combat, utile face à un danger aigu.</p>
+<p>La réponse prolongée, en minutes à heures, est l'<b>axe hypothalamus hypophyse surrénales</b> : l'hypothalamus libère la CRH, l'hypophyse l'ACTH, le cortex surrénal le <b>cortisol</b>. Le cortisol mobilise l'énergie, glucose, acides aminés, graisses, maintient la réactivité des vaisseaux aux catécholamines, donc la tension, module l'immunité et l'inflammation, d'abord il les permet puis il les freine pour éviter les dégâts, affecte l'humeur, la mémoire, le sommeil. Il suit un rythme circadien, pic le matin au réveil, creux le soir, et il freine sa propre production par rétrocontrôle négatif sur l'hypothalamus et l'hypophyse.</p>
+<p>Le stress aigu et contrôlable est adaptatif, il améliore performance et mémoire. Le stress chronique, incontrôlable, sans récupération, use les systèmes, charge allostatique : hypertension, diabète, obésité abdominale, infections plus fréquentes, troubles du sommeil, anxiété, dépression, douleurs chroniques, vieillissement accéléré. Le sommeil, l'activité physique, les liens sociaux, le sentiment de contrôle, protègent.</p>
+<p>Si on prend des corticoïdes longtemps, le rétrocontrôle freine l'axe, les surrénales s'atrophient. Arrêter brutalement peut donner une insuffisance surrénalienne aiguë, fatigue, tension basse, nausées, danger, il faut diminuer progressivement.</p>
+
+<h2>3. LES RYTHMES CIRCADIENS</h2>
+<p>Presque toutes les fonctions suivent un rythme d'environ 24 heures, circadien : température, cortisol, mélatonine, tension artérielle, vigilance, appétit, sécrétions digestives, filtration rénale. L'horloge principale est dans l'hypothalamus, les noyaux suprachiasmatiques, synchronisée par la lumière qui arrive de la rétine, même chez certains aveugles par des cellules rétiniennes spéciales sensibles à la lumière bleue.</p>
+<p>La <b>mélatonine</b>, fabriquée par la glande pinéale la nuit, dans l'obscurité, signale la nuit biologique, favorise l'endormissement. La lumière du soir, écrans, la bloque et retarde le sommeil. La lumière du matin avance l'horloge et aide à se réveiller.</p>
+<p>Le décalage horaire, le travail de nuit, les horaires irréguliers désynchronisent les horloges des organes, fatigue, troubles digestifs, métaboliques, humeur, risque cardiovasculaire et de diabète augmenté à long terme. Régularité des horaires de sommeil, lumière le matin, obscurité le soir, repas à heures régulières aident à resynchroniser.</p>
+
+<h2>4. LE SOMMEIL</h2>
+<p>Le sommeil n'est pas un arrêt du cerveau, c'est un état actif, organisé en cycles d'environ 90 minutes, 4 à 6 cycles par nuit, avec 2 types principaux.</p>
+<p>Le <b>sommeil lent</b>, ou non paradoxal, en stades de plus en plus profonds. Le stade profond, sommeil lent profond, surtout en première partie de nuit, ondes cérébrales lentes et amples à l'EEG, tonus musculaire diminué mais présent, respiration et coeur lents et réguliers. C'est le sommeil de récupération physique, sécrétion d'hormone de croissance, consolidation de certaines mémoires, élimination de déchets cérébraux. Réveiller quelqu'un en sommeil profond donne une confusion, inertie du sommeil.</p>
+<p>Le <b>sommeil paradoxal</b>, ou REM, mouvements oculaires rapides, surtout en deuxième partie de nuit, cycles plus longs vers le matin. Le cerveau est très actif, EEG proche de l'éveil, rêves vivaces, mais les muscles sont paralysés, atonie, sauf les yeux et la respiration, pour ne pas agir nos rêves. Coeur et respiration irréguliers. Il sert à la régulation émotionnelle, à la mémoire, au développement cérébral, très abondant chez le nouveau-né.</p>
+<p>La régulation du sommeil repose sur 2 processus. La <b>pression de sommeil</b>, qui augmente avec la durée d'éveil, accumulation d'adénosine dans le cerveau, la caféine bloque ses récepteurs et masque la fatigue sans la supprimer. Et l'<b>horloge circadienne</b>, qui favorise l'éveil le jour et le sommeil la nuit. Le meilleur sommeil est quand les deux sont alignés.</p>
+<p>Le manque de sommeil, aigu ou chronique, altère attention, mémoire, humeur, appétit, hormones de la faim, sensibilité à l'insuline, immunité, douleur, risque d'accident. On ne récupère pas complètement une dette de sommeil en une seule nuit. L'apnée du sommeil fragmente le sommeil, baisse l'oxygène, fatigue diurne, hypertension. L'insomnie chronique se traite d'abord par des mesures comportementales, régularité, lumière, écrans, caféine, thérapie cognitivo-comportementale, les somnifères au long cours altèrent l'architecture du sommeil et créent une dépendance.</p>
+
+<h2>5. LA DOULEUR ET SON CONTRÔLE</h2>
+<p>La douleur est une expérience sensorielle et émotionnelle désagréable, associée à une lésion réelle ou potentielle. Les nocicepteurs détectent les stimuli menaçants, mécanique, thermique, chimique, inflammation qui les sensibilise, d'où l'hyperalgésie, un tissu enflammé fait mal au moindre toucher, ce qui protège et force au repos.</p>
+<p>Le signal monte par des fibres rapides, douleur aiguë, bien localisée, premier temps, puis des fibres lentes, douleur sourde, diffuse, deuxième temps, jusqu'à la moelle, où il est modulé, puis vers le thalamus, le cortex sensoriel pour la localisation et l'intensité, et vers les zones émotionnelles, insula, cortex cingulaire, amygdale, pour le caractère désagréable, la souffrance, la mémoire.</p>
+<p>La <b>théorie du portillon</b> : dans la moelle, les fibres du toucher non douloureux peuvent fermer le portillon à la douleur, c'est pour ça qu'on frotte un endroit qui fait mal et que ça soulage un peu, et c'est un principe de la neurostimulation électrique transcutanée. Le cerveau peut aussi descendre des voies inhibitrices, par les endorphines, la sérotonine, la noradrénaline, qui diminuent la transmission de la douleur dans la moelle. L'attention, l'anxiété, l'attente, l'effet placebo, modulent ces voies, la douleur n'est pas une simple mesure de la lésion.</p>
+<p>La douleur aiguë est un signal d'alarme utile. La douleur chronique, qui dure plus de 3 mois, peut persister après la guérison, par sensibilisation des neurones de la moelle et du cerveau, comme un volume bloqué trop haut. Elle devient une maladie en soi, avec retentissement sur sommeil, humeur, activité, travail. Son traitement est multimodal : traiter la cause quand c'est possible, médicaments selon le type, nociceptive, neuropathique, brûlures, décharges électriques, fourmis, par lésion nerveuse, activité physique progressive, kinésithérapie, thérapies psychologiques, techniques de modulation, et opioïdes seulement dans des indications précises, avec risque de dépendance et de tolérance.</p>
+<p>Les antalgiques agissent à différents niveaux : paracétamol, surtout central, anti-inflammatoires qui bloquent la fabrication des prostaglandines qui sensibilisent les nocicepteurs, anesthésiques locaux qui bloquent les canaux sodium des nerfs, morphine qui agit sur les récepteurs des endorphines dans la moelle et le cerveau, diminue la transmission et le caractère désagréable, mais déprime la respiration, constipe, donne nausées et dépendance.</p>
+
+<h2>6. FIÈVRE, INFLAMMATION ET RÉPONSE À L'INFECTION</h2>
+<p>Quand un microbe entre, les macrophages le reconnaissent par des récepteurs de motifs microbiens, ils libèrent des cytokines, interleukines, TNF, qui agissent localement, inflammation, rougeur, chaleur, gonflement, douleur, recrutement de neutrophiles, et à distance.</p>
+<p>Sur l'hypothalamus, les cytokines, via les prostaglandines, montent la consigne de température, c'est la <b>fièvre</b> : on frissonne, on a froid, on se couvre, jusqu'à atteindre la nouvelle consigne, puis on se sent chaud, et quand la consigne redescend, on transpire. La fièvre gêne beaucoup de microbes et accélère l'immunité, elle n'est pas à supprimer systématiquement si elle est modérée et bien tolérée, sauf inconfort, enfant fragile, maladie cardiaque ou neurologique. Le paracétamol et les anti-inflammatoires baissent la consigne en bloquant les prostaglandines.</p>
+<p>Sur le foie, les cytokines font fabriquer les protéines de l'inflammation, CRP, fibrinogène, qui aident à combattre et à réparer, et baissent l'albumine. Sur la moelle, elles stimulent la fabrication de globules blancs. Sur le cerveau, fatigue, perte d'appétit, retrait social, sommeil augmenté, comportement de maladie, qui économise l'énergie pour l'immunité. Sur le métabolisme, destruction de protéines musculaires pour fournir des acides aminés aux défenses, perte de poids dans les infections chroniques.</p>
+<p>Quand la réponse devient excessive et généralisée, c'est le <b>sepsis</b> : infection plus dysfonction d'organes par une réponse de l'hôte dérégulée. Vasodilatation massive, perméabilité capillaire, fuite de liquide, tension qui chute, perfusion des organes insuffisante, rein, cerveau, poumon, foie, coagulation perturbée. C'est une urgence vitale, chaque heure de retard d'antibiotiques et de remplissage augmente la mortalité.</p>
+
+<h2>7. L'AXE CERVEAU INTESTIN ET LES ÉMOTIONS</h2>
+<p>Le tube digestif envoie en permanence des signaux au cerveau, par le nerf vague, les hormones, l'immunité, le microbiote qui fabrique des molécules actives. Le cerveau, en retour, modifie motilité, sécrétions, sensibilité digestive selon les émotions, le stress. C'est pour ça que l'anxiété donne des noeuds à l'estomac, de la diarrhée ou de la constipation, et que les maladies digestives chroniques retentissent sur l'humeur.</p>
+<p>Les émotions elles-mêmes ont une physiologie : amygdale pour la peur et la saillance, cortex préfrontal pour la régulation, l'évaluation, la décision, hypothalamus et tronc cérébral pour les réponses corporelles, coeur, respiration, sueur, visage. Apprendre à réguler, respiration lente qui stimule le vague, activité physique, sommeil, liens sociaux, modifie mesurablement ces circuits.</p>
+
+<h2>8. EXAMENS ET MESURES</h2>
+<p><b>EEG et polysomnographie :</b> Enregistrement du sommeil, EEG, mouvements oculaires, tonus musculaire, respiration, saturation, pour apnée, insomnie, hypersomnie.</p>
+<p><b>Échelles de douleur, de fatigue, d'humeur :</b> La douleur est subjective, on la mesure par l'auto-évaluation, échelle de 0 à 10, retentissement fonctionnel.</p>
+<p><b>CRP, procalcitonine, lactates, bilan d'organe :</b> Dans l'infection grave et le sepsis, lactates élevés signent une mauvaise perfusion tissulaire.</p>
+<p><b>Cortisol, rythme circadien :</b> Dosage le matin, test de freinage, dans les troubles surrénaliens.</p>
+
+<h2>9. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une femme de 72 ans, diabétique, est amenée pour fièvre à 39 degrés 5, frissons, confusion depuis ce matin, respiration rapide, tension 85 sur 50, pouls 125, peau chaude puis marbrée aux genoux, elle n'a presque pas uriné, elle a une douleur dans le dos à droite et des brûlures en urinant depuis 3 jours. Le bilan montre globules blancs très élevés, CRP très élevée, lactates élevés, créatinine élevée, plaquettes qui baissent.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic syndromique, et la source probable ?</p>
+<p>Q2 : Explique la fièvre, la tension basse, la confusion, l'absence d'urine et les lactates.</p>
+<p>Q3 : Quelle est la conduite urgente, dans les premières heures ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Sepsis grave, choc septique débutant, d'origine urinaire, pyélonéphrite.</b> Infection probable des voies urinaires hautes, douleur lombaire, brûlures, fièvre, frissons, chez une diabétique âgée, avec dysfonction d'organes : cerveau confusion, rein créatinine élevée et oligurie, circulation tension basse et tachycardie, métabolisme lactates élevés, coagulation plaquettes qui baissent.</p>
+<p><b>R2 : Les bactéries et leurs toxines déclenchent une libération massive de cytokines.</b> Sur l'hypothalamus, consigne de température montée, fièvre et frissons. Sur les vaisseaux, vasodilatation généralisée et perméabilité capillaire augmentée, le liquide fuit hors des vaisseaux, le volume efficace baisse, la tension chute malgré un coeur qui accélère, la peau est chaude au début par vasodilatation, puis marbrée quand la perfusion devient insuffisante. Le cerveau, mal perfusé et sous l'effet des cytokines, est confus, surtout chez la personne âgée, souvent premier signe d'infection grave. Le rein, mal perfusé et atteint par l'inflammation, filtre moins, créatinine monte, urines diminuent, il garde sel et eau. Les tissus mal perfusés passent en métabolisme anaérobie, produisent du lactate, acidose. Les plaquettes sont consommées dans des micro-caillots, risque de coagulation intravasculaire disséminée.</p>
+<p><b>R3 : Urgence vitale, appeler la réanimation, oxygène, surveillance, deux voies veineuses, bilan sanguin, lactates, hémocultures et examen d'urine avant antibiotiques mais sans les retarder, antibiotiques intraveineux à large spectre dans l'heure, adaptés ensuite, remplissage vasculaire par sérum physiologique en bolus avec réévaluation, sonde urinaire pour mesurer la diurèse et chercher un obstacle, échographie rénale.</b> Si la tension reste basse malgré le remplissage, médicaments vasoconstricteurs, noradrénaline, en réanimation, pour restaurer la perfusion des organes. Chercher et traiter la source, obstacle urinaire à drainer en urgence si calcul ou prostate qui bloque une urine infectée. Contrôler la glycémie, la température, prévenir les complications. Chaque heure de retard d'antibiotiques et de restauration de la perfusion augmente la mortalité du choc septique.</p>
+
+<h2>10. POINTS CLÉS À RETENIR</h2>
+<p>✅ Stress aigu sympathique et adrénaline en secondes, stress prolongé cortisol par l'axe hypothalamus hypophyse surrénales. Chronique sans récupération use les systèmes.</p>
+<p>✅ Horloge circadienne hypothalamique synchronisée par la lumière, mélatonine la nuit. Régularité, lumière le matin, obscurité le soir.</p>
+<p>✅ Sommeil cycles de 90 minutes, lent profond récupération et hormone de croissance, paradoxal rêves et atonie musculaire. Pression de sommeil par l'adénosine, caféine la masque.</p>
+<p>✅ Douleur signal d'alarme, modulée dans la moelle par le portillon et les voies descendantes endorphines. Chronique sensibilisation, traitement multimodal.</p>
+<p>✅ Fièvre consigne hypothalamique montée par les cytokines et prostaglandines. Sepsis infection plus dysfonction d'organes, vasodilatation, fuite capillaire, lactates, urgence antibiotiques et remplissage dans l'heure.</p>
+<p>✅ Tout est intégré : effort, repas, infection mobilisent tous les systèmes de façon coordonnée pour l'homéostasie.</p>
+
+<h2>11. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'hormone du stress prolongé est : A) L'adrénaline B) Le cortisol C) L'insuline. Réponse : B</p>
+<p><b>Q2 :</b> La mélatonine est fabriquée : A) Le jour B) La nuit dans l'obscurité C) Après un repas. Réponse : B</p>
+<p><b>Q3 :</b> Le sommeil paradoxal se caractérise par : A) Tonus musculaire élevé B) Rêves et atonie musculaire C) Ondes lentes profondes. Réponse : B</p>
+<p><b>Q4 :</b> La fièvre est due à : A) Une consigne hypothalamique montée B) Un muscle qui chauffe seul C) Un manque d'eau. Réponse : A</p>
+<p><b>Q5 :</b> Dans le sepsis, les lactates élevés signent : A) Une bonne perfusion B) Une mauvaise perfusion tissulaire C) Une anémie. Réponse : B</p>
+</div>
 </div>
 
 
