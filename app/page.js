@@ -3378,6 +3378,96 @@ return (
 <p><b>Q4 :</b> La voie des pentoses fabrique surtout : A) ATP B) NADPH et ribose C) Lactate. Réponse : B</p>
 <p><b>Q5 :</b> La cellulose n'est pas digérée car ses liaisons sont : A) Alpha B) Bêta C) Peptidiques. Réponse : B</p>
 </div>
+ {/* ============ BIOCHIMIE MODULE 4 : KREBS ET CHAINE RESPIRATOIRE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🔋 BIOCHIMIE - MODULE 4 : CYCLE DE KREBS ET CHAINE RESPIRATOIRE</h1>
+<p style={{ textAlign: "center" }}>Module : Biochimie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire l'entrée du pyruvate dans la mitochondrie et la formation d'acétyl-CoA</p>
+<p>2. Décrire le cycle de Krebs, son bilan et sa régulation</p>
+<p>3. Expliquer la chaîne respiratoire et le gradient de protons</p>
+<p>4. Expliquer l'ATP synthase et le bilan total d'ATP par glucose</p>
+<p>5. Expliquer les inhibiteurs, les découpleurs et les maladies mitochondriales</p>
+<p>6. Répondre à un cas clinique d'intoxication au cyanure et au monoxyde de carbone</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>La glycolyse ne récupère qu'une petite partie de l'énergie du glucose, 2 ATP. L'essentiel est encore dans le pyruvate. En présence d'oxygène, la mitochondrie va brûler complètement le pyruvate, et aussi les acides gras et les acides aminés, en dioxyde de carbone et eau, en récupérant l'énergie sous forme d'ATP, environ 30 par glucose.</p>
+<p>C'est la respiration cellulaire, qui consomme l'oxygène que nous respirons et produit le dioxyde de carbone que nous expirons. Sans elle, les cellules qui en dépendent, neurones, coeur, rétine, meurent en minutes. Les poisons les plus rapides, cyanure, monoxyde de carbone, bloquent cette chaîne.</p>
+
+<h2>1. LA MITOCHONDRIE</h2>
+<p>La mitochondrie a 2 membranes. La membrane externe, perméable aux petites molécules. La membrane interne, très imperméable, repliée en crêtes pour augmenter la surface, qui contient la chaîne respiratoire et l'ATP synthase, et des transporteurs spécifiques. Entre les deux, l'espace intermembranaire. Au centre, la matrice, qui contient les enzymes du cycle de Krebs, de la bêta-oxydation des acides gras, son propre ADN circulaire, ses propres ribosomes, héritage de la bactérie ancestrale qui a été intégrée dans la cellule eucaryote.</p>
+<p>L'ADN mitochondrial est transmis uniquement par la mère, car le spermatozoïde n'apporte pratiquement pas de mitochondries à l'oeuf. Les maladies mitochondriales par mutation de cet ADN se transmettent donc par les femmes, avec une gravité variable selon la proportion de mitochondries mutées dans chaque tissu, hétéroplasmie.</p>
+
+<h2>2. DU PYRUVATE À L'ACÉTYL-CoA</h2>
+<p>Le pyruvate, fabriqué dans le cytosol, entre dans la matrice mitochondriale par un transporteur. Là, un énorme complexe enzymatique, la <b>pyruvate déshydrogénase</b>, le transforme en <b>acétyl-CoA</b>, avec perte d'un dioxyde de carbone et fabrication d'un NADH. C'est une réaction irréversible chez l'homme, on ne peut pas refaire du pyruvate, donc du glucose, à partir de l'acétyl-CoA. C'est pour ça que les acides gras, qui donnent de l'acétyl-CoA, ne peuvent pas donner de glucose net.</p>
+<p>Ce complexe a besoin de 5 coenzymes, dérivés de vitamines : thiamine B1, riboflavine B2, niacine B3, pantothénate B5 pour le coenzyme A, et lipoate. Un manque de thiamine, béribéri, alcoolisme chronique, dénutrition, bloque ce complexe et d'autres déshydrogénases, accumulation de pyruvate et de lactate, atteinte nerveuse et cardiaque, encéphalopathie de Wernicke, confusion, troubles oculaires, ataxie, urgence, thiamine avant le glucose.</p>
+<p>La pyruvate déshydrogénase est régulée par phosphorylation : inhibée quand l'énergie est abondante, ATP, NADH, acétyl-CoA élevés, en jeûne dans le muscle pour épargner le glucose, activée par le calcium pendant la contraction et par l'insuline dans le tissu adipeux après un repas pour fabriquer des graisses.</p>
+<p>L'acétyl-CoA est le carrefour central du métabolisme : il vient des glucides par le pyruvate, des lipides par la bêta-oxydation, de certains acides aminés, de l'alcool. Il peut aller vers le cycle de Krebs pour être brûlé, ou, dans le cytosol, vers la fabrication des acides gras et du cholestérol quand l'énergie est en excès.</p>
+
+<h2>3. LE CYCLE DE KREBS</h2>
+<p>Aussi appelé cycle de l'acide citrique ou cycle des acides tricarboxyliques, dans la matrice mitochondriale, en présence d'oxygène indirectement, car il produit du NADH et du FADH2 qui doivent être réoxydés par la chaîne respiratoire.</p>
+<p>Le principe : l'acétyl, 2 carbones, de l'acétyl-CoA se condense avec l'oxaloacétate, 4 carbones, pour former le citrate, 6 carbones. Puis, en une série de réactions, 2 carbones sont perdus en dioxyde de carbone, l'oxaloacétate est régénéré, prêt pour un nouveau tour. C'est un cycle catalytique, l'oxaloacétate n'est pas consommé.</p>
+<p>À chaque tour, pour un acétyl-CoA, le bilan est : 2 dioxydes de carbone libérés, 3 NADH, 1 FADH2, 1 GTP, équivalent d'un ATP, fabriqué par phosphorylation au niveau du substrat. Les NADH et FADH2 porteront leurs électrons à la chaîne respiratoire pour fabriquer l'essentiel de l'ATP.</p>
+<p>Trois étapes sont irréversibles et régulées, activées quand l'énergie manque, ADP, calcium, inhibées quand ATP et NADH sont élevés. La citrate synthase à l'entrée, l'isocitrate déshydrogénase et l'alpha-cétoglutarate déshydrogénase, qui ressemble à la pyruvate déshydrogénase et a besoin des mêmes vitamines.</p>
+<p>Le cycle n'est pas qu'une chaudière, c'est aussi une source de précurseurs pour les synthèses : citrate pour les graisses, alpha-cétoglutarate et oxaloacétate pour les acides aminés, succinyl-CoA pour l'hème. Quand on prélève des intermédiaires pour fabriquer, il faut les réapprovisionner, réactions anaplérotiques, surtout la pyruvate carboxylase qui fabrique de l'oxaloacétate à partir du pyruvate, activée par l'acétyl-CoA, importante aussi pour la néoglucogenèse hépatique.</p>
+
+<h2>4. LA CHAÎNE RESPIRATOIRE</h2>
+<p>La chaîne respiratoire est une série de complexes protéiques dans la membrane interne mitochondriale, qui se passent les électrons du NADH et du FADH2, jusqu'à l'accepteur final, l'oxygène, qui devient de l'eau.</p>
+<p>Le <b>complexe I</b> reçoit les électrons du NADH, les passe à l'ubiquinone, coenzyme Q, mobile dans la membrane, et pompe des protons de la matrice vers l'espace intermembranaire. Le <b>complexe II</b> reçoit les électrons du FADH2, venu du cycle de Krebs et de la bêta-oxydation, les passe aussi à l'ubiquinone, mais ne pompe pas de protons, d'où un rendement moindre pour le FADH2. Le <b>complexe III</b> reçoit de l'ubiquinone, passe au cytochrome c, petite protéine mobile, et pompe des protons. Le <b>complexe IV</b>, cytochrome oxydase, reçoit du cytochrome c, passe à l'oxygène, qui avec des protons forme de l'eau, et pompe encore des protons.</p>
+<p>Au total, pour un NADH mitochondrial, environ 10 protons sont pompés dehors. Pour un FADH2, environ 6, car il entre après le complexe I.</p>
+<p>Le résultat est un <b>gradient électrochimique de protons</b> à travers la membrane interne : l'espace intermembranaire devient acide et chargé positivement, la matrice alcaline et négative. C'est une forme d'énergie stockée, comme l'eau derrière un barrage, la force proton-motrice.</p>
+<p>Les électrons ne doivent pas fuir en route. Quand ils fuient, ils réagissent avec l'oxygène et forment des radicaux libres, espèces réactives de l'oxygène, superoxyde, peroxyde d'hydrogène, qui abîment ADN, protéines, lipides, impliqués dans le vieillissement et de nombreuses maladies. Les défenses antioxydantes, superoxyde dismutase, catalase, glutathion peroxydase avec le NADPH de la voie des pentoses, vitamines C et E, les neutralisent.</p>
+
+<h2>5. L'ATP SYNTHASE ET LE BILAN TOTAL</h2>
+<p>L'<b>ATP synthase</b>, complexe V, est une turbine moléculaire dans la membrane interne. Les protons, qui veulent rentrer dans la matrice selon leur gradient, passent par un canal dans l'ATP synthase, font tourner un rotor, ce changement de forme permet de lier ADP et phosphate et de fabriquer de l'ATP, qui est libéré dans la matrice, puis échangé contre de l'ADP cytosolique par un transporteur.</p>
+<p>Il faut environ 4 protons pour fabriquer et exporter un ATP. Donc un NADH, 10 protons, donne environ 2,5 ATP. Un FADH2, 6 protons, donne environ 1,5 ATP. Ce sont des rendements moyens, pas des nombres entiers, car c'est un gradient commun.</p>
+<p>Bilan complet pour un glucose brûlé en dioxyde de carbone et eau : glycolyse 2 ATP nets plus 2 NADH cytosoliques, pyruvate déshydrogénase 2 NADH mitochondriaux, cycle de Krebs pour 2 acétyl-CoA : 6 NADH, 2 FADH2, 2 GTP. En convertissant les NADH et FADH2 en ATP selon la navette utilisée pour le NADH cytosolique, on arrive à environ <b>30 à 32 ATP par glucose</b>. C'est environ 15 fois plus que la glycolyse seule, d'où l'avantage énorme de la respiration aérobie, et la dépendance à l'oxygène.</p>
+<p>La respiration est contrôlée par la disponibilité en ADP : quand la cellule dépense de l'ATP, l'ADP monte, l'ATP synthase tourne, le gradient se dissipe, la chaîne respiratoire accélère pour le reconstituer, la consommation d'oxygène monte. Au repos, ATP élevé, ADP bas, la chaîne ralentit. C'est le contrôle respiratoire, couplage entre oxydation et phosphorylation.</p>
+
+<h2>6. INHIBITEURS ET DÉCOUPLEURS</h2>
+<p>Les <b>inhibiteurs de la chaîne respiratoire</b> bloquent le passage des électrons, le gradient s'effondre, l'ATP chute, les cellules meurent malgré l'oxygène présent, asphyxie cellulaire. Le <b>cyanure</b> bloque le complexe IV, cytochrome oxydase, en se liant au fer. Le monoxyde de carbone bloque aussi le complexe IV, en plus de bloquer l'hémoglobine. La roténone, insecticide, bloque le complexe I. L'antimycine bloque le complexe III.</p>
+<p>Les <b>inhibiteurs de l'ATP synthase</b>, oligomycine, antibiotique, bloquent la turbine, le gradient monte, la chaîne s'arrête secondairement faute de pouvoir pomper contre le gradient.</p>
+<p>Les <b>découpleurs</b> rendent la membrane interne perméable aux protons, le gradient se dissipe en chaleur sans fabriquer d'ATP, la chaîne respiratoire s'emballe pour essayer de le reconstituer, consommation d'oxygène énorme, chaleur. Le découpleur physiologique est la protéine UCP1, thermogénine, dans le tissu adipeux brun, surtout chez le nouveau-né et les animaux hibernants, activée par le froid via le sympathique, elle brûle les graisses pour produire de la chaleur sans frissonner. Les découpleurs chimiques, dinitrophénol, autrefois utilisé pour maigrir, sont très dangereux, hyperthermie mortelle, car on ne peut pas arrêter l'emballement.</p>
+<p>Certains antibiotiques et médicaments, à forte dose ou au long cours, peuvent gêner la mitochondrie, car elle ressemble à une bactérie, neuropathies, myopathies, acidose lactique, à surveiller.</p>
+
+<h2>7. MALADIES MITOCHONDRIALES</h2>
+<p>Les maladies mitochondriales, par mutation de l'ADN mitochondrial ou des gènes nucléaires des protéines mitochondriales, touchent surtout les tissus à forte demande énergétique : cerveau, rétine, muscle, coeur, rein, pancréas endocrine. Encéphalopathie, convulsions, retard, ataxie, surdité, diabète, cardiomyopathie, faiblesse musculaire, intolérance à l'effort, acidose lactique chronique, car le pyruvate ne peut pas être brûlé et devient du lactate.</p>
+<p>Le diagnostic repose sur le lactate, la biopsie musculaire, fibres rouges déchiquetées, l'analyse génétique. Il n'y a pas de traitement curatif pour la plupart, on évite les médicaments toxiques pour la mitochondrie, on soutient les organes, on conseille génétiquement, transmission maternelle pour l'ADN mitochondrial.</p>
+
+<h2>8. EXAMENS</h2>
+<p><b>Lactates sanguins :</b> Élevés quand la mitochondrie ne suit pas, choc, ischémie, intoxication, maladie mitochondriale, effort intense. Rapport lactate sur pyruvate.</p>
+<p><b>Gaz du sang, saturation, hémoglobine :</b> Pour distinguer un manque d'apport d'oxygène d'un blocage de son utilisation, dans le cyanure, le sang veineux reste rouge car les tissus n'extraient pas l'oxygène.</p>
+<p><b>Dosage du monoxyde de carbone, carboxyhémoglobine :</b> Par co-oxymétrie, pas par le saturomètre de doigt qui confond.</p>
+<p><b>Biopsie musculaire, génétique mitochondriale.</b></p>
+
+<h2>9. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Plusieurs membres d'une famille sont amenés aux urgences un soir d'hiver, maux de tête, nausées, vertiges, confusion, faiblesse. Le plus jeune a perdu connaissance. Ils se chauffaient avec un poêle à charbon dans une pièce mal ventilée. Leur peau est rouge cerise. La saturation au doigt affiche 98 pour cent. Les gaz du sang montrent une acidose lactique. La carboxyhémoglobine est très élevée.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic, et pourquoi la saturation au doigt est-elle trompeuse ?</p>
+<p>Q2 : Explique la toxicité au niveau de l'hémoglobine et de la mitochondrie.</p>
+<p>Q3 : Quel est le traitement, et la prévention ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Intoxication aiguë au monoxyde de carbone, CO, par combustion incomplète dans un espace clos.</b> Plusieurs personnes atteintes en même temps dans le même lieu, en hiver, symptômes neurologiques et digestifs non spécifiques, peau rouge cerise, acidose lactique. Le saturomètre de pouls mesure l'absorption de la lumière par l'hémoglobine, il confond l'oxyhémoglobine et la carboxyhémoglobine, il affiche une saturation faussement normale alors que le contenu réel en oxygène est effondré. Il faut doser la carboxyhémoglobine par co-oxymétrie sur un prélèvement sanguin.</p>
+<p><b>R2 : Le CO se lie à l'hémoglobine avec une affinité environ 200 fois celle de l'oxygène, il prend sa place, forme la carboxyhémoglobine, rouge vif, d'où la peau rouge cerise, et en plus il déplace la courbe de dissociation, l'oxygène restant est libéré plus difficilement aux tissus.</b> Le contenu artériel en oxygène chute, le cerveau et le coeur, très sensibles, souffrent en premier, maux de tête, confusion, perte de connaissance, ischémie cardiaque. Au niveau cellulaire, le CO bloque aussi le complexe IV de la chaîne respiratoire mitochondriale, les cellules ne peuvent pas utiliser l'oxygène qui arrive, métabolisme anaérobie, lactate. C'est une double asphyxie, de transport et d'utilisation.</p>
+<p><b>R3 : Évacuer les victimes de l'atmosphère toxique sans s'intoxiquer soi-même, appeler les secours, oxygène pur à haut débit au masque, qui déplace le CO de l'hémoglobine et accélère son élimination par les poumons, la demi-vie de la carboxyhémoglobine passe de 4 à 6 heures à l'air ambiant à environ 1 heure sous oxygène pur.</b> Surveillance cardiaque, neurologique, ECG, troponine, gaz du sang, lactates. Oxygénothérapie hyperbare, en caisson sous pression, discutée dans les formes graves, perte de connaissance, signes neurologiques, cardiaques, grossesse, car elle dissout beaucoup d'oxygène dans le plasma et déplace le CO plus vite. Prévention : entretien des appareils de chauffage, ventilation, ne jamais utiliser un groupe électrogène ou un barbecue à l'intérieur, détecteur de monoxyde de carbone, gaz inodore, incolore, non irritant, impossible à détecter sans appareil.</p>
+
+<h2>10. POINTS CLÉS À RETENIR</h2>
+<p>✅ Pyruvate en acétyl-CoA irréversible, besoin de vitamines B1 B2 B3 B5. Acétyl-CoA carrefour glucides, lipides, acides aminés, ne peut pas refaire du glucose.</p>
+<p>✅ Cycle de Krebs dans la matrice, par acétyl-CoA : 2 dioxydes de carbone, 3 NADH, 1 FADH2, 1 GTP. Oxaloacétate régénéré.</p>
+<p>✅ Chaîne respiratoire complexes I à IV, électrons du NADH et FADH2 vers l'oxygène qui devient eau, protons pompés dehors, gradient électrochimique.</p>
+<p>✅ ATP synthase turbine à protons, environ 2,5 ATP par NADH, 1,5 par FADH2, bilan total environ 30 à 32 ATP par glucose.</p>
+<p>✅ Cyanure et monoxyde de carbone bloquent le complexe IV, asphyxie cellulaire. Découpleurs dissipent le gradient en chaleur, UCP1 tissu adipeux brun physiologique, dinitrophénol dangereux.</p>
+<p>✅ ADN mitochondrial transmission maternelle, maladies des tissus à forte demande énergétique, acidose lactique.</p>
+
+<h2>11. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le bilan du cycle de Krebs par acétyl-CoA est : A) 1 NADH B) 3 NADH, 1 FADH2, 1 GTP, 2 CO2 C) 10 ATP directs. Réponse : B</p>
+<p><b>Q2 :</b> L'accepteur final des électrons est : A) Le NAD B) L'oxygène, qui devient eau C) Le glucose. Réponse : B</p>
+<p><b>Q3 :</b> Un NADH mitochondrial donne environ : A) 1 ATP B) 2,5 ATP C) 10 ATP. Réponse : B</p>
+<p><b>Q4 :</b> Le cyanure bloque : A) Le complexe I B) Le complexe IV C) L'ATP synthase seule. Réponse : B</p>
+<p><b>Q5 :</b> L'ADN mitochondrial se transmet : A) Par le père B) Par la mère C) Par les deux également. Réponse : B</p>
+</div> 
 </div>
 
 
