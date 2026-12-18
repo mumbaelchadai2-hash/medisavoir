@@ -1310,6 +1310,102 @@ return (
 <p><b>Q4 :</b> Le muscle principal de la respiration est : A) Le quadriceps B) Le diaphragme C) Le masséter. Réponse : B</p>
 <p><b>Q5 :</b> Un claquage est : A) Un os cassé B) Une déchirure musculaire C) Une luxation. Réponse : B</p>
 </div> 
+  {/* ============ ANATOMIE MODULE 5 : LE SYSTEME NERVEUX ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧠 ANATOMIE - MODULE 5 : LE SYSTEME NERVEUX</h1>
+<p style={{ textAlign: "center" }}>Module : Anatomie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Différencier système nerveux central et système nerveux périphérique</p>
+<p>2. Décrire un neurone : corps cellulaire, dendrites, axone, myéline, synapse</p>
+<p>3. Citer les parties du cerveau et leur fonction : lobes, cervelet, tronc cérébral</p>
+<p>4. Expliquer le rôle de la moelle épinière et le réflexe</p>
+<p>5. Différencier nerfs crâniens, nerfs rachidiens, système sympathique et parasympathique</p>
+<p>6. Répondre à un cas clinique d'AVC</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le système nerveux, c'est le centre de commande du corps. Il reçoit les informations : je vois, j'entends, je touche du chaud. Il réfléchit, il décide, il mémorise. Et il envoie les ordres : bouge la main, parle, cours. Tout cela en quelques millisecondes, par des signaux électriques.</p>
+<p>Il y a environ 86 milliards de neurones dans le cerveau. Chacun est connecté à des milliers d'autres. C'est le réseau le plus complexe que l'on connaisse. Quand il est blessé, par un AVC, un traumatisme, une infection, les conséquences peuvent être graves : paralysie, perte de parole, coma. Dans ce cours, on va apprendre son organisation.</p>
+
+<h2>1. LA GRANDE DIVISION</h2>
+<p><b>Le Système Nerveux Central, SNC :</b> C'est le centre de commande. Il comprend l'encéphale, dans le crâne, et la moelle épinière, dans la colonne vertébrale. Il est protégé par les os, par les méninges, et par le liquide céphalo-rachidien.</p>
+<p><b>Le Système Nerveux Périphérique, SNP :</b> Ce sont les câbles qui relient le centre au reste du corps. Il comprend les nerfs crâniens, qui partent du cerveau, et les nerfs rachidiens, qui partent de la moelle épinière. Il y a des nerfs sensitifs, qui apportent l'information vers le centre, et des nerfs moteurs, qui envoient l'ordre vers les muscles.</p>
+<p>Exemple : Tu touches une casserole chaude. Les récepteurs de la peau envoient un signal sensitif par un nerf, jusqu'à la moelle épinière. La moelle envoie immédiatement un ordre moteur : retire la main. Tu retires la main avant même d'avoir conscience de la douleur. C'est le réflexe. Ensuite, l'information monte au cerveau, et tu ressens la douleur.</p>
+
+<h2>2. LE NEURONE, LA CELLULE NERVEUSE</h2>
+<p>Le neurone est la cellule de base du système nerveux. Il est spécialisé pour recevoir, conduire et transmettre un signal électrique.</p>
+<p><b>Le Corps Cellulaire :</b> Il contient le noyau, c'est le centre de vie de la cellule.</p>
+<p><b>Les Dendrites :</b> Ce sont des prolongements courts, comme des branches d'arbre, qui reçoivent les signaux des autres neurones.</p>
+<p><b>L'Axone :</b> C'est un prolongement long, parfois plus d'un mètre, du bas du dos jusqu'au pied. Il conduit le signal électrique, l'influx nerveux, loin du corps cellulaire.</p>
+<p><b>La Gaine de Myéline :</b> C'est une enveloppe graisseuse autour de l'axone, comme l'isolant autour d'un fil électrique. Elle permet au signal d'aller très vite, jusqu'à 120 mètres par seconde. Dans la sclérose en plaques, la myéline est détruite, le signal passe mal, et on a des troubles de la vision, de la marche, de la sensibilité.</p>
+<p><b>La Synapse :</b> C'est la jonction entre 2 neurones. Le signal électrique arrive au bout de l'axone, il provoque la libération d'un messager chimique, un neurotransmetteur, par exemple l'acétylcholine, la dopamine, la sérotonine. Ce messager traverse un petit espace et excite ou inhibe le neurone suivant. Beaucoup de médicaments agissent sur les synapses : les antidépresseurs sur la sérotonine, les médicaments de Parkinson sur la dopamine.</p>
+<p>À côté des neurones, il y a les cellules gliales, qui les nourrissent, les protègent, fabriquent la myéline, nettoient les déchets. Elles sont aussi nombreuses que les neurones.</p>
+
+<h2>3. L'ENCÉPHALE - LE CERVEAU ET SES VOISINS</h2>
+<p>L'encéphale, c'est tout ce qui est dans le crâne. Il pèse environ 1 kilo 400 grammes chez l'adulte. Il consomme 20 pour cent de l'oxygène du corps, alors qu'il ne fait que 2 pour cent du poids. Il est très fragile : sans oxygène, les neurones commencent à mourir en 4 minutes.</p>
+<p><b>Le Cerveau, ou Télencéphale :</b> La plus grosse partie, divisée en 2 hémisphères, gauche et droit, reliés par le corps calleux. La surface est plissée, avec des sillons, pour augmenter la surface. La couche externe, le cortex, de quelques millimètres, c'est la substance grise, là où sont les corps des neurones, là où on réfléchit. En dessous, la substance blanche, ce sont les axones myélinisés, les câbles.</p>
+<p>Chaque hémisphère est divisé en lobes. Le <b>lobe frontal</b>, devant, pour la réflexion, la décision, la personnalité, le mouvement volontaire, et la parole. Le <b>lobe pariétal</b>, en haut, pour le toucher, la position du corps. Le <b>lobe temporal</b>, sur le côté, pour l'audition, la mémoire, la compréhension du langage. Le <b>lobe occipital</b>, derrière, pour la vision.</p>
+<p>En général, l'hémisphère gauche commande le côté droit du corps, et l'hémisphère droit commande le côté gauche. C'est pour ça qu'un AVC à gauche paralyse le côté droit. Chez la plupart des gens, le langage est à gauche.</p>
+<p><b>Le Diencéphale :</b> Au centre, avec le thalamus, le relais des informations sensitives, et l'hypothalamus, qui commande la température, la faim, la soif, le sommeil, et les hormones par l'hypophyse.</p>
+<p><b>Le Tronc Cérébral :</b> En bas du cerveau, il relie le cerveau à la moelle épinière. Il contient les centres vitaux : respiration, rythme cardiaque, tension artérielle, conscience. Une lésion grave du tronc cérébral peut provoquer un coma et arrêter la respiration. C'est de là que partent la plupart des nerfs crâniens.</p>
+<p><b>Le Cervelet :</b> Derrière, sous le cerveau, en forme de petit cerveau plissé. Il coordonne les mouvements, l'équilibre, la précision. Quand on boit de l'alcool, le cervelet fonctionne mal, on marche en titubant, on parle en articulant mal.</p>
+<p><b>Les Méninges :</b> Ce sont 3 membranes qui entourent l'encéphale et la moelle : la dure-mère, l'arachnoïde, la pie-mère. Entre elles circule le liquide céphalo-rachidien, qui amortit les chocs, comme un coussin d'eau. Quand les méninges sont infectées, c'est la méningite : fièvre, maux de tête très forts, raideur de la nuque, urgence.</p>
+
+<h2>4. LA MOELLE ÉPINIÈRE</h2>
+<p>La moelle épinière est un cordon de tissu nerveux, d'environ 45 centimètres, qui descend dans la colonne vertébrale, du tronc cérébral jusqu'au bas du dos, au niveau de la première vertèbre lombaire. En dessous, il n'y a plus que des nerfs, la queue de cheval.</p>
+<p>Elle a 2 rôles. D'abord, c'est une autoroute : les informations sensitives montent vers le cerveau, les ordres moteurs descendent vers les muscles. Ensuite, c'est un centre de réflexes : elle peut répondre toute seule, sans attendre le cerveau, comme pour retirer la main du chaud, ou le réflexe rotulien quand le médecin tape sous le genou avec un marteau et que la jambe se déplie.</p>
+<p>Si la moelle est coupée par un traumatisme, par exemple un accident de voiture avec fracture de vertèbre, tout ce qui est en dessous ne fonctionne plus : paralysie et perte de sensibilité. Si c'est au niveau du cou, les 4 membres sont paralysés, c'est une tétraplégie. Si c'est au niveau du dos ou des lombaires, les jambes sont paralysées, c'est une paraplégie.</p>
+
+<h2>5. LES NERFS PÉRIPHÉRIQUES</h2>
+<p><b>Les Nerfs Crâniens :</b> Il y en a 12 paires, qui partent du cerveau et du tronc cérébral. Ils commandent l'odorat, la vision, les mouvements des yeux, la sensibilité du visage, la mastication, les expressions du visage, l'audition, l'équilibre, la déglutition, la voix, les mouvements de la langue. Le nerf vague, le dixième, descend jusqu'au coeur, aux poumons, à l'estomac.</p>
+<p><b>Les Nerfs Rachidiens :</b> Il y en a 31 paires, qui sortent de la moelle épinière entre les vertèbres. Chacun a une racine sensitive et une racine motrice. Ils forment des réseaux, des plexus, pour les bras et pour les jambes. Le nerf sciatique, le plus gros nerf du corps, va du bas du dos jusqu'au pied. Quand un disque vertébral le comprime, c'est la sciatique : douleur qui descend dans la fesse, derrière la cuisse, jusqu'au pied.</p>
+
+<h2>6. LE SYSTÈME NERVEUX AUTONOME</h2>
+<p>C'est la partie qui commande ce qu'on ne décide pas : coeur, vaisseaux, digestion, pupilles, sueur. Il a 2 branches opposées, en équilibre.</p>
+<p><b>Le Sympathique :</b> C'est l'accélérateur, le système de l'alerte et de l'effort. Il accélère le coeur, dilate les pupilles, dilate les bronches, envoie le sang vers les muscles, arrête la digestion. C'est lui qui agit quand on a peur, quand on court, quand on est stressé.</p>
+<p><b>Le Parasympathique :</b> C'est le frein, le système du repos et de la digestion. Il ralentit le coeur, rétrécit les pupilles, stimule la salive, la digestion, l'élimination. C'est lui qui agit quand on est calme, après un repas, pendant le sommeil.</p>
+
+<h2>7. SIGNES CLINIQUES - QUAND LE SYSTÈME NERVEUX EST MALADE</h2>
+<p><b>L'AVC, Accident Vasculaire Cérébral :</b> Un vaisseau du cerveau se bouche, c'est l'infarctus cérébral, ou se rompt, c'est l'hémorragie cérébrale. Brutalement : paralysie d'un côté du corps, bouche tordue, difficulté à parler, perte de vision. C'est une urgence absolue, chaque minute compte, car des neurones meurent. On retient le mot FAST : Face, visage tombant, Arm, bras qui tombe, Speech, parole difficile, Time, appeler les secours immédiatement.</p>
+<p><b>La Méningite :</b> Infection des méninges. Fièvre, maux de tête intenses, raideur de la nuque, vomissements, sensibilité à la lumière. Urgence, antibiotiques.</p>
+<p><b>L'Épilepsie :</b> Décharge électrique anormale et synchronisée de neurones. Crise convulsive : perte de conscience, corps qui se raidit puis qui tremble, morsure de langue, perte d'urine. Après la crise, confusion et fatigue.</p>
+<p><b>La Maladie de Parkinson :</b> Destruction des neurones qui fabriquent la dopamine. Tremblement au repos, rigidité, lenteur des mouvements.</p>
+<p><b>La Maladie d'Alzheimer :</b> Dégénérescence progressive des neurones, surtout de la mémoire. Oublis, désorientation, perte d'autonomie.</p>
+
+<h2>8. EXAMENS DU SYSTÈME NERVEUX</h2>
+<p><b>L'Examen Neurologique :</b> Conscience, parole, force musculaire, sensibilité, réflexes, coordination, marche, nerfs crâniens, pupilles.</p>
+<p><b>Le Scanner Cérébral :</b> Rapide, en urgence, pour voir une hémorragie, un traumatisme crânien, un AVC.</p>
+<p><b>L'IRM Cérébrale :</b> Plus précise, pour les tumeurs, les AVC débutants, la sclérose en plaques, les infections.</p>
+<p><b>La Ponction Lombaire :</b> On pique dans le bas du dos, entre les vertèbres, pour prélever le liquide céphalo-rachidien et chercher une méningite. On pique en dessous de la fin de la moelle épinière, pour ne pas la blesser.</p>
+<p><b>L'Électroencéphalogramme, EEG :</b> Il enregistre l'activité électrique du cerveau, pour l'épilepsie.</p>
+
+<h2>9. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Monsieur Benali, 68 ans, hypertendu, diabétique, fumeur, est en train de prendre son petit-déjeuner quand brutalement, il ne peut plus bouger le bras droit et la jambe droite, sa bouche est tordue à gauche, et il ne trouve plus ses mots. Sa femme appelle les secours immédiatement. Aux urgences, 45 minutes après le début, le scanner ne montre pas d'hémorragie.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ?</p>
+<p>Q2 : De quel côté du cerveau est la lésion, et pourquoi a-t-il des troubles de la parole ?</p>
+<p>Q3 : Pourquoi faut-il agir très vite ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : AVC ischémique, infarctus cérébral.</b> Pourquoi ? Déficit neurologique brutal, d'un seul côté, chez un homme avec des facteurs de risque vasculaire : hypertension, diabète, tabac, âge. Le scanner sans hémorragie oriente vers un vaisseau bouché, pas rompu.</p>
+<p><b>R2 : La lésion est dans l'hémisphère gauche.</b> Pourquoi ? L'hémisphère gauche commande le côté droit du corps, qui est paralysé. Et chez la plupart des gens, le langage est à gauche, donc il a une aphasie, difficulté à parler.</p>
+<p><b>R3 : Parce que les neurones meurent en quelques minutes sans oxygène.</b> Si on débouche le vaisseau très tôt, par un médicament qui dissout le caillot, la thrombolyse, ou par un geste mécanique, on peut sauver du cerveau et éviter une paralysie définitive. Chaque minute perdue, ce sont des millions de neurones perdus. C'est pour ça qu'on dit : le temps, c'est du cerveau.</p>
+
+<h2>10. POINTS CLÉS À RETENIR</h2>
+<p>✅ Système central : encéphale et moelle épinière. Système périphérique : nerfs crâniens et rachidiens.</p>
+<p>✅ Neurone : dendrites qui reçoivent, corps cellulaire, axone qui conduit, myéline qui accélère, synapse qui transmet par un messager chimique.</p>
+<p>✅ Lobes : frontal décision et mouvement, pariétal toucher, temporal audition et mémoire, occipital vision. Cervelet équilibre et coordination. Tronc cérébral centres vitaux.</p>
+<p>✅ L'hémisphère gauche commande le côté droit, et inversement. Le langage est en général à gauche.</p>
+<p>✅ Sympathique accélère et alerte. Parasympathique freine, repose et digère.</p>
+<p>✅ AVC : déficit brutal d'un côté, bouche tordue, parole difficile. Urgence absolue, chaque minute compte.</p>
+
+<h2>11. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le système nerveux central comprend : A) Les nerfs B) L'encéphale et la moelle épinière C) Les muscles. Réponse : B</p>
+<p><b>Q2 :</b> La gaine qui accélère l'influx nerveux est : A) La myéline B) Le cartilage C) Le tendon. Réponse : A</p>
+<p><b>Q3 :</b> Le lobe de la vision est : A) Frontal B) Temporal C) Occipital. Réponse : C</p>
+<p><b>Q4 :</b> L'équilibre et la coordination sont assurés par : A) Le cervelet B) Le thalamus C) La moelle. Réponse : A</p>
+<p><b>Q5 :</b> Un AVC à gauche paralyse : A) Le côté gauche B) Le côté droit C) Les deux côtés. Réponse : B</p>
+</div>
 </div>
 
 
