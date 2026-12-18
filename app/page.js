@@ -1501,6 +1501,96 @@ return (
 <p><b>Q4 :</b> Le pacemaker naturel du coeur est : A) Le noeud sinusal B) Le cervelet C) La valve mitrale. Réponse : A</p>
 <p><b>Q5 :</b> L'infarctus est dû à : A) Une veine bouchée B) Une artère coronaire bouchée C) Une valve qui fuit. Réponse : B</p>
 </div>
+ {/* ============ ANATOMIE MODULE 7 : LE SYSTEME RESPIRATOIRE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🫁 ANATOMIE - MODULE 7 : LE SYSTEME RESPIRATOIRE</h1>
+<p style={{ textAlign: "center" }}>Module : Anatomie | Niveau : 1ère Année | Durée : 50 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire le trajet de l'air : nez, pharynx, larynx, trachée, bronches, alvéoles</p>
+<p>2. Expliquer les échanges gazeux au niveau des alvéoles</p>
+<p>3. Expliquer la mécanique respiratoire : diaphragme, inspiration, expiration</p>
+<p>4. Différencier poumon droit et poumon gauche, plèvre, médiastin</p>
+<p>5. Expliquer le contrôle de la respiration par le cerveau et le dioxyde de carbone</p>
+<p>6. Répondre à un cas clinique d'asthme et de pneumonie</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>On peut vivre des semaines sans manger, des jours sans boire, mais seulement quelques minutes sans respirer. Chaque cellule du corps a besoin d'oxygène pour fabriquer de l'énergie, et doit se débarrasser du dioxyde de carbone, un déchet acide et toxique s'il s'accumule.</p>
+<p>Le système respiratoire, c'est l'échangeur. Il fait entrer l'air, il le réchauffe, il le filtre, il l'humidifie, il l'amène jusqu'à des millions de petits sacs, les alvéoles, où l'oxygène passe dans le sang et où le dioxyde de carbone en sort. On respire environ 20 000 fois par jour, sans y penser. Dans ce cours, on va suivre le trajet d'une bouffée d'air.</p>
+
+<h2>1. LES VOIES AÉRIENNES SUPÉRIEURES</h2>
+<p><b>Le Nez et les Fosses Nasales :</b> L'air entre par le nez, c'est mieux que par la bouche. Dans le nez, il est filtré par les poils et le mucus qui retiennent les poussières et les microbes, réchauffé par les vaisseaux sanguins, et humidifié. C'est aussi là qu'on sent les odeurs. Quand on a un rhume, la muqueuse gonfle, le nez se bouche, on respire par la bouche, et on perd l'odorat et le goût.</p>
+<p><b>Le Pharynx :</b> C'est le carrefour derrière le nez et la bouche. L'air et les aliments s'y croisent. L'air va vers le larynx, devant. Les aliments vont vers l'oesophage, derrière. C'est là que sont les amygdales, qui défendent contre les infections. Quand elles s'infectent, c'est l'angine.</p>
+<p><b>Le Larynx :</b> C'est la boîte vocale, dans le cou, on sent son cartilage, la pomme d'Adam. Il contient les cordes vocales, qui vibrent quand l'air passe, pour produire la voix. À l'entrée du larynx, il y a l'épiglotte, un clapet qui se ferme quand on avale, pour empêcher les aliments d'aller dans les poumons. Quand on avale de travers, on tousse très fort, c'est le réflexe qui expulse ce qui est entré dans les voies aériennes. Si un gros morceau bloque complètement, c'est l'étouffement, urgence, manoeuvre de Heimlich.</p>
+
+<h2>2. LES VOIES AÉRIENNES INFÉRIEURES</h2>
+<p><b>La Trachée :</b> C'est un tube d'environ 12 centimètres, devant l'oesophage, renforcé par des anneaux de cartilage en forme de C, qui l'empêchent de s'écraser. À l'intérieur, il y a des cils microscopiques qui battent vers le haut, comme un tapis roulant, pour faire remonter le mucus et les poussières vers la gorge, où on les avale. Le tabac paralyse ces cils, donc les fumeurs toussent le matin pour évacuer le mucus accumulé.</p>
+<p><b>Les Bronches :</b> La trachée se divise en 2 bronches principales, droite et gauche, une pour chaque poumon. La bronche droite est plus verticale et plus large, donc quand on avale de travers un petit objet, c'est souvent elle qu'il prend. Ensuite, les bronches se divisent en bronches de plus en plus petites, comme les branches d'un arbre, c'est l'arbre bronchique, jusqu'aux bronchioles, très fines, sans cartilage.</p>
+<p>La paroi des bronches contient du muscle lisse. Quand ce muscle se contracte trop, les bronches se rétrécissent, l'air passe mal, on siffle, c'est la crise d'asthme.</p>
+<p><b>Les Alvéoles :</b> Au bout des bronchioles, il y a des grappes de petits sacs, les alvéoles, comme des grappes de raisin. Il y en a environ 300 millions, et leur surface totale, dépliée, ferait la taille d'un terrain de tennis. Leur paroi est extrêmement fine, une seule couche de cellules, collée aux capillaires sanguins. C'est là, et seulement là, que se font les échanges gazeux.</p>
+<p>Les alvéoles sont tapissées d'une substance, le surfactant, qui les empêche de se coller et de s'écraser quand on expire. Chez le bébé prématuré, le surfactant n'est pas encore fabriqué, les poumons s'écrasent, c'est la détresse respiratoire du nouveau-né.</p>
+
+<h2>3. LES POUMONS ET LA PLÈVRE</h2>
+<p>Il y a 2 poumons, dans le thorax, de chaque côté du coeur. Le <b>poumon droit</b> a 3 lobes : supérieur, moyen, inférieur. Le <b>poumon gauche</b> a 2 lobes : supérieur et inférieur, car il doit laisser la place au coeur, qui est décalé à gauche. Entre les 2 poumons, au centre, il y a le médiastin, qui contient le coeur, les gros vaisseaux, la trachée, l'oesophage.</p>
+<p>Chaque poumon est entouré d'une double membrane, la <b>plèvre</b>. Un feuillet collé au poumon, un feuillet collé à la paroi du thorax, et entre les deux, un espace virtuel avec un peu de liquide pour glisser. La pression dans cet espace est négative, elle maintient le poumon collé à la paroi et déplié. Si de l'air entre dans cet espace, par exemple après un coup de couteau ou la rupture d'une bulle, le poumon s'écrase sur lui-même, c'est le pneumothorax : douleur thoracique brutale, essoufflement, urgence.</p>
+<p>Si du liquide s'accumule entre les feuillets, c'est un épanchement pleural, le poumon est comprimé, on est essoufflé.</p>
+
+<h2>4. LES ÉCHANGES GAZEUX</h2>
+<p>Dans l'alvéole, l'air inspiré est riche en oxygène et pauvre en dioxyde de carbone. Dans le capillaire qui l'entoure, le sang qui arrive du coeur droit est pauvre en oxygène et riche en dioxyde de carbone.</p>
+<p>Les gaz diffusent toujours du plus concentré vers le moins concentré, sans effort, à travers la paroi fine. Donc l'oxygène passe de l'alvéole vers le sang, et le dioxyde de carbone passe du sang vers l'alvéole, pour être expiré.</p>
+<p>Dans le sang, l'oxygène se fixe surtout sur l'hémoglobine, dans les globules rouges. Chaque molécule d'hémoglobine peut transporter 4 molécules d'oxygène. C'est pour ça que quand on manque de globules rouges, l'anémie, on est essoufflé et fatigué : on transporte moins d'oxygène. Le monoxyde de carbone, le gaz des chauffages défectueux et des pots d'échappement, se fixe sur l'hémoglobine 200 fois plus fort que l'oxygène, il prend sa place, et on s'asphyxie sans s'en rendre compte, car il est inodore. C'est un poison très dangereux.</p>
+<p>Au niveau des tissus, c'est l'inverse : l'oxygène quitte le sang pour aller dans les cellules, le dioxyde de carbone des cellules entre dans le sang.</p>
+
+<h2>5. LA MÉCANIQUE RESPIRATOIRE</h2>
+<p>Les poumons n'ont pas de muscle pour se gonfler tout seuls. C'est le thorax qui change de volume, et les poumons suivent, collés par la plèvre.</p>
+<p><b>L'Inspiration :</b> C'est un mouvement actif. Le diaphragme, le grand muscle en forme de dôme entre le thorax et l'abdomen, se contracte et s'aplatit, il descend. Les muscles intercostaux soulèvent les côtes. Le volume du thorax augmente, la pression dans les poumons baisse, l'air entre, comme avec un soufflet qu'on ouvre.</p>
+<p><b>L'Expiration :</b> Au repos, c'est un mouvement passif. Le diaphragme se relâche, il remonte en dôme, les côtes redescendent, le volume du thorax diminue, la pression augmente, l'air sort. À l'effort, on peut forcer l'expiration avec les muscles abdominaux.</p>
+<p>Au repos, on respire environ 12 à 20 fois par minute, et on fait entrer environ 500 millilitres d'air à chaque fois. On peut forcer une grande inspiration et une grande expiration, le volume maximal mobilisable s'appelle la capacité vitale, environ 4 à 5 litres. Même après une expiration forcée, il reste toujours un peu d'air dans les poumons, le volume résiduel, pour que les alvéoles ne s'écrasent jamais complètement.</p>
+<p>La respiration est commandée automatiquement par le tronc cérébral. Le principal signal qui fait respirer plus fort, ce n'est pas le manque d'oxygène, c'est l'augmentation du dioxyde de carbone dans le sang, qui rend le sang acide. Quand on court, on produit plus de dioxyde de carbone, le cerveau le détecte, et on respire plus vite et plus fort. On peut aussi commander volontairement sa respiration, retenir son souffle, parler, chanter, mais pas indéfiniment, car le dioxyde de carbone finit par forcer la reprise.</p>
+
+<h2>6. SIGNES CLINIQUES - QUAND LA RESPIRATION EST MALADE</h2>
+<p><b>L'Asthme :</b> Maladie inflammatoire chronique des bronches, qui deviennent hypersensibles. En crise, le muscle bronchique se contracte, la muqueuse gonfle, le mucus augmente, les bronches se rétrécissent. Essoufflement, sifflements, surtout à l'expiration, toux, oppression thoracique. Souvent déclenché par les allergies, le froid, l'effort, les infections. Le traitement de crise, c'est un bronchodilatateur inhalé, la Ventoline, qui relâche le muscle bronchique.</p>
+<p><b>La Pneumonie :</b> Infection du poumon, souvent bactérienne. Les alvéoles se remplissent de pus et de liquide, les échanges ne se font plus. Fièvre, toux avec crachats, douleur thoracique quand on respire, essoufflement. On entend des crépitants au stéthoscope. Traitement : antibiotiques.</p>
+<p><b>La Bronchite Chronique et l'Emphysème, BPCO :</b> Surtout chez le fumeur. Les bronches sont enflammées en permanence, toux et crachats tous les matins, et les alvéoles sont détruites, les poumons perdent leur élasticité. Essoufflement progressif, d'abord à l'effort, puis au repos. Irréversible, le plus important est d'arrêter de fumer.</p>
+<p><b>La Tuberculose :</b> Infection bactérienne chronique du poumon, encore fréquente. Toux qui dure plus de 3 semaines, fièvre le soir, sueurs nocturnes, perte de poids, parfois crachats avec du sang. Contagieuse par l'air. Traitement antibiotique long, plusieurs mois.</p>
+<p><b>L'Embolie Pulmonaire :</b> Un caillot, souvent venu d'une phlébite de la jambe, part dans le sang et bouche une artère pulmonaire. Essoufflement brutal, douleur thoracique, coeur qui bat vite, parfois crachats de sang. Urgence.</p>
+<p><b>Le Cancer du Poumon :</b> Surtout lié au tabac. Toux qui change, crachats de sang, perte de poids, douleur thoracique. Souvent diagnostiqué tard.</p>
+
+<h2>7. EXAMENS DU SYSTÈME RESPIRATOIRE</h2>
+<p><b>L'Examen Clinique :</b> Fréquence respiratoire, couleur des lèvres, bleues si manque d'oxygène, c'est la cyanose, auscultation au stéthoscope : murmure normal, sifflements dans l'asthme, crépitants dans la pneumonie, silence dans le pneumothorax.</p>
+<p><b>La Saturation en Oxygène :</b> Le petit appareil au bout du doigt, qui donne le pourcentage d'hémoglobine chargée en oxygène. Normal : 95 à 100 pour cent. En dessous de 90, c'est grave.</p>
+<p><b>La Radiographie Thoracique :</b> Elle montre les poumons en noir, car ils sont pleins d'air, le coeur en blanc au milieu. Une pneumonie apparaît en blanc dans le poumon. Un pneumothorax apparaît en noir sans vaisseaux, avec le poumon écrasé.</p>
+<p><b>Le Scanner Thoracique :</b> Plus précis, pour les cancers, les embolies pulmonaires, les maladies diffuses.</p>
+<p><b>Les Épreuves Fonctionnelles Respiratoires, EFR :</b> On souffle dans un appareil qui mesure les volumes et les débits. Dans l'asthme et la BPCO, l'air sort lentement, c'est un trouble obstructif.</p>
+<p><b>Les Gaz du Sang :</b> Prise de sang artériel, on mesure l'oxygène, le dioxyde de carbone, et l'acidité du sang.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Sara, 17 ans, asthmatique connue, allergique aux acariens, se réveille la nuit avec un essoufflement, une oppression dans la poitrine, une toux sèche, et des sifflements qu'on entend même sans stéthoscope. Elle a du mal à finir ses phrases. Sa saturation est à 93 pour cent. Elle prend sa Ventoline, et en 15 minutes, elle respire mieux, les sifflements diminuent.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Que se passe-t-il dans ses bronches pendant la crise ?</p>
+<p>Q2 : Pourquoi siffle-t-elle surtout à l'expiration ?</p>
+<p>Q3 : Comment agit la Ventoline, et que faut-il faire si elle ne suffit pas ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Bronchoconstriction.</b> Le muscle lisse des bronches se contracte, la muqueuse gonfle à cause de l'inflammation allergique, et le mucus augmente. Le diamètre des bronches diminue beaucoup, l'air passe difficilement.</p>
+<p><b>R2 : Parce qu'à l'expiration, la pression dans le thorax augmente et comprime encore plus les bronches déjà rétrécies.</b> L'air a du mal à sortir, il reste piégé, les poumons se gonflent, et l'air forcé dans un tube étroit fait un sifflement.</p>
+<p><b>R3 : La Ventoline est un bronchodilatateur, elle relâche le muscle lisse bronchique, les bronches se rouvrent.</b> Si après plusieurs bouffées elle reste essoufflée, ne peut pas parler, a les lèvres bleues, ou si la saturation baisse, c'est une crise grave, il faut appeler les secours, oxygène, corticoïdes, surveillance. À long terme, il faut un traitement de fond inhalé tous les jours pour diminuer l'inflammation, et éviter les allergènes.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Trajet de l'air : nez, pharynx, larynx, trachée, bronches, bronchioles, alvéoles. Échanges seulement dans les alvéoles.</p>
+<p>✅ Poumon droit 3 lobes, poumon gauche 2 lobes, car le coeur est à gauche. Plèvre : double membrane, pression négative, pneumothorax si air entre.</p>
+<p>✅ Inspiration active par le diaphragme qui descend. Expiration passive au repos. Le signal principal pour respirer plus est le dioxyde de carbone.</p>
+<p>✅ Oxygène transporté par l'hémoglobine des globules rouges. Saturation normale 95 à 100 pour cent.</p>
+<p>✅ Asthme : bronches rétrécies, sifflements à l'expiration, Ventoline. Pneumonie : alvéoles pleines de pus, fièvre, crépitants, antibiotiques.</p>
+<p>✅ Tabac : paralyse les cils, détruit les alvéoles, cause BPCO et cancer du poumon.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Les échanges gazeux se font dans : A) Les bronches B) Les alvéoles C) La trachée. Réponse : B</p>
+<p><b>Q2 :</b> Le muscle principal de l'inspiration est : A) Le biceps B) Le diaphragme C) Le masséter. Réponse : B</p>
+<p><b>Q3 :</b> Le poumon droit a : A) 2 lobes B) 3 lobes C) 4 lobes. Réponse : B</p>
+<p><b>Q4 :</b> Dans l'asthme, les bronches sont : A) Dilatées B) Rétrécies C) Bouchées par un caillot. Réponse : B</p>
+<p><b>Q5 :</b> La saturation normale en oxygène est : A) 70 à 80 pour cent B) 85 à 90 pour cent C) 95 à 100 pour cent. Réponse : C</p>
+</div> 
 </div>
 
 
