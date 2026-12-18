@@ -3279,6 +3279,105 @@ return (
 <p><b>Q4 :</b> La plupart des coenzymes dérivent : A) Des lipides B) Des vitamines B C) Du glucose. Réponse : B</p>
 <p><b>Q5 :</b> L'aspirine inhibe la cyclooxygénase plaquettaire de façon : A) Compétitive réversible B) Irréversible C) Allostérique. Réponse : B</p>
 </div> 
+  {/* ============ BIOCHIMIE MODULE 3 : GLUCIDES ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🍬 BIOCHIMIE - MODULE 3 : LES GLUCIDES ET LA GLYCOLYSE</h1>
+<p style={{ textAlign: "center" }}>Module : Biochimie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Classer les glucides : monosaccharides, disaccharides, polysaccharides</p>
+<p>2. Décrire la glycolyse, ses étapes clés, son bilan et sa régulation</p>
+<p>3. Expliquer le devenir du pyruvate, aérobie, anaérobie, lactate</p>
+<p>4. Expliquer glycogénogenèse, glycogénolyse et néoglucogenèse</p>
+<p>5. Expliquer la voie des pentoses phosphates et son rôle</p>
+<p>6. Répondre à un cas clinique de glycogénose et d'intolérance au lactose</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Les glucides sont la source d'énergie la plus rapide du corps, et la seule que le cerveau et les globules rouges utilisent normalement. Le glucose est au centre : on le mange sous forme d'amidon et de sucres, on le stocke sous forme de glycogène, on le fabrique à partir d'autres molécules en jeûne, on le brûle pour faire de l'ATP.</p>
+<p>La glycolyse, la coupure du glucose en pyruvate, est une voie universelle, présente dans presque toutes les cellules vivantes, très ancienne dans l'évolution, elle fonctionne sans oxygène. C'est la première étape, ensuite la mitochondrie prend le relais si l'oxygène est là.</p>
+
+<h2>1. CLASSIFICATION DES GLUCIDES</h2>
+<p>Les glucides sont des molécules de carbone, hydrogène et oxygène, avec des groupes hydroxyle et un groupe aldéhyde ou cétone. Ils sont hydrophiles, solubles dans l'eau, sauf les grands polysaccharides.</p>
+<p><b>Les Monosaccharides :</b> Un seul sucre, non hydrolysable. Les hexoses, 6 carbones : le <b>glucose</b>, le sucre du sang, l'énergie universelle. Le <b>fructose</b>, sucre des fruits et du miel, le plus sucré, métabolisé surtout par le foie. Le <b>galactose</b>, venu du lactose du lait, transformé en glucose dans le foie. Les pentoses, 5 carbones : le ribose et le désoxyribose, sucres des acides nucléiques ARN et ADN, et de l'ATP, du NAD.</p>
+<p>Les monosaccharides existent en forme linéaire et surtout en forme cyclique, anneau, en solution. Le carbone anomérique, celui qui porte l'aldéhyde ou la cétone, peut être alpha ou bêta, ce qui change les propriétés des polysaccharides formés.</p>
+<p><b>Les Disaccharides :</b> Deux monosaccharides liés par une liaison glycosidique, avec perte d'eau. Le <b>saccharose</b>, sucre de table, glucose plus fructose. Le <b>lactose</b>, sucre du lait, galactose plus glucose, coupé par la lactase intestinale. Le <b>maltose</b>, glucose plus glucose, produit de la digestion de l'amidon.</p>
+<p><b>Les Polysaccharides :</b> Longues chaînes. L'<b>amidon</b>, réserve des plantes, chaînes de glucose en liaisons alpha, amylose linéaire et amylopectine ramifiée, digéré par nos amylases. Le <b>glycogène</b>, réserve animale, même principe mais plus ramifié, dans le foie et les muscles, mobilisation rapide. La <b>cellulose</b>, chaînes de glucose en liaisons bêta, nous n'avons pas l'enzyme pour la couper, c'est une fibre alimentaire, fermentée en partie par le microbiote du côlon. Les glycosaminoglycanes, chaînes de sucres modifiés, dans le cartilage, le mucus, l'héparine anticoagulante.</p>
+<p>Les sucres se lient aussi aux protéines et aux lipides, glycoprotéines et glycolipides, à la surface des cellules, groupes sanguins, récepteurs, reconnaissance cellulaire. L'hémoglobine glyquée, HbA1c, est une glycation non enzymatique, le glucose se fixe spontanément sur l'hémoglobine proportionnellement à la glycémie moyenne, d'où son usage dans le diabète. Au long cours, la glycation des protéines, collagène, cristallin, vaisseaux, contribue aux complications du diabète et au vieillissement.</p>
+
+<h2>2. ENTRÉE DU GLUCOSE DANS LES CELLULES</h2>
+<p>Le glucose, hydrophile, ne traverse pas la membrane seul. Il entre par des transporteurs, les GLUT, par diffusion facilitée, dans le sens du gradient, sans ATP. GLUT1, partout, surtout globules rouges et cerveau, forte affinité. GLUT3, neurones. GLUT2, foie, pancréas, intestin, faible affinité, fort débit, capteur de glucose. GLUT4, muscle et tissu adipeux, stocké dans des vésicules intracellulaires, l'insuline le fait migrer à la membrane, c'est le mécanisme principal par lequel l'insuline fait baisser la glycémie après un repas. L'exercice fait aussi migrer GLUT4, sans insuline.</p>
+<p>Dans l'intestin et le rein, l'absorption se fait par cotransport avec le sodium, transport actif secondaire, contre le gradient, pour ne rien perdre.</p>
+<p>Une fois dans la cellule, le glucose est immédiatement phosphorylé en glucose-6-phosphate, par l'hexokinase ou la glucokinase hépatique, avec de l'ATP. Cela le piège dans la cellule, car le glucose-6-phosphate chargé ne peut pas ressortir, et maintient le gradient d'entrée. C'est la première étape engagée.</p>
+
+<h2>3. LA GLYCOLYSE</h2>
+<p>La glycolyse se fait dans le cytosol, sans oxygène, en 10 étapes, d'un glucose à 6 carbones en 2 pyruvates à 3 carbones.</p>
+<p>On peut la diviser en 2 phases. La <b>phase d'investissement</b>, on dépense 2 ATP : phosphorylation du glucose en glucose-6-phosphate, isomérisation en fructose-6-phosphate, puis phosphorylation par la <b>phosphofructokinase-1, PFK-1</b>, l'étape clé régulée, en fructose-1,6-bisphosphate, puis coupure en 2 trioses phosphates.</p>
+<p>La <b>phase de récupération</b>, chaque triose est oxydé, le NAD est réduit en NADH, puis 2 phosphorylations au niveau du substrat fabriquent de l'ATP, donc 4 ATP au total pour les 2 trioses, bilan net 2 ATP par glucose. La dernière étape, pyruvate kinase, fabrique le pyruvate et de l'ATP.</p>
+<p>Bilan de la glycolyse seule : 1 glucose donne 2 pyruvates, 2 ATP nets, 2 NADH cytosoliques. C'est peu par rapport à la combustion complète, environ 30 ATP, mais c'est rapide et sans oxygène.</p>
+<p>Le NADH cytosolique doit être réoxydé en NAD, sinon la glycolyse s'arrête faute de NAD pour l'étape d'oxydation. En présence d'oxygène, des navettes transfèrent ses électrons dans la mitochondrie. Sans oxygène, ou si la mitochondrie est débordée, le pyruvate accepte les électrons et devient du <b>lactate</b>, par la lactate déshydrogénase, ce qui régénère le NAD et permet à la glycolyse de continuer, fermentation lactique. C'est ce qui se passe dans le muscle en effort intense, dans le globule rouge qui n'a pas de mitochondrie, dans une tumeur qui glycolyse beaucoup même avec oxygène, effet Warburg, et dans un tissu mal perfusé en choc, d'où l'acidose lactique.</p>
+<p>Le lactate n'est pas un déchet, il part dans le sang, le coeur et les fibres lentes le brûlent, le foie le retransforme en glucose, cycle de Cori, avec dépense d'ATP hépatique.</p>
+
+<h2>4. RÉGULATION DE LA GLYCOLYSE</h2>
+<p>Trois enzymes clés, irréversibles dans les conditions cellulaires, sont régulées : l'hexokinase, inhibée par son produit le glucose-6-phosphate, la PFK-1, la plus importante, et la pyruvate kinase.</p>
+<p>La <b>PFK-1</b> est activée par l'AMP, signe de manque d'énergie, et surtout par le fructose-2,6-bisphosphate, un régulateur très puissant fabriqué par une enzyme bifonctionnelle sous contrôle hormonal. Elle est inhibée par l'ATP, signe d'abondance, et par le citrate, signe que le cycle de Krebs est plein.</p>
+<p>Dans le foie, l'insuline, après un repas, favorise la fabrication du fructose-2,6-bisphosphate, donc active la glycolyse et la fabrication de graisses, et freine la néoglucogenèse. Le glucagon, en jeûne, fait l'inverse, il baisse le fructose-2,6-bisphosphate, freine la glycolyse hépatique et active la fabrication de glucose. C'est un interrupteur métabolique majeur, par phosphorylation et déphosphorylation de l'enzyme bifonctionnelle.</p>
+<p>Dans le muscle, la glycolyse est activée par l'effort, AMP, calcium, adrénaline, pour fournir vite de l'ATP.</p>
+
+<h2>5. LE GLYCOGÈNE - STOCKAGE ET MOBILISATION</h2>
+<p>Après un repas, l'excès de glucose est stocké en <b>glycogène</b>, surtout dans le foie, environ 100 grammes, pour maintenir la glycémie entre les repas pour tout le corps, et dans les muscles, environ 400 grammes, pour leur propre usage à l'effort, le muscle n'a pas l'enzyme pour libérer du glucose libre dans le sang.</p>
+<p>La <b>glycogénogenèse</b>, fabrication, ajoute des glucoses activés, UDP-glucose, sur une amorce de glycogénine, par la glycogène synthase, avec des ramifications par l'enzyme branchante, ce qui crée beaucoup d'extrémités libres pour une mobilisation rapide.</p>
+<p>La <b>glycogénolyse</b>, dégradation, coupe les glucoses un par un par la glycogène phosphorylase, en glucose-1-phosphate, transformé en glucose-6-phosphate. Dans le foie, la glucose-6-phosphatase enlève le phosphate, glucose libre part dans le sang. Dans le muscle, pas de cette enzyme, le glucose-6-phosphate entre directement dans la glycolyse musculaire.</p>
+<p>Régulation réciproque, pour ne pas fabriquer et dégrader en même temps en gaspillant de l'ATP. L'insuline active la glycogène synthase par déphosphorylation et inhibe la phosphorylase. Le glucagon dans le foie et l'adrénaline dans le foie et le muscle, par l'AMP cyclique et des cascades de kinases, activent la phosphorylase et inhibent la synthase, mobilisation rapide du glucose. Le calcium, libéré pendant la contraction musculaire, active aussi la phosphorylase musculaire, couplage entre contraction et fourniture d'énergie.</p>
+<p>Les <b>glycogénoses</b> sont des maladies génétiques par déficit d'une enzyme du glycogène. Maladie de Von Gierke, déficit en glucose-6-phosphatase hépatique : le foie ne peut pas libérer de glucose, hypoglycémie grave en jeûne, foie énorme plein de glycogène, acidose lactique. Maladie de McArdle, déficit en phosphorylase musculaire : intolérance à l'effort, crampes, douleurs, urines foncées par rhabdomyolyse, mais glycémie normale car le foie est normal. Maladie de Pompe, déficit en enzyme lysosomale qui dégrade le glycogène, accumulation dans le coeur et les muscles, forme infantile grave, traitement par enzyme de remplacement.</p>
+
+<h2>6. LA NÉOGLUCOGENÈSE - FABRIQUER DU GLUCOSE</h2>
+<p>En jeûne, quand le glycogène hépatique s'épuise en environ 24 heures, le foie, et un peu le rein, fabriquent du glucose nouveau à partir de molécules non glucidiques : lactate du muscle et du globule rouge, glycérol des graisses, et surtout acides aminés, alanine du muscle. C'est la <b>néoglucogenèse</b>, presque l'inverse de la glycolyse, mais avec 4 enzymes spécifiques pour contourner les étapes irréversibles, et avec dépense d'énergie, 6 ATP par glucose fabriqué, fournis par l'oxydation des graisses hépatiques.</p>
+<p>Elle est activée par le glucagon et le cortisol en jeûne et en stress, inhibée par l'insuline après un repas. L'alcool inhibe la néoglucogenèse, risque d'hypoglycémie grave en jeûne après avoir bu, surtout chez l'enfant et le diabétique.</p>
+<p>On ne peut pas fabriquer de glucose net à partir des acides gras pairs, l'acétyl-CoA ne peut pas redevenir du pyruvate chez l'homme. C'est pour ça qu'en jeûne prolongé, on doit dégrader des protéines musculaires pour fournir des acides aminés glucoformateurs, malgré l'adaptation par les corps cétoniques qui épargne les protéines.</p>
+
+<h2>7. LA VOIE DES PENTOSES PHOSPHATES</h2>
+<p>Une voie parallèle à la glycolyse, dans le cytosol, qui part du glucose-6-phosphate, ne fabrique pas d'ATP, mais fabrique 2 choses essentielles : du <b>NADPH</b>, pouvoir réducteur pour les synthèses, graisses, cholestérol, et pour la défense antioxydante, et du <b>ribose-5-phosphate</b>, pour fabriquer les nucléotides, ADN, ARN, ATP.</p>
+<p>Elle est très active dans le foie, le tissu adipeux, la glande mammaire en lactation, les globules rouges, les cellules qui se divisent vite.</p>
+<p>Dans le globule rouge, le NADPH sert à maintenir le glutathion sous forme réduite, qui neutralise les peroxydes et protège l'hémoglobine et la membrane de l'oxydation. Le déficit en glucose-6-phosphate déshydrogénase, première enzyme de cette voie, empêche de fabriquer assez de NADPH en cas de stress oxydant, médicaments, fèves, infection, l'hémoglobine s'oxyde, précipite, la membrane s'abîme, hémolyse aiguë, anémie, jaunisse, urines foncées. C'est une maladie liée à l'X, fréquente dans les régions de paludisme, protection relative contre le paludisme grave.</p>
+
+<h2>8. AUTRES SUCRES - FRUCTOSE ET GALACTOSE</h2>
+<p>Le <b>fructose</b> alimentaire est métabolisé surtout par le foie, par une voie qui contourne la PFK-1 régulée, donc il est transformé facilement en graisses si on en mange beaucoup, triglycérides, foie gras, résistance à l'insuline, quand il vient de boissons sucrées et de produits ultra-transformés en grande quantité, pas des fruits entiers avec leurs fibres. L'intolérance héréditaire au fructose, déficit en aldolase B, donne hypoglycémie et atteinte hépatique après ingestion de fructose, à ne pas confondre avec la malabsorption bénigne du fructose.</p>
+<p>Le <b>galactose</b> du lactose est transformé en glucose dans le foie. La galactosémie, déficit enzymatique, donne chez le nouveau-né nourri au lait, vomissements, jaunisse, foie malade, cataracte, infections graves, dépistage et régime sans galactose en urgence.</p>
+<p>L'<b>intolérance au lactose</b> de l'adulte est différente : la lactase intestinale diminue après l'enfance chez la majorité des humains, le lactose non coupé arrive dans le côlon, fermenté par les bactéries, gaz, ballonnements, diarrhée osmotique. Ce n'est pas une allergie au lait, les protéines du lait sont tolérées, les fromages affinés et yaourts contiennent peu de lactose et sont souvent tolérés, la lactase en comprimé peut aider.</p>
+
+<h2>9. EXAMENS</h2>
+<p><b>Glycémie à jeun et postprandiale, HbA1c, fructosamine.</b></p>
+<p><b>Lactates sanguins :</b> Élevés en choc, ischémie, effort intense, certains médicaments, déficit enzymatique.</p>
+<p><b>Tests de tolérance :</b> Hyperglycémie provoquée orale pour le diabète gestationnel, test respiratoire à l'hydrogène pour l'intolérance au lactose, l'hydrogène produit par les bactéries du côlon est expiré.</p>
+<p><b>Bilan génétique et enzymatique :</b> Pour les glycogénoses, galactosémie, déficit en G6PD, dosage d'activité enzymatique dans les globules rouges ou les leucocytes.</p>
+
+<h2>10. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un garçon de 14 ans se plaint depuis l'enfance de douleurs et crampes musculaires très fortes dès qu'il court vite ou monte des escaliers en courant, il doit s'arrêter, puis après quelques minutes de repos, il peut repartir plus lentement. Une fois, après un effort forcé, ses urines sont devenues brun rouge. Entre les crises, l'examen est normal, la glycémie est normale. Pendant un test d'effort de l'avant-bras, son lactate sanguin ne monte pas, alors qu'il monte normalement chez les témoins.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ?</p>
+<p>Q2 : Explique l'intolérance à l'effort, le second souffle, et les urines foncées.</p>
+<p>Q3 : Quel est le traitement et les conseils ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Maladie de McArdle, glycogénose de type 5, déficit en glycogène phosphorylase musculaire.</b> Le muscle ne peut pas dégrader son glycogène pour fournir du glucose-6-phosphate à la glycolyse pendant l'effort intense.</p>
+<p><b>R2 : Au début d'un effort intense, le muscle dépend de son glycogène et de la glycolyse anaérobie pour refaire vite l'ATP.</b> Sans phosphorylase, pas de glucose à partir du glycogène, pas de glycolyse, pas de lactate produit, d'où le test du lactate plat, l'ATP chute, les fibres se contractent en crampe douloureuse et peuvent se nécroser, rhabdomyolyse, myoglobine libérée, urines brun rouge, risque rénal. Après quelques minutes d'effort modéré, le débit sanguin musculaire augmente, le muscle reçoit du glucose et des acides gras du sang, fabriqués par le foie, il peut les brûler en aérobie, les douleurs diminuent, c'est le phénomène du second souffle, caractéristique.</p>
+<p><b>R3 : Pas de traitement curatif enzymatique, mais adaptation du mode de vie très efficace.</b> Éviter les efforts intenses, isométriques, sprint, soulever lourd, s'échauffer lentement pour bénéficier du second souffle, activité aérobie régulière modérée, marche, vélo, qui augmente les mitochondries et l'utilisation des graisses, alimentation équilibrée, parfois glucose avant l'effort prévu, hydratation. En cas de crampe, s'arrêter, ne pas forcer, risque de rhabdomyolyse grave. Surveillance des CPK, de la fonction rénale après les épisodes d'urines foncées. Conseil génétique, maladie autosomique récessive. Le pronostic est en général bon si on évite les efforts déclencheurs.</p>
+
+<h2>11. POINTS CLÉS À RETENIR</h2>
+<p>✅ Glucose sucre du sang, fructose fruits, galactose lait. Amidon et glycogène liaisons alpha digérables, cellulose liaisons bêta fibres non digérées.</p>
+<p>✅ Glycolyse cytosol sans oxygène, glucose en 2 pyruvates, bilan net 2 ATP et 2 NADH. Étape clé PFK-1, activée par AMP et fructose-2,6-bisphosphate, inhibée par ATP et citrate.</p>
+<p>✅ Sans oxygène, pyruvate en lactate pour régénérer le NAD. Lactate carburant recyclable, pas déchet. Globule rouge sans mitochondrie dépend de la glycolyse.</p>
+<p>✅ Glycogène foie pour la glycémie de tout le corps, muscle pour lui-même. Insuline stocke, glucagon et adrénaline mobilisent. Néoglucogenèse hépatique en jeûne, à partir de lactate, glycérol, acides aminés, pas des acides gras.</p>
+<p>✅ Voie des pentoses fabrique NADPH antioxydant et ribose. Déficit en G6PD égale hémolyse oxydante.</p>
+<p>✅ McArdle : phosphorylase musculaire absente, crampes à l'effort intense, second souffle, lactate qui ne monte pas, rhabdomyolyse.</p>
+
+<h2>12. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le bilan net en ATP de la glycolyse seule est : A) 2 ATP B) 8 ATP C) 30 ATP. Réponse : A</p>
+<p><b>Q2 :</b> L'enzyme clé régulée de la glycolyse est : A) Hexokinase B) Phosphofructokinase-1 C) Lactate déshydrogénase. Réponse : B</p>
+<p><b>Q3 :</b> Le muscle ne peut pas libérer de glucose dans le sang car il lui manque : A) La phosphorylase B) La glucose-6-phosphatase C) La PFK-1. Réponse : B</p>
+<p><b>Q4 :</b> La voie des pentoses fabrique surtout : A) ATP B) NADPH et ribose C) Lactate. Réponse : B</p>
+<p><b>Q5 :</b> La cellulose n'est pas digérée car ses liaisons sont : A) Alpha B) Bêta C) Peptidiques. Réponse : B</p>
+</div>
 </div>
 
 
