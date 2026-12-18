@@ -1685,6 +1685,94 @@ return (
 <p><b>Q4 :</b> L'appendice se trouve : A) En haut à gauche B) En bas à droite C) Au centre. Réponse : B</p>
 <p><b>Q5 :</b> Le gros intestin sert surtout à : A) Digérer les protéines B) Absorber l'eau C) Fabriquer l'insuline. Réponse : B</p>
 </div>
+ {/* ============ ANATOMIE MODULE 9 : LE SYSTEME URINAIRE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>💧 ANATOMIE - MODULE 9 : LE SYSTEME URINAIRE</h1>
+<p style={{ textAlign: "center" }}>Module : Anatomie | Niveau : 1ère Année | Durée : 50 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Citer les organes urinaires : reins, uretères, vessie, urètre</p>
+<p>2. Décrire un néphron et expliquer filtration, réabsorption et sécrétion</p>
+<p>3. Expliquer comment le rein régule l'eau, les sels, l'acidité et la tension artérielle</p>
+<p>4. Décrire la miction et son contrôle volontaire et involontaire</p>
+<p>5. Expliquer les hormones du rein : érythropoïétine, rénine, vitamine D active</p>
+<p>6. Répondre à un cas clinique de colique néphrétique et d'infection urinaire</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Chaque jour, nos cellules produisent des déchets, surtout l'urée, qui vient de la destruction des protéines. Si ces déchets restent dans le sang, ils empoisonnent le corps. En même temps, on boit, on mange du sel, on transpire, on perd de l'eau, et pourtant la composition du sang reste presque parfaitement stable. C'est le travail des reins.</p>
+<p>Les reins filtrent environ 180 litres de sang par jour, presque tout le sang du corps, des dizaines de fois, et ils n'en gardent que 1 litre et demi d'urine. Ils récupèrent presque toute l'eau, le glucose, les sels utiles, et ils jettent les déchets. Ils commandent aussi la tension artérielle, la fabrication des globules rouges, et l'équilibre du calcium. Dans ce cours, on va comprendre cette station d'épuration intelligente.</p>
+
+<h2>1. LES ORGANES DU SYSTÈME URINAIRE</h2>
+<p><b>Les Reins :</b> Il y en a 2, en forme de haricot, de la taille d'un poing, dans le dos, de chaque côté de la colonne vertébrale, sous les dernières côtes. Le rein droit est un peu plus bas que le gauche, car le foie prend de la place à droite. On peut vivre avec un seul rein, l'autre grossit pour compenser, c'est pour ça qu'on peut donner un rein.</p>
+<p>Si on coupe un rein en deux, on voit 2 zones. Le <b>cortex</b>, dehors, où se fait la filtration. La <b>médulla</b>, dedans, en forme de pyramides, où l'urine se concentre. Au centre, le <b>bassinet</b>, un entonnoir qui recueille l'urine et la verse dans l'uretère.</p>
+<p><b>Les Uretères :</b> Ce sont 2 tubes musculaires d'environ 25 centimètres, qui descendent des reins à la vessie. Ils poussent l'urine par péristaltisme, par petites vagues, goutte après goutte. Ils ont 3 endroits étroits où un calcul peut se coincer.</p>
+<p><b>La Vessie :</b> C'est une poche musculaire dans le bassin, derrière le pubis. Elle stocke l'urine entre les mictions. Elle peut contenir environ 400 à 500 millilitres avant qu'on ait très envie. Sa paroi contient un muscle, le détrusor, qui se contracte pour vider.</p>
+<p><b>L'Urètre :</b> C'est le tube de sortie, de la vessie vers l'extérieur. Chez la femme, il est court, environ 4 centimètres, donc les bactéries remontent facilement, les infections urinaires sont fréquentes. Chez l'homme, il est long, environ 20 centimètres, il traverse la prostate puis le pénis, et il sert aussi au passage du sperme.</p>
+
+<h2>2. LE NÉPHRON - L'UNITÉ DE FILTRATION</h2>
+<p>Chaque rein contient environ 1 million de <b>néphrons</b>, des unités microscopiques qui fabriquent l'urine. Un néphron, c'est un filtre suivi d'un long tube qui récupère ce qui est utile.</p>
+<p><b>Le Glomérule :</b> C'est une pelote de capillaires sanguins, entourée d'une capsule, la capsule de Bowman. Le sang arrive sous pression par une artériole, l'eau et les petites molécules traversent la paroi du filtre et passent dans la capsule, c'est la <b>filtration</b>. Les grosses molécules restent dans le sang : les globules rouges, les globules blancs, les protéines comme l'albumine. Si on trouve du sang ou des protéines dans l'urine, c'est que le filtre est abîmé.</p>
+<p>On filtre environ 180 litres par jour de ce liquide, l'urine primitive. Si on perdait tout ça, on mourrait en quelques heures. Donc le tube du néphron va presque tout récupérer.</p>
+<p><b>Le Tube Contourné Proximal :</b> Juste après le filtre, il réabsorbe la majorité : environ deux tiers de l'eau et du sel, tout le glucose, tous les acides aminés, en les remettant dans le sang. Si le glucose est trop élevé dans le sang, comme dans le diabète non contrôlé, le tube est dépassé, le glucose passe dans l'urine, et il entraîne de l'eau, on urine beaucoup et on a très soif.</p>
+<p><b>L'Anse de Henle :</b> C'est une boucle qui descend dans la médulla puis remonte. Elle crée une concentration élevée de sel dans la médulla, qui permettra plus loin de concentrer l'urine et d'économiser l'eau. C'est là qu'agissent certains diurétiques, des médicaments qui font uriner pour traiter l'hypertension et l'insuffisance cardiaque.</p>
+<p><b>Le Tube Contourné Distal et le Tube Collecteur :</b> C'est le réglage fin, sous contrôle des hormones. On ajuste le sodium, le potassium, l'eau, l'acidité, selon les besoins du corps. L'urine finale, environ 1 litre et demi par jour, part dans le bassinet.</p>
+<p>Donc le néphron fait 3 choses : <b>filtration</b> au glomérule, <b>réabsorption</b> de ce qui est utile dans le tube, et <b>sécrétion</b> de certains déchets et médicaments du sang vers le tube, pour les éliminer plus vite.</p>
+
+<h2>3. CE QUE LE REIN RÉGULE</h2>
+<p><b>L'Eau :</b> Quand on manque d'eau, quand on a soif, quand le sang est concentré, l'hypophyse libère une hormone, l'ADH, hormone antidiurétique. Elle dit au tube collecteur de réabsorber plus d'eau, l'urine devient petite en volume et foncée, concentrée. Quand on boit beaucoup, l'ADH baisse, on réabsorbe moins d'eau, l'urine devient abondante et claire. L'alcool bloque l'ADH, c'est pour ça qu'on urine beaucoup quand on boit de l'alcool, et qu'on est déshydraté le lendemain.</p>
+<p><b>Les Sels, surtout le Sodium et le Potassium :</b> Le sodium commande le volume d'eau dans le corps et la tension artérielle. Une hormone des glandes surrénales, l'aldostérone, dit au rein de garder le sodium, et donc l'eau, et de jeter le potassium. Le potassium est très important pour le coeur : trop ou trop peu, et le coeur peut battre de façon dangereuse. Le rein est le principal régulateur du potassium.</p>
+<p><b>L'Acidité :</b> Le corps produit des acides en permanence. Le rein les élimine dans l'urine et récupère les bicarbonates, qui sont alcalins, pour garder le pH du sang stable, autour de 7,4. Si le rein ne fonctionne plus, le sang devient acide.</p>
+<p><b>La Tension Artérielle :</b> Quand la tension baisse ou quand le rein reçoit moins de sang, il libère une enzyme, la <b>rénine</b>, qui déclenche une cascade, le système rénine-angiotensine-aldostérone, qui resserre les vaisseaux et fait garder le sel et l'eau, donc la tension remonte. Beaucoup de médicaments contre l'hypertension bloquent ce système.</p>
+<p><b>Les Globules Rouges :</b> Quand le rein détecte un manque d'oxygène, il libère l'<b>érythropoïétine</b>, l'EPO, qui dit à la moelle osseuse de fabriquer plus de globules rouges. Dans l'insuffisance rénale, on manque d'EPO, donc on devient anémique.</p>
+<p><b>Le Calcium et les Os :</b> Le rein active la vitamine D, qui permet d'absorber le calcium dans l'intestin. Sans rein, les os deviennent fragiles.</p>
+
+<h2>4. L'URINE NORMALE ET LA MICTION</h2>
+<p>L'urine normale est jaune clair, transparente, sans sang, sans protéines, sans glucose, sans bactéries. Elle contient de l'eau, de l'urée, des sels, de la créatinine, un déchet des muscles qu'on dose dans le sang pour évaluer le fonctionnement du rein. Quand la créatinine monte dans le sang, c'est que le rein filtre mal.</p>
+<p>La <b>miction</b>, c'est l'action d'uriner. Quand la vessie se remplit, des récepteurs d'étirement envoient un signal à la moelle épinière. Chez le bébé, le réflexe se déclenche tout seul, la vessie se contracte. Chez l'adulte, le cerveau peut inhiber ce réflexe jusqu'au moment approprié, c'est le contrôle volontaire, appris dans l'enfance. Quand on décide d'uriner, le cerveau lève l'inhibition, le détrusor se contracte, les sphincters se relâchent, l'urine sort.</p>
+<p>Chez l'homme âgé, la prostate grossit et comprime l'urètre, le jet devient faible, on se lève la nuit, on a du mal à vider complètement. C'est l'hypertrophie bénigne de la prostate.</p>
+
+<h2>5. SIGNES CLINIQUES - QUAND LE SYSTÈME URINAIRE EST MALADE</h2>
+<p><b>L'Infection Urinaire, Cystite :</b> Bactéries, souvent Escherichia coli de l'intestin, qui remontent par l'urètre dans la vessie. Brûlures en urinant, envies fréquentes pour de petites quantités, urines troubles, parfois sang. Très fréquente chez la femme, car l'urètre est court. Traitement : antibiotiques, boire beaucoup d'eau.</p>
+<p><b>La Pyélonéphrite :</b> L'infection remonte jusqu'au rein. Fièvre élevée, frissons, douleur dans le dos, sur le côté, nausées, plus les signes de cystite. Plus grave, antibiotiques, parfois hospitalisation.</p>
+<p><b>La Colique Néphrétique :</b> Un calcul, une pierre formée de cristaux, souvent de calcium, se coince dans l'uretère et bloque l'urine. Douleur brutale, atroce, dans le dos, qui descend vers l'aine, on ne trouve aucune position qui soulage, on est agité, nausées, parfois sang dans l'urine. Traitement : anti-douleurs puissants, anti-inflammatoires, boire, et le calcul finit souvent par passer tout seul s'il est petit. S'il est gros ou s'il y a infection et fièvre, urgence, il faut déboucher.</p>
+<p><b>L'Insuffisance Rénale Aiguë :</b> Le rein s'arrête brutalement en quelques jours, par déshydratation, chute de tension, médicament toxique, ou blocage des uretères. On urine très peu ou plus du tout, les déchets s'accumulent, le potassium monte, danger pour le coeur. Souvent réversible si on traite vite la cause.</p>
+<p><b>L'Insuffisance Rénale Chronique :</b> Le rein se détruit lentement, sur des années, surtout par le diabète et l'hypertension. Au début, aucun symptôme. Puis fatigue, nausées, démangeaisons, essoufflement, anémie, jambes gonflées. Au stade final, il faut une dialyse, une machine qui filtre le sang à la place du rein, plusieurs fois par semaine, ou une greffe de rein.</p>
+<p><b>Le Syndrome Néphrotique :</b> Le filtre glomérulaire est abîmé et laisse passer les protéines en grande quantité dans l'urine. On perd l'albumine, l'eau sort des vaisseaux, le corps gonfle, oedèmes, surtout le matin aux paupières.</p>
+
+<h2>6. EXAMENS DU SYSTÈME URINAIRE</h2>
+<p><b>L'Analyse d'Urine :</b> Bandelette qui cherche sang, protéines, glucose, leucocytes, nitrites pour l'infection. Examen cytobactériologique des urines, ECBU, pour identifier la bactérie et l'antibiotique efficace.</p>
+<p><b>Le Bilan Sanguin :</b> Créatinine et urée, qui montent quand le rein filtre mal. On calcule le débit de filtration glomérulaire. Potassium, sodium, calcium, bicarbonates.</p>
+<p><b>L'Échographie Rénale et Vésicale :</b> Taille des reins, dilatation si blocage, calculs, résidu après miction. Sans radiation, examen de base.</p>
+<p><b>Le Scanner :</b> Très précis pour les calculs, même petits, dans la colique néphrétique.</p>
+<p><b>La Biopsie Rénale :</b> On prélève un petit morceau de rein avec une aiguille, pour voir au microscope la maladie du glomérule.</p>
+
+<h2>7. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Leila, 32 ans, se réveille à 3 heures du matin avec une douleur brutale, très forte, dans le dos à droite, qui descend vers l'aine droite. Elle est agitée, elle ne trouve pas de position, elle a des nausées, elle a vomi une fois. Elle urine, l'urine est rosée. Elle n'a pas de fièvre. Elle a déjà eu un calcul il y a 2 ans.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ?</p>
+<p>Q2 : Où est probablement coincé le calcul, et pourquoi l'urine est-elle rosée ?</p>
+<p>Q3 : Quel est le traitement immédiat, et quel signe rendrait la situation urgente ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Colique néphrétique droite.</b> Pourquoi ? Douleur brutale, intense, lombaire irradiant vers l'aine, agitation sans position antalgique, nausées, sang dans l'urine, antécédent de calcul, pas de fièvre.</p>
+<p><b>R2 : Dans l'uretère droit, probablement à un de ses rétrécissements.</b> Le calcul bloque l'urine, le rein se met sous pression, l'uretère se contracte fort pour essayer de le pousser, d'où la douleur atroce. L'urine est rosée car le calcul, rugueux, blesse la paroi de l'uretère et fait saigner un peu, c'est l'hématurie.</p>
+<p><b>R3 : Anti-douleurs, anti-inflammatoires si pas de contre-indication, anti-nauséeux, boire normalement sans forcer, filtrer les urines pour récupérer le calcul et l'analyser, bilan sanguin, scanner sans injection pour voir la taille et la position du calcul.</b> Le signe d'urgence serait la fièvre avec frissons : cela voudrait dire que l'urine bloquée est infectée, pyélonéphrite obstructive, risque de septicémie, il faut déboucher en urgence par une sonde. Autre urgence : si elle n'urine plus du tout, ou si la douleur ne passe pas malgré le traitement.</p>
+
+<h2>8. POINTS CLÉS À RETENIR</h2>
+<p>✅ Reins, uretères, vessie, urètre. Urètre court chez la femme, donc infections fréquentes. Long chez l'homme, traverse la prostate.</p>
+<p>✅ Néphron : glomérule qui filtre 180 litres par jour, tube qui réabsorbe presque tout, urine finale 1 litre et demi. Sang ou protéines dans l'urine : filtre abîmé.</p>
+<p>✅ ADH garde l'eau, urine concentrée. Aldostérone garde le sodium. Rénine augmente la tension. EPO fabrique les globules rouges. Vitamine D activée par le rein.</p>
+<p>✅ Créatinine qui monte dans le sang : le rein filtre mal. Diabète et hypertension : causes principales d'insuffisance rénale chronique.</p>
+<p>✅ Cystite : brûlures, envies fréquentes, pas de fièvre. Pyélonéphrite : fièvre, douleur du dos, infection du rein. Colique néphrétique : douleur atroce du dos vers l'aine, agitation, sang dans l'urine.</p>
+<p>✅ Colique néphrétique avec fièvre : urgence, urine bloquée et infectée.</p>
+
+<h2>9. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'unité de filtration du rein est : A) L'alvéole B) Le néphron C) Le villus. Réponse : B</p>
+<p><b>Q2 :</b> Le rein filtre environ par jour : A) 2 litres B) 20 litres C) 180 litres. Réponse : C</p>
+<p><b>Q3 :</b> L'hormone qui fait garder l'eau est : A) L'insuline B) L'ADH C) L'EPO. Réponse : B</p>
+<p><b>Q4 :</b> L'EPO sert à fabriquer : A) Les globules rouges B) La bile C) L'urine. Réponse : A</p>
+<p><b>Q5 :</b> Une douleur atroce du dos vers l'aine avec agitation évoque : A) Une cystite B) Une colique néphrétique C) Une appendicite. Réponse : B</p>
+</div> 
 </div>
 
 
