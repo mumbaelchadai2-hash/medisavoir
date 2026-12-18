@@ -1406,6 +1406,101 @@ return (
 <p><b>Q4 :</b> L'équilibre et la coordination sont assurés par : A) Le cervelet B) Le thalamus C) La moelle. Réponse : A</p>
 <p><b>Q5 :</b> Un AVC à gauche paralyse : A) Le côté gauche B) Le côté droit C) Les deux côtés. Réponse : B</p>
 </div>
+  {/* ============ ANATOMIE MODULE 6 : LE SYSTEME CARDIOVASCULAIRE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>❤️ ANATOMIE - MODULE 6 : LE SYSTEME CARDIOVASCULAIRE</h1>
+<p style={{ textAlign: "center" }}>Module : Anatomie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire le coeur : 4 cavités, 4 valves, paroi, péricarde</p>
+<p>2. Expliquer la circulation du sang : petite circulation et grande circulation</p>
+<p>3. Différencier artères, veines et capillaires</p>
+<p>4. Expliquer le cycle cardiaque, la systole et la diastole, et les bruits du coeur</p>
+<p>5. Citer les artères coronaires et expliquer l'infarctus du myocarde</p>
+<p>6. Répondre à un cas clinique d'infarctus</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le coeur est une pompe musculaire de la taille d'un poing, qui bat environ 100 000 fois par jour, 3 milliards de fois dans une vie, sans jamais s'arrêter pour se reposer. À chaque battement, il envoie du sang dans tout le corps, par un réseau de vaisseaux qui, mis bout à bout, ferait plus de 100 000 kilomètres.</p>
+<p>Ce sang apporte l'oxygène et les nutriments à chaque cellule, et il repart avec les déchets, comme le dioxyde de carbone. Sans circulation, les cellules meurent en quelques minutes, surtout celles du cerveau et du coeur lui-même. Dans ce cours, on va suivre le trajet d'une goutte de sang dans tout le corps.</p>
+
+<h2>1. LE COEUR - POSITION ET STRUCTURE</h2>
+<p>Le coeur est dans le thorax, entre les 2 poumons, derrière le sternum, un peu décalé vers la gauche. C'est pour ça qu'on sent ses battements à gauche. Sa pointe, l'apex, est en bas, à gauche. Sa base, d'où partent les gros vaisseaux, est en haut.</p>
+<p>Il est entouré d'une poche protectrice, le <b>péricarde</b>, avec un peu de liquide dedans pour glisser sans frotter. Quand le péricarde s'enflamme, c'est la péricardite, douleur thoracique qui augmente quand on respire et quand on est allongé.</p>
+<p>La paroi du coeur a 3 couches. L'<b>endocarde</b>, dedans, lisse, en contact avec le sang. Le <b>myocarde</b>, au milieu, c'est le muscle cardiaque, épais, surtout à gauche. L'<b>épicarde</b>, dehors.</p>
+
+<h2>2. LES 4 CAVITÉS ET LES 4 VALVES</h2>
+<p>Le coeur est divisé en 2 côtés par une cloison, le septum. Le côté droit reçoit le sang pauvre en oxygène et l'envoie aux poumons. Le côté gauche reçoit le sang riche en oxygène des poumons et l'envoie à tout le corps. Les 2 côtés ne communiquent pas normalement.</p>
+<p>Chaque côté a 2 cavités. En haut, les <b>oreillettes</b>, ou atriums, qui reçoivent le sang. En bas, les <b>ventricules</b>, qui éjectent le sang avec force. Le ventricule gauche a une paroi beaucoup plus épaisse que le ventricule droit, car il doit pousser le sang dans tout le corps, contre une forte pression, alors que le ventricule droit ne pousse que jusqu'aux poumons, tout près.</p>
+<p>Entre les cavités, il y a des <b>valves</b>, des portes à sens unique qui empêchent le sang de revenir en arrière.</p>
+<p>Entre l'oreillette droite et le ventricule droit : la valve <b>tricuspide</b>. Entre le ventricule droit et l'artère pulmonaire : la valve <b>pulmonaire</b>. Entre l'oreillette gauche et le ventricule gauche : la valve <b>mitrale</b>. Entre le ventricule gauche et l'aorte : la valve <b>aortique</b>.</p>
+<p>Quand les valves se ferment, elles font les bruits du coeur qu'on entend au stéthoscope : boum, tac, boum, tac. Le premier bruit, c'est la fermeture des valves tricuspide et mitrale. Le deuxième bruit, c'est la fermeture des valves pulmonaire et aortique. Si une valve fuit ou est rétrécie, on entend un souffle.</p>
+
+<h2>3. LA CIRCULATION DU SANG - LE TRAJET COMPLET</h2>
+<p>Suivons une goutte de sang qui revient du corps, pauvre en oxygène, bleue sur les schémas.</p>
+<p>Elle arrive dans l'<b>oreillette droite</b> par les veines caves, supérieure et inférieure. Elle passe par la valve tricuspide dans le <b>ventricule droit</b>. Le ventricule droit se contracte, elle passe par la valve pulmonaire dans l'<b>artère pulmonaire</b>, qui va aux poumons. C'est la seule artère du corps qui transporte du sang pauvre en oxygène.</p>
+<p>Dans les poumons, au niveau des alvéoles, le sang lâche le dioxyde de carbone et prend l'oxygène. Il devient rouge vif.</p>
+<p>Il revient par les <b>veines pulmonaires</b> dans l'<b>oreillette gauche</b>. Ce sont les seules veines du corps qui transportent du sang riche en oxygène. Il passe par la valve mitrale dans le <b>ventricule gauche</b>. Le ventricule gauche se contracte très fort, le sang passe par la valve aortique dans l'<b>aorte</b>, la plus grosse artère du corps, et de là, dans toutes les artères vers tous les organes.</p>
+<p>On distingue donc 2 circulations en série. La <b>petite circulation</b>, ou circulation pulmonaire : coeur droit, poumons, coeur gauche. Son rôle : oxygéner le sang. La <b>grande circulation</b>, ou circulation systémique : coeur gauche, tout le corps, coeur droit. Son rôle : nourrir les cellules et ramasser les déchets.</p>
+
+<h2>4. LES VAISSEAUX SANGUINS</h2>
+<p><b>Les Artères :</b> Elles partent du coeur et emmènent le sang vers les organes. Leur paroi est épaisse, élastique, musculaire, pour résister à la pression des battements. On sent le pouls sur les artères : au poignet, l'artère radiale, au cou, l'artère carotide, à l'aine, l'artère fémorale. Si une artère est coupée, le sang jaillit en jets, au rythme du coeur, c'est une hémorragie grave.</p>
+<p><b>Les Veines :</b> Elles ramènent le sang des organes vers le coeur. Leur paroi est plus fine, la pression y est basse. Dans les jambes, elles ont des valves qui empêchent le sang de redescendre sous l'effet de la gravité, et les muscles du mollet, en se contractant quand on marche, les compriment et poussent le sang vers le haut. Quand les valves fonctionnent mal, ce sont les varices. Quand un caillot se forme dans une veine profonde de la jambe, c'est une phlébite, ou thrombose veineuse profonde, qui peut partir aux poumons et faire une embolie pulmonaire.</p>
+<p><b>Les Capillaires :</b> Ce sont les plus petits vaisseaux, plus fins qu'un cheveu, avec une paroi d'une seule couche de cellules. C'est là que se font les échanges : l'oxygène et les nutriments sortent vers les cellules, les déchets entrent dans le sang. Il y en a des milliards, dans tous les tissus.</p>
+<p>Les grandes artères à connaître : l'aorte, qui donne les carotides vers le cerveau, les artères des bras, puis qui descend et donne les artères des reins, de l'intestin, puis se divise en artères iliaques vers les jambes. Les grandes veines : les veines caves vers le coeur, la veine porte qui amène le sang de l'intestin au foie.</p>
+
+<h2>5. LE CYCLE CARDIAQUE ET L'ACTIVITÉ ÉLECTRIQUE</h2>
+<p>Le coeur ne se contracte pas au hasard. Il a son propre système électrique. Le signal part d'un petit groupe de cellules dans l'oreillette droite, le <b>noeud sinusal</b>, le pacemaker naturel. Il se propage aux oreillettes, qui se contractent, puis il est retardé un instant au <b>noeud auriculo-ventriculaire</b>, pour laisser le temps aux ventricules de se remplir, puis il descend très vite dans les ventricules, qui se contractent ensemble.</p>
+<p>C'est cette activité électrique qu'on enregistre sur l'<b>électrocardiogramme, ECG</b>. L'onde P, c'est la contraction des oreillettes. Le complexe QRS, c'est la contraction des ventricules. L'onde T, c'est leur relâchement.</p>
+<p>Le cycle cardiaque a 2 temps. La <b>systole</b> : les ventricules se contractent et éjectent le sang. La <b>diastole</b> : les ventricules se relâchent et se remplissent. La tension artérielle, c'est la pression du sang dans les artères. On la donne en 2 chiffres, par exemple 12 sur 8. Le 12, c'est la systolique, pendant la contraction. Le 8, c'est la diastolique, pendant le relâchement.</p>
+<p>Au repos, le coeur bat environ 60 à 80 fois par minute, et éjecte environ 70 millilitres à chaque battement, soit environ 5 litres par minute, tout le volume de sang du corps chaque minute. À l'effort, il peut monter à 180 battements et éjecter 25 litres par minute.</p>
+
+<h2>6. LES ARTÈRES CORONAIRES</h2>
+<p>Le coeur, lui aussi, a besoin d'oxygène pour son muscle. Il ne le prend pas dans le sang qui passe dans ses cavités. Il a ses propres artères, les <b>artères coronaires</b>, qui courent à sa surface comme une couronne, d'où leur nom. Il y en a 2 principales, la coronaire gauche et la coronaire droite, qui se divisent en branches.</p>
+<p>Avec l'âge, le tabac, le diabète, l'hypertension, le cholestérol, des plaques de graisse se déposent dans ces artères, c'est l'<b>athérosclérose</b>. L'artère se rétrécit. À l'effort, le coeur demande plus d'oxygène, mais l'artère rétrécie ne peut pas en fournir assez, ça fait une douleur dans la poitrine à l'effort qui passe au repos, c'est l'<b>angine de poitrine</b>.</p>
+<p>Si la plaque se rompt et qu'un caillot bouche complètement l'artère, une partie du muscle cardiaque ne reçoit plus d'oxygène et meurt, c'est l'<b>infarctus du myocarde</b>, la crise cardiaque. Douleur très forte dans la poitrine, qui serre, qui irradie dans le bras gauche, la mâchoire, avec sueurs, nausées, essoufflement, qui ne passe pas au repos. Urgence absolue.</p>
+
+<h2>7. SIGNES CLINIQUES - QUAND LE COEUR EST MALADE</h2>
+<p><b>L'Infarctus du Myocarde :</b> Douleur thoracique brutale, intense, en étau, irradiant au bras gauche et à la mâchoire, sueurs froides, angoisse. Urgence, appeler les secours, ECG, troponine dans le sang, déboucher l'artère le plus vite possible.</p>
+<p><b>L'Insuffisance Cardiaque :</b> Le coeur est trop faible pour pomper assez. Essoufflement à l'effort puis au repos, jambes gonflées, fatigue, impossibilité de dormir à plat, on doit mettre plusieurs oreillers.</p>
+<p><b>Les Troubles du Rythme :</b> Le coeur bat trop vite, trop lentement, ou irrégulièrement. Palpitations, malaise, perte de connaissance. La fibrillation auriculaire est le plus fréquent, le coeur bat irrégulièrement, et des caillots peuvent se former et partir au cerveau, faire un AVC.</p>
+<p><b>L'Hypertension Artérielle :</b> Tension trop élevée de façon durable. Le plus souvent sans symptôme, c'est le tueur silencieux. Elle abîme le coeur, le cerveau, les reins, les yeux. On la dépiste en mesurant la tension.</p>
+<p><b>Les Valvulopathies :</b> Une valve est rétrécie ou fuit. Souffle au stéthoscope, essoufflement, fatigue. Souvent après un rhumatisme articulaire aigu dans l'enfance, ou par usure avec l'âge.</p>
+
+<h2>8. EXAMENS DU COEUR ET DES VAISSEAUX</h2>
+<p><b>L'Examen Clinique :</b> Pouls, tension artérielle, auscultation au stéthoscope pour les bruits et les souffles, recherche d'oedèmes aux jambes, couleur de la peau.</p>
+<p><b>L'ECG :</b> Enregistrement électrique, pour le rythme, l'infarctus, l'hypertrophie.</p>
+<p><b>Le Bilan Sanguin :</b> Troponine, qui augmente quand le muscle cardiaque meurt, dans l'infarctus. Cholestérol, glycémie.</p>
+<p><b>L'Échographie Cardiaque :</b> Ultrasons, on voit le coeur battre en direct, les cavités, les valves, la force de contraction.</p>
+<p><b>La Coronarographie :</b> On injecte un produit de contraste dans les artères coronaires pour voir les rétrécissements, et on peut poser un stent, un petit ressort qui maintient l'artère ouverte.</p>
+<p><b>Le Doppler :</b> Pour les veines et les artères des jambes, chercher une phlébite ou une artère bouchée.</p>
+
+<h2>9. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Monsieur Trabelsi, 58 ans, fumeur, diabétique, hypertendu, ressent brutalement, au repos, une douleur très forte au milieu de la poitrine, comme un étau qui serre, qui descend dans le bras gauche et monte dans la mâchoire. Il est pâle, en sueurs froides, essoufflé, nauséeux. La douleur dure depuis 30 minutes et ne passe pas. L'ECG montre un sus-décalage du segment ST.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ?</p>
+<p>Q2 : Quelle structure anatomique est bouchée ?</p>
+<p>Q3 : Que faut-il faire en urgence, et pourquoi chaque minute compte ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Infarctus du myocarde.</b> Pourquoi ? Douleur thoracique brutale, intense, en étau, irradiant au bras gauche et à la mâchoire, sueurs, nausées, chez un homme avec des facteurs de risque cardiovasculaire, et ECG typique.</p>
+<p><b>R2 : Une artère coronaire, bouchée par un caillot sur une plaque d'athérosclérose.</b> La partie du myocarde qu'elle nourrit ne reçoit plus d'oxygène.</p>
+<p><b>R3 : Appeler les secours immédiatement, ne pas conduire soi-même, aspirine si pas d'allergie, ECG, puis déboucher l'artère le plus vite possible, par coronarographie avec stent, ou par médicament thrombolytique.</b> Pourquoi vite ? Parce que le muscle cardiaque meurt progressivement sans oxygène. Plus on débouche tôt, plus on sauve de muscle, plus on évite l'insuffisance cardiaque et la mort subite par trouble du rythme. Le temps, c'est du muscle.</p>
+
+<h2>10. POINTS CLÉS À RETENIR</h2>
+<p>✅ Coeur : 4 cavités, oreillettes en haut, ventricules en bas, 4 valves à sens unique. Ventricule gauche le plus épais.</p>
+<p>✅ Petite circulation : coeur droit, poumons, coeur gauche. Grande circulation : coeur gauche, corps, coeur droit.</p>
+<p>✅ Artères partent du coeur, paroi épaisse, pouls. Veines reviennent au coeur, paroi fine, valves dans les jambes. Capillaires : échanges.</p>
+<p>✅ Exception : artère pulmonaire pauvre en oxygène, veines pulmonaires riches en oxygène.</p>
+<p>✅ Systole contraction, diastole relâchement. Tension 12 sur 8 : systolique sur diastolique. Noeud sinusal : pacemaker naturel.</p>
+<p>✅ Infarctus : artère coronaire bouchée, douleur en étau irradiant au bras gauche, urgence absolue.</p>
+
+<h2>11. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le ventricule le plus épais est : A) Le droit B) Le gauche C) Ils sont égaux. Réponse : B</p>
+<p><b>Q2 :</b> La valve entre oreillette gauche et ventricule gauche est : A) Tricuspide B) Mitrale C) Aortique. Réponse : B</p>
+<p><b>Q3 :</b> L'artère qui transporte du sang pauvre en oxygène est : A) L'aorte B) La carotide C) L'artère pulmonaire. Réponse : C</p>
+<p><b>Q4 :</b> Le pacemaker naturel du coeur est : A) Le noeud sinusal B) Le cervelet C) La valve mitrale. Réponse : A</p>
+<p><b>Q5 :</b> L'infarctus est dû à : A) Une veine bouchée B) Une artère coronaire bouchée C) Une valve qui fuit. Réponse : B</p>
+</div>
 </div>
 
 
