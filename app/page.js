@@ -2825,6 +2825,97 @@ return (
 <p><b>Q4 :</b> La vitamine B12 a besoin pour être absorbée : A) De la bile B) Du facteur intrinsèque gastrique C) De la lactase. Réponse : B</p>
 <p><b>Q5 :</b> Le cerveau consomme surtout : A) Des acides gras B) Du glucose C) Des protéines. Réponse : B</p>
 </div>
+ {/* ============ PHYSIOLOGIE MODULE 7 : MUSCLE ET EXERCICE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>💪 PHYSIOLOGIE - MODULE 7 : MUSCLE ET EXERCICE</h1>
+<p style={{ textAlign: "center" }}>Module : Physiologie | Niveau : 1ère Année | Durée : 50 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer le couplage excitation contraction dans le muscle squelettique</p>
+<p>2. Différencier fibres lentes et rapides, métabolisme aérobie et anaérobie</p>
+<p>3. Expliquer la fatigue musculaire, les courbatures et l'entraînement</p>
+<p>4. Expliquer les adaptations cardiovasculaires et respiratoires à l'effort</p>
+<p>5. Expliquer la thermorégulation à l'effort et les dangers de la chaleur</p>
+<p>6. Répondre à un cas clinique de rhabdomyolyse et de coup de chaleur</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le muscle squelettique représente environ 40 pour cent du poids du corps. Au repos, il consomme peu. À l'effort intense, il peut consommer 50 fois plus d'oxygène, produire une quantité énorme de chaleur, d'acide, de dioxyde de carbone, et tout le corps doit s'adapter en quelques secondes : coeur, vaisseaux, poumons, hormones, température.</p>
+<p>Comprendre la physiologie de l'exercice, c'est comprendre pourquoi on est essoufflé, pourquoi le coeur bat vite, pourquoi on transpire, pourquoi on a des courbatures, et pourquoi l'entraînement régulier protège contre le diabète, l'hypertension, l'ostéoporose, la dépression. L'inactivité, au contraire, est un facteur de risque majeur, au même titre que le tabac.</p>
+
+<h2>1. LE COUPLAGE EXCITATION CONTRACTION</h2>
+<p>Le motoneurone libère l'acétylcholine à la jonction neuromusculaire, la fibre musculaire se dépolarise, le potentiel d'action se propage à la surface et descend dans des invaginations, les tubules T, jusqu'au coeur de la fibre.</p>
+<p>Cela ouvre des canaux calcium du réticulum sarcoplasmique, le réservoir de calcium de la cellule musculaire. Le calcium envahit le cytoplasme, se fixe sur la troponine, qui déplace la tropomyosine, qui démasque les sites de fixation de l'actine. Les têtes de myosine, chargées d'ATP, s'accrochent à l'actine, basculent en tirant, libèrent l'ADP et le phosphate, puis une nouvelle molécule d'ATP se fixe et les détache, et le cycle recommence, des centaines de fois par seconde, tant que le calcium et l'ATP sont présents. Les filaments d'actine glissent entre les filaments de myosine, les sarcomères raccourcissent, la fibre raccourcit, sans que les filaments eux-mêmes raccourcissent.</p>
+<p>Quand le signal nerveux s'arrête, le calcium est repompé activement dans le réticulum, avec de l'ATP, les sites de l'actine sont remasqués, le muscle se relâche. La relaxation aussi coûte de l'énergie. Sans ATP, les têtes de myosine restent accrochées, rigidité, comme après la mort.</p>
+<p>La force dépend du nombre de fibres recrutées et de la fréquence des stimulations. Une unité motrice, un motoneurone et toutes les fibres qu'il commande, se contracte en tout ou rien. Pour un effort léger, on recrute d'abord les petites unités lentes, résistantes à la fatigue. Pour un effort fort, on ajoute les grosses unités rapides, puissantes mais fatigables. Si les stimulations se répètent vite, les contractions se somment, jusqu'à une contraction soutenue, le tétanos physiologique, qui est la contraction normale volontaire, à ne pas confondre avec la maladie tétanos, infection qui bloque l'inhibition dans la moelle.</p>
+<p>Types de contraction : isométrique, le muscle se contracte sans raccourcir, tenir une charge, pousser un mur. Isotonique concentrique, il raccourcit en soulevant. Excentrique, il s'allonge en freinant, descendre un escalier, poser lentement une charge. Les contractions excentriques inhabituelles abîment le plus les fibres et donnent le plus de courbatures.</p>
+
+<h2>2. LES SOURCES D'ÉNERGIE DU MUSCLE</h2>
+<p>Le muscle ne stocke que quelques secondes d'ATP. Il doit le refabriquer en permanence, par 3 voies qui se relaient selon l'intensité et la durée.</p>
+<p><b>La phosphocréatine :</b> Réserve immédiate, elle redonne son phosphate à l'ADP pour refaire de l'ATP en une fraction de seconde, sans oxygène. Elle suffit pour environ 10 secondes d'effort maximal, un sprint, un saut, soulever une charge lourde. Elle se recharge au repos en quelques minutes.</p>
+<p><b>La glycolyse anaérobie :</b> Le glucose, venu du sang ou du glycogène musculaire, est coupé en pyruvate, avec un petit gain d'ATP, sans oxygène. Si l'effort est intense et que l'oxygène ne suffit pas, le pyruvate est transformé en lactate, ce qui permet de continuer la glycolyse. Elle fournit l'énergie pour un effort intense de 30 secondes à 2 minutes, course de 400 mètres. Le lactate n'est pas un déchet toxique, c'est un carburant que le coeur et les fibres lentes peuvent brûler, et que le foie peut retransformer en glucose. L'acidité qui accompagne l'effort intense gêne les enzymes et la contraction, contribution à la fatigue.</p>
+<p><b>Le métabolisme aérobie, oxydatif :</b> Dans les mitochondries, glucose, acides gras et, si besoin, acides aminés sont brûlés complètement avec l'oxygène en dioxyde de carbone et eau, avec un grand rendement en ATP, environ 30 par glucose contre 2 en anaérobie. Il est plus lent à se mettre en route, mais il peut durer des heures, tant qu'on apporte oxygène et carburants. C'est la voie de l'endurance, marche, course lente, vélo.</p>
+<p>Au début d'un effort, il y a un déficit d'oxygène, le temps que le coeur et la ventilation augmentent, on utilise la phosphocréatine et la glycolyse. Après l'effort, on continue à consommer plus d'oxygène pour recharger la phosphocréatine, éliminer le lactate, restaurer les réserves, c'est la dette d'oxygène, on reste essoufflé quelques minutes.</p>
+
+<h2>3. LES TYPES DE FIBRES MUSCULAIRES</h2>
+<p>Les <b>fibres lentes, de type 1</b> : rouges, riches en myoglobine, la protéine qui stocke l'oxygène dans le muscle, en mitochondries et en capillaires, métabolisme aérobie, contraction lente, force modérée, très résistantes à la fatigue. Pour la posture, l'endurance, le marathon. Les muscles du dos et du mollet en sont riches.</p>
+<p>Les <b>fibres rapides, de type 2</b> : plus pâles, moins de mitochondries, beaucoup de glycogène et d'enzymes glycolytiques, contraction rapide et puissante, fatigables. Pour le sprint, le saut, la force explosive. La proportion de fibres lentes et rapides est largement génétique, l'entraînement peut les adapter, augmenter les mitochondries et les capillaires, mais ne transforme pas complètement un sprinteur en marathonien.</p>
+
+<h2>4. FATIGUE, COURBATURES ET ENTRAÎNEMENT</h2>
+<p>La <b>fatigue musculaire</b> est la baisse de force malgré la volonté de continuer. Elle a des causes périphériques, dans le muscle : épuisement de la phosphocréatine et du glycogène, accumulation d'acide, de phosphate, de potassium hors des cellules, baisse du calcium libéré, et des causes centrales, le cerveau diminue la commande, sensation d'effort, motivation, douleur, chaleur. Elle protège contre les lésions irréversibles.</p>
+<p>Les <b>courbatures</b>, douleurs musculaires retardées, apparaissent 24 à 48 heures après un effort inhabituel, surtout excentrique, et durent quelques jours. Ce n'est pas l'acide lactique, qui a disparu en une heure. Ce sont de micro-lésions des fibres et une inflammation de réparation. Elles diminuent quand on répète le même effort, le muscle s'adapte.</p>
+<p>L'<b>entraînement en endurance</b> augmente le nombre de mitochondries, de capillaires, la capacité à brûler les graisses, le volume d'éjection du coeur, le volume sanguin, la sensibilité à l'insuline. Le coeur d'athlète bat lentement au repos, 40 à 50, car chaque battement éjecte beaucoup. L'<b>entraînement en force</b> augmente la taille des fibres, hypertrophie, par synthèse de protéines, sous l'action de la testostérone et de l'hormone de croissance, et améliore le recrutement nerveux. Sans entraînement, le muscle fond, atrophie, en quelques semaines d'immobilisation, et avec l'âge, sarcopénie, perte de masse et de force, qui augmente le risque de chute, d'où l'importance de l'activité et des protéines chez la personne âgée.</p>
+<p>La <b>rhabdomyolyse</b> est la destruction massive de fibres musculaires, par effort extrême inhabituel, écrasement, chaleur, certains médicaments, infections. Le contenu des cellules se déverse dans le sang : myoglobine, qui colore les urines en brun rouge, thé, et peut boucher et abîmer les reins, potassium, qui peut troubler le coeur, enzymes musculaires CPK très élevées. Douleurs musculaires, faiblesse, urines foncées après un effort intense doivent alerter, hydratation abondante, surveillance rénale et du potassium.</p>
+
+<h2>5. ADAPTATIONS CARDIOVASCULAIRES ET RESPIRATOIRES À L'EFFORT</h2>
+<p>Dès le début de l'effort, même avant, par anticipation, le cortex et les récepteurs des muscles et articulations augmentent le sympathique et retirent le parasympathique.</p>
+<p>Fréquence cardiaque et contractilité montent, retour veineux monte par la pompe musculaire et la respiration, volume d'éjection monte, débit cardiaque monte de 5 à 20 litres par minute ou plus. Les artérioles des muscles actifs se dilatent sous l'effet local du manque d'oxygène, de l'acidité, de la chaleur, du potassium, les artérioles des territoires inactifs, digestion, rein, se resserrent sous l'effet du sympathique, le sang est redistribué vers les muscles, le coeur et la peau pour la chaleur, le cerveau est protégé.</p>
+<p>La pression systolique monte modérément, la diastolique reste stable ou baisse légèrement car la résistance totale baisse par vasodilatation musculaire.</p>
+<p>La ventilation monte en proportion exacte de la production de dioxyde de carbone, d'abord par le volume courant, puis par la fréquence. Les gaz du sang artériel restent presque normaux pendant un effort modéré, oxygène et dioxyde de carbone stables, pH stable, malgré une consommation multipliée. À l'effort très intense, l'acide lactique fait baisser le pH, la ventilation augmente encore plus pour compenser, essoufflement marqué.</p>
+<p>La consommation maximale d'oxygène, VO2 max, est la limite du système, débit cardiaque maximal, extraction d'oxygène par les muscles, quantité d'hémoglobine. Elle augmente avec l'entraînement en endurance, diminue avec l'âge, la sédentarité, l'anémie, les maladies cardiaques et pulmonaires. C'est un excellent prédicteur de santé et de longévité.</p>
+
+<h2>6. THERMORÉGULATION À L'EFFORT</h2>
+<p>Le muscle est inefficace, environ 75 pour cent de l'énergie chimique devient de la chaleur, 25 pour cent seulement en travail mécanique. À l'effort intense, on produit une quantité énorme de chaleur, la température centrale peut monter à 39 degrés normalement.</p>
+<p>Pour l'évacuer, le sang est envoyé vers la peau, vasodilatation cutanée, peau rouge et chaude, et on transpire, l'évaporation de la sueur refroidit très efficacement, à condition que l'air ne soit pas trop humide et qu'on remplace l'eau et le sel perdus. On peut perdre 1 à 2 litres de sueur par heure en ambiance chaude.</p>
+<p>Si la chaleur produite dépasse les pertes, effort intense, chaleur, humidité, vêtements inadaptés, déshydratation, la température centrale monte au-dessus de 40 degrés, c'est le <b>coup de chaleur d'effort</b>, urgence vitale : confusion, comportement bizarre, peau chaude, arrêt de la transpiration parfois, convulsions, coma, destruction des cellules, rhabdomyolyse, insuffisance rénale et hépatique, troubles de la coagulation. Traitement : refroidir le plus vite possible, immersion dans l'eau froide si possible, déshabiller, ventiler, hydrater, appeler les secours. Les médicaments qui font baisser la fièvre, paracétamol, ne servent à rien ici, car la consigne hypothalamique est normale, c'est la production qui dépasse.</p>
+<p>À l'inverse, dans le froid, vasoconstriction cutanée, frissons, qui sont des contractions musculaires involontaires pour produire de la chaleur, chair de poule. L'hypothermie, température centrale en dessous de 35 degrés, ralentit tout, coeur, cerveau, coagulation, elle peut être mortelle mais elle protège aussi le cerveau en cas d'arrêt cardiaque en eau froide.</p>
+
+<h2>7. LE MUSCLE CARDIAQUE ET LE MUSCLE LISSE, DIFFÉRENCES</h2>
+<p>Le <b>muscle cardiaque</b> est strié comme le squelettique, mais ses cellules sont reliées électriquement par des jonctions communicantes, il se contracte comme un tout, il a un long plateau de dépolarisation avec entrée de calcium, donc une longue période réfractaire, il ne peut pas se tétaniser, heureusement, il doit se relâcher pour se remplir. Il dépend beaucoup du calcium extracellulaire, les inhibiteurs calciques diminuent sa contractilité et ralentissent la conduction.</p>
+<p>Le <b>muscle lisse</b>, dans les vaisseaux, les bronches, l'intestin, la vessie, l'utérus, n'a pas de stries, son appareil contractile est organisé différemment, il se contracte lentement, longtemps, avec peu d'énergie, sous contrôle autonome, hormonal et local, sans commande volontaire. Il peut maintenir un tonus permanent, par exemple le tonus vasculaire qui règle la résistance et la tension.</p>
+
+<h2>8. EXAMENS</h2>
+<p><b>Test d'effort :</b> ECG, tension, symptômes pendant un effort gradué, pour chercher une ischémie coronaire, évaluer la capacité, la VO2.</p>
+<p><b>CPK, myoglobine, potassium, créatinine :</b> En cas de suspicion de rhabdomyolyse, d'infarctus, de lésion musculaire.</p>
+<p><b>Électromyogramme :</b> Différencier maladie du muscle, myopathie, et du nerf.</p>
+<p><b>Force musculaire, masse musculaire :</b> Examen clinique coté de 0 à 5, dynamomètre, composition corporelle.</p>
+
+<h2>9. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un jeune homme de 20 ans, peu sportif, participe à une course de 10 kilomètres par une journée très chaude et humide, sans boire suffisamment. Au 8ème kilomètre, il titube, il est confus, il parle de façon incohérente, puis il s'effondre. Sa peau est très chaude, rouge, presque sèche. Sa température centrale est à 41 degrés. Pouls 150, tension basse. Aux urgences, CPK très élevées, potassium élevé, créatinine qui monte, urines foncées.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic, et pourquoi est-il mortel ?</p>
+<p>Q2 : Explique la confusion, les urines foncées et le potassium élevé.</p>
+<p>Q3 : Quel est le traitement urgent, et la prévention ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Coup de chaleur d'effort, hyperthermie maligne d'effort.</b> Effort intense inhabituel, chaleur et humidité qui empêchent l'évaporation de la sueur, déshydratation, production de chaleur musculaire énorme qui dépasse les pertes, température centrale à 41 degrés, troubles neurologiques. Mortel car la chaleur détruit les protéines et les membranes cellulaires dans tout le corps, cerveau, foie, rein, muscle, coagulation.</p>
+<p><b>R2 : La confusion et l'effondrement sont l'atteinte cérébrale par la chaleur et la mauvaise perfusion, le sang étant détourné vers la peau et les muscles, volume baissé par la sueur.</b> Les urines foncées et les CPK très élevées signent une rhabdomyolyse, destruction des fibres musculaires par la chaleur et l'effort, libération de myoglobine qui colore les urines et abîme les reins, d'où créatinine qui monte, et libération de potassium intracellulaire, hyperkaliémie, risque de trouble du rythme cardiaque mortel.</p>
+<p><b>R3 : Refroidir immédiatement et le plus vite possible, c'est le traitement qui sauve, idéalement immersion du corps entier dans l'eau froide, sinon déshabiller, mouiller tout le corps et ventiler fort, glace aux aisselles, aines, cou, appeler les secours, oxygène, perfusion pour restaurer le volume, surveiller température centrale, potassium, fonction rénale, coagulation, traiter les complications en réanimation.</b> Ne pas donner de paracétamol, inefficace et toxique pour le foie déjà souffrant. Prévention : s'entraîner progressivement, s'acclimater à la chaleur, boire avant, pendant et après, avec du sel si effort long, vêtements légers, éviter l'effort intense aux heures chaudes, reconnaître les signes d'alerte, maux de tête, nausées, frissons, confusion, et s'arrêter.</p>
+
+<h2>10. POINTS CLÉS À RETENIR</h2>
+<p>✅ Contraction : acétylcholine, dépolarisation, calcium du réticulum, troponine démasque l'actine, têtes de myosine tirent avec ATP, relaxation par repompage du calcium.</p>
+<p>✅ Énergie : phosphocréatine 10 secondes, glycolyse anaérobie 30 secondes à 2 minutes avec lactate, aérobie mitochondries endurance des heures.</p>
+<p>✅ Fibres lentes rouges aérobies endurantes, fibres rapides puissantes fatigables. Recrutement des petites aux grosses unités.</p>
+<p>✅ Effort : débit cardiaque de 5 à 20 litres par minute, redistribution vers muscles, ventilation suit le dioxyde de carbone, gaz du sang stables en effort modéré.</p>
+<p>✅ Chaleur : 75 pour cent de l'énergie en chaleur, sueur et vasodilatation cutanée pour évacuer. Coup de chaleur au-dessus de 40 degrés avec confusion égale refroidir immédiatement par eau froide.</p>
+<p>✅ Rhabdomyolyse : destruction musculaire, urines foncées, CPK très élevées, potassium élevé, risque rénal. Courbatures retardées égale micro-lésions, pas lactate.</p>
+
+<h2>11. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le calcium de la contraction squelettique vient surtout : A) Du sang B) Du réticulum sarcoplasmique C) Des os. Réponse : B</p>
+<p><b>Q2 :</b> Pour un sprint de 10 secondes, l'énergie vient surtout : A) Des graisses B) De la phosphocréatine C) Des protéines. Réponse : B</p>
+<p><b>Q3 :</b> Les fibres lentes sont : A) Pâles et fatigables B) Rouges, aérobies, endurantes C) Sans mitochondries. Réponse : B</p>
+<p><b>Q4 :</b> Les courbatures du lendemain sont dues à : A) L'acide lactique restant B) Des micro-lésions et inflammation C) Un manque de calcium. Réponse : B</p>
+<p><b>Q5 :</b> Le traitement du coup de chaleur est : A) Paracétamol B) Refroidissement rapide par eau froide C) Couverture chaude. Réponse : B</p>
+</div> 
 </div>
 
 
