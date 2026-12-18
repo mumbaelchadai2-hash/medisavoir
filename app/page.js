@@ -2156,6 +2156,103 @@ return (
 <p><b>Q4 :</b> Une brûlure avec cloques et douleur très forte est du : A) Premier degré B) Deuxième degré C) Troisième degré. Réponse : B</p>
 <p><b>Q5 :</b> Le glaucome est dû à : A) Un cristallin opaque B) Une pression oculaire trop élevée C) Une infection. Réponse : B</p>
 </div>
+  {/* ============ ANATOMIE MODULE 14 : ANATOMIE REGIONALE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🗺️ ANATOMIE - MODULE 14 : ANATOMIE REGIONALE ET IMAGERIE</h1>
+<p style={{ textAlign: "center" }}>Module : Anatomie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Utiliser le vocabulaire anatomique : supérieur, inférieur, antérieur, postérieur, médial, latéral, proximal, distal</p>
+<p>2. Décrire les cavités du corps et ce qu'elles contiennent</p>
+<p>3. Décrire par région : tête et cou, thorax, abdomen, bassin, membres</p>
+<p>4. Localiser les organes à l'examen clinique : palpation, percussion, auscultation</p>
+<p>5. Différencier radiographie, échographie, scanner et IRM, et savoir ce que chacun montre</p>
+<p>6. Répondre à un cas clinique de douleur abdominale localisée</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Jusqu'ici, nous avons étudié le corps système par système : os, muscles, nerfs, coeur, poumons, digestion, reins, hormones. Mais un patient ne vient jamais en disant j'ai mal à mon système. Il dit j'ai mal ici, en montrant un endroit. Le médecin doit savoir, à cet endroit précis, quelles structures se trouvent, de la peau jusqu'à la profondeur, pour penser aux causes possibles.</p>
+<p>C'est l'anatomie régionale, ou topographique. C'est aussi celle de l'imagerie : sur un scanner, on coupe le corps en tranches, et il faut reconnaître chaque organe à sa place. Dans ce dernier module d'anatomie, on va faire le tour du corps région par région, et apprendre à le regarder de l'extérieur et en images.</p>
+
+<h2>1. LE VOCABULAIRE ANATOMIQUE</h2>
+<p>Pour décrire sans ambiguïté, on imagine toujours le corps en <b>position anatomique</b> : debout, face à nous, bras le long du corps, paumes vers l'avant. Tous les termes se réfèrent à cette position, même si le patient est allongé.</p>
+<p><b>Supérieur et inférieur :</b> Vers la tête et vers les pieds. Le coeur est supérieur au foie. <b>Antérieur et postérieur :</b> Vers l'avant et vers l'arrière. Le sternum est antérieur au coeur, la colonne est postérieure. <b>Médial et latéral :</b> Vers la ligne médiane et vers l'extérieur. Le nez est médial par rapport aux yeux, les oreilles sont latérales. <b>Proximal et distal :</b> Pour les membres, proche de la racine et loin de la racine. L'épaule est proximale, la main est distale. <b>Superficiel et profond :</b> Près de la peau et loin de la peau. <b>Homolatéral et controlatéral :</b> Du même côté et du côté opposé.</p>
+<p>Les <b>plans de coupe</b> : le plan sagittal coupe en gauche et droite, le plan frontal ou coronal coupe en avant et arrière, le plan transversal ou axial coupe en haut et bas, c'est celui du scanner, on regarde le patient par les pieds, donc la droite du patient est à gauche sur l'image, attention.</p>
+
+<h2>2. LES CAVITÉS DU CORPS</h2>
+<p><b>La cavité crânienne :</b> Dans le crâne, l'encéphale, les méninges, le liquide céphalo-rachidien.</p>
+<p><b>Le canal vertébral :</b> Dans la colonne, la moelle épinière et les racines nerveuses.</p>
+<p><b>La cavité thoracique :</b> Dans le thorax, séparée de l'abdomen par le diaphragme. Au centre, le médiastin, avec le coeur, les gros vaisseaux, la trachée, l'oesophage, le thymus. Sur les côtés, les poumons dans leurs plèvres.</p>
+<p><b>La cavité abdominale :</b> Sous le diaphragme, le foie, la vésicule, l'estomac, la rate, le pancréas, l'intestin grêle, le gros intestin. Les reins sont derrière, en rétropéritonéal, contre la paroi du dos, avec les uretères, l'aorte et la veine cave.</p>
+<p><b>La cavité pelvienne :</b> Dans le bassin, en continuité avec l'abdomen, la vessie, le rectum, et chez la femme l'utérus et les ovaires, chez l'homme la prostate.</p>
+
+<h2>3. TÊTE ET COU</h2>
+<p>La tête contient le crâne, qui protège le cerveau, le visage, avec les yeux, le nez, la bouche, les oreilles, les glandes salivaires. Les os du visage protègent les organes des sens et forment les voies aériennes et digestives supérieures. Les sinus, des cavités pleines d'air dans les os autour du nez, allègent le crâne et résonnent pour la voix, quand ils s'infectent, c'est la sinusite, douleur du visage, nez bouché.</p>
+<p>Le cou est un passage étroit et vital entre la tête et le thorax : trachée devant, oesophage derrière elle, artères carotides et veines jugulaires sur les côtés, que l'on sent battre et que l'on comprime en cas d'hémorragie, nerfs, colonne cervicale derrière, thyroïde devant la trachée, ganglions lymphatiques. Une plaie profonde du cou peut toucher un vaisseau ou la trachée et tuer vite.</p>
+<p>À l'examen, on palpe la thyroïde quand le patient avale, les ganglions, le pouls carotidien, on regarde la bouche, les amygdales, les yeux, les oreilles.</p>
+
+<h2>4. LE THORAX</h2>
+<p>Le thorax est une cage osseuse, côtes, sternum devant, vertèbres derrière, qui protège le coeur et les poumons, et qui bouge pour respirer. Entre les côtes, les muscles intercostaux, et sous chaque côte, un vaisseau et un nerf, c'est pour ça qu'on pique au-dessus de la côte du dessous pour drainer un épanchement pleural, pour ne pas les blesser.</p>
+<p>Pour localiser, on utilise les côtes et les espaces intercostaux, et des lignes verticales : ligne médio-claviculaire, ligne axillaire. Le coeur se palpe et s'ausculte surtout entre le 3ème et le 5ème espace intercostal gauche. La pointe du coeur est normalement au 5ème espace, sur la ligne médio-claviculaire. Si elle est déplacée vers l'extérieur, le coeur est gros.</p>
+<p>Les poumons descendent plus bas derrière que devant. En arrière, on ausculte jusqu'en bas des omoplates. Un épanchement pleural se collecte d'abord en bas, en arrière, on y entend plus rien et la percussion est mate, comme taper sur de l'eau, alors qu'un poumon normal plein d'air résonne.</p>
+<p>Le médiastin, au centre, peut être le siège de tumeurs, d'infections, d'un élargissement de l'aorte. Une douleur thoracique doit toujours faire penser aux causes graves : coeur, infarctus, poumon, embolie pulmonaire et pneumothorax, aorte, dissection, où la paroi de l'aorte se déchire, douleur brutale dans le dos, urgence.</p>
+
+<h2>5. L'ABDOMEN - LES 9 RÉGIONS</h2>
+<p>Pour localiser une douleur abdominale, on divise l'abdomen en 9 régions, par 2 lignes verticales et 2 lignes horizontales, ou plus simplement en 4 quadrants.</p>
+<p><b>En haut à droite, hypochondre droit :</b> Foie, vésicule biliaire. Douleur après repas gras, colique hépatique, cholécystite, hépatite.</p>
+<p><b>En haut au centre, épigastre :</b> Estomac, duodénum, pancréas, foie gauche. Brûlures, ulcère, reflux, pancréatite, douleur qui traverse vers le dos.</p>
+<p><b>En haut à gauche, hypochondre gauche :</b> Rate, estomac, queue du pancréas, angle du côlon. Douleur après un traumatisme, rupture de rate, hémorragie.</p>
+<p><b>Au centre, région ombilicale :</b> Intestin grêle, début de l'appendicite, aorte. Douleur d'obstruction intestinale, coliques.</p>
+<p><b>Sur les côtés, flancs droit et gauche :</b> Côlon ascendant et descendant, reins derrière. Colique néphrétique, pyélonéphrite, douleur du dos vers l'aine.</p>
+<p><b>En bas à droite, fosse iliaque droite :</b> Appendice, caecum, ovaire droit, trompe droite. Appendicite, kyste ovarien, grossesse extra-utérine.</p>
+<p><b>En bas au centre, hypogastre :</b> Vessie, utérus, rectum. Cystite, rétention d'urine, douleurs de règles, grossesse.</p>
+<p><b>En bas à gauche, fosse iliaque gauche :</b> Côlon sigmoïde, ovaire gauche. Diverticulite, inflammation de petites poches du côlon, fréquente chez la personne âgée, douleur en bas à gauche, fièvre, comme une appendicite à gauche.</p>
+<p>À l'examen de l'abdomen, l'ordre est important : d'abord regarder, distension, cicatrices, mouvements, puis écouter les bruits intestinaux, puis percuter, tympanisme sur l'air, matité sur le liquide ou un organe plein, puis palper doucement, en commençant loin de la douleur, chercher une défense, le muscle qui se contracte pour protéger, un ventre dur comme du bois, péritonite, une masse, un foie ou une rate qui débordent.</p>
+
+<h2>6. LE BASSIN ET LE PÉRINÉE</h2>
+<p>Le bassin osseux protège la vessie, le rectum, les organes génitaux internes, et il transmet le poids du corps vers les jambes. Chez la femme, il est plus large et plus évasé, adapté à l'accouchement. Les fractures du bassin, après un accident grave, peuvent saigner énormément à l'intérieur.</p>
+<p>Le plancher pelvien, des muscles et des ligaments en hamac au fond du bassin, soutient les organes. Après des accouchements, avec l'âge, il peut s'affaiblir : descente d'organe, prolapsus, fuites d'urine à l'effort, toux, rire. La rééducation périnéale renforce ces muscles.</p>
+
+<h2>7. LES MEMBRES</h2>
+<p>Chaque membre a des compartiments musculaires séparés par des fascias, des enveloppes solides, avec des nerfs et des vaisseaux qui y passent. Après un traumatisme, si un muscle gonfle dans un compartiment fermé, la pression monte, écrase les vaisseaux et les nerfs, c'est le syndrome des loges, douleur atroce, membre tendu, urgence chirurgicale, il faut ouvrir le fascia.</p>
+<p>Les articulations sont des zones de passage de nerfs et vaisseaux superficiels, donc vulnérables : derrière le genou, artère poplitée, au coude, nerf ulnaire qui fait des fourmis dans le petit doigt quand on se cogne, au poignet, nerf médian dans le canal carpien, qui quand il est comprimé donne des fourmis nocturnes dans la main, syndrome du canal carpien, fréquent.</p>
+<p>Pour les injections intramusculaires, on choisit des zones sans gros nerf ni vaisseau : deltoïde à l'épaule pour les vaccins, face externe de la cuisse, quart supéro-externe de la fesse, pour éviter le nerf sciatique qui passe en dedans et en bas.</p>
+<p>Les pouls des membres : radial au poignet, brachial au coude, fémoral à l'aine, poplité derrière le genou, tibial postérieur derrière la malléole interne, pédieux sur le dessus du pied. Absence de pouls, membre froid, pâle, douloureux, c'est une ischémie aiguë, artère bouchée, urgence.</p>
+
+<h2>8. L'IMAGERIE MÉDICALE</h2>
+<p><b>La Radiographie :</b> Rayons X qui traversent le corps. L'os, dense, arrête les rayons, il apparaît blanc. L'air laisse passer, il apparaît noir. Les tissus mous, gris. Excellente pour les os, fractures, et le thorax, poumons noirs, coeur blanc. Rapide, peu chère, mais irradiante, à éviter chez la femme enceinte si possible, et elle superpose tout en 2 dimensions.</p>
+<p><b>L'Échographie :</b> Ultrasons, des sons très aigus, qui se réfléchissent sur les interfaces. Pas de radiation, on peut l'utiliser chez la femme enceinte et l'enfant, en temps réel, on voit le coeur battre, le bébé bouger. Excellente pour les organes mous pleins de liquide ou de tissu : foie, vésicule et calculs, reins, vessie, utérus, ovaires, coeur. Mauvaise à travers l'os et l'air, donc mauvaise pour les poumons et le cerveau adulte. Dépend de l'expérience de l'opérateur.</p>
+<p><b>Le Scanner, ou Tomodensitométrie :</b> Rayons X qui tournent autour du patient, ordinateur qui reconstruit des coupes transversales, puis en 3 dimensions. Très précis, rapide, excellent pour les traumatismes, le cerveau en urgence, hémorragie, le thorax, l'abdomen, les calculs rénaux, les cancers. Inconvénients : radiation plus élevée, produit de contraste iodé qui peut abîmer les reins et provoquer des allergies.</p>
+<p><b>L'IRM, Imagerie par Résonance Magnétique :</b> Aimant très puissant et ondes radio, pas de radiation. Excellente pour les tissus mous : cerveau, moelle épinière, articulations, ligaments, ménisques, muscles, foie, pelvis. On voit des détails invisibles au scanner. Inconvénients : longue, bruyante, espace étroit, claustrophobie, interdite avec certains pacemakers et implants métalliques, chère, moins disponible en urgence.</p>
+<p><b>La Médecine Nucléaire et le PET-Scan :</b> On injecte un produit radioactif qui se fixe là où les cellules sont actives, par exemple un cancer, une infection, le coeur qui manque d'oxygène. On voit le fonctionnement, pas seulement la forme.</p>
+<p>Choisir le bon examen, c'est d'abord l'examen clinique et la question précise. Fracture suspectée : radio. Grossesse, douleur pelvienne : échographie. AVC en urgence : scanner. Genou sportif, ligament croisé : IRM. Colique néphrétique : scanner sans injection.</p>
+
+<h2>9. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Madame Cherif, 45 ans, a une douleur en haut à droite du ventre depuis hier, après un repas gras. La douleur va vers l'épaule droite, elle a des nausées, elle a vomi, elle a 38 degrés 5 de fièvre. Quand on palpe sous les côtes à droite pendant qu'elle inspire profondément, la douleur l'arrête net dans son inspiration. Elle n'est pas jaune. Le bilan montre des globules blancs élevés, CRP élevée.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Dans quelle région est la douleur, et quel organe s'y trouve ?</p>
+<p>Q2 : Quel est le diagnostic le plus probable, et comment s'appelle le signe à l'inspiration ?</p>
+<p>Q3 : Quel examen d'imagerie faire en premier, et pourquoi ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Hypochondre droit, sous les côtes à droite, où se trouvent le foie et surtout la vésicule biliaire.</b> La douleur qui irradie vers l'épaule droite est typique de la vésicule, car les nerfs de cette région partagent des trajets avec ceux de l'épaule.</p>
+<p><b>R2 : Cholécystite aiguë, inflammation et infection de la vésicule biliaire, le plus souvent car un calcul bloque sa sortie.</b> Pourquoi ? Douleur de l'hypochondre droit après repas gras, qui fait contracter la vésicule, irradiation à l'épaule, nausées, vomissements, fièvre, inflammation au bilan. Le signe à l'inspiration s'appelle le signe de Murphy : en inspirant, le diaphragme descend, pousse le foie et la vésicule enflammée contre la main de l'examinateur, douleur brutale qui bloque l'inspiration.</p>
+<p><b>R3 : Échographie abdominale en premier.</b> Pourquoi ? Elle voit très bien la vésicule, les calculs, l'épaississement de sa paroi, le liquide autour, sans radiation, rapidement, au lit du patient. Le scanner serait moins bon pour les calculs de la vésicule et irradierait pour rien. Traitement : antibiotiques, à jeun, anti-douleurs, puis ablation de la vésicule, cholécystectomie, le plus souvent par coelioscopie, pendant la même hospitalisation ou à distance selon les cas. On peut vivre sans vésicule, la bile coulera directement du foie dans l'intestin.</p>
+
+<h2>10. POINTS CLÉS À RETENIR</h2>
+<p>✅ Position anatomique de référence. Supérieur, inférieur, antérieur, postérieur, médial, latéral, proximal, distal. Scanner : droite du patient à gauche sur l'image.</p>
+<p>✅ Cavités : crânienne, canal vertébral, thoracique avec médiastin et poumons, abdominale, pelvienne. Reins en arrière, rétropéritonéaux.</p>
+<p>✅ Abdomen en 9 régions : haut droite foie et vésicule, épigastre estomac et pancréas, bas droite appendice, bas gauche sigmoïde, bas centre vessie et utérus.</p>
+<p>✅ Examen abdominal : regarder, écouter, percuter, palper doucement en commençant loin de la douleur. Ventre dur comme du bois égale péritonite.</p>
+<p>✅ Radio : os et thorax, blanc os, noir air. Échographie : pas de radiation, grossesse, vésicule, reins, coeur. Scanner : coupes, urgence, traumatisme, calculs, radiation. IRM : tissus mous, cerveau, articulations, pas de radiation, pas de métal.</p>
+<p>✅ Douleur hypochondre droit, fièvre, signe de Murphy : cholécystite, échographie en premier.</p>
+
+<h2>11. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'appendice est dans : A) L'hypochondre droit B) La fosse iliaque droite C) L'épigastre. Réponse : B</p>
+<p><b>Q2 :</b> L'examen sans radiation, bon pour la grossesse, est : A) Le scanner B) La radio C) L'échographie. Réponse : C</p>
+<p><b>Q3 :</b> Sur un scanner, la droite du patient est : A) À droite de l'image B) À gauche de l'image C) En haut. Réponse : B</p>
+<p><b>Q4 :</b> Le meilleur examen pour un ligament du genou est : A) La radio B) L'IRM C) L'échographie abdominale. Réponse : B</p>
+<p><b>Q5 :</b> Le signe de Murphy évoque : A) Une appendicite B) Une cholécystite C) Une cystite. Réponse : B</p>
+</div>
 </div>
 
 
