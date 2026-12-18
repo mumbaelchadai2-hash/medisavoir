@@ -1964,6 +1964,103 @@ return (
 <p><b>Q4 :</b> Les testicules sont dans le scrotum car : A) Il y fait plus froid B) Il y fait plus chaud C) Pour uriner. Réponse : A</p>
 <p><b>Q5 :</b> Les règles sont dues à : A) Une montée des hormones B) Une chute des oestrogènes et de la progestérone C) L'ovulation. Réponse : B</p>
 </div>
+  {/* ============ ANATOMIE MODULE 12 : SANG ET IMMUNITE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🛡️ ANATOMIE - MODULE 12 : LE SANG ET LE SYSTEME IMMUNITAIRE</h1>
+<p style={{ textAlign: "center" }}>Module : Anatomie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire la composition du sang : plasma, globules rouges, globules blancs, plaquettes</p>
+<p>2. Expliquer les groupes sanguins ABO et Rhésus, et les règles de transfusion</p>
+<p>3. Différencier immunité innée et immunité acquise, anticorps et lymphocytes</p>
+<p>4. Décrire les organes lymphoïdes : moelle, thymus, rate, ganglions, amygdales</p>
+<p>5. Expliquer la coagulation et l'hémostase</p>
+<p>6. Répondre à un cas clinique d'anémie et d'allergie grave</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le sang est un tissu liquide qui circule partout, environ 5 litres chez l'adulte. Il transporte l'oxygène, les nutriments, les hormones, la chaleur, et il ramasse les déchets. Mais il est aussi une armée en patrouille : des milliards de cellules de défense qui cherchent les microbes, les cellules cancéreuses, les corps étrangers, et les détruisent.</p>
+<p>À côté des vaisseaux sanguins, il y a un deuxième réseau, le système lymphatique, qui récupère le liquide en trop dans les tissus et le filtre dans les ganglions, où les défenses sont concentrées. Quand on a une infection à la gorge, les ganglions du cou gonflent, c'est l'armée qui se mobilise. Dans ce cours, on va découvrir le sang et ses soldats.</p>
+
+<h2>1. LA COMPOSITION DU SANG</h2>
+<p>Si on centrifuge du sang dans un tube, il se sépare en 2 parties. En haut, un liquide jaune clair, le <b>plasma</b>, environ 55 pour cent. En bas, les cellules, environ 45 pour cent, surtout les globules rouges. Ce pourcentage de globules rouges s'appelle l'hématocrite.</p>
+<p><b>Le Plasma :</b> C'est de l'eau à 90 pour cent, avec des protéines, surtout l'albumine, qui maintient l'eau dans les vaisseaux, les facteurs de coagulation, les anticorps, plus le glucose, les sels, les hormones, les déchets comme l'urée. Le sérum, c'est le plasma sans les facteurs de coagulation.</p>
+<p><b>Les Globules Rouges, ou Hématies :</b> Ce sont les plus nombreux, environ 5 millions par millimètre cube. Ce sont des disques biconcaves, sans noyau, souples, qui se plient pour passer dans les capillaires plus fins qu'eux. Ils contiennent l'<b>hémoglobine</b>, la protéine rouge avec du fer, qui transporte l'oxygène des poumons vers les tissus, et ramène une partie du dioxyde de carbone. Ils sont fabriqués dans la moelle osseuse rouge, sous l'action de l'EPO du rein, ils vivent environ 120 jours, puis ils sont détruits dans la rate, et le fer est recyclé.</p>
+<p>Quand on manque de globules rouges ou d'hémoglobine, c'est l'<b>anémie</b> : fatigue, pâleur, essoufflement à l'effort, coeur qui bat vite, vertiges. Causes : manque de fer, le plus fréquent, saignement, manque de vitamine B12 ou de folates, destruction excessive, moelle qui ne fabrique plus.</p>
+<p><b>Les Globules Blancs, ou Leucocytes :</b> Ce sont les cellules de défense, environ 4 000 à 10 000 par millimètre cube, beaucoup moins nombreux que les rouges, mais avec un noyau, et capables de sortir des vaisseaux pour aller dans les tissus infectés. Il y en a plusieurs types, on les verra avec l'immunité.</p>
+<p>Quand il y a une infection bactérienne, les globules blancs augmentent, c'est l'hyperleucocytose. Dans les leucémies, cancers du sang, la moelle fabrique des globules blancs anormaux en grande quantité, qui ne défendent pas et qui étouffent les autres cellules, donc anémie, infections, saignements.</p>
+<p><b>Les Plaquettes, ou Thrombocytes :</b> Ce sont de petits fragments de cellules, sans noyau, environ 150 000 à 400 000 par millimètre cube, fabriqués dans la moelle. Leur rôle : boucher les brèches dans les vaisseaux et déclencher la coagulation. Quand on en manque, on saigne facilement, bleus, saignements des gencives, petites taches rouges sur la peau, le purpura.</p>
+
+<h2>2. LES GROUPES SANGUINS ET LA TRANSFUSION</h2>
+<p>À la surface des globules rouges, il y a des marqueurs, des antigènes. Le système le plus important est le système <b>ABO</b>. Groupe A : antigène A. Groupe B : antigène B. Groupe AB : antigènes A et B. Groupe O : aucun des deux.</p>
+<p>Dans le plasma, on a des anticorps contre les antigènes qu'on n'a pas. Groupe A a des anticorps anti-B. Groupe B a des anti-A. Groupe AB n'a aucun anticorps, il peut recevoir de tout le monde, c'est le receveur universel pour les globules rouges. Groupe O a anti-A et anti-B, il ne peut recevoir que du O, mais il peut donner à tout le monde, c'est le donneur universel.</p>
+<p>Si on transfuse un sang incompatible, les anticorps attaquent les globules rouges transfusés, ils éclatent, c'est l'hémolyse, avec fièvre, frissons, chute de tension, insuffisance rénale, mort possible. C'est pour ça qu'on vérifie toujours le groupe avant une transfusion, et qu'on fait un dernier contrôle au lit du patient.</p>
+<p>Le deuxième système est le <b>Rhésus</b>, surtout l'antigène D. Rhésus positif : on a l'antigène D, environ 85 pour cent des gens. Rhésus négatif : on ne l'a pas. Un Rhésus négatif ne doit pas recevoir de Rhésus positif, sinon il fabriquera des anticorps anti-D, dangereux pour une transfusion suivante, et chez la femme enceinte, dangereux pour le bébé suivant s'il est Rhésus positif, les anticorps de la mère traversent le placenta et détruisent les globules rouges du bébé. On prévient cela par une injection d'anticorps anti-D chez la mère Rhésus négatif après l'accouchement ou pendant la grossesse.</p>
+
+<h2>3. L'HÉMOSTASE ET LA COAGULATION</h2>
+<p>Quand un vaisseau est coupé, il faut arrêter le saignement vite, sans boucher tout le système. C'est l'hémostase, en 3 temps.</p>
+<p>D'abord, le vaisseau se resserre, vasoconstriction, pour diminuer le débit. Ensuite, les plaquettes adhèrent à la brèche, s'activent, s'agrègent entre elles, et forment un bouchon plaquettaire, le clou hémostatique, en quelques minutes. Enfin, la <b>coagulation</b> : une cascade de facteurs de coagulation, fabriqués surtout par le foie, avec l'aide de la vitamine K, transforme une protéine soluble du plasma, le fibrinogène, en filaments insolubles, la fibrine, qui forme un filet solide autour du bouchon, c'est le caillot. Plus tard, quand le vaisseau est réparé, le caillot est dissous, c'est la fibrinolyse.</p>
+<p>Dans l'hémophilie, maladie génétique qui touche surtout les garçons, un facteur de coagulation manque, le caillot ne se forme pas bien, on saigne longtemps, dans les articulations, les muscles, après un petit choc. Traitement : apporter le facteur manquant.</p>
+<p>À l'inverse, si un caillot se forme dans un vaisseau sans brèche, c'est une thrombose. Dans une veine de la jambe, phlébite, qui peut partir aux poumons, embolie pulmonaire. Dans une artère coronaire, infarctus. Dans une artère cérébrale, AVC. Les médicaments anticoagulants et antiplaquettaires, comme l'aspirine, diminuent ce risque, mais augmentent le risque de saignement.</p>
+
+<h2>4. L'IMMUNITÉ INNÉE - LA PREMIÈRE LIGNE</h2>
+<p>L'<b>immunité innée</b> est présente dès la naissance, elle réagit vite, en quelques minutes à quelques heures, de la même façon contre tous les microbes, sans mémoire.</p>
+<p>D'abord, les <b>barrières</b> : la peau intacte, les muqueuses, le mucus, les cils, l'acidité de l'estomac, les larmes, la salive avec des enzymes antibactériennes. La plupart des microbes ne passent jamais cette barrière.</p>
+<p>Si un microbe entre, par une plaie par exemple, l'<b>inflammation</b> se déclenche : rougeur, chaleur, gonflement, douleur, car les vaisseaux se dilatent et deviennent perméables, pour laisser passer les cellules de défense et les protéines du plasma sur place.</p>
+<p>Les soldats de l'immunité innée sont surtout les <b>polynucléaires neutrophiles</b>, les plus nombreux des globules blancs, qui arrivent les premiers, avalent les bactéries, c'est la phagocytose, et les tuent, puis meurent eux-mêmes, formant le pus. Et les <b>macrophages</b>, grosses cellules qui avalent microbes et débris, et qui présentent des morceaux du microbe aux lymphocytes pour déclencher l'immunité acquise. Les cellules NK, tueuses naturelles, détruisent les cellules infectées par un virus et les cellules cancéreuses.</p>
+<p>La fièvre fait partie de cette défense : la température monte, ce qui gêne beaucoup de microbes et accélère les défenses. Elle n'est pas une maladie en soi, c'est un signe.</p>
+
+<h2>5. L'IMMUNITÉ ACQUISE - SPÉCIFIQUE ET AVEC MÉMOIRE</h2>
+<p>L'<b>immunité acquise</b>, ou adaptative, met quelques jours à se mettre en place la première fois, mais elle est spécifique d'un microbe précis, et elle garde la mémoire pendant des années. C'est le principe du vaccin : on présente un microbe tué, affaibli, ou un morceau, sans danger, le système apprend et fabrique des cellules mémoire, et le jour où le vrai microbe arrive, la réponse est immédiate et très forte, on ne tombe pas malade, ou beaucoup moins.</p>
+<p>Elle repose sur les <b>lymphocytes</b>. Les <b>lymphocytes B</b>, fabriqués et mûris dans la moelle osseuse, qui deviennent des plasmocytes et fabriquent des <b>anticorps</b>, ou immunoglobulines. Un anticorps est une protéine en forme de Y, spécifique d'un antigène, un morceau du microbe, comme une clé et une serrure. Il se fixe sur le microbe, le neutralise, l'empêche d'entrer dans les cellules, et le marque pour qu'il soit avalé par les phagocytes. C'est l'immunité humorale, dans les liquides.</p>
+<p>Les <b>lymphocytes T</b>, fabriqués dans la moelle, mûris dans le thymus. Les T auxiliaires, CD4, sont les chefs d'orchestre, ils activent les B et les autres T. Les T cytotoxiques, CD8, tuent directement les cellules infectées par un virus et les cellules cancéreuses, en les reconnaissant. C'est l'immunité cellulaire.</p>
+<p>Le virus du <b>VIH</b>, qui cause le SIDA, détruit les lymphocytes T CD4, les chefs. Sans chef, les défenses s'effondrent, et on meurt d'infections que le corps contrôle normalement, infections opportunistes, et de certains cancers. Les traitements antirétroviraux bloquent le virus et permettent aux CD4 de remonter.</p>
+<p>Parfois, le système se trompe. Dans l'<b>allergie</b>, il réagit très fort contre quelque chose d'inoffensif : pollen, acariens, arachide, médicament. Les anticorps IgE déclenchent la libération d'histamine par les mastocytes : démangeaisons, éternuements, yeux qui pleurent, urticaire, et dans les cas graves, le choc anaphylactique, gonflement de la gorge, chute de tension, urgence, adrénaline.</p>
+<p>Dans les <b>maladies auto-immunes</b>, le système attaque le corps lui-même : thyroïde dans Basedow et Hashimoto, articulations dans la polyarthrite rhumatoïde, cellules bêta du pancréas dans le diabète de type 1, myéline dans la sclérose en plaques. On les traite par des médicaments qui calment l'immunité, immunosuppresseurs, corticoïdes.</p>
+<p>Dans le <b>rejet de greffe</b>, le système reconnaît l'organe greffé comme étranger et l'attaque. On doit donner des immunosuppresseurs à vie, en équilibre entre rejet et infections.</p>
+
+<h2>6. LES ORGANES LYMPHOÏDES ET LA LYMPHE</h2>
+<p>La <b>lymphe</b> est un liquide clair, formé à partir du liquide qui sort des capillaires dans les tissus. Une partie retourne directement dans les veines, le reste est récupéré par les <b>vaisseaux lymphatiques</b>, qui le ramènent vers le sang, près du coeur. En chemin, la lymphe traverse les <b>ganglions lymphatiques</b>, de petits filtres en forme de haricot, pleins de lymphocytes et de macrophages, qui retiennent et détruisent les microbes et les cellules cancéreuses. Quand une zone est infectée, les ganglions qui la drainent gonflent et deviennent douloureux : cou pour la gorge, aisselle pour le bras et le sein, aine pour la jambe. Un ganglion dur, indolore, qui grossit sans infection, doit faire chercher un cancer ou un lymphome.</p>
+<p>Si les vaisseaux lymphatiques sont bouchés, par exemple après l'ablation des ganglions de l'aisselle pour un cancer du sein, le liquide s'accumule dans le bras, il gonfle, c'est le lymphoedème.</p>
+<p>Les <b>organes lymphoïdes primaires</b>, où les lymphocytes naissent et mûrissent : la moelle osseuse rouge, pour tous les globules et les lymphocytes B, et le <b>thymus</b>, derrière le sternum, pour les lymphocytes T. Le thymus est gros chez l'enfant, il diminue chez l'adulte.</p>
+<p>Les <b>organes lymphoïdes secondaires</b>, où les lymphocytes rencontrent les microbes : les ganglions, la <b>rate</b>, dans le haut de l'abdomen à gauche, qui filtre le sang, détruit les vieux globules rouges, et défend contre les bactéries du sang. Les amygdales, à l'entrée de la gorge, les végétations, l'appendice, et le tissu lymphoïde de l'intestin.</p>
+<p>Si on enlève la rate, après un accident par exemple, on est plus sensible à certaines infections bactériennes graves, on doit se vacciner contre elles.</p>
+
+<h2>7. EXAMENS DU SANG ET DE L'IMMUNITÉ</h2>
+<p><b>La Numération Formule Sanguine, NFS :</b> Nombre de globules rouges, hémoglobine, hématocrite, globules blancs avec leur répartition, plaquettes. C'est l'examen de base, il oriente vers anémie, infection, leucémie, manque de plaquettes.</p>
+<p><b>Le Groupe Sanguin et le Rhésus :</b> Avant transfusion, grossesse, chirurgie.</p>
+<p><b>Le Bilan de Coagulation :</b> Temps de coagulation, TP, TCA, plaquettes, avant chirurgie, sous anticoagulants, en cas de saignement.</p>
+<p><b>Les Marqueurs d'Inflammation :</b> CRP, qui monte vite dans les infections bactériennes et l'inflammation. Vitesse de sédimentation.</p>
+<p><b>Le Bilan du Fer :</b> Ferritine, fer, pour l'anémie par manque de fer.</p>
+<p><b>La Sérologie :</b> Recherche d'anticorps contre un microbe, pour savoir si on a été infecté ou vacciné, VIH, hépatites, rubéole.</p>
+<p><b>Le Myélogramme et la Biopsie de Moelle :</b> On prélève de la moelle, souvent dans l'os du bassin, pour examiner la fabrication des cellules, dans les leucémies et les anémies inexpliquées.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Fatima, 24 ans, est fatiguée depuis des mois, pâle, essoufflée en montant les escaliers, le coeur qui bat vite, les ongles cassants, envie de manger de la glace. Ses règles sont très abondantes depuis toujours. Le bilan montre hémoglobine basse, globules rouges petits et pâles, ferritine très basse. Les globules blancs et les plaquettes sont normaux.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Quelle est la cause la plus probable chez elle, et pourquoi les globules sont-ils petits et pâles ?</p>
+<p>Q3 : Quel est le traitement, et que faut-il aussi faire ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Anémie par manque de fer, anémie ferriprive.</b> Pourquoi ? Fatigue, pâleur, essoufflement, tachycardie, hémoglobine basse, ferritine, qui reflète les réserves de fer, très basse.</p>
+<p><b>R2 : Les pertes de sang par les règles abondantes, mois après mois, ont vidé ses réserves de fer.</b> Sans fer, on ne peut pas fabriquer l'hémoglobine, donc les globules rouges fabriqués sont petits, microcytaires, et pâles, hypochromes, car ils contiennent peu d'hémoglobine. Autres causes à chercher selon le contexte : saignement digestif, alimentation pauvre en fer, grossesse, dons de sang répétés.</p>
+<p><b>R3 : Apporter du fer, par la bouche, pendant plusieurs mois, pour corriger l'anémie et refaire les réserves, avec une alimentation riche en fer, viande rouge, légumineuses, et vitamine C qui aide l'absorption.</b> Le fer peut constiper et noircir les selles, c'est normal. Et surtout, traiter la cause : bilan gynécologique pour les règles abondantes, chercher un fibrome, un trouble de la coagulation, adapter la contraception. Si l'anémie est très grave ou mal tolérée, transfusion de globules rouges, en respectant le groupe sanguin. Contrôler l'hémoglobine et la ferritine après quelques semaines pour vérifier que ça remonte.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Sang : plasma 55 pour cent, cellules 45 pour cent. Globules rouges transportent l'oxygène par l'hémoglobine, vivent 120 jours. Globules blancs défendent. Plaquettes bouchent et coagulent.</p>
+<p>✅ Groupe O donneur universel, AB receveur universel pour les globules rouges. Rhésus négatif ne doit pas recevoir de positif. Vérifier toujours avant transfusion.</p>
+<p>✅ Immunité innée : rapide, non spécifique, barrières, inflammation, neutrophiles et macrophages qui phagocytent. Immunité acquise : lente la première fois, spécifique, mémoire, lymphocytes B anticorps, lymphocytes T tueurs et chefs.</p>
+<p>✅ Vaccin : apprendre sans danger, cellules mémoire, réponse immédiate ensuite. VIH détruit les T CD4 chefs. Allergie : IgE, histamine, choc anaphylactique égale adrénaline.</p>
+<p>✅ Ganglions : filtres de la lymphe, gonflent quand ils combattent. Rate : filtre du sang, détruit les vieux globules rouges. Moelle : fabrication. Thymus : maturation des T.</p>
+<p>✅ Anémie par manque de fer : fatigue, pâleur, globules petits et pâles, ferritine basse. Chercher la cause du saignement.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La protéine qui transporte l'oxygène est : A) L'albumine B) L'hémoglobine C) La fibrine. Réponse : B</p>
+<p><b>Q2 :</b> Le donneur universel pour les globules rouges est : A) AB B) A C) O. Réponse : C</p>
+<p><b>Q3 :</b> Les anticorps sont fabriqués par : A) Les lymphocytes B B) Les globules rouges C) Les plaquettes. Réponse : A</p>
+<p><b>Q4 :</b> Le VIH détruit surtout : A) Les plaquettes B) Les lymphocytes T CD4 C) Les neutrophiles. Réponse : B</p>
+<p><b>Q5 :</b> Les vieux globules rouges sont détruits surtout dans : A) Le foie B) La rate C) Le rein. Réponse : B</p>
+</div>
 </div>
 
 
