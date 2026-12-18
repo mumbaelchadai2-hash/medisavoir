@@ -2061,6 +2061,101 @@ return (
 <p><b>Q4 :</b> Le VIH détruit surtout : A) Les plaquettes B) Les lymphocytes T CD4 C) Les neutrophiles. Réponse : B</p>
 <p><b>Q5 :</b> Les vieux globules rouges sont détruits surtout dans : A) Le foie B) La rate C) Le rein. Réponse : B</p>
 </div>
+  {/* ============ ANATOMIE MODULE 13 : PEAU ET ORGANES DES SENS ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>👁️ ANATOMIE - MODULE 13 : LA PEAU ET LES ORGANES DES SENS</h1>
+<p style={{ textAlign: "center" }}>Module : Anatomie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire les 3 couches de la peau et ses fonctions</p>
+<p>2. Expliquer l'oeil : cornée, cristallin, rétine, et les défauts de vision</p>
+<p>3. Expliquer l'oreille : externe, moyenne, interne, audition et équilibre</p>
+<p>4. Expliquer le goût, l'odorat et le toucher</p>
+<p>5. Différencier brûlure, plaie, infection cutanée et cancer de la peau</p>
+<p>6. Répondre à un cas clinique de brûlure et de glaucome</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>La peau est le plus grand organe du corps, environ 2 mètres carrés, 4 kilos. Elle nous sépare du monde extérieur et nous en protège, mais elle est aussi un organe des sens : toucher, température, douleur. Avec les yeux, les oreilles, le nez et la langue, elle nous informe en permanence sur ce qui nous entoure, pour réagir, apprendre, communiquer, éviter les dangers.</p>
+<p>Chaque sens a des récepteurs spécialisés qui transforment une énergie, lumière, son, molécule chimique, pression, en signal électrique que le cerveau interprète. Quand un sens est perdu, vision, audition, la vie change profondément. Dans ce cours, on va visiter la peau et les 5 sens.</p>
+
+<h2>1. LA PEAU - STRUCTURE</h2>
+<p>La peau a 3 couches, de l'extérieur vers l'intérieur.</p>
+<p><b>L'Épiderme :</b> La couche superficielle, fine, sans vaisseaux. Sa surface est faite de cellules mortes remplies de kératine, une protéine dure, qui se détachent en permanence, on perd des millions de cellules par jour, c'est la poussière de la maison. En dessous, les cellules se multiplient et remontent pour renouveler la surface en environ un mois. Dans l'épiderme, il y a aussi les mélanocytes, qui fabriquent la mélanine, le pigment qui colore la peau et la protège des ultraviolets du soleil. Plus on a de mélanine, plus la peau est foncée et protégée des coups de soleil, mais personne n'est totalement protégé des cancers de la peau.</p>
+<p><b>Le Derme :</b> La couche du milieu, épaisse, solide, élastique, grâce au collagène et à l'élastine. Il contient les vaisseaux sanguins, les nerfs et les récepteurs du toucher, les glandes sudoripares qui fabriquent la sueur, les glandes sébacées qui fabriquent le sébum, une graisse qui lubrifie la peau et les cheveux, et les racines des poils.</p>
+<p><b>L'Hypoderme :</b> La couche profonde, surtout de la graisse. Elle isole du froid, amortit les chocs, stocke l'énergie, et laisse la peau glisser sur les muscles en dessous.</p>
+<p>Les annexes de la peau : les <b>poils et cheveux</b>, faits de kératine, qui protègent, isolent, et dont le petit muscle peut se contracter, chair de poule, quand on a froid ou peur. Les <b>ongles</b>, plaques de kératine dure au bout des doigts, qui protègent et aident à saisir les petits objets. Leur couleur rose vient des vaisseaux en dessous, ils deviennent bleus quand on manque d'oxygène, pâles quand on est anémique, jaunes dans certaines maladies.</p>
+
+<h2>2. LES FONCTIONS DE LA PEAU</h2>
+<p><b>Protection :</b> Barrière contre les microbes, les produits chimiques, les chocs, les ultraviolets. La peau intacte est notre première défense immunitaire. Toute plaie est une porte d'entrée pour les infections.</p>
+<p><b>Régulation de la température :</b> Quand on a chaud, les vaisseaux de la peau se dilatent, on devient rouge, la chaleur s'évacue, et on transpire, l'évaporation de la sueur refroidit. Quand on a froid, les vaisseaux se resserrent, on devient pâle, on garde la chaleur pour les organes vitaux, et on frissonne, les muscles produisent de la chaleur.</p>
+<p><b>Sensation :</b> Récepteurs du toucher fin, de la pression, des vibrations, de la température, chaud et froid, et de la douleur. Ils sont très nombreux au bout des doigts, aux lèvres, à la langue, moins nombreux dans le dos. C'est pour ça qu'on lit le braille avec les doigts.</p>
+<p><b>Synthèse de vitamine D :</b> Sous l'action des ultraviolets du soleil, la peau fabrique la vitamine D, nécessaire pour absorber le calcium et avoir des os solides. Un peu de soleil est utile, trop de soleil brûle et provoque des cancers.</p>
+<p><b>Excrétion et absorption :</b> La sueur élimine de l'eau, des sels, un peu de déchets. La peau peut aussi absorber certaines substances, c'est pour ça qu'il existe des patchs de médicaments, nicotine, hormones, et qu'il faut faire attention aux produits toxiques sur la peau.</p>
+
+<h2>3. L'OEIL ET LA VISION</h2>
+<p>L'oeil est une sphère d'environ 2 centimètres et demi, dans l'orbite osseuse, protégée par les paupières, les cils, les sourcils, et lubrifiée par les larmes, fabriquées par les glandes lacrymales, qui nettoient, nourrissent et défendent la surface, puis s'écoulent par le canal lacrymal dans le nez, c'est pour ça que le nez coule quand on pleure.</p>
+<p>La lumière entre par devant. La <b>cornée</b>, transparente, bombée, est la première lentille, elle fait la plus grande partie de la focalisation. Elle n'a pas de vaisseaux, elle est nourrie par les larmes et l'air, c'est pour ça qu'on peut la greffer facilement. Derrière, l'<b>iris</b>, la partie colorée, règle la taille de la pupille, le trou noir au centre : petite en pleine lumière pour ne pas être ébloui, grande dans le noir pour capter le maximum de lumière.</p>
+<p>Derrière la pupille, le <b>cristallin</b>, une lentille transparente et élastique, qui change de forme pour faire la mise au point : bombé pour voir de près, aplati pour voir de loin, c'est l'accommodation. Avec l'âge, il perd son élasticité, on voit mal de près, c'est la presbytie, vers 45 ans, on éloigne le journal. Avec l'âge aussi, il peut devenir opaque, c'est la cataracte, vision floue, voilée, comme à travers un brouillard, on le remplace par un cristallin artificiel lors d'une opération.</p>
+<p>La lumière traverse ensuite le corps vitré, un gel transparent qui remplit l'oeil, et arrive sur la <b>rétine</b>, au fond, la couche de cellules sensibles à la lumière. Les <b>bâtonnets</b>, très sensibles, pour la vision dans la pénombre, en noir et blanc. Les <b>cônes</b>, concentrés au centre, dans la macula, pour la vision précise et les couleurs, rouge, vert, bleu. Quand les cônes d'une couleur manquent, c'est le daltonisme, surtout rouge-vert, plus fréquent chez les garçons.</p>
+<p>Les cellules de la rétine transforment la lumière en signaux électriques, qui partent par le nerf optique vers le lobe occipital du cerveau, où l'image est interprétée. L'image sur la rétine est inversée, le cerveau la remet à l'endroit.</p>
+<p>Les défauts de focalisation : <b>myopie</b>, oeil trop long, image nette de près, floue de loin, lunettes divergentes. <b>Hypermétropie</b>, oeil trop court, effort pour voir de près, fatigue, maux de tête. <b>Astigmatisme</b>, cornée pas parfaitement ronde, image déformée. On corrige par lunettes, lentilles, ou chirurgie au laser.</p>
+<p>Le <b>glaucome</b> : la pression à l'intérieur de l'oeil augmente, car le liquide, l'humeur aqueuse, s'écoule mal, et elle écrase lentement le nerf optique. Au début, aucun symptôme, puis le champ visuel se rétrécit par les côtés, jusqu'à la cécité irréversible si on ne traite pas. Dépistage par mesure de la pression oculaire après 40 ans, traitement par collyres qui baissent la pression.</p>
+<p>Le décollement de rétine : la rétine se décolle de la paroi, éclairs lumineux, mouches volantes soudaines, voile noir qui avance, urgence, laser ou chirurgie, sinon cécité.</p>
+
+<h2>4. L'OREILLE - AUDITION ET ÉQUILIBRE</h2>
+<p>L'oreille a 3 parties.</p>
+<p><b>L'Oreille Externe :</b> Le pavillon, qui capte les sons comme un entonnoir, et le conduit auditif externe, qui les conduit jusqu'au tympan. Il contient du cérumen, la cire, qui protège, piège les poussières, et s'évacue tout seul. Il ne faut pas enfoncer de coton-tige, on tasse le cérumen et on peut blesser le tympan.</p>
+<p><b>L'Oreille Moyenne :</b> Une petite cavité derrière le tympan, remplie d'air, reliée au pharynx par la trompe d'Eustache, qui équilibre la pression de chaque côté du tympan, c'est pour ça que les oreilles se bouchent en avion ou en montagne, et qu'avaler ou bâiller les débouche. Dans cette cavité, 3 osselets, les plus petits os du corps : marteau, enclume, étrier, qui transmettent et amplifient les vibrations du tympan vers l'oreille interne.</p>
+<p>Chez l'enfant, la trompe d'Eustache est courte et horizontale, les microbes du nez et de la gorge remontent facilement, c'est l'otite moyenne, très fréquente, douleur d'oreille, fièvre, tympan rouge et bombé.</p>
+<p><b>L'Oreille Interne :</b> Dans l'os, elle contient 2 organes. La <b>cochlée</b>, en forme d'escargot, remplie de liquide, avec des cellules ciliées qui transforment les vibrations en signaux électriques, selon la fréquence du son, grave ou aigu. Le signal part par le nerf auditif vers le lobe temporal du cerveau. Les bruits très forts ou prolongés détruisent les cellules ciliées, qui ne repoussent pas, c'est la surdité de perception, irréversible, d'où l'importance de protéger ses oreilles, concerts, écouteurs trop forts.</p>
+<p>Et le <b>vestibule et les canaux semi-circulaires</b>, pour l'équilibre. Ils détectent les mouvements de la tête, la rotation, l'accélération, la position par rapport à la gravité, grâce à du liquide et des petits cristaux. Ils envoient l'information au cervelet et aux yeux, pour stabiliser le regard quand on bouge la tête. Quand ils fonctionnent mal, vertiges, nausées, perte d'équilibre, comme dans le mal des transports, où les informations des yeux et de l'oreille interne ne concordent pas.</p>
+<p>On distingue les surdités de transmission, le son n'arrive pas bien à l'oreille interne, bouchon de cérumen, otite, osselets bloqués, souvent traitables, et les surdités de perception, l'oreille interne ou le nerf sont atteints, vieillissement, bruit, certains médicaments, on aide par des appareils auditifs, ou un implant cochléaire.</p>
+
+<h2>5. LE GOÛT, L'ODORAT ET LE TOUCHER</h2>
+<p><b>Le Goût :</b> Sur la langue, les papilles gustatives contiennent des récepteurs pour 5 goûts de base : sucré, salé, acide, amer, et umami, le goût savoureux du glutamate, de la viande, du fromage. Le sucré signale l'énergie, l'amer signale souvent un poison, l'acide un fruit pas mûr ou avarié, le salé les sels nécessaires. Mais la plus grande partie de ce qu'on appelle le goût vient en fait de l'odorat, par l'arrière du nez quand on mâche. Quand on a le nez bouché, la nourriture n'a plus de goût.</p>
+<p><b>L'Odorat :</b> En haut des fosses nasales, la muqueuse olfactive contient des millions de récepteurs, qui détectent des milliers de molécules odorantes différentes. Le signal va directement au cerveau, dans des zones liées à la mémoire et aux émotions, c'est pour ça qu'une odeur peut faire revenir un souvenir d'enfance très fort. L'odorat nous avertit aussi des dangers : fumée, gaz, nourriture avariée. Sa perte, anosmie, peut arriver après un rhume, un traumatisme crânien, ou dans certaines maladies neurologiques débutantes.</p>
+<p><b>Le Toucher :</b> On l'a vu avec la peau, récepteurs de pression, vibration, température, douleur, position des articulations et des muscles, la proprioception, qui nous dit où sont nos membres sans les regarder. La douleur est un signal d'alarme essentiel : sans elle, on se blesserait sans s'en rendre compte, comme dans certaines maladies rares ou dans le diabète avancé où les nerfs des pieds sont abîmés, on peut avoir une plaie grave sans la sentir.</p>
+
+<h2>6. SIGNES CLINIQUES - PEAU ET SENS MALADES</h2>
+<p><b>Les Brûlures :</b> Par chaleur, électricité, produits chimiques, soleil. Premier degré : rougeur, douleur, coup de soleil. Deuxième degré : cloques, douleur très forte, car les nerfs sont à vif. Troisième degré : peau blanche, brune ou noire, cartonnée, pas de douleur dans la zone car les nerfs sont détruits, c'est grave, greffe souvent nécessaire. La gravité dépend aussi de la surface : on estime avec la règle des 9, tête 9 pour cent, chaque bras 9, chaque jambe 18, tronc 36. Les grandes brûlures perdent beaucoup d'eau, s'infectent, urgence.</p>
+<p><b>Les Infections Cutanées :</b> Impétigo, croûtes jaunes chez l'enfant, très contagieux. Furoncle, infection d'un follicule pileux, abcès douloureux avec pus. Érysipèle, infection bactérienne qui s'étend, plaque rouge, chaude, douloureuse, fièvre, souvent à la jambe, antibiotiques. Mycoses, champignons, entre les orteils, pied d'athlète, démangeaisons, desquamation. Herpès, petites vésicules douloureuses regroupées, bouton de fièvre, qui récidive car le virus reste dans les nerfs.</p>
+<p><b>L'Eczéma et le Psoriasis :</b> Maladies inflammatoires chroniques de la peau. Eczéma : démangeaisons, rougeurs, sécheresse, souvent allergique, chez l'enfant dans les plis. Psoriasis : plaques rouges avec des squames blanches épaisses, coudes, genoux, cuir chevelu, ongles, maladie auto-immune, non contagieuse.</p>
+<p><b>Les Cancers de la Peau :</b> Le mélanome, le plus grave, qui vient des mélanocytes, souvent un grain de beauté qui change : asymétrique, bords irréguliers, couleur inhomogène, diamètre qui augmente, évolution. Règle ABCDE. Il peut métastaser vite, mais guérit très bien s'il est enlevé tôt. Les carcinomes, plus fréquents, liés au soleil, évolution plus lente. Prévention : ne pas s'exposer excessivement, crème solaire, chapeau, surveiller ses grains de beauté.</p>
+<p><b>La Conjonctivite :</b> Inflammation de la conjonctive, la membrane transparente sur le blanc de l'oeil. Oeil rouge, qui gratte, qui pleure, sécrétions. Virale, bactérienne, allergique. Très contagieuse dans les formes infectieuses, se laver les mains.</p>
+
+<h2>7. EXAMENS DE LA PEAU ET DES SENS</h2>
+<p><b>L'Examen de la Peau :</b> Inspection à la lumière, palpation, dermatoscope pour les grains de beauté, biopsie si doute de cancer.</p>
+<p><b>L'Examen de la Vision :</b> Acuité visuelle avec des lettres de plus en plus petites, champ visuel, mesure de la pression oculaire, fond d'oeil avec un appareil pour voir la rétine, les vaisseaux, le nerf optique, important dans le diabète et l'hypertension.</p>
+<p><b>L'Audiométrie :</b> On fait écouter des sons de fréquences et d'intensités différentes, on mesure le seuil d'audition. Examen du tympan à l'otoscope.</p>
+<p><b>Les Tests d'Allergie Cutanés :</b> Petites piqûres avec des allergènes, on regarde la réaction, pour l'eczéma, l'asthme, le rhume des foins.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Karim, 8 ans, renverse une casserole d'eau bouillante sur son avant-bras et sa main droits. La peau est rouge, très douloureuse, avec de grosses cloques remplies de liquide clair. Il pleure, il peut bouger les doigts. Sa mère a mis de la glace directement dessus.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le degré de la brûlure, et pourquoi est-elle très douloureuse ?</p>
+<p>Q2 : Quels sont les premiers gestes corrects, et l'erreur à éviter ?</p>
+<p>Q3 : Quels sont les risques et la surveillance ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Brûlure du deuxième degré.</b> Pourquoi ? Rougeur, cloques, phlyctènes, douleur très forte. L'épiderme et une partie du derme sont atteints, mais les terminaisons nerveuses du derme sont intactes et à vif, donc très sensibles. Dans le troisième degré, au contraire, il n'y aurait pas de douleur dans la zone détruite.</p>
+<p><b>R2 : Refroidir immédiatement sous l'eau tiède, pas froide glacée, pendant au moins 15 minutes, enlever les bagues et bracelets avant que ça gonfle, ne pas percer les cloques, couvrir avec un linge propre ou un pansement stérile, ne pas mettre de beurre, de dentifrice, ou de produits maison, donner un anti-douleur, et consulter.</b> L'erreur est la glace directe, qui peut aggraver la brûlure par le froid et abîmer encore plus la peau. L'eau tiède refroidit en douceur et diminue la douleur et la profondeur.</p>
+<p><b>R3 : Risque d'infection, car la barrière cutanée est rompue, risque de déshydratation si la surface est grande, risque de cicatrice et de raideur, surtout à la main et aux articulations.</b> Surveillance : fièvre, rougeur qui s'étend, pus, douleur qui augmente après quelques jours, signes d'infection. Pansements adaptés, vaccination antitétanique à jour, kinésithérapie si la main est touchée pour garder la mobilité. Brûlure de la main chez un enfant, avis spécialisé.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Peau : épiderme renouvelé, mélanine, derme vaisseaux nerfs glandes, hypoderme graisse. Fonctions : protection, température, sensation, vitamine D.</p>
+<p>✅ Oeil : cornée et cristallin focalisent, iris règle la pupille, rétine bâtonnets nuit, cônes couleurs et précision, nerf optique vers lobe occipital. Myopie loin flou, presbytie près flou après 45 ans, cataracte cristallin opaque, glaucome pression qui détruit le nerf optique en silence.</p>
+<p>✅ Oreille : externe pavillon et conduit, moyenne tympan et 3 osselets, trompe d'Eustache, interne cochlée audition, vestibule équilibre. Bruit fort détruit les cellules ciliées définitivement.</p>
+<p>✅ Goût 5 saveurs, mais surtout odorat. Odorat lié à mémoire et émotions. Douleur signal d'alarme essentiel.</p>
+<p>✅ Brûlure deuxième degré : cloques, très douloureuse. Eau tiède 15 minutes, pas de glace, pas de beurre, ne pas percer les cloques.</p>
+<p>✅ Grain de beauté qui change, règle ABCDE : consulter vite, mélanome guérit tôt, tue tard. Soleil avec modération, protection.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La couche superficielle de la peau est : A) Le derme B) L'épiderme C) L'hypoderme. Réponse : B</p>
+<p><b>Q2 :</b> Les cellules de la vision des couleurs sont : A) Les bâtonnets B) Les cônes C) Les mélanocytes. Réponse : B</p>
+<p><b>Q3 :</b> Le plus petit os du corps est dans : A) La main B) L'oreille moyenne C) Le pied. Réponse : B</p>
+<p><b>Q4 :</b> Une brûlure avec cloques et douleur très forte est du : A) Premier degré B) Deuxième degré C) Troisième degré. Réponse : B</p>
+<p><b>Q5 :</b> Le glaucome est dû à : A) Un cristallin opaque B) Une pression oculaire trop élevée C) Une infection. Réponse : B</p>
+</div>
 </div>
 
 
