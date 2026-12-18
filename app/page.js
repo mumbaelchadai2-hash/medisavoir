@@ -2636,6 +2636,100 @@ return (
 <p><b>Q4 :</b> Le surfactant sert à : A) Augmenter la tension de surface B) Diminuer la tension de surface C) Fabriquer l'oxygène. Réponse : B</p>
 <p><b>Q5 :</b> Dans l'asthme grave, un dioxyde de carbone qui monte signifie : A) Amélioration B) Épuisement respiratoire C) Guérison. Réponse : B</p>
 </div>
+  {/* ============ PHYSIOLOGIE MODULE 5 : RENALE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>💧 PHYSIOLOGIE - MODULE 5 : PHYSIOLOGIE RENALE ET ACIDE-BASE</h1>
+<p style={{ textAlign: "center" }}>Module : Physiologie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer la filtration glomérulaire et son autorégulation</p>
+<p>2. Décrire la réabsorption et la sécrétion le long du néphron, segment par segment</p>
+<p>3. Expliquer la concentration et la dilution de l'urine, ADH et aldostérone</p>
+<p>4. Expliquer la régulation du sodium, du potassium, du calcium et du pH</p>
+<p>5. Différencier acidose et alcalose, respiratoire et métabolique</p>
+<p>6. Répondre à un cas clinique d'insuffisance rénale et d'acidose</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le rein est l'organe de l'homéostasie par excellence. Il ne se contente pas de fabriquer l'urine. Il décide, minute par minute, combien d'eau, de sodium, de potassium, d'acide, de calcium le corps garde ou élimine, pour que le milieu intérieur reste stable malgré les repas, la soif, la sueur, la diarrhée, l'effort.</p>
+<p>Pour cela, il filtre une quantité énorme, 180 litres par jour, puis il réabsorbe plus de 99 pour cent, en ajustant finement ce qui reste. C'est une stratégie coûteuse en énergie, mais qui permet un contrôle très précis et rapide. Comprendre le néphron segment par segment, c'est comprendre les diurétiques, l'hypertension, les oedèmes, les troubles des sels et de l'acidité.</p>
+
+<h2>1. LA FILTRATION GLOMÉRULAIRE</h2>
+<p>Le sang arrive au glomérule par l'artériole afférente, sous pression. La paroi des capillaires glomérulaires, la membrane basale et les podocytes, cellules avec des prolongements en forme de pieds, forment un filtre qui laisse passer l'eau et les petites molécules, glucose, urée, créatinine, sels, mais retient les cellules et les grosses protéines, albumine. Le liquide filtré, l'urine primitive, a presque la même composition que le plasma sans protéines.</p>
+<p>La force qui filtre est la pression hydrostatique dans le capillaire, environ 55 millimètres de mercure, qui pousse vers l'extérieur. Elle est opposée par la pression dans la capsule de Bowman, environ 15, et par la pression oncotique des protéines plasmatiques, environ 30, qui attire l'eau dans le sang. La pression nette de filtration est donc d'environ 10 millimètres de mercure, petite mais suffisante car la surface de filtration est immense.</p>
+<p>Le <b>débit de filtration glomérulaire</b>, DFG, est d'environ 125 millilitres par minute, soit 180 litres par jour. Il diminue avec l'âge, dans l'insuffisance rénale. On l'estime en pratique à partir de la créatinine sanguine, un déchet des muscles filtré et peu réabsorbé : si la créatinine monte, le DFG baisse, en tenant compte de l'âge, du sexe, de la masse musculaire.</p>
+<p>Le DFG est <b>autorégulé</b> : entre une pression artérielle moyenne d'environ 80 et 180, le rein maintient son débit sanguin et sa filtration presque constants, en ajustant le diamètre de l'artériole afférente, et par le rétrocontrôle tubulo-glomérulaire, où la macula densa, des cellules du tube distal collées au glomérule, détecte le sel qui arrive et ajuste la filtration. En dessous de 80, en choc par exemple, la filtration chute, on n'urine plus. Les anti-inflammatoires, qui bloquent les prostaglandines qui dilatent l'artériole afférente, peuvent faire chuter la filtration chez un patient déshydraté ou en insuffisance cardiaque.</p>
+
+<h2>2. LE TUBE CONTOURNÉ PROXIMAL - LA RÉABSORPTION EN MASSE</h2>
+<p>Juste après le glomérule, le tube proximal réabsorbe environ deux tiers de l'eau et du sodium filtrés, tout le glucose et les acides aminés normalement, la plupart des bicarbonates, du potassium, du calcium, des phosphates. C'est une réabsorption en masse, non régulée finement, qui suit surtout le sodium.</p>
+<p>Le moteur est la pompe sodium-potassium du côté sanguin de la cellule tubulaire, qui fait sortir le sodium de la cellule vers le sang, créant un gradient qui fait entrer le sodium depuis la lumière du tube, couplé au glucose, aux acides aminés, aux bicarbonates, au chlorure. L'eau suit par osmose, à travers des canaux à eau toujours ouverts. Le liquide qui sort du tube proximal a le même volume réduit des deux tiers, mais la même osmolarité que le plasma, réabsorption isotonique.</p>
+<p>Le glucose est réabsorbé par des transporteurs couplés au sodium, jusqu'à une capacité maximale. Si la glycémie dépasse environ 1,80 gramme par litre, les transporteurs sont saturés, le glucose reste dans le tube, entraîne de l'eau par osmose, diurèse osmotique, urines abondantes, soif, déshydratation, c'est ce qui se passe dans le diabète non contrôlé. Certains médicaments du diabète bloquent volontairement ce transporteur pour faire perdre du glucose dans l'urine.</p>
+<p>Le tube proximal sécrète aussi des acides organiques, des médicaments, des toxines, du sang vers la lumière, pour les éliminer. La pénicilline est éliminée ainsi, très vite.</p>
+
+<h2>3. L'ANSE DE HENLE - LE GRADIENT DE CONCENTRATION</h2>
+<p>L'anse de Henle plonge dans la médulla puis remonte. Sa branche descendante est perméable à l'eau, l'eau sort vers la médulla concentrée, le liquide tubulaire se concentre. Sa branche ascendante épaisse est imperméable à l'eau, mais elle réabsorbe activement le sodium, le potassium et le chlorure, par un cotransporteur, donc le liquide tubulaire se dilue, et le sel s'accumule dans la médulla.</p>
+<p>C'est le système de <b>multiplication par contre-courant</b> : il crée un gradient de concentration croissant dans la médulla, d'environ 300 milliosmoles au cortex, comme le plasma, jusqu'à 1200 au fond de la médulla. Ce gradient est la réserve qui permettra plus loin de concentrer l'urine et d'économiser l'eau.</p>
+<p>Les diurétiques les plus puissants, comme le furosémide, bloquent le cotransporteur de la branche ascendante. Le sel reste dans le tube, l'eau suit, on urine beaucoup, le gradient médullaire s'effondre, on ne peut plus concentrer. On les utilise dans l'insuffisance cardiaque avec oedèmes, l'oedème pulmonaire, l'hypertension. Ils font perdre aussi du potassium, risque d'hypokaliémie.</p>
+<p>Le liquide qui sort de l'anse est dilué, environ 100 milliosmoles, car on a enlevé du sel sans eau.</p>
+
+<h2>4. LE TUBE DISTAL ET LE TUBE COLLECTEUR - LE RÉGLAGE FIN</h2>
+<p>Le tube contourné distal réabsorbe encore du sodium et du chlorure, par un cotransporteur bloqué par les diurétiques thiazidiques, utilisés dans l'hypertension. Il réabsorbe aussi du calcium, sous contrôle de la parathormone.</p>
+<p>Le tube collecteur est le lieu du réglage fin, sous contrôle hormonal, selon les besoins du corps. Il traverse le cortex puis la médulla concentrée.</p>
+<p>Les cellules principales du tube collecteur réabsorbent le sodium, par des canaux, et sécrètent le potassium, sous l'action de l'<b>aldostérone</b>, hormone de la surrénale. L'aldostérone augmente le nombre de canaux sodium et de pompes sodium-potassium, donc on garde le sodium et l'eau, la tension monte, et on jette le potassium. Elle est libérée quand le volume ou la tension baisse, par le système rénine-angiotensine, et quand le potassium sanguin monte. Les médicaments qui bloquent l'aldostérone ou ses canaux sont des diurétiques épargneurs de potassium.</p>
+<p>La perméabilité à l'eau du tube collecteur dépend de l'<b>ADH</b>, hormone antidiurétique, vasopressine, libérée par l'hypophyse postérieure quand l'osmolarité du sang monte, on a soif, ou quand le volume baisse beaucoup. L'ADH fait insérer des canaux à eau, aquaporines, dans la membrane. L'eau sort alors du tube vers la médulla concentrée, par osmose, l'urine devient petite en volume et très concentrée, jusqu'à 1200 milliosmoles, on économise l'eau.</p>
+<p>Sans ADH, les canaux à eau sont retirés, le tube collecteur est imperméable à l'eau, l'eau reste dans le tube, l'urine est abondante et très diluée, jusqu'à 50 milliosmoles, on élimine l'excès d'eau. C'est ce qui se passe quand on boit beaucoup d'eau, l'ADH est freinée. Dans le diabète insipide, pas d'ADH ou rein insensible à l'ADH, on urine des litres d'urine diluée, soif intense, déshydratation si on ne boit pas.</p>
+<p>Donc le rein peut fabriquer une urine très diluée ou très concentrée, selon l'ADH, en utilisant le gradient médullaire créé par l'anse de Henle. Il sépare ainsi la régulation de l'eau, par l'ADH et la soif, et la régulation du sodium et du volume, par l'aldostérone et le système rénine-angiotensine, même si les deux sont liées.</p>
+
+<h2>5. RÉGULATION DU SODIUM, DU POTASSIUM ET DU VOLUME</h2>
+<p>Le sodium est le principal cation extracellulaire, il détermine le volume extracellulaire et la tension à long terme. Quand on mange salé, le volume augmente un peu, la tension monte un peu, le rein élimine l'excès de sodium en quelques jours, par augmentation de la filtration et diminution de la réabsorption, aidé par une hormone du coeur, le peptide natriurétique, libéré quand les oreillettes sont étirées. Quand on perd du sel et de l'eau, diarrhée, sueur, saignement, le système rénine-angiotensine-aldostérone et l'ADH gardent sel et eau, la soif et l'appétit pour le sel augmentent.</p>
+<p>Le potassium est surtout intracellulaire, mais sa concentration sanguine, 3,5 à 5 millimoles par litre, est critique pour le coeur et les muscles. On en mange environ 100 millimoles par jour, le rein doit en éliminer autant. L'essentiel de la régulation se fait dans le tube collecteur, sécrétion sous l'action de l'aldostérone, du débit tubulaire, et du potassium sanguin lui-même. L'insuline et l'adrénaline font entrer le potassium dans les cellules, baissant transitoirement le potassium sanguin, on utilise l'insuline pour traiter une hyperkaliémie grave en urgence, en attendant d'éliminer le potassium.</p>
+<p>L'acidose fait sortir le potassium des cellules, hyperkaliémie, l'alcalose le fait entrer, hypokaliémie. Il faut toujours interpréter potassium et pH ensemble.</p>
+
+<h2>6. L'ÉQUILIBRE ACIDE-BASE</h2>
+<p>Le pH du sang artériel est maintenu entre 7,35 et 7,45, très légèrement alcalin. En dessous, acidose, au-dessus, alcalose. Les enzymes, les protéines, le coeur, le cerveau sont très sensibles au pH.</p>
+<p>Le corps produit des acides en permanence. Du dioxyde de carbone, acide volatil, éliminé par les poumons, environ 15 000 millimoles par jour. Et des acides fixes, sulfurique, phosphorique, lactique, cétonique, environ 70 millimoles par jour, éliminés par le rein.</p>
+<p>Trois systèmes défendent le pH. D'abord les <b>tampons</b> chimiques, immédiats, surtout le système bicarbonates et dioxyde de carbone dans le sang, les protéines, l'hémoglobine, les phosphates. Un tampon absorbe un excès d'acide ou de base en changeant peu le pH.</p>
+<p>Ensuite les <b>poumons</b>, en minutes : si le sang devient acide, la ventilation augmente, on expire plus de dioxyde de carbone, l'acidité baisse. Si le sang devient alcalin, la ventilation diminue, on garde du dioxyde de carbone. C'est la compensation respiratoire.</p>
+<p>Enfin le <b>rein</b>, en heures à jours, le plus puissant à long terme : il réabsorbe presque tous les bicarbonates filtrés, sinon on les perdrait et on deviendrait acide, il fabrique de nouveaux bicarbonates, et il élimine les ions hydrogène, acides, dans l'urine, tamponnés par l'ammoniac et les phosphates, car l'urine ne peut pas devenir infiniment acide. L'urine normale est plutôt acide, pH environ 6.</p>
+<p>On classe les troubles selon la cause première. <b>Acidose respiratoire :</b> hypoventilation, dioxyde de carbone monte, pH baisse. BPCO décompensée, overdose de morphine, obstruction. Le rein compense en gardant des bicarbonates, qui montent. <b>Alcalose respiratoire :</b> hyperventilation, dioxyde de carbone baisse, pH monte. Anxiété, douleur, fièvre, altitude, embolie pulmonaire débutante. Fourmis, vertiges.</p>
+<p><b>Acidose métabolique :</b> perte de bicarbonates, diarrhée, ou production d'acides, acidocétose diabétique, acidose lactique en choc, insuffisance rénale qui n'élimine plus les acides. Le pH baisse, les bicarbonates baissent, les poumons compensent en hyperventilant, respiration ample et rapide, de Kussmaul dans l'acidocétose, le dioxyde de carbone baisse. <b>Alcalose métabolique :</b> perte d'acide, vomissements abondants d'acide gastrique, diurétiques, excès d'aldostérone. Bicarbonates montent, pH monte, les poumons compensent en hypoventilant un peu, limité par le besoin d'oxygène.</p>
+<p>Pour interpréter un gaz du sang, on regarde d'abord le pH, acide ou alcalin, puis le dioxyde de carbone, respiratoire, puis les bicarbonates, métabolique, et on vérifie si la compensation va dans le bon sens et est appropriée, ou s'il y a deux troubles à la fois.</p>
+
+<h2>7. AUTRES FONCTIONS DU REIN</h2>
+<p>Le rein fabrique l'<b>érythropoïétine</b> quand l'oxygène baisse, pour stimuler la moelle à fabriquer des globules rouges. Il active la <b>vitamine D</b>, pour absorber le calcium dans l'intestin et minéraliser l'os, en lien avec la parathormone qui augmente le calcium sanguin et fait éliminer les phosphates. Il dégrade et élimine des hormones, des médicaments, des toxines. Il peut fabriquer du glucose en jeûne prolongé.</p>
+<p>Dans l'insuffisance rénale chronique, toutes ces fonctions tombent : anémie par manque d'EPO, os fragiles par manque de vitamine D active et excès de phosphates, acidose, hyperkaliémie, hypertension, oedèmes, accumulation d'urée et de toxines, nausées, démangeaisons, confusion.</p>
+
+<h2>8. SIGNES CLINIQUES ET EXAMENS</h2>
+<p><b>Insuffisance Rénale Aiguë :</b> Chute brutale du DFG en jours, créatinine qui monte, urines qui diminuent, hyperkaliémie, acidose, surcharge en eau. Causes : prérénale, baisse de perfusion, déshydratation, choc, insuffisance cardiaque, le rein lui-même est sain au début et récupère si on reperfuse. Rénale, nécrose tubulaire par ischémie prolongée ou toxique, médicaments, glomérulonéphrite. Postrénale, obstacle sur les voies urinaires, prostate, calcul bilatéral, vessie bloquée, il faut déboucher, sonde urinaire. On cherche toujours un obstacle par échographie.</p>
+<p><b>Examens :</b> Créatinine, urée, DFG estimé, ionogramme, sodium, potassium, bicarbonates, calcium, phosphates, gaz du sang, analyse d'urine, protéines, sang, leucocytes, rapport protéines sur créatinine urinaire pour quantifier la protéinurie, échographie rénale, taille des reins, dilatation, Doppler.</p>
+<p>Une protéinurie importante signe une atteinte glomérulaire. Une hématurie, sang dans l'urine, peut venir du glomérule, globules rouges déformés, cylindres, ou des voies urinaires, calcul, infection, tumeur, il faut toujours l'explorer, surtout sans douleur chez l'adulte, cancer de la vessie ou du rein jusqu'à preuve du contraire.</p>
+
+<h2>9. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un homme de 22 ans, diabétique de type 1, a arrêté son insuline depuis 2 jours car il était malade et mangeait peu. Il arrive essoufflé, respiration ample et rapide, haleine fruitée, nausées, vomissements, douleur abdominale, soif intense, il a uriné beaucoup les jours précédents, maintenant il est déshydraté, tension basse, pouls rapide. Glycémie très élevée, gaz du sang : pH 7,15, bicarbonates très bas, dioxyde de carbone bas. Potassium sanguin à la limite haute. Urines : glucose et corps cétoniques en grande quantité.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le trouble acide-base, et sa cause ?</p>
+<p>Q2 : Explique la respiration ample, la déshydratation et le potassium.</p>
+<p>Q3 : Quels sont les principes du traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Acidose métabolique grave, par acidocétose diabétique.</b> pH bas, bicarbonates bas, donc métabolique, dioxyde de carbone bas, donc compensation respiratoire appropriée. Cause : sans insuline, les cellules ne peuvent pas utiliser le glucose malgré une glycémie très élevée, le corps brûle les graisses en masse, le foie fabrique des corps cétoniques, qui sont des acides, ils consomment les bicarbonates tampons, le pH chute.</p>
+<p><b>R2 : La respiration ample et rapide, de Kussmaul, est la compensation respiratoire : les chémorécepteurs détectent l'acidité, la ventilation augmente, on expire du dioxyde de carbone pour faire remonter le pH, et l'haleine fruitée est l'acétone, un corps cétonique volatil.</b> La déshydratation vient de la diurèse osmotique : le glucose filtré dépasse la capacité de réabsorption du tube proximal, reste dans le tube, entraîne eau et sels, urines abondantes, plus vomissements, plus respiration rapide. Le potassium sanguin est normal haut malgré un déficit total en potassium dans le corps, car l'acidose et le manque d'insuline font sortir le potassium des cellules vers le sang, et la déshydratation concentre. Quand on traitera par insuline et que le pH remontera, le potassium rentrera dans les cellules et chutera, il faudra en apporter.</p>
+<p><b>R3 : Urgence, réhydratation intraveineuse par sérum physiologique pour restaurer le volume et la perfusion rénale, insuline intraveineuse en perfusion continue pour arrêter la production de corps cétoniques et faire entrer le glucose dans les cellules, apport de potassium dès que le potassium sanguin le permet et que le rein urine, surveillance très rapprochée glycémie, potassium, gaz du sang, conscience, chercher et traiter le facteur déclenchant, infection le plus souvent.</b> On ne donne pas de bicarbonates en général, sauf acidose extrême, car traiter la cause par l'insuline et la réhydratation corrige l'acidose. Le risque est l'oedème cérébral, surtout chez l'enfant, si on corrige trop vite.</p>
+
+<h2>10. POINTS CLÉS À RETENIR</h2>
+<p>✅ Filtration 180 litres par jour, DFG environ 125 millilitres par minute, autorégulé, créatinine monte quand DFG baisse. Protéines et sang dans l'urine égale filtre abîmé.</p>
+<p>✅ Tube proximal réabsorbe deux tiers en masse, tout le glucose normalement. Anse de Henle crée le gradient médullaire. Tube collecteur réglage fin, aldostérone garde sodium et jette potassium, ADH garde l'eau.</p>
+<p>✅ Diurétiques : furosémide anse, très puissant, thiazidiques tube distal, épargneurs de potassium tube collecteur. Tous font perdre du sel et de l'eau, attention potassium.</p>
+<p>✅ pH 7,35 à 7,45. Tampons immédiats, poumons minutes par le dioxyde de carbone, rein heures à jours par bicarbonates et élimination d'acide.</p>
+<p>✅ Acidose respiratoire dioxyde de carbone monte. Alcalose respiratoire dioxyde de carbone baisse. Acidose métabolique bicarbonates baissent. Alcalose métabolique bicarbonates montent. Toujours regarder pH, puis dioxyde de carbone, puis bicarbonates.</p>
+<p>✅ Rein fabrique EPO, active vitamine D, régule tension à long terme par le volume et le système rénine-angiotensine.</p>
+
+<h2>11. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le DFG normal est environ : A) 12 millilitres par minute B) 125 millilitres par minute C) 500 millilitres par minute. Réponse : B</p>
+<p><b>Q2 :</b> L'ADH agit surtout sur : A) Le glomérule B) Le tube collecteur, perméabilité à l'eau C) L'anse descendante. Réponse : B</p>
+<p><b>Q3 :</b> Le furosémide bloque : A) Le tube proximal B) La branche ascendante de l'anse de Henle C) Le glomérule. Réponse : B</p>
+<p><b>Q4 :</b> Une acidose métabolique a : A) pH bas, bicarbonates bas B) pH haut, bicarbonates hauts C) pH bas, dioxyde de carbone haut comme cause première. Réponse : A</p>
+<p><b>Q5 :</b> L'aldostérone fait : A) Garder le potassium, jeter le sodium B) Garder le sodium, jeter le potassium C) Garder l'eau sans sel. Réponse : B</p>
+</div>
 </div>
 
 
