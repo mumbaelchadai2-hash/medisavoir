@@ -3565,6 +3565,93 @@ return (
 <p><b>Q4 :</b> Les corps cétoniques sont fabriqués par : A) Le muscle B) Le foie C) Le cerveau. Réponse : B</p>
 <p><b>Q5 :</b> L'apolipoprotéine des LDL est : A) ApoA1 B) ApoB100 C) ApoB48. Réponse : B</p>
 </div> 
+  {/* ============ BIOCHIMIE MODULE 6 : ACIDES AMINES ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🥩 BIOCHIMIE - MODULE 6 : ACIDES AMINES ET CYCLE DE L'UREE</h1>
+<p style={{ textAlign: "center" }}>Module : Biochimie | Niveau : 1ère Année | Durée : 50 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer le devenir des acides aminés : synthèse protéique, oxydation, conversion</p>
+<p>2. Décrire la transamination et la désamination</p>
+<p>3. Décrire le cycle de l'urée, son bilan et sa régulation</p>
+<p>4. Expliquer le rôle de l'alanine et de la glutamine dans le transport de l'azote</p>
+<p>5. Citer les produits spécialisés issus des acides aminés</p>
+<p>6. Répondre à un cas clinique d'hyperammoniémie et de phénylcétonurie</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Contrairement aux glucides et aux lipides, nous n'avons pas de réserve d'acides aminés. Les protéines du corps sont fonctionnelles, enzymes, muscles, transporteurs, on ne peut pas les dégrader sans perdre une fonction. Pourtant, chaque jour, nous mangeons environ 70 à 100 grammes de protéines, et nous dégradons et refabriquons environ 300 grammes de nos propres protéines, renouvellement permanent.</p>
+<p>Les acides aminés en excès ne peuvent pas être stockés, leur squelette carboné sera brûlé ou transformé en glucose ou en graisses, et leur azote, toxique sous forme d'ammoniac, sera transformé par le foie en urée, soluble et peu toxique, éliminée par le rein. Comprendre ce métabolisme, c'est comprendre l'insuffisance hépatique, la dénutrition, les maladies génétiques du cycle de l'urée.</p>
+
+<h2>1. DEVENIR DES ACIDES AMINÉS</h2>
+<p>Le pool d'acides aminés libres, dans le sang et les cellules, est petit et très renouvelé, alimenté par l'alimentation, la dégradation des protéines corporelles, et la synthèse des acides aminés non essentiels. Il sert d'abord à fabriquer de nouvelles protéines, selon les besoins et les hormones, insuline et hormone de croissance anabolisantes, cortisol et jeûne catabolisants.</p>
+<p>L'excès est dégradé. On sépare d'abord le groupe amine, qui contient l'azote, du squelette carboné. Le squelette, selon l'acide aminé, donne du pyruvate, de l'acétyl-CoA, ou des intermédiaires du cycle de Krebs. On distingue les acides aminés <b>glucoformateurs</b>, qui peuvent donner du glucose par néoglucogenèse, la plupart, et les <b>cétogènes</b>, leucine et lysine, qui donnent de l'acétyl-CoA et des corps cétoniques, pas de glucose net.</p>
+<p>En jeûne prolongé, les protéines musculaires sont dégradées pour fournir des acides aminés glucoformateurs au foie, afin de maintenir la glycémie pour le cerveau, au prix d'une fonte musculaire. Les corps cétoniques, en fournissant une alternative au cerveau, épargnent les protéines.</p>
+
+<h2>2. TRANSAMINATION ET DÉSAMINATION</h2>
+<p>La <b>transamination</b> transfère le groupe amine d'un acide aminé sur un acide alpha-cétonique, en général l'alpha-cétoglutarate, qui devient du glutamate, et l'acide aminé de départ devient son acide alpha-cétonique correspondant. C'est réversible, sans perte d'azote, cela permet de fabriquer les acides aminés non essentiels et de collecter l'azote sur le glutamate.</p>
+<p>Les enzymes sont les aminotransférases, ou transaminases, qui ont besoin de vitamine B6, pyridoxal phosphate. Les plus dosées en clinique sont l'ALAT, alanine aminotransférase, surtout hépatique, et l'ASAT, aspartate aminotransférase, foie, coeur, muscle, globules rouges. Elles augmentent dans le sang quand les cellules qui les contiennent sont lésées, hépatite, infarctus, rhabdomyolyse, ce ne sont pas des tests de fonction, mais de souffrance cellulaire.</p>
+<p>La <b>désamination oxydative</b> du glutamate, dans la mitochondrie hépatique, par la glutamate déshydrogénase, libère l'azote sous forme d'ammoniac, ion ammonium, et régénère l'alpha-cétoglutarate. C'est la voie principale de libération de l'azote des acides aminés. Elle est activée quand l'énergie manque, ADP, et inhibée quand elle abonde, ATP, GTP.</p>
+<p>L'<b>ammoniac</b> est très toxique, surtout pour le cerveau, à faible concentration. Il doit être immédiatement capté et transporté sous forme non toxique, ou transformé en urée.</p>
+
+<h2>3. TRANSPORT DE L'AZOTE VERS LE FOIE</h2>
+<p>Deux acides aminés transportent l'azote en sécurité dans le sang vers le foie.</p>
+<p>L'<b>alanine</b>, du muscle vers le foie, cycle glucose-alanine : dans le muscle, le pyruvate de la glycolyse accepte un groupe amine et devient alanine, qui voyage au foie, y redonne son azote pour l'urée et son squelette carboné, pyruvate, pour refabriquer du glucose, qui retourne au muscle. C'est aussi un moyen pour le muscle d'éliminer l'azote des acides aminés dégradés pendant l'effort et le jeûne.</p>
+<p>La <b>glutamine</b>, fabriquée dans les tissus, muscle, cerveau, en fixant un ammoniac sur le glutamate, avec de l'ATP, par la glutamine synthétase. Elle voyage au foie, au rein et à l'intestin, où la glutaminase libère l'ammoniac. Dans le rein, cet ammoniac sert à tamponner et éliminer les acides dans l'urine, en ion ammonium, important dans l'acidose. Dans le cerveau, la glutamine est le moyen de détoxifier l'ammoniac par les astrocytes, mais en excès, en insuffisance hépatique, la glutamine accumulée fait gonfler les astrocytes, oedème cérébral.</p>
+
+<h2>4. LE CYCLE DE L'URÉE</h2>
+<p>Le cycle de l'urée se fait uniquement dans le foie, en partie dans la mitochondrie, en partie dans le cytosol. Il transforme 2 azotes, un venu de l'ammoniac libre, l'autre venu de l'aspartate, et un carbone venu du dioxyde de carbone sous forme de bicarbonates, en une molécule d'<b>urée</b>, soluble, peu toxique, qui part dans le sang et est filtrée par le rein. Bilan : il coûte 4 liaisons phosphate à haute énergie, 3 ATP hydrolysés mais un en AMP, donc cher, le prix de la détoxification.</p>
+<p>Les étapes : dans la mitochondrie, l'ammoniac et les bicarbonates, avec 2 ATP, donnent le carbamoyl-phosphate, par la carbamoyl-phosphate synthétase 1, enzyme clé régulée, activée par le N-acétylglutamate, qui signale un excès d'acides aminés. Le carbamoyl-phosphate se condense avec l'ornithine pour donner la citrulline, qui sort dans le cytosol. La citrulline se lie à l'aspartate, qui apporte le deuxième azote, avec de l'ATP, pour donner l'argininosuccinate, coupé en arginine et fumarate, qui rejoint le cycle de Krebs. L'arginine est coupée par l'arginase en urée, libérée, et ornithine, régénérée, qui rentre dans la mitochondrie pour un nouveau tour.</p>
+<p>Le cycle de l'urée et le cycle de Krebs sont liés, on parle de bicyclette de Krebs, par le fumarate et l'aspartate, l'oxaloacétate.</p>
+<p>La régulation est surtout par la quantité d'enzymes fabriquée : un régime riche en protéines ou un jeûne prolongé avec dégradation protéique augmentent les enzymes du cycle, un régime pauvre les diminue. À court terme, le N-acétylglutamate active la première enzyme.</p>
+<p>L'urée sanguine augmente quand on mange beaucoup de protéines, quand on est déshydraté, le rein réabsorbe l'urée avec l'eau, quand le rein filtre mal, insuffisance rénale, et dans les hémorragies digestives, le sang digéré est un repas protéique. Elle baisse en insuffisance hépatique grave, le foie ne fabrique plus d'urée, l'ammoniac monte, et en dénutrition protéique.</p>
+
+<h2>5. PRODUITS SPÉCIALISÉS ISSUS DES ACIDES AMINÉS</h2>
+<p>La <b>glycine</b> donne l'hème, les purines, le glutathion, la créatine. L'<b>arginine</b> donne le monoxyde d'azote, NO, par la NO synthase, vasodilatateur, neurotransmetteur, défense immunitaire, et la créatine, avec la glycine et la méthionine. La créatine, stockée dans le muscle sous forme de phosphocréatine, est dégradée spontanément en créatinine, éliminée par le rein, marqueur de filtration glomérulaire et de masse musculaire.</p>
+<p>La <b>tyrosine</b>, fabriquée à partir de la phénylalanine, donne les catécholamines, dopamine, noradrénaline, adrénaline, les hormones thyroïdiennes, et la mélanine, pigment de la peau. Un déficit en tyrosinase donne l'albinisme, peau, cheveux, yeux sans pigment, sensibilité au soleil, troubles visuels.</p>
+<p>Le <b>tryptophane</b> donne la sérotonine, puis la mélatonine, et une partie du NAD, vitamine B3. L'<b>histidine</b> donne l'histamine, allergie, sécrétion acide gastrique, neurotransmetteur de l'éveil. Le <b>glutamate</b> est neurotransmetteur excitateur, précurseur du GABA inhibiteur et du glutathion. La <b>cystéine</b> donne le glutathion, antioxydant majeur, la taurine, les ponts disulfure. La <b>méthionine</b> donne la S-adénosylméthionine, SAM, donneur universel de groupes méthyle pour méthyler ADN, protéines, neurotransmetteurs, régulation épigénétique.</p>
+<p>Les <b>purines et pyrimidines</b>, bases de l'ADN et de l'ARN, sont fabriquées à partir d'acides aminés, glycine, aspartate, glutamine, et de folates, ou recyclées. Leur dégradation donne l'acide urique pour les purines, éliminé par le rein. En excès, goutte, cristaux d'urate dans les articulations, douleur atroce du gros orteil, et calculs rénaux. L'allopurinol bloque la xanthine oxydase, dernière étape de fabrication de l'acide urique.</p>
+<p>L'<b>hème</b>, dans l'hémoglobine, la myoglobine, les cytochromes, est fabriqué à partir de glycine et de succinyl-CoA, avec du fer. Sa dégradation donne la bilirubine, jaune, conjuguée dans le foie, excrétée dans la bile, transformée par les bactéries intestinales en pigments des selles et des urines. Un blocage de la synthèse de l'hème donne les porphyries, douleurs abdominales, troubles neurologiques et cutanés, photosensibilité.</p>
+
+<h2>6. MALADIES DU MÉTABOLISME DES ACIDES AMINÉS</h2>
+<p><b>Phénylcétonurie :</b> Déficit en phénylalanine hydroxylase, qui transforme la phénylalanine en tyrosine. La phénylalanine s'accumule, toxique pour le cerveau en développement, retard mental grave si non traitée, odeur de souris, peau claire car moins de mélanine. Dépistage néonatal systématique, régime pauvre en phénylalanine dès les premiers jours, suivi à vie, surtout pendant la grossesse pour protéger le foetus.</p>
+<p><b>Maladie du sirop d'érable :</b> Déficit de dégradation des acides aminés ramifiés, leucine, isoleucine, valine, accumulation toxique, odeur sucrée des urines, encéphalopathie néonatale, régime spécial.</p>
+<p><b>Homocystinurie :</b> Déficit de dégradation de l'homocystéine, issue de la méthionine, accumulation, thromboses précoces, luxation du cristallin, retard, ostéoporose. Les folates et vitamines B6 et B12 participent à ce métabolisme, leur carence augmente l'homocystéine.</p>
+<p><b>Déficits du cycle de l'urée :</b> Chaque enzyme peut manquer, le plus fréquent est le déficit en ornithine transcarbamylase, lié à l'X. L'ammoniac s'accumule, hyperammoniémie, vomissements, léthargie, coma, surtout après un repas protéique ou une infection, chez le nouveau-né ou plus tard. Traitement : arrêter les protéines temporairement, apporter du glucose pour arrêter le catabolisme, médicaments qui captent l'azote par d'autres voies, dialyse en urgence si coma, régime pauvre en protéines au long cours, parfois greffe hépatique.</p>
+<p><b>Insuffisance hépatique :</b> Le foie ne transforme plus l'ammoniac en urée, hyperammoniémie, encéphalopathie hépatique, confusion, asterixis, tremblement des mains en battement d'ailes, somnolence, coma, favorisée par un repas protéique, une hémorragie digestive, une constipation, une infection. Traitement : traiter la cause, lactulose qui acidifie le côlon et piège l'ammoniac, antibiotiques non absorbés qui diminuent les bactéries productrices d'ammoniac, éviter les sédatifs.</p>
+
+<h2>7. EXAMENS</h2>
+<p><b>Urée, créatinine, ammoniémie :</b> Ammoniémie à prélever et doser vite, au froid, elle monte faussement si on attend. Élevée en insuffisance hépatique, déficit du cycle de l'urée, shunt porto-systémique.</p>
+<p><b>Transaminases ALAT, ASAT, bilirubine, albumine, temps de coagulation :</b> Pour le foie.</p>
+<p><b>Acides aminés plasmatiques et urinaires, chromatographie :</b> Pour les maladies génétiques du métabolisme.</p>
+<p><b>Dépistage néonatal :</b> Papier buvard au talon vers le 3ème jour, phénylcétonurie, hypothyroïdie, mucoviscidose, drépanocytose, et selon les pays, de nombreuses maladies métaboliques par spectrométrie de masse.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un nouveau-né, né à terme, en bonne santé les 2 premiers jours, devient le 3ème jour somnolent, refuse de téter, vomit, respire vite, puis devient comateux avec des convulsions. Il n'a pas de fièvre, pas de signe d'infection. Le bilan montre une ammoniémie très élevée, une glycémie normale, pas d'acidose importante, urée basse. Sa mère rapporte qu'un frère de sa mère est mort nouveau-né de façon inexpliquée.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable, et pourquoi débute-t-il au 3ème jour ?</p>
+<p>Q2 : Explique la toxicité cérébrale de l'ammoniac.</p>
+<p>Q3 : Quelle est la conduite urgente et le traitement au long cours ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Déficit du cycle de l'urée, probablement déficit en ornithine transcarbamylase, lié à l'X, chez un garçon.</b> Pourquoi au 3ème jour ? À la naissance, le placenta et le foie maternel éliminaient l'ammoniac. Après la naissance, le bébé commence à manger des protéines du lait et à dégrader ses propres protéines, il produit de l'ammoniac qu'il ne peut pas transformer en urée, il s'accumule en 24 à 72 heures, encéphalopathie hyperammoniémique, sans acidose majeure ni hypoglycémie, ce qui oriente vers le cycle de l'urée plutôt qu'une acidurie organique. L'antécédent d'oncle maternel mort nouveau-né évoque une transmission liée à l'X.</p>
+<p><b>R2 : L'ammoniac traverse facilement dans le cerveau.</b> Les astrocytes le détoxifient en le fixant sur le glutamate pour faire de la glutamine, mais la glutamine s'accumule, attire l'eau par osmose, les astrocytes gonflent, oedème cérébral dans la boîte crânienne rigide. L'ammoniac perturbe aussi les neurotransmetteurs, glutamate excitateur, et le métabolisme énergétique cérébral. Résultat : léthargie, vomissements par hypertension intracrânienne, hyperventilation par stimulation des centres respiratoires, convulsions, coma, mort ou séquelles neurologiques graves si l'hyperammoniémie dure.</p>
+<p><b>R3 : Urgence métabolique, réanimation néonatale, arrêter immédiatement tout apport protéique, perfusion de glucose à haut débit pour fournir de l'énergie et arrêter le catabolisme des protéines corporelles, médicaments épurateurs d'azote, benzoate et phénylbutyrate, qui captent l'azote sous forme de composés éliminés par le rein, arginine selon le déficit, et épuration extrarénale, dialyse ou hémofiltration, en urgence si coma ou ammoniémie très élevée, pour éliminer l'ammoniac plus vite qu'il n'est produit.</b> Bilan génétique et enzymatique, conseil génétique familial. Au long cours : régime pauvre en protéines, juste assez pour la croissance, complété en acides aminés essentiels, médicaments épurateurs quotidiens, plan d'urgence en cas d'infection ou de jeûne, éviter les médicaments qui aggravent, valproate. Dans les formes sévères, greffe hépatique, qui apporte l'enzyme manquante et guérit le trouble métabolique, à discuter en centre spécialisé.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Pas de réserve d'acides aminés, excès dégradé, squelette carboné brûlé ou transformé en glucose ou graisses, azote en urée.</p>
+<p>✅ Transamination collecte l'azote sur le glutamate, vitamine B6, transaminases ALAT ASAT marqueurs de souffrance cellulaire. Désamination du glutamate libère l'ammoniac toxique.</p>
+<p>✅ Alanine et glutamine transportent l'azote en sécurité vers le foie. Glutamine aussi pour le rein et l'élimination d'acide.</p>
+<p>✅ Cycle de l'urée hépatique uniquement, 2 azotes plus bicarbonates donnent urée, coûte 4 liaisons phosphate, enzyme clé carbamoyl-phosphate synthétase activée par N-acétylglutamate.</p>
+<p>✅ Acides aminés précurseurs : tyrosine catécholamines et hormones thyroïdiennes, tryptophane sérotonine, arginine monoxyde d'azote, glycine hème et purines, méthionine donneur de méthyle.</p>
+<p>✅ Hyperammoniémie égale encéphalopathie, oedème cérébral. Nouveau-né qui va bien puis coma au 3ème jour, penser déficit du cycle de l'urée. Phénylcétonurie dépistée à la naissance, régime pauvre en phénylalanine.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le cycle de l'urée se fait : A) Dans le rein B) Uniquement dans le foie C) Dans le muscle. Réponse : B</p>
+<p><b>Q2 :</b> L'acide aminé qui transporte l'azote du muscle au foie est surtout : A) La leucine B) L'alanine C) La tyrosine. Réponse : B</p>
+<p><b>Q3 :</b> La phénylcétonurie est un déficit en : A) Phénylalanine hydroxylase B) Arginase C) Lactase. Réponse : A</p>
+<p><b>Q4 :</b> L'ammoniac est surtout toxique pour : A) L'os B) Le cerveau C) La peau. Réponse : B</p>
+<p><b>Q5 :</b> Les transaminases ont besoin de vitamine : A) C B) B6 C) D. Réponse : B</p>
+</div>
 </div>
 
 
