@@ -2346,6 +2346,107 @@ return (
 <p><b>Q4 :</b> Le liquide intracellulaire est riche en : A) Sodium B) Potassium C) Albumine. Réponse : B</p>
 <p><b>Q5 :</b> Le potentiel d'action commence par : A) Entrée de sodium B) Sortie de sodium C) Entrée de protéines. Réponse : A</p>
 </div> 
+  {/* ============ PHYSIOLOGIE MODULE 2 : NEUROPHYSIOLOGIE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>⚡ PHYSIOLOGIE - MODULE 2 : NEUROPHYSIOLOGIE ET SYNAPSE</h1>
+<p style={{ textAlign: "center" }}>Module : Physiologie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer le potentiel d'action et sa propagation, avec et sans myéline</p>
+<p>2. Décrire la synapse chimique et les principaux neurotransmetteurs</p>
+<p>3. Différencier récepteurs sensitifs et les voies de la sensibilité</p>
+<p>4. Expliquer l'arc réflexe et les réflexes tendineux</p>
+<p>5. Expliquer le contrôle moteur, le tonus et la posture</p>
+<p>6. Répondre à un cas clinique de maladie de Parkinson et de myasthénie</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>En anatomie, nous avons vu les neurones, le cerveau, la moelle, les nerfs. En physiologie, nous allons voir comment l'information circule : un signal électrique le long de l'axone, puis un signal chimique à la synapse, puis à nouveau électrique, des milliers de fois, en millisecondes.</p>
+<p>C'est ce langage électrique et chimique qui permet de sentir, de bouger, de penser, de mémoriser. Les médicaments du cerveau, antidépresseurs, anxiolytiques, médicaments de Parkinson, anesthésiques, agissent presque tous sur les synapses. Comprendre la synapse, c'est comprendre la pharmacologie du système nerveux.</p>
+
+<h2>1. LE POTENTIEL D'ACTION EN DÉTAIL</h2>
+<p>Au repos, l'intérieur du neurone est à environ moins 70 millivolts. Les canaux potassium de fuite sont ouverts, le potassium sort, l'intérieur devient négatif. Les canaux sodium sont fermés.</p>
+<p>Quand un stimulus dépolarise la membrane jusqu'au seuil, environ moins 55 millivolts, les canaux sodium voltage-dépendants s'ouvrent brutalement, en masse. Le sodium, très concentré dehors, entre en trombe, l'intérieur devient positif, jusqu'à plus 30 millivolts, en moins d'une milliseconde. C'est la phase ascendante.</p>
+<p>Puis les canaux sodium s'inactivent, ils se ferment et ne peuvent pas se rouvrir tout de suite, c'est la période réfractaire, qui empêche le signal de repartir en arrière. Les canaux potassium s'ouvrent, le potassium sort, l'intérieur redevient négatif, parfois même un peu trop, hyperpolarisation, puis la pompe sodium-potassium rétablit les gradients.</p>
+<p>Le potentiel d'action se propage de proche en proche : la zone dépolarisée dépolarise la zone voisine jusqu'au seuil, qui déclenche son propre potentiel d'action, et ainsi de suite, sans perte d'amplitude, comme une rangée de dominos qui se relèvent.</p>
+<p>La vitesse dépend du diamètre de l'axone, plus il est gros, plus c'est rapide, et surtout de la <b>myéline</b>. Dans un axone myélinisé, la myéline isole, les canaux sodium ne sont qu'aux noeuds de Ranvier, les interruptions entre les segments de myéline. Le signal saute de noeud en noeud, conduction saltatoire, jusqu'à 120 mètres par seconde, contre 1 mètre par seconde sans myéline. Dans la sclérose en plaques, la myéline est détruite par le système immunitaire, la conduction ralentit ou bloque, troubles de la vision, de la force, de la sensibilité, par poussées.</p>
+
+<h2>2. LA SYNAPSE CHIMIQUE</h2>
+<p>La plupart des synapses sont chimiques. Le neurone présynaptique, avant, et le neurone postsynaptique, après, sont séparés par un petit espace, la fente synaptique, d'environ 20 nanomètres, que le signal électrique ne peut pas franchir directement.</p>
+<p>Quand le potentiel d'action arrive au bouton terminal, il ouvre des canaux calcium. Le calcium entre, et déclenche la fusion de vésicules remplies de <b>neurotransmetteur</b> avec la membrane, exocytose, le neurotransmetteur est libéré dans la fente.</p>
+<p>Il diffuse et se fixe sur des récepteurs spécifiques de la membrane postsynaptique. Selon le récepteur, cela ouvre des canaux sodium, dépolarisation, excitation, on rapproche du seuil, ou des canaux chlorure et potassium, hyperpolarisation, inhibition, on éloigne du seuil. Un neurone reçoit des milliers de synapses excitatrices et inhibitrices, il fait la somme, et si le seuil est atteint au début de son axone, il déclenche son propre potentiel d'action.</p>
+<p>Ensuite, il faut arrêter le signal vite, sinon il dure trop longtemps. Le neurotransmetteur est soit recapté par le neurone présynaptique pour être recyclé, soit détruit par une enzyme dans la fente, soit il diffuse au loin. Beaucoup de médicaments bloquent la recapture pour prolonger l'action, par exemple les antidépresseurs qui bloquent la recapture de la sérotonine.</p>
+
+<h2>3. LES PRINCIPAUX NEUROTRANSMETTEURS</h2>
+<p><b>Le Glutamate :</b> Le principal neurotransmetteur excitateur du cerveau. Il est partout, pour l'apprentissage et la mémoire. En excès, il peut tuer les neurones, excitotoxicité, par exemple après un AVC.</p>
+<p><b>Le GABA :</b> Le principal inhibiteur du cerveau. Il calme, il freine. Les anxiolytiques, les somnifères, l'alcool, renforcent l'action du GABA, d'où l'effet calmant et sédatif, et le danger de les mélanger. Un manque d'inhibition favorise l'épilepsie, des décharges excessives et synchronisées.</p>
+<p><b>L'Acétylcholine :</b> À la jonction neuromusculaire, elle fait contracter les muscles squelettiques. Dans le cerveau, elle sert à l'attention et à la mémoire, elle diminue dans la maladie d'Alzheimer. Dans le système parasympathique, elle ralentit le coeur, stimule la digestion. Elle est détruite par une enzyme, l'acétylcholinestérase. Certains insecticides et gaz de combat bloquent cette enzyme, l'acétylcholine s'accumule, spasmes, sécrétions, paralysie, mort.</p>
+<p><b>La Dopamine :</b> Pour le mouvement, dans les noyaux gris centraux, elle diminue dans Parkinson. Pour la récompense et la motivation, circuits du plaisir, impliquée dans les addictions. En excès ou avec des récepteurs hypersensibles, hallucinations, schizophrénie, les antipsychotiques bloquent les récepteurs de la dopamine.</p>
+<p><b>La Sérotonine :</b> Pour l'humeur, le sommeil, l'appétit, la douleur. Les antidépresseurs les plus utilisés augmentent la sérotonine dans la synapse en bloquant sa recapture.</p>
+<p><b>La Noradrénaline :</b> Pour l'éveil, l'attention, l'alerte, et dans le système sympathique, elle accélère le coeur, resserre les vaisseaux.</p>
+<p><b>Les Endorphines :</b> Les morphines naturelles du corps, anti-douleur, bien-être après l'effort. La morphine et l'héroïne agissent sur leurs récepteurs.</p>
+
+<h2>4. LA JONCTION NEUROMUSCULAIRE</h2>
+<p>C'est la synapse entre un motoneurone et une fibre musculaire. Le neurotransmetteur est l'acétylcholine, le récepteur est nicotinique, il ouvre des canaux sodium, dépolarise la fibre, déclenche un potentiel d'action musculaire, qui libère le calcium et fait contracter, comme nous l'avons vu en anatomie des muscles.</p>
+<p>Dans la <b>myasthénie</b>, maladie auto-immune, les anticorps détruisent les récepteurs de l'acétylcholine. Le signal passe mal, les muscles sont faibles, surtout après l'effort, et récupèrent au repos. Paupières qui tombent, vision double, difficulté à mâcher, à parler, à lever les bras, pire le soir. On traite en bloquant l'enzyme qui détruit l'acétylcholine, pour qu'elle reste plus longtemps dans la fente, et en calmant le système immunitaire.</p>
+<p>Le curare, poison de flèches, et les médicaments utilisés en anesthésie pour paralyser les muscles pendant une opération, bloquent ces mêmes récepteurs. On doit alors ventiler le patient, car le diaphragme aussi est paralysé.</p>
+
+<h2>5. LES RÉCEPTEURS SENSITIFS ET LA SENSIBILITÉ</h2>
+<p>Un récepteur sensitif transforme un stimulus en signal électrique, c'est la transduction. Mécanorécepteurs pour le toucher, la pression, les vibrations, l'étirement des muscles. Thermorécepteurs pour le chaud et le froid. Nocicepteurs pour la douleur, les stimuli qui abîment ou menacent les tissus, mécanique, thermique, chimique. Photorécepteurs dans la rétine. Chémorécepteurs pour le goût, l'odorat, l'oxygène et le dioxyde de carbone dans le sang.</p>
+<p>Certains récepteurs s'adaptent vite, ils signalent le changement puis se taisent, comme le toucher d'un vêtement qu'on oublie. D'autres s'adaptent lentement, ils signalent en permanence, comme la position des articulations, la douleur.</p>
+<p>Les informations sensitives montent par la moelle épinière vers le cerveau par des voies différentes. Le toucher fin, les vibrations, la proprioception, position du corps, montent du même côté dans la moelle, puis croisent dans le tronc cérébral. La douleur et la température croisent immédiatement dans la moelle, puis montent du côté opposé. C'est pour ça qu'une lésion d'une moitié de moelle donne des troubles différents selon le type de sensibilité et le côté, et cela aide à localiser la lésion.</p>
+<p>La douleur a 2 composantes : sensorielle, où, combien, et émotionnelle, désagréable, souffrance, modulée par l'attention, l'anxiété, les endorphines, l'expérience. La douleur référée : un organe interne malade fait mal dans une zone de peau, car ils partagent le même segment de moelle, par exemple le coeur qui fait mal au bras gauche et à la mâchoire dans l'infarctus, la vésicule à l'épaule droite.</p>
+
+<h2>6. LES RÉFLEXES</h2>
+<p>Un <b>réflexe</b> est une réponse automatique, rapide, involontaire, à un stimulus, sans passer par la conscience, même si l'information monte ensuite au cerveau.</p>
+<p>L'<b>arc réflexe</b> a 5 éléments : récepteur, neurone sensitif, centre dans la moelle ou le tronc cérébral, neurone moteur, effecteur, muscle ou glande.</p>
+<p>Le <b>réflexe myotatique</b>, ou réflexe d'étirement : quand on tape sur le tendon rotulien sous le genou, on étire brutalement le quadriceps, ses récepteurs d'étirement, les fuseaux neuromusculaires, envoient un signal à la moelle, qui renvoie immédiatement un ordre de contraction au même muscle, la jambe se déplie. C'est un réflexe monosynaptique, une seule synapse dans la moelle, très rapide. Il sert à maintenir le tonus et la posture : si un muscle est étiré par la gravité, il se contracte pour résister.</p>
+<p>En même temps, par un interneurone inhibiteur, le muscle antagoniste, les ischio-jambiers, est relâché, pour ne pas s'opposer au mouvement. C'est l'inhibition réciproque.</p>
+<p>Le <b>réflexe de retrait</b> : on touche du chaud, les nocicepteurs activent plusieurs interneurones dans la moelle, qui font contracter les fléchisseurs pour retirer la main, relâcher les extenseurs, et de l'autre côté, faire contracter les extenseurs pour garder l'équilibre. C'est polysynaptique, plus lent, mais toujours avant la conscience de la douleur.</p>
+<p>À l'examen neurologique, les réflexes tendineux renseignent sur l'état du système. Réflexes abolis ou diminués : lésion du nerf périphérique, de la racine, du muscle. Réflexes vifs, exagérés, avec clonus, tremblement entretenu : lésion du faisceau moteur central, cerveau ou moelle au-dessus, car le frein descendant est perdu.</p>
+
+<h2>7. LE CONTRÔLE MOTEUR</h2>
+<p>Le mouvement volontaire est planifié dans le cortex frontal, exécuté par le cortex moteur, qui envoie l'ordre par le faisceau corticospinal, qui croise dans le tronc cérébral, descend dans la moelle, et active les motoneurones, qui activent les muscles. C'est pour ça qu'un AVC du cortex moteur gauche paralyse le côté droit.</p>
+<p>Mais le cortex ne travaille pas seul. Les <b>noyaux gris centraux</b>, avec la dopamine, sélectionnent et fluidifient les mouvements, suppriment les mouvements parasites. Le <b>cervelet</b> compare l'ordre et le résultat, corrige en temps réel, coordonne, assure l'équilibre et la précision. Une lésion du cervelet donne une ataxie : démarche ébrieuse, gestes maladroits, tremblement quand on approche de la cible, parole scandée.</p>
+<p>Le <b>tonus musculaire</b> est la légère contraction permanente des muscles au repos, qui maintient la posture contre la gravité, par les réflexes d'étirement et les voies descendantes. Dans une lésion centrale, le tonus augmente, spasticité, muscle raide, en lame de canif. Dans une lésion périphérique, le tonus baisse, flaccidité, muscle mou.</p>
+
+<h2>8. SIGNES CLINIQUES</h2>
+<p><b>La Maladie de Parkinson :</b> Destruction des neurones dopaminergiques de la substance noire, dans le tronc cérébral. Tremblement de repos, qui diminue quand on bouge, rigidité, roue dentée, lenteur et rareté des mouvements, akinésie, visage figé, petits pas, posture penchée. Traitement : apporter le précurseur de la dopamine, la L-dopa, qui traverse dans le cerveau et est transformée en dopamine. Elle améliore surtout la lenteur et la rigidité.</p>
+<p><b>La Myasthénie :</b> Faiblesse fluctuante, fatigabilité, paupières tombantes, vision double, pire à l'effort et le soir, mieux au repos. Anticorps contre les récepteurs de l'acétylcholine.</p>
+<p><b>L'Épilepsie :</b> Décharges excessives, synchronisées, de neurones du cortex, par déséquilibre excitation glutamate et inhibition GABA. Crises convulsives ou absences, selon la zone. Traitement : médicaments qui renforcent le GABA ou bloquent les canaux sodium.</p>
+<p><b>La Neuropathie Périphérique :</b> Atteinte des nerfs périphériques, diabète, alcool, carences, chimiothérapie. Fourmis, brûlures, perte de sensibilité en chaussettes et en gants, réflexes abolis, faiblesse. Danger : plaies du pied non senties chez le diabétique.</p>
+
+<h2>9. EXAMENS EN NEUROPHYSIOLOGIE</h2>
+<p><b>L'Électroencéphalogramme, EEG :</b> Électrodes sur le cuir chevelu, activité électrique du cortex, épilepsie, sommeil, coma.</p>
+<p><b>L'Électromyogramme et les Vitesses de Conduction Nerveuse :</b> On stimule un nerf et on enregistre la réponse du muscle, on mesure la vitesse, ralentie si la myéline est atteinte, amplitude basse si les axones sont détruits. Et on enregistre l'activité électrique du muscle au repos et à l'effort, pour différencier maladie du muscle et du nerf.</p>
+<p><b>Les Potentiels Évoqués :</b> On stimule l'oeil, l'oreille, un nerf, et on enregistre la réponse du cerveau, pour tester les voies visuelles, auditives, sensitives, par exemple dans la sclérose en plaques.</p>
+
+<h2>10. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Monsieur Haddad, 68 ans, tremble de la main droite au repos depuis un an, le tremblement s'arrête quand il prend un objet. Il est devenu lent, il a du mal à boutonner sa chemise, son écriture est devenue petite, son visage est peu expressif, il marche à petits pas, penché en avant, les bras ne balancent plus. La force et la sensibilité sont normales, les réflexes sont normaux.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ?</p>
+<p>Q2 : Quel neurotransmetteur manque, et où ?</p>
+<p>Q3 : Quel traitement peut améliorer, et comment agit-il ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Maladie de Parkinson.</b> Pourquoi ? Triade classique : tremblement de repos, rigidité, akinésie, lenteur, avec visage figé, micrographie, petits pas, posture penchée, début asymétrique, chez un homme âgé, sans déficit de force ni de sensibilité.</p>
+<p><b>R2 : La dopamine, par destruction des neurones dopaminergiques de la substance noire du tronc cérébral, qui projettent vers les noyaux gris centraux.</b> Sans dopamine, les noyaux gris ne peuvent plus fluidifier et initier les mouvements correctement, d'où lenteur, rigidité et tremblement.</p>
+<p><b>R3 : La L-dopa, précurseur de la dopamine, associée à un inhibiteur qui l'empêche d'être détruite avant d'arriver au cerveau.</b> La dopamine elle-même ne traverse pas la barrière entre le sang et le cerveau, mais la L-dopa la traverse, puis elle est transformée en dopamine dans le cerveau, compensant le manque. Elle améliore surtout la lenteur et la rigidité, moins le tremblement. Avec les années, son effet devient fluctuant, et elle peut provoquer des mouvements involontaires. D'autres médicaments imitent la dopamine ou empêchent sa destruction. La kinésithérapie, l'activité physique, l'orthophonie sont essentielles. Il n'y a pas encore de traitement qui guérit ou arrête la destruction des neurones.</p>
+
+<h2>11. POINTS CLÉS À RETENIR</h2>
+<p>✅ Potentiel d'action : seuil, entrée brutale de sodium, puis sortie de potassium, tout ou rien, période réfractaire, myéline égale conduction saltatoire rapide.</p>
+<p>✅ Synapse chimique : calcium entre, vésicules libèrent le neurotransmetteur, récepteurs postsynaptiques excitateurs ou inhibiteurs, arrêt par recapture ou destruction.</p>
+<p>✅ Glutamate excitateur principal, GABA inhibiteur principal. Acétylcholine muscle et mémoire. Dopamine mouvement et récompense. Sérotonine humeur et sommeil.</p>
+<p>✅ Réflexe myotatique : étirement, fuseau, moelle, contraction du même muscle, inhibition de l'antagoniste. Réflexes vifs égale lésion centrale, abolis égale lésion périphérique.</p>
+<p>✅ Parkinson : manque de dopamine, tremblement de repos, rigidité, lenteur, L-dopa. Myasthénie : anticorps contre récepteurs acétylcholine, faiblesse fatigable, paupières tombantes.</p>
+<p>✅ Douleur référée : coeur vers bras gauche, vésicule vers épaule droite, même segment médullaire.</p>
+
+<h2>12. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le principal neurotransmetteur inhibiteur du cerveau est : A) Glutamate B) GABA C) Dopamine. Réponse : B</p>
+<p><b>Q2 :</b> La myéline permet : A) Une conduction plus lente B) Une conduction saltatoire rapide C) Aucun effet. Réponse : B</p>
+<p><b>Q3 :</b> Le tremblement de repos évoque : A) Parkinson B) Myasthénie C) Épilepsie. Réponse : A</p>
+<p><b>Q4 :</b> La myasthénie est due à des anticorps contre : A) La dopamine B) Les récepteurs de l'acétylcholine C) La myéline. Réponse : B</p>
+<p><b>Q5 :</b> Le réflexe rotulien est : A) Polysynaptique lent B) Monosynaptique rapide C) Volontaire. Réponse : B</p>
+</div>
 </div>
 
 
