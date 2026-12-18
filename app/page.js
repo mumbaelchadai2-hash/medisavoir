@@ -3190,6 +3190,95 @@ return (
 <p><b>Q4 :</b> La structure quaternaire de l'hémoglobine est : A) Une chaîne B) Deux chaînes C) Quatre chaînes, 2 alpha et 2 bêta. Réponse : C</p>
 <p><b>Q5 :</b> Dans la drépanocytose, le glutamate est remplacé par : A) Lysine B) Valine C) Glycine. Réponse : B</p>
 </div>
+ {/* ============ BIOCHIMIE MODULE 2 : ENZYMES ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>⚙️ BIOCHIMIE - MODULE 2 : LES ENZYMES</h1>
+<p style={{ textAlign: "center" }}>Module : Biochimie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Définir une enzyme, un substrat, un site actif, un cofacteur</p>
+<p>2. Expliquer comment une enzyme accélère une réaction, énergie d'activation</p>
+<p>3. Interpréter Km et Vmax, équation de Michaelis-Menten</p>
+<p>4. Différencier inhibition compétitive, non compétitive et allostérique</p>
+<p>5. Expliquer la régulation des enzymes, phosphorylation, rétro-inhibition</p>
+<p>6. Répondre à un cas clinique d'intoxication et de déficit enzymatique</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Dans une cellule, des milliers de réactions chimiques doivent se faire vite, à 37 degrés, à pH neutre, dans l'eau, alors qu'en laboratoire, il faudrait chauffer, des acides forts, des pressions élevées. Les enzymes rendent cela possible : ce sont des catalyseurs biologiques, presque toujours des protéines, parfois de l'ARN, qui accélèrent les réactions d'un facteur d'un million à un milliard, sans être consommées, et avec une spécificité remarquable.</p>
+<p>Presque tous les médicaments agissent en inhibant ou en activant une enzyme, ou un récepteur. Presque toutes les maladies génétiques du métabolisme sont un déficit en une enzyme. Les enzymes dosées dans le sang, troponine, transaminases, amylase, sont des marqueurs de souffrance d'organe. Comprendre les enzymes, c'est comprendre la pharmacologie et la biologie médicale.</p>
+
+<h2>1. DÉFINITIONS COMPLÈTES</h2>
+<p>Une <b>enzyme</b> est un catalyseur biologique qui accélère une réaction chimique précise sans modifier son équilibre final, sans être consommé. La molécule transformée est le <b>substrat</b>, le résultat est le <b>produit</b>.</p>
+<p>Le <b>site actif</b> est une poche ou une fente à la surface de l'enzyme, formée par des acides aminés précis, souvent éloignés dans la séquence mais rapprochés par le repliement, qui lie le substrat par des liaisons faibles, hydrogène, ioniques, hydrophobes, et qui contient les groupes chimiques qui font la catalyse.</p>
+<p>La spécificité vient de la complémentarité de forme et de chimie entre site actif et substrat. Le modèle ancien était clé et serrure, rigide. Le modèle actuel est l'<b>ajustement induit</b> : l'enzyme et le substrat se déforment légèrement l'un l'autre en se liant, comme une main qui serre un objet, ce qui place parfaitement les groupes catalytiques.</p>
+<p>Beaucoup d'enzymes ont besoin d'aides. Un <b>cofacteur</b> est un ion métallique, zinc, magnésium, fer, cuivre, manganèse, qui participe à la catalyse ou stabilise la structure. Un <b>coenzyme</b> est une petite molécule organique, souvent dérivée d'une vitamine, qui transporte des électrons, des hydrogènes, des groupes chimiques : NAD et FAD pour l'oxydoréduction, dérivés des vitamines B3 et B2, coenzyme A pour les groupes acétyle, dérivé de la vitamine B5, thiamine pyrophosphate vitamine B1, pyridoxal phosphate vitamine B6 pour les acides aminés, biotine pour le dioxyde de carbone, folates pour les groupes à un carbone. Un manque de vitamine donne un manque de coenzyme, donc des enzymes qui ne fonctionnent plus, malgré une protéine normale.</p>
+<p>La partie protéique seule s'appelle apoenzyme, inactive. Apoenzyme plus cofacteur égale holoenzyme, active.</p>
+<p>On classe les enzymes selon la réaction : oxydoréductases, transfert d'électrons, transférases, transfert de groupes, hydrolases, coupure avec l'eau, digestion, lyases, coupure sans eau, isomérases, réarrangement, ligases, liaison avec dépense d'ATP. Le nom se termine souvent en ase, avec le substrat ou la réaction : amylase coupe l'amidon, lipase les lipides, ADN polymérase fabrique l'ADN.</p>
+
+<h2>2. COMMENT UNE ENZYME ACCÉLÈRE UNE RÉACTION</h2>
+<p>Pour qu'une réaction se fasse, les molécules doivent franchir une barrière d'énergie, l'<b>énergie d'activation</b>, passer par un état de transition instable, à haute énergie, où les anciennes liaisons se rompent et les nouvelles se forment. Plus la barrière est haute, plus la réaction est lente à température donnée.</p>
+<p>L'enzyme ne change ni l'énergie du substrat ni celle du produit, donc elle ne change pas l'équilibre ni le caractère favorable ou non de la réaction. Elle abaisse l'énergie d'activation en stabilisant l'état de transition : elle lie le substrat dans une orientation parfaite, elle rapproche les réactifs, elle fournit des groupes acides et basiques qui donnent et prennent des protons, elle déforme le substrat vers l'état de transition, elle exclut l'eau si nécessaire. Résultat : beaucoup plus de molécules franchissent la barrière par unité de temps, la réaction est accélérée des millions de fois.</p>
+<p>Une réaction thermodynamiquement défavorable, qui demande de l'énergie, ne peut pas être rendue favorable par une enzyme seule. La cellule la couple à une réaction très favorable, surtout l'hydrolyse de l'ATP en ADP et phosphate, pour entraîner l'ensemble. C'est le principe du couplage énergétique dans tout le métabolisme.</p>
+
+<h2>3. CINÉTIQUE ENZYMATIQUE - MICHAELIS-MENTEN</h2>
+<p>Si on mesure la vitesse initiale d'une réaction enzymatique en augmentant la concentration de substrat, à quantité d'enzyme fixe, on obtient une courbe en hyperbole.</p>
+<p>À faible substrat, la vitesse augmente presque proportionnellement, beaucoup de sites actifs sont libres, on attend le substrat. À fort substrat, la vitesse plafonne, tous les sites actifs sont occupés en permanence, l'enzyme est saturée, ajouter du substrat ne sert plus, il faudrait ajouter de l'enzyme. Ce plafond est la <b>Vmax</b>, vitesse maximale, proportionnelle à la quantité d'enzyme active.</p>
+<p>La <b>Km</b>, constante de Michaelis, est la concentration de substrat pour laquelle la vitesse est la moitié de Vmax. Elle reflète l'affinité apparente de l'enzyme pour son substrat : Km basse, forte affinité, l'enzyme est efficace même à faible substrat. Km haute, faible affinité, il faut beaucoup de substrat. La Km est caractéristique d'une enzyme pour un substrat, dans des conditions données de pH et température.</p>
+<p>L'équation de Michaelis-Menten relie vitesse, Vmax, Km et concentration de substrat : vitesse égale Vmax fois substrat, divisé par Km plus substrat.</p>
+<p>Exemple physiologique : l'hexokinase, dans la plupart des tissus, a une Km basse pour le glucose, elle capte le glucose même quand il est bas. La glucokinase du foie et du pancréas a une Km haute, elle ne fonctionne à plein qu'après un repas, quand la glycémie est élevée, ce qui permet au foie de stocker l'excès et au pancréas de détecter l'élévation pour libérer l'insuline, sans voler le glucose aux autres tissus en jeûne.</p>
+<p>La vitesse dépend aussi de la température, elle augmente jusqu'à un optimum, environ 37 à 40 degrés pour les enzymes humaines, puis chute brutalement par dénaturation. Et du pH, chaque enzyme a un pH optimal, pepsine gastrique environ 2, enzymes intestinales et pancréatiques environ 8, enzymes intracellulaires environ 7. Un pH extrême change la charge des acides aminés du site actif et dénature la protéine.</p>
+
+<h2>4. INHIBITION ENZYMATIQUE</h2>
+<p>Un <b>inhibiteur</b> diminue l'activité d'une enzyme. C'est le mode d'action de beaucoup de médicaments et de poisons.</p>
+<p><b>Inhibition compétitive :</b> L'inhibiteur ressemble au substrat, il se lie au site actif, à la place du substrat, de façon réversible. Il augmente la Km apparente, il faut plus de substrat pour atteindre la même vitesse, mais la Vmax reste la même, car à très fort substrat, on déplace l'inhibiteur. Exemples : le méthotrexate, qui ressemble aux folates et bloque leur enzyme, anticancéreux et immunosuppresseur. Les statines, qui ressemblent au substrat de l'enzyme clé de la fabrication du cholestérol, la HMG-CoA réductase, et la bloquent, baisse du cholestérol. L'éthanol comme antidote du méthanol : l'alcool déshydrogénase transforme le méthanol en produits toxiques pour l'oeil et le cerveau, on donne de l'éthanol, substrat préféré compétitif, pour occuper l'enzyme le temps d'éliminer le méthanol.</p>
+<p><b>Inhibition non compétitive :</b> L'inhibiteur se lie ailleurs que le site actif, il déforme l'enzyme, elle ne peut plus catalyser même si le substrat se lie. Il diminue la Vmax, la Km ne change pas en général, augmenter le substrat ne sert à rien. Exemples : certains métaux lourds, plomb, mercure, qui se lient aux groupes soufrés des cystéines.</p>
+<p><b>Inhibition irréversible :</b> L'inhibiteur se lie de façon covalente et définitive, l'enzyme est morte, il faut en refabriquer. Exemples : l'aspirine acétyle de façon irréversible la cyclooxygénase des plaquettes, qui n'ont pas de noyau pour refabriquer l'enzyme, effet antiplaquettaire pendant toute la vie de la plaquette, environ 10 jours. Les insecticides organophosphorés et les gaz neurotoxiques inhibent de façon irréversible l'acétylcholinestérase, l'acétylcholine s'accumule, spasmes, sécrétions, paralysie. La pénicilline inhibe de façon irréversible une enzyme de fabrication de la paroi bactérienne, la bactérie éclate, nous n'avons pas cette enzyme, donc toxicité sélective.</p>
+
+<h2>5. RÉGULATION DES ENZYMES</h2>
+<p>La cellule régule ses voies métaboliques en agissant surtout sur les enzymes clés, souvent la première étape engagée d'une voie, pour ne pas gaspiller.</p>
+<p><b>Régulation allostérique :</b> L'enzyme a un site régulateur, différent du site actif, où se lie un effecteur, activateur ou inhibiteur, qui change sa forme et son activité, souvent avec une courbe en S, sigmoïde, coopérative, comme l'hémoglobine pour l'oxygène. Exemple : la phosphofructokinase, enzyme clé de la glycolyse, est activée par l'AMP, signe de manque d'énergie, et inhibée par l'ATP et le citrate, signes d'abondance. Le produit final d'une voie inhibe souvent la première enzyme de la voie, <b>rétro-inhibition</b>, feedback, pour arrêter de fabriquer quand on en a assez.</p>
+<p><b>Modification covalente réversible :</b> Surtout la phosphorylation, ajout d'un phosphate par une kinase, avec de l'ATP, et déphosphorylation par une phosphatase. Cela peut activer ou inhiber l'enzyme selon les cas, en réponse à des hormones. L'insuline favorise les déphosphorylations qui stockent, le glucagon et l'adrénaline les phosphorylations qui déstockent, dans le foie. Les cascades de phosphorylation amplifient énormément le signal hormonal initial.</p>
+<p><b>Activation par protéolyse :</b> Certaines enzymes sont fabriquées inactives, sous forme de zymogènes, et activées par coupure au bon endroit et au bon moment. Les protéases digestives pancréatiques, trypsinogène en trypsine dans le duodénum, sinon elles digéreraient le pancréas. Les facteurs de coagulation, cascade d'activations en chaîne qui amplifie et localise le caillot. La pepsine gastrique, activée par l'acide.</p>
+<p><b>Régulation de la quantité d'enzyme :</b> À plus long terme, la cellule fabrique plus ou moins d'enzyme, en régulant la transcription du gène et la dégradation de la protéine, selon les besoins, l'alimentation, les hormones. L'induction des enzymes du foie par l'alcool et certains médicaments accélère leur propre élimination et celle d'autres médicaments, interactions médicamenteuses.</p>
+<p><b>Compartimentation :</b> Les enzymes d'une voie sont regroupées dans un organite, mitochondrie pour le cycle de Krebs et la chaîne respiratoire, lysosome pour les enzymes digestives acides, séparées du reste pour protéger la cellule et augmenter l'efficacité.</p>
+
+<h2>6. ENZYMES EN MÉDECINE</h2>
+<p><b>Marqueurs de souffrance d'organe :</b> Quand des cellules meurent, leurs enzymes intracellulaires fuient dans le sang. Troponine, protéine du muscle cardiaque, et CPK dans l'infarctus. Transaminases, ALAT surtout foie, ASAT foie, coeur, muscle, dans l'hépatite. Amylase et lipase dans la pancréatite, lipase plus spécifique. Phosphatases alcalines élevées dans les maladies des voies biliaires et de l'os en croissance. Lactate déshydrogénase, LDH, peu spécifique, hémolyse, tumeurs, souffrance tissulaire.</p>
+<p><b>Déficits enzymatiques héréditaires :</b> Une enzyme manquante bloque une voie, le substrat en amont s'accumule, toxique, le produit en aval manque. Phénylcétonurie : déficit en phénylalanine hydroxylase, la phénylalanine s'accumule, toxicité cérébrale si régime normal, dépistage à la naissance, régime pauvre en phénylalanine. Déficit en lactase : intolérance au lactose. Déficit en glucose-6-phosphate déshydrogénase, G6PD, dans le globule rouge : il ne peut pas se protéger contre l'oxydation, hémolyse après certains médicaments, fèves, infections. Maladies de surcharge lysosomale : une enzyme lysosomale manque, le substrat s'accumule dans les lysosomes, organes qui grossissent, atteinte neurologique.</p>
+<p><b>Enzymes comme médicaments :</b> Thrombolytiques qui dissolvent les caillots dans l'infarctus et l'AVC ischémique précoce, enzymes pancréatiques de remplacement dans l'insuffisance pancréatique, lactase pour l'intolérance au lactose.</p>
+
+<h2>7. EXAMENS</h2>
+<p><b>Dosage d'activité enzymatique :</b> On mesure la vitesse de la réaction dans des conditions standardisées, température, pH, substrat en excès, on en déduit la quantité d'enzyme active. Unités internationales par litre.</p>
+<p><b>Isoenzymes :</b> Formes différentes d'une même enzyme, selon le tissu, par exemple CPK MB surtout coeur, CPK MM muscle squelettique, pour localiser l'origine.</p>
+<p><b>Tests génétiques :</b> Recherche de la mutation du gène de l'enzyme, dépistage néonatal sur papier buvard.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un agriculteur de 45 ans est amené aux urgences après avoir pulvérisé un insecticide organophosphoré sans protection, par une journée chaude. Il a des nausées, vomissements, diarrhée, salivation excessive, larmes, sueurs, pupilles très petites, respiration sifflante avec beaucoup de sécrétions bronchiques, pouls lent, puis des fasciculations musculaires, petits tremblements des muscles, faiblesse.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quelle enzyme est inhibée, et comment ?</p>
+<p>Q2 : Explique les signes par l'accumulation du neurotransmetteur.</p>
+<p>Q3 : Quel est le traitement, et son principe biochimique ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : L'acétylcholinestérase, inhibée de façon irréversible par phosphorylation de son site actif par l'organophosphoré.</b> Normalement, cette enzyme, dans la fente synaptique, détruit très vite l'acétylcholine après son action, en acétate et choline, pour arrêter le signal. Inhibée, elle ne peut plus le faire, et l'enzyme est définitivement perdue, il faudra en refabriquer, ce qui prend des jours à des semaines.</p>
+<p><b>R2 : L'acétylcholine s'accumule partout où elle est neurotransmetteur.</b> Dans le système parasympathique : salivation, larmes, sueurs, pupilles petites, myosis, bronchoconstriction et hypersécrétion bronchique, sifflements, bradycardie, hyperactivité digestive, nausées, vomissements, diarrhée, envies d'uriner. C'est le syndrome cholinergique, tout coule. À la jonction neuromusculaire : stimulation excessive puis blocage, fasciculations, crampes, faiblesse, paralysie, y compris des muscles respiratoires. Dans le cerveau : agitation, confusion, convulsions, coma. La mort survient surtout par insuffisance respiratoire, sécrétions, bronchospasme, paralysie diaphragmatique.</p>
+<p><b>R3 : Urgence, décontamination, enlever les vêtements, laver la peau sans se contaminer soi-même, oxygène, aspiration des sécrétions, ventilation si nécessaire.</b> Antidotes : l'atropine, qui bloque les récepteurs muscariniques de l'acétylcholine, elle assèche les sécrétions, dilate les bronches, accélère le coeur, à doses parfois très élevées, guidées par l'assèchement bronchique. Et une oxime, pralidoxime, donnée tôt, qui peut réactiver l'enzyme en arrachant le phosphate avant qu'il ne devienne définitivement lié, vieillissement de l'enzyme. Benzodiazépine si convulsions. Surveillance en réanimation prolongée, car l'insecticide stocké dans les graisses peut relarguer et rechuter. Prévention : protection, gants, masque, vêtements, respect des délais, stockage hors de portée.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Enzyme catalyseur spécifique, site actif, ajustement induit, cofacteurs métalliques et coenzymes dérivés de vitamines. Elle abaisse l'énergie d'activation, ne change pas l'équilibre.</p>
+<p>✅ Vmax plafond quand enzyme saturée, proportionnelle à la quantité d'enzyme. Km concentration pour moitié de Vmax, Km basse forte affinité.</p>
+<p>✅ Inhibition compétitive : ressemble au substrat, Km apparente monte, Vmax inchangée, surmontée par excès de substrat. Non compétitive : Vmax baisse. Irréversible : enzyme détruite, aspirine, organophosphorés, pénicilline.</p>
+<p>✅ Régulation : allostérie et rétro-inhibition par le produit final, phosphorylation réversible sous contrôle hormonal, activation par protéolyse des zymogènes, quantité d'enzyme fabriquée.</p>
+<p>✅ Enzymes sanguines marqueurs d'organe : troponine coeur, transaminases foie, lipase pancréas. Déficit enzymatique : accumulation en amont, manque en aval.</p>
+<p>✅ Organophosphorés inhibent irréversiblement l'acétylcholinestérase, syndrome cholinergique, atropine et oxime.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Une enzyme agit en : A) Changeant l'équilibre B) Abaissant l'énergie d'activation C) Étant consommée. Réponse : B</p>
+<p><b>Q2 :</b> Une Km basse signifie : A) Faible affinité B) Forte affinité C) Vmax basse. Réponse : B</p>
+<p><b>Q3 :</b> Un inhibiteur compétitif : A) Baisse Vmax B) Augmente Km apparente, Vmax inchangée C) Détruit l'enzyme. Réponse : B</p>
+<p><b>Q4 :</b> La plupart des coenzymes dérivent : A) Des lipides B) Des vitamines B C) Du glucose. Réponse : B</p>
+<p><b>Q5 :</b> L'aspirine inhibe la cyclooxygénase plaquettaire de façon : A) Compétitive réversible B) Irréversible C) Allostérique. Réponse : B</p>
+</div> 
 </div>
 
 
