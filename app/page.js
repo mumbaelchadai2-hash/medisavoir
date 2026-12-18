@@ -3105,6 +3105,91 @@ return (
 <p><b>Q4 :</b> La fièvre est due à : A) Une consigne hypothalamique montée B) Un muscle qui chauffe seul C) Un manque d'eau. Réponse : A</p>
 <p><b>Q5 :</b> Dans le sepsis, les lactates élevés signent : A) Une bonne perfusion B) Une mauvaise perfusion tissulaire C) Une anémie. Réponse : B</p>
 </div>
+  {/* ============ BIOCHIMIE MODULE 1 : PROTEINES ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧬 BIOCHIMIE - MODULE 1 : EAU, PH, ACIDES AMINES ET PROTEINES</h1>
+<p style={{ textAlign: "center" }}>Module : Biochimie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer les propriétés de l'eau et les liaisons faibles en biologie</p>
+<p>2. Définir pH, acide, base, tampon, et l'équation d'Henderson-Hasselbalch</p>
+<p>3. Décrire un acide aminé et classer les 20 acides aminés</p>
+<p>4. Expliquer les 4 niveaux de structure des protéines</p>
+<p>5. Expliquer dénaturation, repliement et maladies par mauvais repliement</p>
+<p>6. Répondre à un cas clinique de drépanocytose</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>La biochimie, c'est la chimie du vivant. Elle explique, au niveau des molécules, ce que l'anatomie décrit en organes et la physiologie en fonctions. Pourquoi l'hémoglobine transporte l'oxygène, pourquoi une enzyme accélère une réaction un million de fois, pourquoi un seul acide aminé changé peut donner une maladie grave, pourquoi le pH du sang doit rester entre 7,35 et 7,45.</p>
+<p>Tout se joue avec quelques éléments, carbone, hydrogène, oxygène, azote, phosphore, soufre, et 4 grandes familles de molécules : protéines, glucides, lipides, acides nucléiques, dans un solvant universel, l'eau. Dans ce premier module, on pose les bases, puis on étudie les protéines, les ouvrières de la cellule.</p>
+
+<h2>1. L'EAU, SOLVANT DE LA VIE</h2>
+<p>La molécule d'eau est coudée, l'oxygène attire les électrons, il porte une charge partielle négative, les hydrogènes une charge partielle positive, c'est un dipôle. Les molécules d'eau s'attirent entre elles par des <b>liaisons hydrogène</b>, faibles individuellement, mais très nombreuses, ce qui explique que l'eau est liquide à température ambiante, qu'elle a une grande capacité à absorber la chaleur sans beaucoup changer de température, ce qui protège le corps des variations, et qu'elle demande beaucoup d'énergie pour s'évaporer, ce qui rend la transpiration si efficace pour refroidir.</p>
+<p>L'eau dissout très bien les molécules polaires et les ions, sels, sucres, acides aminés, on dit qu'elles sont <b>hydrophiles</b>, elles aiment l'eau. Elle exclut les molécules non polaires, graisses, huiles, qui se regroupent entre elles pour minimiser le contact avec l'eau, effet hydrophobe. C'est cette force qui replie les protéines, qui forme les membranes, double couche de phospholipides avec les queues hydrophobes au centre, et qui fait que l'huile et l'eau ne se mélangent pas.</p>
+<p>Les liaisons faibles, hydrogène, ioniques, Van der Waals, hydrophobes, sont essentielles en biologie car elles sont réversibles : une enzyme lie son substrat puis le relâche, un anticorps lie l'antigène, l'ADN s'ouvre pour être lu puis se referme. Les liaisons covalentes, fortes, forment le squelette stable des molécules.</p>
+
+<h2>2. PH, ACIDES, BASES ET TAMPONS</h2>
+<p>Un <b>acide</b> est une molécule qui peut donner un proton, un ion hydrogène. Une <b>base</b> peut en accepter un. Le <b>pH</b> mesure la concentration en ions hydrogène, sur une échelle logarithmique : pH égale moins logarithme de la concentration en H plus. pH 7 est neutre, en dessous acide, au-dessus basique, alcalin. Un changement d'une unité de pH correspond à un changement de 10 fois de la concentration en H plus. Le pH du sang, 7,4, est donc très précisément régulé, une variation de 0,3 est déjà grave.</p>
+<p>Chaque acide faible a un <b>pKa</b>, le pH auquel il est à moitié dissocié, moitié forme acide, moitié forme basique. L'équation d'Henderson-Hasselbalch relie pH, pKa et rapport base sur acide : pH égale pKa plus logarithme de base divisée par acide. Elle permet de prédire sous quelle forme sera une molécule à un pH donné, ce qui change sa charge, sa solubilité, son passage à travers les membranes, son activité. Beaucoup de médicaments sont des acides ou bases faibles, leur absorption dans l'estomac acide ou l'intestin plus alcalin en dépend.</p>
+<p>Un <b>tampon</b> est un mélange d'un acide faible et de sa base, qui résiste aux changements de pH quand on ajoute un acide ou une base. Il est le plus efficace quand le pH est proche de son pKa. Dans le sang, le tampon principal est le système bicarbonates et dioxyde de carbone, pKa environ 6,1, mais il est très efficace car le poumon peut éliminer le dioxyde de carbone et le rein régénérer les bicarbonates, système ouvert. Dans la cellule, les phosphates et les protéines, surtout l'hémoglobine, tamponnent.</p>
+<p>Les acides aminés et les protéines ont des groupes qui peuvent gagner ou perdre des protons selon le pH, leur charge nette change avec le pH. Le pH auquel la charge nette est nulle s'appelle le point isoélectrique. C'est utilisé pour séparer les protéines en laboratoire.</p>
+
+<h2>3. LES ACIDES AMINÉS</h2>
+<p>Un acide aminé a un plan commun : un carbone central, le carbone alpha, lié à un groupe amine, un groupe carboxyle acide, un hydrogène, et une chaîne latérale, le groupe R, qui fait la différence entre les 20 acides aminés utilisés pour fabriquer les protéines humaines.</p>
+<p>À pH physiologique, le groupe amine est chargé positivement, le groupe carboxyle négativement, la molécule est un zwitterion, charge nette selon la chaîne latérale.</p>
+<p>On les classe selon leur chaîne latérale. <b>Hydrophobes, non polaires :</b> glycine, alanine, valine, leucine, isoleucine, méthionine, phénylalanine, tryptophane, proline. Ils fuient l'eau, on les trouve surtout à l'intérieur des protéines repliées, ou dans les membranes. <b>Polaires non chargés :</b> sérine, thréonine, cystéine, tyrosine, asparagine, glutamine. Ils forment des liaisons hydrogène, on les trouve souvent en surface, ou dans les sites actifs des enzymes. La cystéine peut former un pont disulfure avec une autre cystéine, liaison covalente forte qui stabilise la structure, comme dans l'insuline, les anticorps, la kératine des cheveux.</p>
+<p><b>Acides, chargés négativement :</b> aspartate, glutamate. <b>Basiques, chargés positivement :</b> lysine, arginine, histidine. L'histidine a un pKa proche du pH physiologique, elle est souvent dans les sites actifs et elle tamponne, importante dans l'hémoglobine.</p>
+<p>Parmi les 20, 9 sont <b>essentiels</b> chez l'adulte, nous ne savons pas les fabriquer, ils doivent venir de l'alimentation : histidine, isoleucine, leucine, lysine, méthionine, phénylalanine, thréonine, tryptophane, valine. Une alimentation sans protéines animales doit être variée pour les apporter tous, légumineuses et céréales se complètent.</p>
+<p>Les acides aminés ne servent pas qu'aux protéines. Le tryptophane donne la sérotonine et la mélatonine. La tyrosine donne la dopamine, la noradrénaline, l'adrénaline et les hormones thyroïdiennes. Le glutamate est le principal neurotransmetteur excitateur, et précurseur du GABA inhibiteur. L'arginine donne le monoxyde d'azote, vasodilatateur. La glycine entre dans l'hème et les purines.</p>
+
+<h2>4. LA LIAISON PEPTIDIQUE ET LES NIVEAUX DE STRUCTURE</h2>
+<p>Les acides aminés se lient entre eux par une <b>liaison peptidique</b>, entre le carboxyle de l'un et l'amine de l'autre, avec perte d'une molécule d'eau, réaction de condensation. La liaison peptidique est plane et rigide, elle ne tourne pas librement, ce qui contraint le repliement. Une chaîne d'acides aminés est un polypeptide, avec une extrémité amine libre, N-terminale, et une extrémité carboxyle libre, C-terminale. La séquence se lit de N vers C, elle est codée par l'ADN.</p>
+<p><b>Structure primaire :</b> La séquence des acides aminés. Elle détermine tout le reste. Un seul changement peut changer la fonction, comme dans la drépanocytose.</p>
+<p><b>Structure secondaire :</b> Repliements locaux réguliers, stabilisés par des liaisons hydrogène entre les groupes du squelette peptidique. L'<b>hélice alpha</b>, enroulée comme un ressort, fréquente dans les protéines fibreuses et les segments transmembranaires. Le <b>feuillet bêta</b>, brins côte à côte, plissés, parallèles ou antiparallèles. Les boucles et coudes relient ces éléments, la proline casse souvent les hélices car elle est rigide.</p>
+<p><b>Structure tertiaire :</b> Le repliement tridimensionnel complet d'une chaîne, stabilisé par les interactions entre chaînes latérales : effet hydrophobe qui met les hydrophobes à l'intérieur, liaisons hydrogène, liaisons ioniques entre acides et bases, ponts disulfure. C'est la forme fonctionnelle, avec des poches, des sites de liaison, des surfaces d'interaction. Les protéines globulaires, enzymes, hémoglobine, anticorps, sont compactes et solubles. Les protéines fibreuses, collagène, kératine, élastine, sont allongées, insolubles, structurales.</p>
+<p><b>Structure quaternaire :</b> L'association de plusieurs chaînes polypeptidiques, sous-unités, en un complexe fonctionnel. L'hémoglobine a 4 sous-unités, 2 alpha et 2 bêta, chacune avec un hème. L'insuline a 2 chaînes reliées par des ponts disulfure. Les anticorps ont 4 chaînes, 2 lourdes et 2 légères. L'association permet la régulation, la coopérativité, comme la fixation de l'oxygène sur l'hémoglobine.</p>
+
+<h2>5. REPLIEMENT, DÉNATURATION ET MALADIES</h2>
+<p>Une protéine ne reste pas en chaîne étendue, elle se replie spontanément vers sa forme la plus stable, de plus basse énergie, guidée par sa séquence, aidée dans la cellule par des protéines chaperonnes qui empêchent les agrégations et aident au repliement, surtout quand la cellule est stressée par la chaleur, protéines de choc thermique.</p>
+<p>La <b>dénaturation</b> est la perte de la structure tridimensionnelle, donc de la fonction, sans casser les liaisons peptidiques. Chaleur, pH extrême, solvants organiques, détergents, agitation. Le blanc d'oeuf qui devient blanc et solide à la cuisson, c'est l'albumine dénaturée qui s'agrège. La fièvre très élevée, au-dessus de 41 degrés, dénature des protéines cérébrales, danger. Certaines dénaturations sont réversibles si on revient aux conditions normales, beaucoup ne le sont pas car les protéines s'agrègent.</p>
+<p>Les <b>maladies par mauvais repliement</b> : une protéine mal repliée s'agrège en fibres insolubles, amyloïdes, qui abîment les tissus. Maladie d'Alzheimer, plaques de bêta-amyloïde et enchevêtrements de tau dans le cerveau. Maladie de Parkinson, agrégats d'alpha-synucléine. Maladies à prions, protéine normale convertie en forme pathologique qui convertit les autres, encéphalopathie spongiforme, très résistante à la dénaturation. Amyloïdose systémique, dépôts dans le coeur, le rein, les nerfs.</p>
+<p>La cellule a des systèmes de contrôle qualité : les protéines mal repliées dans le réticulum endoplasmique sont dégradées, si le système est dépassé, stress du réticulum, mort cellulaire, impliqué dans le diabète, les maladies neurodégénératives. Les protéines usées sont marquées par l'ubiquitine et détruites par le protéasome, ou par autophagie dans les lysosomes.</p>
+
+<h2>6. EXEMPLES DE PROTÉINES ET LEURS FONCTIONS</h2>
+<p><b>Enzymes :</b> Catalysent les réactions, amylase, lipase, ADN polymérase. <b>Transport :</b> Hémoglobine oxygène, albumine acides gras et médicaments, transferrine fer. <b>Structure :</b> Collagène, la protéine la plus abondante du corps, triple hélice riche en glycine et proline, dans peau, os, tendons, vaisseaux, sa fabrication a besoin de vitamine C, sans elle, scorbut, gencives qui saignent, plaies qui ne cicatrisent pas, vaisseaux fragiles. Kératine dans cheveux et ongles. <b>Contraction :</b> Actine et myosine. <b>Défense :</b> Anticorps, protéines du complément, fibrinogène pour la coagulation. <b>Hormones peptidiques :</b> Insuline, glucagon, hormone de croissance. <b>Récepteurs et canaux :</b> Dans les membranes, réception des signaux, transport d'ions.</p>
+<p>Les protéines plasmatiques, albumine, immunoglobulines, facteurs de coagulation, sont dosées en clinique. Une albumine basse traduit dénutrition, inflammation, perte urinaire ou digestive, insuffisance hépatique. Une augmentation des immunoglobulines peut traduire une infection chronique ou un myélome, cancer des plasmocytes qui fabrique un anticorps monoclonal en excès.</p>
+
+<h2>7. EXAMENS EN BIOCHIMIE DES PROTÉINES</h2>
+<p><b>Protéines totales, albumine, électrophorèse des protéines sériques :</b> Séparation selon la charge, on voit l'albumine, les globulines alpha, bêta, gamma, les anticorps sont dans les gamma. Un pic étroit dans les gamma évoque un myélome.</p>
+<p><b>Dosages spécifiques :</b> Troponine pour l'infarctus, BNP pour l'insuffisance cardiaque, CRP protéine de l'inflammation, ferritine pour le fer, HbA1c hémoglobine glyquée pour le diabète.</p>
+<p><b>Analyse génétique et séquençage :</b> Pour chercher une mutation qui change un acide aminé.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un enfant de 6 ans, d'origine africaine, a des douleurs très fortes dans les os et le ventre, par crises, depuis l'âge de 2 ans, souvent après une infection ou un effort, avec fièvre parfois. Il est pâle, fatigué, ses yeux sont jaunes, sa rate est grosse. Le bilan montre une anémie avec des globules rouges en forme de faucille sur le frottis, des réticulocytes élevés, bilirubine élevée. Ses deux parents sont en bonne santé mais porteurs d'un trait.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic, et quelle est la modification moléculaire ?</p>
+<p>Q2 : Explique les douleurs, l'anémie et la jaunisse par la biochimie de l'hémoglobine.</p>
+<p>Q3 : Pourquoi les parents porteurs sont-ils protégés contre le paludisme, et quel est le traitement de fond ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Drépanocytose, anémie falciforme, maladie autosomique récessive de l'hémoglobine.</b> Un seul acide aminé est changé dans la chaîne bêta de l'hémoglobine, en position 6, un glutamate, acide, hydrophile, chargé négativement, est remplacé par une valine, hydrophobe. L'hémoglobine normale A devient hémoglobine S. L'enfant a reçu le gène muté des deux parents porteurs hétérozygotes.</p>
+<p><b>R2 : Quand l'hémoglobine S libère son oxygène dans les tissus, la valine hydrophobe en surface crée un point collant, les molécules d'hémoglobine désoxygénée s'agrègent en longues fibres rigides dans le globule rouge, qui se déforme en faucille.</b> Ces globules rigides bouchent les petits vaisseaux, ischémie, douleurs atroces osseuses et abdominales, crises vaso-occlusives, favorisées par déshydratation, froid, infection, manque d'oxygène. Ils sont aussi détruits précocement, hémolyse, durée de vie très raccourcie, anémie malgré une moelle qui fabrique beaucoup, réticulocytes élevés, bilirubine élevée par destruction de l'hème, jaunisse, calculs biliaires. La rate, qui filtre ces globules anormaux, grossit puis s'atrophie par infarctus répétés, risque d'infections graves par certaines bactéries, vaccination et pénicilline préventive chez l'enfant.</p>
+<p><b>R3 : Les porteurs hétérozygotes, avec une chaîne normale et une chaîne S, ont des globules qui se déforment peu, ils sont en bonne santé, et ils sont protégés contre les formes graves de paludisme, car le parasite se développe mal dans ces globules et ils sont éliminés plus vite.</b> C'est pour ça que le gène persiste dans les régions où le paludisme était fréquent, avantage sélectif. Traitement de fond : hydratation, éviter les déclencheurs, antalgiques pendant les crises, transfusions dans les complications graves, hydroxyurée qui augmente l'hémoglobine foetale, qui empêche la polymérisation de l'hémoglobine S, vaccinations, pénicilline, suivi spécialisé, et, dans certains cas, greffe de moelle ou thérapie génique, qui corrige le gène dans les cellules souches du patient.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Eau dipôle, liaisons hydrogène, effet hydrophobe qui replie les protéines et forme les membranes. Liaisons faibles réversibles essentielles.</p>
+<p>✅ pH logarithmique, acide donne un proton, tampon résiste aux variations, Henderson-Hasselbalch pH égale pKa plus log base sur acide.</p>
+<p>✅ 20 acides aminés, chaîne latérale fait la différence, hydrophobes dedans, polaires et chargés en surface, cystéine ponts disulfure, 9 essentiels.</p>
+<p>✅ Structure primaire séquence, secondaire hélice alpha et feuillet bêta, tertiaire repliement 3D, quaternaire association de sous-unités. Séquence détermine forme et fonction.</p>
+<p>✅ Dénaturation perte de forme et fonction par chaleur ou pH extrême. Mauvais repliement et agrégation amyloïde, Alzheimer, Parkinson, prions.</p>
+<p>✅ Drépanocytose : un acide aminé, glutamate remplacé par valine dans la chaîne bêta, hémoglobine S polymérise sans oxygène, faucilles, douleurs, hémolyse.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La liaison entre acides aminés est : A) Hydrogène B) Peptidique C) Ionique. Réponse : B</p>
+<p><b>Q2 :</b> Les acides aminés hydrophobes se trouvent surtout : A) En surface des protéines solubles B) À l'intérieur des protéines repliées C) Dans l'ADN. Réponse : B</p>
+<p><b>Q3 :</b> Un tampon est le plus efficace quand : A) pH très loin du pKa B) pH proche du pKa C) pH égal 7 toujours. Réponse : B</p>
+<p><b>Q4 :</b> La structure quaternaire de l'hémoglobine est : A) Une chaîne B) Deux chaînes C) Quatre chaînes, 2 alpha et 2 bêta. Réponse : C</p>
+<p><b>Q5 :</b> Dans la drépanocytose, le glutamate est remplacé par : A) Lysine B) Valine C) Glycine. Réponse : B</p>
+</div>
 </div>
 
 
