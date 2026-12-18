@@ -934,8 +934,105 @@ return (
 <h1 style={{ textAlign: "center" }}>📚 BIBLIOTHÈQUE MÉDICALE - Cours Complets</h1>
 <p style={{ textAlign: "center" }}>Des vrais cours comme à la fac. Complet, détaillé, avec cas clinique et QCM.</p>
 
+{/* ============ COURS N°1 : ANATOMIE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🦴 COURS N°1 : ANATOMIE</h1>
+<p style={{ textAlign: "center" }}>Module : Anatomie | Niveau : 1ère Année | Durée : 45 min</p>
 
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Définir l'anatomie et expliquer pourquoi c'est la base de la médecine</p>
+<p>2. Décrire la position anatomique de référence</p>
+<p>3. Utiliser les mots de direction : supérieur, inférieur, antérieur, postérieur, médial, latéral</p>
+<p>4. Décrire les 3 plans du corps : sagittal, frontal, transversal</p>
+<p>5. Diviser le corps en grandes régions et citer les organes de chaque région</p>
+<p>6. Répondre à un cas clinique d'anatomie</p>
 
+<h2>📖 INTRODUCTION</h2>
+<p>On ne peut pas soigner un corps qu'on ne connaît pas. Un chirurgien qui opère sans anatomie, c'est un pilote qui vole sans carte. Un médecin qui écoute le coeur sans savoir où il est, qui palpe le ventre sans savoir ce qu'il y a dessous, il devine. L'anatomie, c'est la carte du corps humain. C'est la première matière qu'on apprend en médecine, et c'est celle qu'on utilise toute sa vie.</p>
+<p>Dans ce cours, on va apprendre à se repérer dans le corps, comme on apprend à se repérer dans une ville : les directions, les quartiers, les rues principales.</p>
+
+<h2>1. DÉFINITION COMPLÈTE</h2>
+<p><b>L'anatomie est la science qui étudie la structure du corps humain : les os, les muscles, les organes, les vaisseaux, les nerfs, et leurs rapports entre eux.</b> Le mot vient du grec : ana signifie à travers, tome signifie couper. Au début, on apprenait en disséquant des corps. Aujourd'hui, on apprend aussi avec les radios, les scanners, les IRM, les modèles en 3D.</p>
+<p>Il y a plusieurs anatomies : l'anatomie descriptive décrit chaque organe séparément. L'anatomie topographique étudie une région entière, par exemple le cou, avec tous ses organes ensemble. L'anatomie clinique relie l'anatomie à la maladie, par exemple : si on a mal en bas à droite du ventre, quel organe est là ? C'est l'appendice.</p>
+
+<h2>2. LA POSITION ANATOMIQUE DE RÉFÉRENCE</h2>
+<p>Pour que tous les médecins parlent le même langage, on a décidé d'une position de référence, toujours la même :</p>
+<p>La personne est debout, droite, la tête droite, les yeux qui regardent devant, les bras le long du corps, les paumes des mains tournées vers l'avant, les pieds joints, les orteils vers l'avant.</p>
+<p>Toutes les descriptions se font dans cette position, même si le patient est couché sur un lit d'hôpital. C'est très important : quand on dit à droite, c'est la droite du patient, pas la droite de celui qui regarde.</p>
+
+<h2>3. LES MOTS DE DIRECTION - LE VOCABULAIRE</h2>
+<p><b>Supérieur et Inférieur :</b> Supérieur signifie plus haut, vers la tête. Inférieur signifie plus bas, vers les pieds. Exemple : le coeur est supérieur au foie. Le foie est supérieur aux reins.</p>
+<p><b>Antérieur et Postérieur :</b> Antérieur signifie devant. Postérieur signifie derrière. Exemple : le sternum est antérieur au coeur. La colonne vertébrale est postérieure au coeur.</p>
+<p><b>Médial et Latéral :</b> Médial signifie vers le milieu du corps. Latéral signifie vers le côté, loin du milieu. Exemple : le gros orteil est médial. Le petit orteil est latéral.</p>
+<p><b>Proximal et Distal :</b> Pour les bras et les jambes. Proximal signifie proche du tronc. Distal signifie loin du tronc. Exemple : l'épaule est proximale. La main est distale. Le coude est proximal par rapport au poignet, et distal par rapport à l'épaule.</p>
+<p><b>Superficiel et Profond :</b> Superficiel signifie proche de la peau. Profond signifie loin de la peau, à l'intérieur. Exemple : les veines qu'on voit sur la main sont superficielles. L'artère fémorale est profonde.</p>
+
+<h2>4. LES 3 PLANS DU CORPS</h2>
+<p>Un plan, c'est comme une coupe imaginaire qui traverse le corps. Il y en a 3, et on les utilise tous les jours au scanner et à l'IRM.</p>
+<p><b>Le Plan Sagittal :</b> Il coupe le corps en gauche et droite. Le plan sagittal médian passe exactement au milieu, il sépare le corps en 2 moitiés égales, gauche et droite. C'est la coupe qu'on voit quand on regarde quelqu'un de profil.</p>
+<p><b>Le Plan Frontal, aussi appelé Coronal :</b> Il coupe le corps en devant et derrière. Antérieur et postérieur. C'est la coupe qu'on voit quand on regarde quelqu'un de face.</p>
+<p><b>Le Plan Transversal, aussi appelé Axial ou Horizontal :</b> Il coupe le corps en haut et bas. Supérieur et inférieur. C'est la coupe du scanner : on voit le corps en tranches, comme des tranches de pain.</p>
+<p>Exemple clinique : au scanner abdominal, on est en coupe transversale. On voit le foie à droite du patient, donc à gauche de l'image, car on regarde le patient par les pieds.</p>
+
+<h2>5. LES GRANDES RÉGIONS DU CORPS</h2>
+<p><b>La Tête :</b> Crâne avec le cerveau, visage avec les yeux, le nez, la bouche, les oreilles.</p>
+<p><b>Le Cou :</b> Entre la tête et le thorax. Il contient la trachée, l'oesophage, la thyroïde, les gros vaisseaux carotides et jugulaires.</p>
+<p><b>Le Thorax :</b> Entre le cou et le diaphragme. Il contient le coeur au milieu, les 2 poumons à gauche et à droite, protégés par les côtes.</p>
+<p><b>L'Abdomen :</b> Entre le diaphragme et le bassin. On le divise en 9 régions, ou plus simplement en 4 quadrants. En haut à droite : le foie et la vésicule. En haut à gauche : l'estomac et la rate. En bas à droite : l'appendice. En bas à gauche : le côlon sigmoïde. Au milieu : l'intestin grêle.</p>
+<p><b>Le Bassin, aussi appelé Pelvis :</b> Il contient la vessie, le rectum, et les organes génitaux internes.</p>
+<p><b>Les Membres Supérieurs :</b> Épaule, bras, coude, avant-bras, poignet, main.</p>
+<p><b>Les Membres Inférieurs :</b> Hanche, cuisse, genou, jambe, cheville, pied.</p>
+
+<h2>6. LES CAVITÉS DU CORPS</h2>
+<p>Le corps a des cavités, des espaces fermés qui protègent les organes.</p>
+<p><b>La Cavité Crânienne :</b> Dans le crâne, elle contient le cerveau.</p>
+<p><b>La Cavité Vertébrale :</b> Dans la colonne vertébrale, elle contient la moelle épinière.</p>
+<p><b>La Cavité Thoracique :</b> Dans le thorax, elle contient le coeur et les poumons, séparée de l'abdomen par le diaphragme.</p>
+<p><b>La Cavité Abdominale :</b> Elle contient l'estomac, le foie, l'intestin, les reins.</p>
+<p><b>La Cavité Pelvienne :</b> Elle contient la vessie et les organes génitaux.</p>
+
+<h2>7. SIGNES CLINIQUES - À QUOI SERT L'ANATOMIE AU QUOTIDIEN</h2>
+<p><b>Douleur en bas à droite du ventre :</b> On pense appendice, car anatomiquement, l'appendice est en fosse iliaque droite.</p>
+<p><b>Douleur en haut à droite, après un repas gras :</b> On pense vésicule biliaire, car elle est sous le foie, en haut à droite.</p>
+<p><b>On écoute le coeur :</b> On pose le stéthoscope à gauche du sternum, entre la 4ème et la 5ème côte, car c'est là que la pointe du coeur touche la paroi.</p>
+<p><b>On fait une ponction lombaire :</b> On pique entre la 3ème et la 4ème vertèbre lombaire, car en dessous, il n'y a plus de moelle épinière, on ne risque pas de la blesser.</p>
+<p>L'anatomie n'est pas une matière à apprendre par coeur pour l'examen. C'est l'outil qui permet de comprendre où on est, ce qu'on touche, ce qu'on risque de blesser.</p>
+
+<h2>8. EXAMENS QUI MONTRENT L'ANATOMIE</h2>
+<p><b>La Radiographie :</b> Elle montre surtout les os, en blanc, et l'air, en noir.</p>
+<p><b>Le Scanner :</b> Il montre le corps en coupes transversales, tranche par tranche. Très précis pour le ventre, le thorax, le cerveau en urgence.</p>
+<p><b>L'IRM :</b> Elle montre les tissus mous : cerveau, muscles, ligaments, moelle. Sans radiation.</p>
+<p><b>L'Échographie :</b> Elle montre les organes en direct, avec des ultrasons, sans danger, idéale pour le ventre, le coeur, la grossesse.</p>
+<p>Dans tous ces examens, on utilise le même vocabulaire : supérieur, inférieur, antérieur, postérieur, médial, latéral, sagittal, frontal, transversal.</p>
+
+<h2>9. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Youssef, 14 ans, vient aux urgences pour une douleur du ventre depuis 12 heures. Au début, la douleur était autour du nombril, maintenant elle est en bas à droite. Il a de la fièvre à 38,5 degrés, il a vomi 2 fois, il marche plié en deux. À l'examen, quand on appuie en bas à droite du ventre, ça fait très mal, et le ventre se durcit.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Dans quelle région anatomique est la douleur maintenant ?</p>
+<p>Q2 : Quel organe se trouve normalement dans cette région ?</p>
+<p>Q3 : Quel est le diagnostic le plus probable ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : En fosse iliaque droite, c'est-à-dire en bas à droite de l'abdomen, en dessous et à droite du nombril.</b></p>
+<p><b>R2 : L'appendice, qui est attaché au début du gros intestin, le caecum.</b></p>
+<p><b>R3 : Appendicite aiguë.</b> Pourquoi ? Douleur qui commence autour du nombril puis migre en fosse iliaque droite, plus fièvre, plus vomissements, chez un adolescent, c'est le tableau classique. C'est l'anatomie qui nous guide vers le diagnostic, avant même les examens.</p>
+
+<h2>10. POINTS CLÉS À RETENIR</h2>
+<p>✅ L'anatomie est la carte du corps. Sans elle, on ne peut ni examiner, ni opérer, ni interpréter un scanner.</p>
+<p>✅ Position anatomique : debout, paumes vers l'avant. La droite est toujours celle du patient.</p>
+<p>✅ Supérieur vers la tête, inférieur vers les pieds. Antérieur devant, postérieur derrière. Médial vers le milieu, latéral vers le côté.</p>
+<p>✅ 3 plans : sagittal gauche-droite, frontal devant-derrière, transversal haut-bas.</p>
+<p>✅ En bas à droite du ventre se trouve l'appendice. En haut à droite se trouvent le foie et la vésicule.</p>
+<p>✅ Le scanner est en coupe transversale. On regarde le patient par les pieds.</p>
+
+<h2>11. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Dans la position anatomique, les paumes sont tournées : A) Vers l'arrière B) Vers l'avant C) Vers le sol. Réponse : B</p>
+<p><b>Q2 :</b> Le plan qui coupe le corps en gauche et droite s'appelle : A) Frontal B) Transversal C) Sagittal. Réponse : C</p>
+<p><b>Q3 :</b> Médial signifie : A) Vers le côté B) Vers le milieu C) Vers le haut. Réponse : B</p>
+<p><b>Q4 :</b> L'appendice se trouve normalement : A) En haut à gauche B) En bas à droite C) Au milieu du thorax. Réponse : B</p>
+<p><b>Q5 :</b> Le scanner montre le corps en coupe : A) Sagittale B) Frontale C) Transversale. Réponse : C</p>
+</div>
+</div>
 
 
 
