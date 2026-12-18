@@ -1591,6 +1591,100 @@ return (
 <p><b>Q4 :</b> Dans l'asthme, les bronches sont : A) Dilatées B) Rétrécies C) Bouchées par un caillot. Réponse : B</p>
 <p><b>Q5 :</b> La saturation normale en oxygène est : A) 70 à 80 pour cent B) 85 à 90 pour cent C) 95 à 100 pour cent. Réponse : C</p>
 </div> 
+  {/* ============ ANATOMIE MODULE 8 : LE SYSTEME DIGESTIF ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🍽️ ANATOMIE - MODULE 8 : LE SYSTEME DIGESTIF</h1>
+<p style={{ textAlign: "center" }}>Module : Anatomie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire le trajet des aliments : bouche, oesophage, estomac, intestin grêle, gros intestin</p>
+<p>2. Expliquer le rôle des glandes annexes : foie, vésicule biliaire, pancréas, glandes salivaires</p>
+<p>3. Expliquer la digestion mécanique et chimique, et l'absorption dans l'intestin grêle</p>
+<p>4. Décrire la structure de la paroi digestive et le péristaltisme</p>
+<p>5. Citer les fonctions du foie</p>
+<p>6. Répondre à un cas clinique d'appendicite et d'ulcère</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le système digestif est un long tube, d'environ 9 mètres, qui traverse le corps de la bouche à l'anus, avec des glandes branchées dessus. Son rôle : transformer les aliments, trop gros pour passer dans le sang, en toutes petites molécules : glucose, acides aminés, acides gras, vitamines, minéraux, eau, que les cellules peuvent utiliser.</p>
+<p>C'est une usine de démontage. On coupe, on broie, on dissout avec des acides et des enzymes, on absorbe ce qui est utile, et on élimine le reste. Tout le tube est tapissé d'une muqueuse qui se renouvelle très vite, et il est commandé par son propre système nerveux, avec des centaines de millions de neurones, on l'appelle parfois le deuxième cerveau. Dans ce cours, on va suivre le trajet d'un repas.</p>
+
+<h2>1. LA BOUCHE ET LA DÉGLUTITION</h2>
+<p>La digestion commence dans la bouche. Les <b>dents</b> coupent et broient, c'est la digestion mécanique. La <b>langue</b> mélange, goûte, et pousse la bouchée vers le fond. Les <b>glandes salivaires</b> fabriquent environ 1 litre de salive par jour. La salive humidifie, lubrifie, et contient une enzyme, l'amylase, qui commence à digérer l'amidon, par exemple le pain et les pâtes. C'est pour ça que du pain mâché longtemps devient sucré.</p>
+<p>La bouchée, devenue une pâte molle, le bol alimentaire, est avalée, c'est la <b>déglutition</b>. Le voile du palais se lève pour fermer le nez, l'épiglotte se rabat pour fermer le larynx et protéger les poumons, et le bol passe dans le pharynx puis dans l'oesophage. Cette première partie est volontaire, ensuite c'est automatique.</p>
+
+<h2>2. L'OESOPHAGE</h2>
+<p>L'oesophage est un tube musculaire d'environ 25 centimètres, derrière la trachée, qui traverse le thorax et le diaphragme pour arriver à l'estomac. Il ne digère rien, il transporte. Il pousse le bol par des vagues de contraction, le <b>péristaltisme</b> : le muscle se contracte derrière le bol et se relâche devant, comme quand on presse un tube de dentifrice. C'est pour ça qu'on peut avaler même la tête en bas.</p>
+<p>À l'entrée de l'estomac, il y a un sphincter, un muscle en anneau qui se ferme pour empêcher l'acide de l'estomac de remonter. Quand il fonctionne mal, l'acide remonte dans l'oesophage, ça brûle derrière le sternum, c'est le reflux gastro-oesophagien, les brûlures d'estomac.</p>
+
+<h2>3. L'ESTOMAC</h2>
+<p>L'estomac est une poche en forme de J, dans le haut de l'abdomen, à gauche. Vide, il est petit. Après un repas, il peut contenir plus d'un litre. Sa paroi musculaire est épaisse, elle malaxe les aliments comme une machine à laver.</p>
+<p>Sa muqueuse fabrique le <b>suc gastrique</b>, environ 2 litres par jour, très acide, avec de l'acide chlorhydrique, qui tue la plupart des microbes et qui déplie les protéines, et une enzyme, la pepsine, qui commence à digérer les protéines. Pour ne pas se digérer lui-même, l'estomac est protégé par une couche de mucus épais et alcalin. Quand cette protection est dépassée, l'acide creuse un trou dans la paroi, c'est l'<b>ulcère</b>.</p>
+<p>Après 2 à 4 heures de malaxage, les aliments sont devenus une soupe acide, le chyme, qui passe petit à petit, par le pylore, le sphincter de sortie, dans l'intestin grêle. Les graisses ralentissent la vidange de l'estomac, c'est pour ça qu'un repas gras tient plus longtemps au corps.</p>
+
+<h2>4. L'INTESTIN GRÊLE - LE LIEU DE L'ABSORPTION</h2>
+<p>L'intestin grêle est le plus long segment, environ 6 mètres, replié dans l'abdomen. Il a 3 parties : le <b>duodénum</b>, court, en forme de C, où arrivent la bile et le suc pancréatique, le <b>jéjunum</b>, au milieu, et l'<b>iléon</b>, à la fin, qui se jette dans le gros intestin.</p>
+<p>C'est ici que se termine la digestion et que se fait presque toute l'absorption. La surface interne est immense, grâce à 3 niveaux de replis : les plis de la paroi, les <b>villosités</b>, des millions de petits doigts, et les <b>microvillosités</b> sur chaque cellule. Dépliée, la surface d'absorption ferait la taille d'un terrain de tennis, comme les alvéoles pour les poumons.</p>
+<p>Dans le duodénum, le chyme acide est neutralisé par le suc pancréatique alcalin. Les enzymes du pancréas et de l'intestin finissent de couper : les protéines en acides aminés, les glucides en glucose, les graisses en acides gras, avec l'aide de la bile qui émulsionne les graisses en petites gouttelettes, comme du liquide vaisselle sur l'huile.</p>
+<p>Ensuite, les petites molécules traversent la paroi des villosités et passent dans le sang des capillaires, ou dans la lymphe pour les graisses. Le sang chargé de nutriments part par la veine porte vers le foie, qui contrôle, stocke, transforme, détoxifie, avant de le laisser aller au reste du corps.</p>
+<p>Dans la maladie coeliaque, intolérance au gluten, les villosités sont détruites, l'absorption ne se fait plus, on a diarrhée, perte de poids, carences.</p>
+
+<h2>5. LE GROS INTESTIN</h2>
+<p>Le gros intestin, ou côlon, fait environ 1 mètre 50, il encadre l'intestin grêle comme un cadre. Il a plusieurs parties : le caecum en bas à droite, avec l'<b>appendice</b>, un petit doigt de gant, puis le côlon ascendant à droite, le côlon transverse en haut, le côlon descendant à gauche, le côlon sigmoïde en bas, puis le rectum et l'anus.</p>
+<p>Son rôle principal n'est plus de digérer, mais d'absorber l'eau et les sels minéraux qui restent, environ 1 litre et demi par jour, pour former des selles solides. Il héberge des milliards de bactéries, le microbiote, qui fermentent les fibres que nous ne digérons pas, fabriquent certaines vitamines, comme la vitamine K, et nous protègent contre les microbes dangereux. Quand on prend des antibiotiques, on tue aussi ces bonnes bactéries, et on peut avoir la diarrhée.</p>
+<p>Les selles sont stockées dans le rectum. Quand il se remplit, on ressent le besoin. L'anus a 2 sphincters, un involontaire et un volontaire, qu'on contrôle, sauf chez le bébé et dans certaines maladies neurologiques.</p>
+<p>Si le côlon absorbe trop d'eau, les selles sont dures, c'est la constipation. S'il n'absorbe pas assez, ou s'il sécrète de l'eau à cause d'une infection, c'est la diarrhée, qui peut déshydrater gravement, surtout les bébés.</p>
+
+<h2>6. LES GLANDES ANNEXES</h2>
+<p><b>Le Foie :</b> C'est le plus gros organe interne, environ 1 kilo et demi, sous les côtes, à droite. C'est l'usine chimique du corps. Il fabrique la bile. Il stocke le glucose sous forme de glycogène, et le relâche quand on a faim. Il fabrique les protéines du sang, comme l'albumine et les facteurs de coagulation. Il détoxifie : alcool, médicaments, poisons, il les transforme pour les éliminer. Il détruit les vieux globules rouges et recycle le fer. Il stocke les vitamines et le fer. Le foie peut se régénérer : si on en enlève un morceau, il repousse.</p>
+<p><b>La Vésicule Biliaire :</b> C'est une petite poche sous le foie, qui stocke et concentre la bile entre les repas. Quand on mange des graisses, elle se contracte et envoie la bile dans le duodénum. La bile n'est pas une enzyme, c'est un détergent qui émulsionne les graisses pour que les enzymes puissent les attaquer. Quand des calculs, des pierres, se forment dans la vésicule et bloquent la sortie, ça fait une douleur très forte sous les côtes à droite après un repas gras, c'est la colique hépatique.</p>
+<p><b>Le Pancréas :</b> C'est une glande allongée derrière l'estomac, avec 2 fonctions. Fonction exocrine : il fabrique le suc pancréatique, plein d'enzymes pour digérer protéines, glucides et graisses, et du bicarbonate pour neutraliser l'acide. Fonction endocrine : il fabrique des hormones dans le sang, l'insuline, qui fait baisser le sucre, et le glucagon, qui le fait monter. Quand les cellules qui fabriquent l'insuline sont détruites, c'est le diabète de type 1.</p>
+
+<h2>7. LA PAROI DIGESTIVE</h2>
+<p>Dans tout le tube, la paroi a la même organisation en 4 couches. La <b>muqueuse</b>, dedans, en contact avec les aliments, qui sécrète et absorbe. La <b>sous-muqueuse</b>, avec les vaisseaux et les nerfs. La <b>musculeuse</b>, 2 couches de muscle lisse, une circulaire et une longitudinale, qui font le péristaltisme. Et la <b>séreuse</b>, dehors, qui lubrifie pour glisser contre les autres organes. L'ensemble des organes abdominaux est enveloppé par une membrane, le péritoine. Quand il s'infecte, par exemple après une perforation d'appendice ou d'ulcère, c'est la péritonite, ventre dur comme du bois, douleur atroce, urgence chirurgicale.</p>
+
+<h2>8. SIGNES CLINIQUES - QUAND LA DIGESTION EST MALADE</h2>
+<p><b>L'Appendicite :</b> Inflammation de l'appendice. Douleur qui commence autour du nombril puis se fixe en bas à droite, nausées, fièvre modérée, perte d'appétit. Urgence chirurgicale, on enlève l'appendice, sinon il se perfore et fait une péritonite.</p>
+<p><b>L'Ulcère Gastrique ou Duodénal :</b> Trou dans la muqueuse, creusé par l'acide. Souvent dû à une bactérie, Helicobacter pylori, ou aux anti-inflammatoires comme l'ibuprofène. Douleur en haut du ventre, comme une brûlure ou une crampe, liée aux repas. Peut saigner, vomissements de sang, selles noires, ou se perforer, urgence.</p>
+<p><b>La Gastro-entérite :</b> Infection de l'estomac et de l'intestin, virus ou bactérie. Diarrhée, vomissements, crampes, fièvre. Le danger est la déshydratation, surtout chez le bébé et la personne âgée. Traitement : réhydratation, eau, sels.</p>
+<p><b>L'Hépatite :</b> Inflammation du foie, souvent virale. Fatigue, nausées, jaunisse, peau et yeux jaunes car le foie n'élimine plus la bilirubine, urines foncées, selles décolorées.</p>
+<p><b>La Cirrhose :</b> Le foie est détruit et remplacé par de la fibrose, souvent par l'alcool ou les hépatites chroniques. Il ne fonctionne plus, ventre gonflé d'eau, jaunisse, hémorragies, confusion.</p>
+<p><b>Le Cancer Colorectal :</b> Cancer du gros intestin, fréquent après 50 ans. Changement du transit, sang dans les selles, perte de poids, anémie. Dépistage par recherche de sang dans les selles et coloscopie.</p>
+
+<h2>9. EXAMENS DU SYSTÈME DIGESTIF</h2>
+<p><b>L'Examen Clinique :</b> On regarde la bouche, on palpe l'abdomen doucement, on cherche une douleur précise, une défense, un ventre dur, on écoute les bruits intestinaux, on examine les selles, sang, couleur.</p>
+<p><b>Le Bilan Sanguin :</b> Enzymes du foie, bilirubine, enzymes du pancréas, amylase et lipase, augmentées dans la pancréatite, hémoglobine pour l'anémie.</p>
+<p><b>L'Échographie Abdominale :</b> Pour le foie, la vésicule et ses calculs, le pancréas, les reins. Sans radiation.</p>
+<p><b>La Fibroscopie, ou Gastroscopie :</b> Un tube souple avec une caméra par la bouche, pour voir l'oesophage, l'estomac, le duodénum, chercher un ulcère, faire des biopsies.</p>
+<p><b>La Coloscopie :</b> Un tube par l'anus, pour voir tout le gros intestin, enlever des polypes avant qu'ils deviennent des cancers, faire des biopsies.</p>
+<p><b>Le Scanner Abdominal :</b> Pour les douleurs abdominales graves, appendicite douteuse, cancers, occlusions.</p>
+
+<h2>10. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Amine, 19 ans, a mal au ventre depuis hier soir. Au début, la douleur était autour du nombril, avec des nausées, il n'a pas mangé. Ce matin, la douleur s'est déplacée en bas à droite du ventre, elle est forte, il marche plié en avant, il a 38 degrés 2 de fièvre. Quand on appuie en bas à droite et qu'on relâche brutalement, ça fait encore plus mal.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ?</p>
+<p>Q2 : Où se trouve anatomiquement l'organe malade ?</p>
+<p>Q3 : Que faut-il faire, et quel est le risque si on attend ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Appendicite aiguë.</b> Pourquoi ? Douleur qui migre du nombril vers la fosse iliaque droite, nausées, perte d'appétit, fièvre modérée, douleur à la décompression, chez un jeune. C'est le tableau classique.</p>
+<p><b>R2 : L'appendice est un petit prolongement du caecum, au début du gros intestin, en bas à droite de l'abdomen, dans la fosse iliaque droite.</b></p>
+<p><b>R3 : Urgence chirurgicale, bilan sanguin, échographie ou scanner si doute, antibiotiques, et appendicectomie, on enlève l'appendice, le plus souvent par coelioscopie.</b> Si on attend, l'appendice peut se perforer, le pus se répand dans tout l'abdomen, c'est la péritonite, qui peut tuer. Il ne faut pas donner de laxatif, et il faut rester à jeun en attendant la chirurgie.</p>
+
+<h2>11. POINTS CLÉS À RETENIR</h2>
+<p>✅ Trajet : bouche, pharynx, oesophage, estomac, intestin grêle, gros intestin, rectum, anus. Péristaltisme pour avancer.</p>
+<p>✅ Estomac : acide et pepsine, malaxage. Intestin grêle : digestion finale et absorption, villosités, surface immense. Gros intestin : absorption de l'eau, microbiote, formation des selles.</p>
+<p>✅ Foie : bile, stockage du glucose, protéines du sang, détoxification. Vésicule : stocke la bile. Pancréas : enzymes digestives et insuline.</p>
+<p>✅ Veine porte : le sang de l'intestin va d'abord au foie, qui contrôle avant le reste du corps.</p>
+<p>✅ Appendicite : douleur en bas à droite, fièvre, nausées, urgence chirurgicale. Ulcère : acide, Helicobacter, anti-inflammatoires.</p>
+<p>✅ Jaunisse : foie qui n'élimine plus la bilirubine, peau et yeux jaunes.</p>
+
+<h2>12. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'absorption des nutriments se fait surtout dans : A) L'estomac B) L'intestin grêle C) Le gros intestin. Réponse : B</p>
+<p><b>Q2 :</b> La bile est fabriquée par : A) La vésicule B) Le pancréas C) Le foie. Réponse : C</p>
+<p><b>Q3 :</b> L'insuline est fabriquée par : A) Le foie B) Le pancréas C) L'estomac. Réponse : B</p>
+<p><b>Q4 :</b> L'appendice se trouve : A) En haut à gauche B) En bas à droite C) Au centre. Réponse : B</p>
+<p><b>Q5 :</b> Le gros intestin sert surtout à : A) Digérer les protéines B) Absorber l'eau C) Fabriquer l'insuline. Réponse : B</p>
+</div>
 </div>
 
 
