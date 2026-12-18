@@ -1773,6 +1773,97 @@ return (
 <p><b>Q4 :</b> L'EPO sert à fabriquer : A) Les globules rouges B) La bile C) L'urine. Réponse : A</p>
 <p><b>Q5 :</b> Une douleur atroce du dos vers l'aine avec agitation évoque : A) Une cystite B) Une colique néphrétique C) Une appendicite. Réponse : B</p>
 </div> 
+  {/* ============ ANATOMIE MODULE 10 : LE SYSTEME ENDOCRINIEN ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧪 ANATOMIE - MODULE 10 : LE SYSTEME ENDOCRINIEN</h1>
+<p style={{ textAlign: "center" }}>Module : Anatomie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Définir une hormone et différencier glande endocrine et glande exocrine</p>
+<p>2. Expliquer le rétrocontrôle négatif, avec l'exemple de la thyroïde</p>
+<p>3. Citer les glandes : hypophyse, thyroïde, parathyroïdes, surrénales, pancréas, gonades</p>
+<p>4. Expliquer le rôle de l'insuline et du glucagon, et le diabète</p>
+<p>5. Expliquer les hormones du stress, de la croissance, du calcium et du métabolisme</p>
+<p>6. Répondre à un cas clinique d'hyperthyroïdie et de diabète</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le corps a 2 systèmes de commande. Le système nerveux, rapide, électrique, en millisecondes, pour bouger, sentir, réagir. Et le système endocrinien, lent, chimique, en minutes, heures, jours, années, pour grandir, se reproduire, réguler le sucre, le calcium, le métabolisme, s'adapter au stress.</p>
+<p>Les messagers de ce système sont les <b>hormones</b>, fabriquées par des glandes, libérées dans le sang, qui voyagent partout, mais n'agissent que sur les cellules qui ont le récepteur adapté, comme une clé qui n'ouvre qu'une serrure. Une quantité minuscule d'hormone, quelques microgrammes, peut changer tout le corps. Trop ou trop peu, et on est malade : diabète, troubles de la thyroïde, troubles de la croissance. Dans ce cours, on va visiter toutes les glandes.</p>
+
+<h2>1. DÉFINITIONS COMPLÈTES</h2>
+<p><b>Une glande endocrine</b> fabrique une hormone et la libère directement dans le sang, sans canal. Exemples : thyroïde, hypophyse, surrénales. Endo veut dire dedans.</p>
+<p><b>Une glande exocrine</b> libère son produit par un canal, vers l'extérieur ou dans un organe creux. Exemples : glandes salivaires dans la bouche, glandes sudoripares sur la peau, partie exocrine du pancréas dans l'intestin. Exo veut dire dehors.</p>
+<p>Certains organes sont mixtes. Le pancréas est endocrine avec l'insuline dans le sang, et exocrine avec les enzymes digestives dans l'intestin. Les testicules et les ovaires fabriquent des hormones et des cellules reproductrices.</p>
+<p><b>Le rétrocontrôle négatif :</b> C'est le thermostat du corps. Exemple de la thyroïde. L'hypothalamus, dans le cerveau, libère une hormone qui dit à l'hypophyse de libérer la TSH. La TSH dit à la thyroïde de fabriquer les hormones thyroïdiennes T3 et T4. Quand T3 et T4 sont assez élevées dans le sang, elles disent à l'hypothalamus et à l'hypophyse de s'arrêter. Quand elles baissent, le frein se lève, la TSH monte. Donc si la thyroïde fonctionne mal et fabrique trop peu de T4, la TSH sera élevée, car l'hypophyse crie plus fort. Si la thyroïde fabrique trop de T4, la TSH sera basse, car l'hypophyse se tait. C'est comme ça qu'on interprète les bilans hormonaux.</p>
+
+<h2>2. L'HYPOTHALAMUS ET L'HYPOPHYSE - LES CHEFS</h2>
+<p>L'<b>hypothalamus</b> est une petite zone du cerveau, le lien entre système nerveux et système endocrinien. Il reçoit les informations : température, faim, soif, stress, lumière, et il commande l'hypophyse.</p>
+<p>L'<b>hypophyse</b>, ou glande pituitaire, est une petite glande de la taille d'un petit pois, sous le cerveau, dans une cavité osseuse, la selle turcique. Malgré sa taille, c'est la glande maîtresse, elle commande presque toutes les autres.</p>
+<p>Elle a 2 parties. L'<b>hypophyse antérieure</b> fabrique : l'hormone de croissance, GH, qui fait grandir les os et les muscles. La prolactine, qui fait fabriquer le lait après l'accouchement. La TSH, pour la thyroïde. L'ACTH, pour les surrénales. La FSH et la LH, pour les ovaires et les testicules, puberté, ovulation, spermatozoïdes.</p>
+<p>L'<b>hypophyse postérieure</b> ne fabrique pas, elle stocke et libère 2 hormones fabriquées par l'hypothalamus : l'ADH, qui fait garder l'eau par le rein, on l'a vue au Module 9, et l'ocytocine, qui fait contracter l'utérus à l'accouchement et éjecter le lait.</p>
+<p>Si l'hypophyse fabrique trop d'hormone de croissance chez l'enfant, c'est le gigantisme. Chez l'adulte, les os ne peuvent plus grandir en longueur, mais les mains, les pieds, la mâchoire grossissent, c'est l'acromégalie. Si elle n'en fabrique pas assez chez l'enfant, c'est un retard de croissance.</p>
+
+<h2>3. LA THYROÏDE - LE MÉTABOLISME</h2>
+<p>La thyroïde est une glande en forme de papillon, devant le cou, sous la pomme d'Adam, collée à la trachée. Elle fabrique les hormones <b>T3 et T4</b>, à partir d'iode, qu'on trouve dans le sel iodé et les produits de la mer. Ces hormones règlent la vitesse du métabolisme de toutes les cellules : production de chaleur, consommation d'oxygène, rythme cardiaque, transit intestinal, activité cérébrale.</p>
+<p>Quand elle fonctionne trop, <b>hyperthyroïdie</b> : tout s'accélère. Perte de poids malgré un gros appétit, coeur qui bat vite, palpitations, tremblements des mains, chaleur, sueurs, diarrhée, nervosité, insomnie, parfois yeux qui ressortent. La cause la plus fréquente est la maladie de Basedow, auto-immune.</p>
+<p>Quand elle ne fonctionne pas assez, <b>hypothyroïdie</b> : tout ralentit. Prise de poids, fatigue, frilosité, constipation, peau sèche, cheveux qui tombent, voix rauque, dépression, coeur lent. Chez le bébé, si on ne la traite pas, le développement du cerveau est gravement atteint, c'est pour ça qu'on dépiste à la naissance par une prise de sang au talon.</p>
+<p>Quand la thyroïde grossit, c'est un <b>goitre</b>, visible et palpable dans le cou. Il peut être dû à un manque d'iode, ou à une maladie auto-immune, ou à des nodules.</p>
+<p>Derrière la thyroïde, il y a 4 petites glandes, les <b>parathyroïdes</b>, de la taille d'un grain de riz. Elles fabriquent la parathormone, PTH, qui augmente le calcium dans le sang, en le prenant dans les os, en le gardant dans le rein, et en activant la vitamine D. Si le calcium baisse trop, les muscles se contractent en spasmes, c'est la tétanie. Si le calcium monte trop, on a soif, on urine beaucoup, on a des calculs rénaux, des douleurs osseuses.</p>
+
+<h2>4. LES GLANDES SURRÉNALES - LE STRESS</h2>
+<p>Il y a 2 glandes surrénales, comme des petits chapeaux sur les reins. Chacune a 2 parties très différentes.</p>
+<p><b>La médulla surrénale</b>, au centre, fabrique l'<b>adrénaline</b> et la noradrénaline, les hormones de l'alerte immédiate, sous commande du système nerveux sympathique. En quelques secondes : coeur qui bat vite et fort, tension qui monte, bronches qui se dilatent, pupilles dilatées, sucre libéré dans le sang, sang envoyé vers les muscles. C'est la réaction de fuite ou de combat, quand on a peur, quand on court pour échapper à un danger.</p>
+<p><b>Le cortex surrénal</b>, autour, fabrique 3 types d'hormones stéroïdes, à partir du cholestérol. Le <b>cortisol</b>, hormone du stress prolongé, commandée par l'ACTH de l'hypophyse. Il augmente le sucre dans le sang, diminue l'inflammation et les défenses immunitaires, aide à s'adapter au stress, à l'infection, au jeûne. Il suit un rythme jour-nuit, élevé le matin pour se réveiller, bas le soir. Les médicaments corticoïdes, comme la prednisone, imitent le cortisol, très efficaces contre l'inflammation, mais avec des effets secondaires si on les prend longtemps : prise de poids, diabète, hypertension, os fragiles, infections.</p>
+<p>L'<b>aldostérone</b>, on l'a vue, garde le sodium et l'eau, jette le potassium, augmente la tension. Et les <b>androgènes surrénaliens</b>, des hormones mâles faibles, en petite quantité chez l'homme et la femme.</p>
+<p>Si les surrénales ne fonctionnent plus, maladie d'Addison : fatigue, perte de poids, tension basse, peau qui bronze même sans soleil, envie de sel. Si elles fabriquent trop de cortisol, syndrome de Cushing : visage rond comme une lune, ventre gros avec des vergetures violettes, membres fins, hypertension, diabète.</p>
+
+<h2>5. LE PANCRÉAS ENDOCRINE - LE SUCRE</h2>
+<p>Dans le pancréas, il y a des îlots de cellules, les îlots de Langerhans. Les cellules bêta fabriquent l'<b>insuline</b>. Les cellules alpha fabriquent le <b>glucagon</b>. Ce sont 2 hormones opposées qui règlent le sucre dans le sang, la glycémie, normalement autour de 1 gramme par litre à jeun.</p>
+<p>Après un repas, le sucre monte, le pancréas libère l'insuline. L'insuline est la clé qui ouvre les cellules pour faire entrer le glucose, surtout muscles et tissu graisseux, et qui dit au foie de stocker le glucose en glycogène. La glycémie baisse. C'est la seule hormone qui fait baisser le sucre.</p>
+<p>Entre les repas, quand le sucre baisse, le glucagon dit au foie de déstocker le glycogène et de libérer du glucose dans le sang. La glycémie remonte. D'autres hormones font aussi monter le sucre : adrénaline, cortisol, hormone de croissance.</p>
+<p><b>Le Diabète :</b> C'est une glycémie trop élevée de façon chronique. Diabète de type 1 : les cellules bêta sont détruites par le système immunitaire, souvent chez l'enfant et le jeune, il n'y a plus d'insuline du tout, il faut des injections d'insuline à vie, sinon acidocétose mortelle. Diabète de type 2 : les cellules deviennent résistantes à l'insuline, souvent avec surpoids, sédentarité, âge, hérédité, le pancréas s'épuise progressivement. C'est le plus fréquent, 90 pour cent des diabètes. Traitement : alimentation, activité physique, médicaments, parfois insuline.</p>
+<p>Les symptômes du diabète non contrôlé : soif intense, urines abondantes et fréquentes, y compris la nuit, faim, perte de poids, fatigue, infections qui traînent, vision floue. À long terme, le sucre abîme les petits vaisseaux et les nerfs : yeux, cécité, reins, insuffisance rénale, nerfs des pieds, perte de sensibilité, ulcères, et les gros vaisseaux : infarctus, AVC, artérite des jambes. C'est pour ça qu'un bon contrôle est essentiel.</p>
+<p>À l'inverse, l'<b>hypoglycémie</b>, sucre trop bas, surtout chez le diabétique traité par insuline : sueurs, tremblements, faim, palpitations, confusion, voire coma. Il faut donner du sucre vite, si la personne est consciente.</p>
+
+<h2>6. LES GONADES - LES HORMONES SEXUELLES</h2>
+<p>Les <b>testicules</b> fabriquent la <b>testostérone</b>, sous commande de la LH de l'hypophyse. Elle provoque la puberté chez le garçon : voix qui mue, barbe, muscles, production de spermatozoïdes, libido.</p>
+<p>Les <b>ovaires</b> fabriquent les <b>oestrogènes</b> et la <b>progestérone</b>, sous commande de la FSH et de la LH, de façon cyclique, le cycle menstruel. Les oestrogènes provoquent la puberté chez la fille : seins, hanches, règles, et préparent l'utérus. La progestérone, après l'ovulation, prépare l'utérus à une grossesse. Si pas de grossesse, les hormones chutent, la muqueuse utérine tombe, ce sont les règles. À la ménopause, les ovaires s'arrêtent, les oestrogènes chutent, bouffées de chaleur, os fragiles, ostéoporose.</p>
+<p>La glande <b>pinéale</b>, dans le cerveau, fabrique la <b>mélatonine</b> la nuit, dans le noir, qui règle le sommeil et le rythme jour-nuit. La lumière la bloque. C'est pour ça que les écrans le soir retardent l'endormissement.</p>
+
+<h2>7. EXAMENS DU SYSTÈME ENDOCRINIEN</h2>
+<p><b>Le Bilan Hormonal Sanguin :</b> On dose l'hormone et son hormone de commande, par exemple T4 et TSH, cortisol et ACTH, glycémie et insuline. On tient compte de l'heure, car beaucoup d'hormones varient dans la journée, cortisol le matin, et du cycle chez la femme.</p>
+<p><b>La Glycémie et l'Hémoglobine Glyquée :</b> La glycémie à jeun, normale en dessous de 1,10 gramme par litre, diabète au-dessus de 1,26 à 2 reprises. L'HbA1c reflète la moyenne du sucre sur les 3 derniers mois, elle sert à suivre le diabète.</p>
+<p><b>L'Échographie Thyroïdienne :</b> Taille, nodules, goitre.</p>
+<p><b>Le Scanner et l'IRM :</b> Pour l'hypophyse, les surrénales, le pancréas, chercher une tumeur qui fabrique trop d'hormone.</p>
+<p><b>Les Tests Dynamiques :</b> On stimule ou on freine une glande et on mesure la réponse, pour voir si le rétrocontrôle fonctionne.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Nadia, 28 ans, a perdu 6 kilos en 2 mois alors qu'elle mange plus que d'habitude. Elle a toujours chaud, elle transpire, ses mains tremblent, son coeur bat vite, elle a des palpitations, elle dort mal, elle est nerveuse, elle a la diarrhée. Son cou a un peu grossi, et ses yeux semblent ressortir. Le bilan montre T4 élevée et TSH très basse.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Explique le résultat de la TSH par le rétrocontrôle.</p>
+<p>Q3 : Quelle est la cause la plus probable, et quels sont les risques si on ne traite pas ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Hyperthyroïdie.</b> Pourquoi ? Tout le métabolisme est accéléré : perte de poids malgré hyperphagie, chaleur, sueurs, tremblements, tachycardie, palpitations, nervosité, insomnie, diarrhée, goitre, exophtalmie, yeux qui ressortent.</p>
+<p><b>R2 : La T4 est élevée, donc par rétrocontrôle négatif, elle freine l'hypophyse, qui arrête de fabriquer la TSH, donc la TSH est basse.</b> Cela prouve que le problème vient de la thyroïde elle-même, qui fabrique trop, et pas de l'hypophyse.</p>
+<p><b>R3 : Maladie de Basedow, auto-immune, la cause la plus fréquente chez la femme jeune.</b> Le système immunitaire fabrique des anticorps qui stimulent la thyroïde en permanence, comme la TSH, et qui attaquent aussi les tissus derrière les yeux. Sans traitement, risque de troubles du rythme cardiaque, fibrillation auriculaire, insuffisance cardiaque, ostéoporose, et crise thyrotoxique grave. Traitement : médicaments antithyroïdiens qui bloquent la fabrication des hormones, bêtabloquants pour le coeur et les tremblements, puis selon l'évolution, iode radioactif ou chirurgie.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Hormone : messager chimique dans le sang, agit sur les cellules avec le récepteur adapté. Glande endocrine dans le sang, exocrine par un canal.</p>
+<p>✅ Rétrocontrôle négatif : l'hormone finale freine sa commande. Thyroïde : T4 élevée, TSH basse. T4 basse, TSH élevée.</p>
+<p>✅ Hypophyse, glande maîtresse : croissance, prolactine, TSH, ACTH, FSH, LH. ADH et ocytocine stockées.</p>
+<p>✅ Thyroïde T3 T4, métabolisme, besoin d'iode. Hyper : tout accélère, perte de poids, tremblements. Hypo : tout ralentit, prise de poids, frilosité.</p>
+<p>✅ Surrénales : adrénaline alerte immédiate, cortisol stress prolongé, aldostérone sel et tension.</p>
+<p>✅ Insuline fait baisser le sucre, seule. Glucagon le fait monter. Diabète type 1 pas d'insuline, type 2 résistance à l'insuline.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La glande maîtresse est : A) La thyroïde B) L'hypophyse C) Le pancréas. Réponse : B</p>
+<p><b>Q2 :</b> Dans l'hyperthyroïdie, la TSH est : A) Élevée B) Basse C) Normale. Réponse : B</p>
+<p><b>Q3 :</b> L'hormone qui fait baisser le sucre est : A) Le glucagon B) L'adrénaline C) L'insuline. Réponse : C</p>
+<p><b>Q4 :</b> L'adrénaline est fabriquée par : A) La médulla surrénale B) La thyroïde C) L'ovaire. Réponse : A</p>
+<p><b>Q5 :</b> Le diabète de type 2 est surtout dû à : A) Un manque total d'insuline B) Une résistance à l'insuline C) Trop d'insuline. Réponse : B</p>
+</div>
 </div>
 
 
