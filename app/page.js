@@ -2447,6 +2447,102 @@ return (
 <p><b>Q4 :</b> La myasthénie est due à des anticorps contre : A) La dopamine B) Les récepteurs de l'acétylcholine C) La myéline. Réponse : B</p>
 <p><b>Q5 :</b> Le réflexe rotulien est : A) Polysynaptique lent B) Monosynaptique rapide C) Volontaire. Réponse : B</p>
 </div>
+  {/* ============ PHYSIOLOGIE MODULE 3 : CARDIOVASCULAIRE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>❤️ PHYSIOLOGIE - MODULE 3 : PHYSIOLOGIE CARDIOVASCULAIRE</h1>
+<p style={{ textAlign: "center" }}>Module : Physiologie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer le cycle cardiaque, systole, diastole, bruits et ECG</p>
+<p>2. Définir débit cardiaque, volume d'éjection, fréquence, et leur régulation</p>
+<p>3. Expliquer la pression artérielle et sa régulation à court et long terme</p>
+<p>4. Expliquer le retour veineux et les échanges capillaires</p>
+<p>5. Expliquer l'adaptation à l'effort et au choc</p>
+<p>6. Répondre à un cas clinique d'hypertension et de choc hémorragique</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>En anatomie, nous avons vu le coeur, les valves, les vaisseaux, le trajet du sang. En physiologie, nous allons voir comment la pompe fonctionne, comment elle s'adapte en quelques secondes quand on se lève, quand on court, quand on saigne, quand on a peur, et comment la pression artérielle est maintenue dans des limites étroites malgré tout.</p>
+<p>Le but final est simple : apporter à chaque cellule le débit sanguin dont elle a besoin, ni trop, ni trop peu, avec une pression suffisante pour perfuser le cerveau, le coeur, les reins, mais pas excessive pour ne pas abîmer les vaisseaux. C'est un équilibre permanent entre le coeur, les vaisseaux et le volume de sang.</p>
+
+<h2>1. LE CYCLE CARDIAQUE</h2>
+<p>Le coeur bat environ 70 fois par minute au repos, chaque cycle dure moins d'une seconde. Il a 2 temps principaux pour les ventricules.</p>
+<p><b>La Diastole :</b> Les ventricules se relâchent, la pression dedans baisse, les valves mitrale et tricuspide s'ouvrent, les ventricules se remplissent du sang venu des oreillettes, d'abord passivement, puis par la contraction des oreillettes à la fin, qui complète le remplissage. C'est pendant la diastole que les artères coronaires perfusent le muscle cardiaque, car pendant la contraction, le muscle écrase ses propres vaisseaux. Si le coeur bat trop vite, la diastole raccourcit, le remplissage et la perfusion coronaire diminuent.</p>
+<p><b>La Systole :</b> Les ventricules se contractent, la pression monte brutalement, les valves mitrale et tricuspide se ferment, c'est le premier bruit du coeur, boum, puis quand la pression dépasse celle de l'aorte et de l'artère pulmonaire, les valves aortique et pulmonaire s'ouvrent, le sang est éjecté. Puis les ventricules commencent à se relâcher, la pression baisse, les valves aortique et pulmonaire se ferment, c'est le deuxième bruit, tac, et la diastole recommence.</p>
+<p>Le volume éjecté à chaque battement par un ventricule, le <b>volume d'éjection systolique</b>, est d'environ 70 millilitres au repos. Le volume qui reste dans le ventricule après éjection n'est pas nul, le coeur ne se vide jamais complètement. La fraction d'éjection, le pourcentage éjecté par rapport au volume de remplissage, est normalement supérieure à 55 pour cent. Elle baisse dans l'insuffisance cardiaque systolique.</p>
+
+<h2>2. L'ACTIVITÉ ÉLECTRIQUE ET L'ECG</h2>
+<p>Le signal électrique part du noeud sinusal, dans l'oreillette droite, le pacemaker naturel, qui se dépolarise spontanément, environ 70 fois par minute au repos, sans ordre du cerveau. Il se propage aux oreillettes, qui se contractent, c'est l'onde P de l'ECG.</p>
+<p>Il arrive au noeud auriculo-ventriculaire, où il est retardé d'environ un dixième de seconde, pour laisser les oreillettes finir de remplir les ventricules. C'est l'espace PR de l'ECG. Puis il descend très vite par le faisceau de His et les fibres de Purkinje, qui distribuent le signal à toutes les cellules ventriculaires presque en même temps, pour une contraction coordonnée et efficace, c'est le complexe QRS, grand car la masse musculaire ventriculaire est importante.</p>
+<p>Puis les ventricules se repolarisent, se rechargent électriquement, c'est l'onde T. Pendant le QRS et le début de T, le coeur est réfractaire, il ne peut pas se recontracter, ce qui le protège contre des contractions désorganisées.</p>
+<p>Le système nerveux autonome module le pacemaker. Le parasympathique, par le nerf vague, ralentit le noeud sinusal et la conduction auriculo-ventriculaire. Le sympathique accélère le noeud sinusal, accélère la conduction, et augmente la force de contraction. Au repos, c'est le vague qui domine, d'où une fréquence de 60 à 70. À l'effort, le vague se retire et le sympathique augmente, la fréquence monte.</p>
+<p>Si le noeud sinusal tombe en panne, d'autres cellules peuvent prendre le relais, mais plus lentement. Si la conduction entre oreillettes et ventricules est bloquée, bloc auriculo-ventriculaire, les ventricules battent lentement, malaise, syncope, on pose un pacemaker artificiel.</p>
+
+<h2>3. LE DÉBIT CARDIAQUE ET SA RÉGULATION</h2>
+<p>Le <b>débit cardiaque</b> est le volume éjecté par un ventricule en une minute. Il égale la fréquence cardiaque multipliée par le volume d'éjection systolique. Au repos : 70 battements par minute fois 70 millilitres égale environ 5 litres par minute, soit tout le volume sanguin chaque minute. À l'effort intense, il peut monter à 20 ou 25 litres par minute chez le sportif entraîné.</p>
+<p>Le volume d'éjection dépend de 3 facteurs. La <b>précharge</b> : le degré de remplissage et d'étirement du ventricule avant contraction. Plus le ventricule est rempli, plus ses fibres sont étirées, plus il se contracte fort et éjecte, jusqu'à une limite. C'est la loi de Frank-Starling : le coeur éjecte ce qu'il reçoit, ce qui égalise en permanence le débit du coeur droit et du coeur gauche. Si le retour veineux augmente, le débit augmente automatiquement.</p>
+<p>La <b>contractilité</b> : la force de contraction à remplissage égal, augmentée par le sympathique, l'adrénaline, le calcium, certains médicaments, diminuée par l'insuffisance cardiaque, l'acidose, le manque d'oxygène, certains médicaments bêtabloquants.</p>
+<p>La <b>postcharge</b> : la résistance contre laquelle le ventricule éjecte, surtout la pression artérielle et la résistance des artérioles. Si la tension est très élevée ou si la valve aortique est rétrécie, le ventricule doit pousser plus fort, il s'épaissit à la longue, hypertrophie, puis il peut fatiguer.</p>
+
+<h2>4. LA PRESSION ARTÉRIELLE</h2>
+<p>La pression artérielle est la pression du sang dans les artères. Elle dépend du débit cardiaque et de la résistance vasculaire périphérique totale, surtout au niveau des artérioles, les petits vaisseaux musculaires qui se resserrent ou se dilatent. Pression égale débit multiplié par résistance, comme en électricité tension égale intensité multipliée par résistance.</p>
+<p>On la mesure en millimètres de mercure, en 2 chiffres. La systolique, le maximum pendant l'éjection, normalement autour de 120. La diastolique, le minimum pendant le relâchement, autour de 80, elle dépend surtout de la résistance artériolaire et de l'élasticité des grosses artères. La pression moyenne, qui perfuse les organes, est environ un tiers de la systolique plus deux tiers de la diastolique.</p>
+<p>Les grosses artères élastiques, l'aorte, se dilatent pendant la systole pour stocker une partie du sang éjecté, puis reviennent pendant la diastole pour le pousser, ce qui transforme un débit pulsatile en débit plus continu dans les capillaires, et maintient la pression diastolique. Avec l'âge, elles se rigidifient, athérosclérose, la systolique monte, la diastolique baisse, l'écart se creuse.</p>
+
+<h2>5. LA RÉGULATION DE LA PRESSION ARTÉRIELLE</h2>
+<p><b>À court terme, en secondes :</b> Le <b>baroréflexe</b>. Des capteurs de pression, barorécepteurs, dans la paroi de l'aorte et des carotides, envoient en permanence des signaux au tronc cérébral. Si la pression monte, ils tirent plus, le centre augmente le parasympathique, diminue le sympathique, le coeur ralentit, les vaisseaux se dilatent, la pression baisse. Si la pression baisse, par exemple quand on se lève brutalement, le sang descend dans les jambes, le retour veineux baisse, la pression tend à baisser, les barorécepteurs tirent moins, le sympathique augmente, coeur accélère et se contracte plus fort, artérioles et veines se resserrent, la pression est maintenue, on ne s'évanouit pas. Quand ce réflexe est lent, chez la personne âgée, déshydratée, sous médicaments, c'est l'hypotension orthostatique, vertiges en se levant.</p>
+<p><b>À moyen et long terme, en heures à jours :</b> Le rein et le volume sanguin. Si la pression est élevée, le rein élimine plus de sel et d'eau, le volume baisse, le débit et la pression baissent. Si la pression est basse, le rein garde le sel et l'eau, par le système rénine-angiotensine-aldostérone et l'ADH, le volume augmente, la pression remonte. C'est le rein qui fixe le niveau de pression à long terme. C'est pour ça que beaucoup d'antihypertenseurs agissent sur le rein, diurétiques, ou sur le système rénine-angiotensine.</p>
+<p>L'angiotensine II est un puissant vasoconstricteur, elle resserre les artérioles, stimule l'aldostérone, la soif, l'ADH. Bloquer sa formation ou son récepteur baisse la tension et protège le coeur et le rein chez le diabétique.</p>
+
+<h2>6. LA MICROCIRCULATION ET LE RETOUR VEINEUX</h2>
+<p>Dans les capillaires, les échanges se font par diffusion, et par filtration et réabsorption selon les pressions. À l'entrée du capillaire, la pression hydrostatique du sang pousse l'eau et les petites molécules vers les tissus. Les protéines plasmatiques, surtout l'albumine, qui ne traversent pas, attirent l'eau vers le sang, pression oncotique. À la sortie du capillaire, la pression hydrostatique a baissé, la pression oncotique domine, l'eau revient dans le sang. Le petit excès qui reste dans les tissus est récupéré par les lymphatiques.</p>
+<p>Quand cet équilibre est rompu, oedèmes : pression veineuse élevée, insuffisance cardiaque, station debout prolongée, albumine basse, paroi capillaire perméable dans l'inflammation et l'allergie.</p>
+<p>Le <b>retour veineux</b>, le sang qui revient au coeur droit, dépend du volume sanguin, du tonus des veines, qui contiennent environ 65 pour cent du sang, réservoir mobilisable, de la pompe musculaire des jambes, les muscles compriment les veines et les valves empêchent le reflux, et de la pompe respiratoire, l'inspiration baisse la pression dans le thorax et aspire le sang. Rester immobile debout longtemps, le sang stagne dans les jambes, le retour baisse, on peut s'évanouir. Marcher active la pompe musculaire.</p>
+<p>La distribution du débit : au repos, les reins reçoivent environ 20 pour cent du débit, le cerveau 15 pour cent, le coeur 5 pour cent, les muscles 20 pour cent, la peau selon la température. À l'effort, les artérioles des muscles actifs se dilatent massivement, sous l'effet des déchets locaux, manque d'oxygène, acidité, chaleur, les muscles peuvent recevoir 80 pour cent du débit, pendant que le débit digestif et rénal baisse, le débit cérébral et coronaire est protégé et augmente.</p>
+
+<h2>7. ADAPTATION À L'EFFORT ET AU CHOC</h2>
+<p>À l'<b>effort</b>, les muscles consomment beaucoup plus d'oxygène et produisent du dioxyde de carbone, de la chaleur, de l'acide. Le sympathique augmente, le parasympathique se retire : fréquence cardiaque monte, contractilité monte, retour veineux monte par la pompe musculaire, débit cardiaque monte. Les artérioles des muscles actifs se dilatent, la résistance totale baisse, donc malgré le débit qui monte beaucoup, la pression systolique monte modérément, la diastolique reste stable ou baisse légèrement. La ventilation augmente en parallèle.</p>
+<p>Le <b>choc</b> est l'état où la perfusion des tissus est insuffisante pour leurs besoins, quelle que soit la tension, qui peut être basse ou encore maintenue au début par compensation. Choc hémorragique : perte de sang, volume baisse, retour veineux baisse, débit baisse, baroréflexe : coeur rapide, vaisseaux resserrés, peau pâle, froide, moite, pouls filant, soif, agitation, urines rares. Choc cardiogénique : le coeur pompe mal, infarctus grave, débit bas, poumons congestionnés. Choc septique : infection grave, vaisseaux dilatés, paroi capillaire perméable, volume efficace bas malgré un débit parfois élevé, peau chaude au début, fièvre. Choc anaphylactique : allergie grave, vasodilatation massive, oedème, bronchospasme, adrénaline en urgence.</p>
+<p>Dans tous les chocs, les cellules manquent d'oxygène, passent en métabolisme anaérobie, produisent de l'acide lactique, acidose, les organes souffrent : rein, cerveau, foie, intestin. Il faut traiter la cause vite et restaurer la perfusion : arrêter le saignement et transfuser, antibiotiques et remplissage, adrénaline, selon le type.</p>
+
+<h2>8. SIGNES CLINIQUES</h2>
+<p><b>L'Hypertension Artérielle :</b> Pression durablement au-dessus de 140 sur 90 au cabinet, ou 135 sur 85 à domicile. Le plus souvent sans cause unique, essentielle, avec hérédité, sel, surpoids, âge, sédentarité, alcool. Parfois secondaire : rein, surrénales, thyroïde, apnée du sommeil, médicaments. Sans symptôme le plus souvent, mais elle abîme à la longue les artères, le coeur, hypertrophie puis insuffisance, le cerveau, AVC, le rein, les yeux. Traitement : hygiène de vie, moins de sel, perte de poids, activité, arrêt tabac et alcool excessif, et médicaments : diurétiques, inhibiteurs du système rénine-angiotensine, inhibiteurs calciques qui dilatent les artérioles, bêtabloquants qui ralentissent le coeur.</p>
+<p><b>L'Insuffisance Cardiaque :</b> Le coeur ne peut plus assurer un débit suffisant, ou seulement avec des pressions de remplissage élevées. Essoufflement à l'effort, puis au repos, orthopnée, on ne peut pas dormir à plat, oedèmes des jambes, fatigue. Le corps compense en gardant sel et eau, en accélérant le coeur, en resserrant les vaisseaux, ce qui à la longue aggrave. Traitement : diurétiques pour décongestionner, médicaments qui bloquent les compensations néfastes, traiter la cause, ischémie, hypertension, valve.</p>
+<p><b>La Syncope :</b> Perte de connaissance brève par baisse brutale du débit cérébral. Vagale, émotion, douleur, chaleur, le parasympathique ralentit le coeur et dilate les vaisseaux. Orthostatique, en se levant. Cardiaque, trouble du rythme, rétrécissement aortique, plus grave, souvent à l'effort, sans prodrome.</p>
+
+<h2>9. EXAMENS EN PHYSIOLOGIE CARDIOVASCULAIRE</h2>
+<p><b>Pression Artérielle, Pouls, ECG :</b> Base de tout examen.</p>
+<p><b>Échographie Cardiaque :</b> Fraction d'éjection, taille des cavités, épaisseur des parois, valves, débit.</p>
+<p><b>Épreuve d'Effort :</b> ECG et tension pendant un effort croissant, pour chercher une ischémie coronaire, évaluer la capacité.</p>
+<p><b>Mesure Ambulatoire de la Pression, MAPA :</b> Appareil qui mesure la tension pendant 24 heures, jour et nuit, pour confirmer l'hypertension et éviter l'effet blouse blanche.</p>
+<p><b>Biologie :</b> Troponine pour l'infarctus, BNP, hormone libérée quand le coeur est étiré, élevée dans l'insuffisance cardiaque, créatinine, potassium sous traitement.</p>
+
+<h2>10. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un jeune homme de 25 ans arrive aux urgences après un accident de moto, fracture du fémur, plaie de la cuisse qui saigne beaucoup. Il est pâle, froid, en sueurs, agité, il a soif. Pouls 130 par minute, faible, tension 85 sur 50, respiration rapide, il n'a pas uriné. On estime la perte de sang à plus d'un litre et demi.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est l'état physiologique, et quel type de choc ?</p>
+<p>Q2 : Explique chaque signe par la régulation cardiovasculaire.</p>
+<p>Q3 : Quel est le traitement urgent, dans l'ordre ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Choc hémorragique, par perte aiguë de volume sanguin.</b> Perfusion tissulaire insuffisante, tension basse, tachycardie, signes de vasoconstriction périphérique.</p>
+<p><b>R2 : La perte de sang diminue le volume circulant, donc le retour veineux, donc le remplissage ventriculaire, précharge, donc le volume d'éjection selon Frank-Starling, donc le débit cardiaque, donc la pression artérielle.</b> Les barorécepteurs détectent la baisse, le sympathique augmente massivement, le parasympathique se retire : fréquence cardiaque monte à 130 pour compenser le faible volume d'éjection, contractilité augmente, artérioles se resserrent, surtout peau, muscles, intestin, rein, pour garder la pression et perfuser cerveau et coeur en priorité, d'où peau pâle, froide, moite, pouls filant, urines absentes car le rein est vasoconstricté et garde sel et eau par rénine et ADH, soif par baisse de volume et angiotensine, agitation par mauvaise perfusion cérébrale, respiration rapide pour compenser l'acidose lactique des tissus mal perfusés. Si le saignement continue, la compensation s'épuise, la tension s'effondre, les organes meurent.</p>
+<p><b>R3 : Arrêter le saignement en premier, compression, garrot si nécessaire sur un membre, immobiliser la fracture, appeler la chirurgie, oxygène, deux grosses voies veineuses, bilan sanguin, groupe, remplissage par sérum physiologique puis transfusion de globules rouges, plasma, plaquettes, calcium, réchauffer le patient, car le froid aggrave la coagulation, antalgiques, surveillance pouls, tension, conscience, urines, lactates.</b> Il ne faut pas chercher une tension normale à tout prix avant d'avoir arrêté le saignement, car pousser la pression peut faire sauter le caillot. Le traitement définitif est chirurgical, hémostase, fixation de la fracture.</p>
+
+<h2>11. POINTS CLÉS À RETENIR</h2>
+<p>✅ Débit cardiaque égale fréquence fois volume d'éjection, environ 5 litres par minute au repos. Précharge Frank-Starling, contractilité, postcharge.</p>
+<p>✅ Pression égale débit fois résistance artériolaire. Systolique éjection, diastolique résistance et élasticité artérielle.</p>
+<p>✅ Baroréflexe régule en secondes, coeur et vaisseaux. Rein et volume régulent à long terme, système rénine-angiotensine-aldostérone.</p>
+<p>✅ Diastole : remplissage et perfusion coronaire. Tachycardie excessive raccourcit la diastole et nuit au remplissage.</p>
+<p>✅ Effort : débit monte, artérioles musculaires dilatées, systolique monte modérément. Choc : perfusion insuffisante, compensation sympathique, peau pâle froide dans l'hémorragique, chaude dans le septique débutant.</p>
+<p>✅ Hypertension silencieuse, abîme coeur, cerveau, rein, yeux. Mesurer, confirmer, hygiène de vie et médicaments.</p>
+
+<h2>12. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le débit cardiaque au repos est environ : A) 1 litre par minute B) 5 litres par minute C) 15 litres par minute. Réponse : B</p>
+<p><b>Q2 :</b> La loi de Frank-Starling dit : A) Plus le ventricule est rempli, plus il éjecte B) Plus il est vide, plus il éjecte C) La fréquence ne change rien. Réponse : A</p>
+<p><b>Q3 :</b> La régulation de la tension en secondes se fait par : A) Le rein B) Le baroréflexe C) La thyroïde. Réponse : B</p>
+<p><b>Q4 :</b> La perfusion coronaire se fait surtout pendant : A) La systole B) La diastole C) L'effort maximal. Réponse : B</p>
+<p><b>Q5 :</b> Dans un choc hémorragique, la peau est : A) Rouge et chaude B) Pâle, froide, moite C) Jaune. Réponse : B</p>
+</div>
 </div>
 
 
