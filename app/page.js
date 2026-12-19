@@ -6704,6 +6704,71 @@ return (
 <p><b>Q4 :</b> Le TNM, M signifie : A) Métastases B) Marges C) Mitoses. Réponse : A</p>
 <p><b>Q5 :</b> Le cancer du poumon est dû au tabac dans : A) 10 pour cent B) 50 pour cent C) 85 pour cent. Réponse : C</p>
 </div>
+{/* ============ SÉMIOLOGIE MODULE 1 : INTERROGATOIRE EXAMEN ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🩺 SÉMIOLOGIE - MODULE 1 : INTERROGATOIRE, EXAMEN CLINIQUE ET RAISONNEMENT</h1>
+<p style={{ textAlign: "center" }}>Module : Sémiologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Mener un interrogatoire complet et structuré</p>
+<p>2. Réaliser un examen clinique : inspection, palpation, percussion, auscultation</p>
+<p>3. Décrire les constantes et les signes vitaux</p>
+<p>4. Faire un raisonnement clinique avec les diagnostics différentiels</p>
+<p>5. Rédiger une observation médicale</p>
+<p>6. Répondre à un cas clinique de douleur abdominale</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>La sémiologie, c'est l'étude des signes, ce que le patient dit, et ce que tu trouves, à l'examen. 80 pour cent du diagnostic, c'est l'interrogatoire, 15 pour cent, c'est l'examen, et 5 pour cent, c'est les examens, complémentaires. Si tu rates l'interrogatoire, tu rates le diagnostic.</p>
+<p>Ce module te donne la méthode, qui te servira, pour toute ta vie, de médecin.</p>
+
+<h2>1. INTERROGATOIRE</h2>
+<p>L'interrogatoire est structuré, en 7 temps. <b>Motif de consultation,</b> en 1 phrase, avec les mots, du patient, <b>histoire de la maladie,</b> avec le début, l'évolution, les caractères, de la douleur, et les traitements, déjà pris, <b>antécédents,</b> médicaux, chirurgicaux, gynéco-obstétricaux, et allergiques, <b>facteurs de risque,</b> tabac, alcool, diabète, hypertension, cholestérol, et hérédité, <b>habitudes de vie,</b> profession, alimentation, activité, physique, et sommeil, <b>traitements,</b> avec les noms, les doses, et l'observance, et <b>histoire sociale,</b> avec le contexte, familial, et professionnel, qui influence, la maladie.</p>
+<p>Pour une <b>douleur</b>, on pose 7 questions, avec l'acronyme, OPPQRST. <b>Onset,</b> début, brutal, ou progressif, <b>Provocation,</b> ce qui la provoque, et ce qui la soulage, <b>Qualité,</b> brûlure, constriction, piqûre, <b>Radiation,</b> où elle irradie, <b>Severity,</b> intensité, de 0 à 10, <b>Time,</b> durée, et évolution, et <b>Symptômes, associés,</b> fièvre, vomissements, dyspnée, avec une écoute, active, sans couper, le patient, avec des questions, ouvertes, puis fermées, et une reformulation, pour vérifier, qu'on a compris.</p>
+
+<h2>2. EXAMEN CLINIQUE</h2>
+<p>L'examen est en 4 temps, <b>inspection,</b> on regarde, la couleur, la respiration, la démarche, les oedèmes, et les lésions, <b>palpation,</b> on touche, avec la main, à plat, pour la sensibilité, la température, et les masses, <b>percussion,</b> on tape, avec un doigt, sur un autre, doigt, pour entendre, un son, mat, si solide, ou tympanique, si air, et <b>auscultation,</b> on écoute, avec le stéthoscope, le coeur, les poumons, et l'abdomen, avec un examen, qui doit être, systématique, et comparatif, droite, et gauche, avec un respect, de la pudeur, et du consentement, du patient.</p>
+<p>L'examen général donne l'<b>état général</b>, avec la conscience, avec le score, de Glasgow, déjà vu, la maigreur, ou l'obésité, avec l'IMC, et la déshydratation, avec le pli, cutané, et les muqueuses, sèches. L'examen des <b>téguments</b> donne la couleur, pâleur, ictère, cyanose, et les lésions, éruption, purpura, et oedème, avec un godet, qui persiste, après, la pression.</p>
+
+<h2>3. CONSTANTES ET SIGNES VITAUX</h2>
+<p><b>Température :</b> Normale, 36,5 à 37,5, fièvre, si supérieure, à 38, hypothermie, si inférieure, à 35, avec une mesure, axillaire, buccale, ou rectale, qui est la plus, fiable, chez l'enfant. <b>Pouls :</b> Normal, 60 à 100, tachycardie, si supérieur, à 100, bradycardie, si inférieur, à 60, avec un pouls, régulier, ou irrégulier, et une amplitude, forte, ou faible. <b>Fréquence respiratoire :</b> Normale, 12 à 20, polypnée, si supérieure, à 20, bradypnée, si inférieure, à 12, avec une dyspnée, qui est une gêne, respiratoire, subjective. <b>Tension artérielle :</b> Normale, inférieure, à 140 sur 90, hypertension, si supérieure, à 140 sur 90, à 2 reprises, hypotension, si inférieure, à 90 sur 60, avec une mesure, au repos, bras, nu, et brassard, adapté. <b>Saturation :</b> Normale, supérieure, à 95 pour cent, en air, ambiant, avec une désaturation, si inférieure, à 95, qui signe, une hypoxémie, avec une oxygénothérapie, si inférieure, à 90, ou si dyspnée. <b>Glycémie capillaire :</b> Normale, 0,70 à 1,10, à jeun, avec une hypoglycémie, si inférieure, à 0,70, et une hyperglycémie, si supérieure, à 1,26, déjà vue.</p>
+
+<h2>4. RAISONNEMENT CLINIQUE</h2>
+<p>Le raisonnement est en 4 étapes. <b>Recueil,</b> avec l'interrogatoire, et l'examen, <b>synthèse,</b> avec un résumé, en 3 lignes, avec l'âge, le sexe, les antécédents, et les signes, <b>hypothèses,</b> avec 3 à 5 diagnostics, différentiels, classés, du plus, probable, au plus, grave, avec un diagnostic, qui explique, tous, les signes, et <b>vérification,</b> avec des examens, complémentaires, qui confirment, ou infirment, chaque, hypothèse, avec une hiérarchie, entre les examens, qui changent, la prise, en charge, et ceux, qui ne la changent, pas.</p>
+<p>Les <b>biais</b> à éviter sont, l'ancrage, on se fixe, sur le 1er, diagnostic, et on ne change, plus, la fermeture, prématurée, on s'arrête, trop, tôt, et le biais, de confirmation, on ne cherche, que les signes, qui confirment, notre, diagnostic, avec une méthode, pour les éviter, en se demandant, toujours, et si ce n'était, pas ça, et en cherchant, les signes, qui infirment, notre, hypothèse, avec un esprit, critique.</p>
+
+<h2>5. OBSERVATION MÉDICALE</h2>
+<p>L'observation est un document, médico-légal, qui doit être, lisible, daté, et signé, avec 7 parties. <b>Identité,</b> nom, âge, sexe, profession, <b>motif,</b> en 1 phrase, <b>histoire,</b> avec l'évolution, <b>antécédents,</b> et facteurs, de risque, <b>examen,</b> avec les constantes, et l'examen, par appareil, <b>hypothèses,</b> et examens, complémentaires, et <b>conduite, à tenir,</b> avec le traitement, et la surveillance, avec une rédaction, claire, sans abréviation, ambiguë, et sans jugement, avec des faits, et non, des interprétations, avec une traçabilité, de tout, ce qui a été, fait, et dit, au patient.</p>
+
+<h2>6. EXAMENS COMPLÉMENTAIRES</h2>
+<p>Les examens sont hiérarchisés, par leur <b>sensibilité</b>, qui détecte, les malades, avec un test, qui est positif, si le patient, est malade, et leur <b>spécificité</b>, qui détecte, les sains, avec un test, qui est négatif, si le patient, est sain, avec une valeur, prédictive, positive, qui dépend, de la prévalence, de la maladie, dans la population, avec un test, qui est utile, si il change, la prise, en charge, et qui est inutile, si il ne la change, pas, avec une balance, bénéfice-risque, et coût, pour chaque, examen.</p>
+
+<h2>7. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un homme de 35 ans a depuis 6 heures une douleur, abdominale, qui a commencé, autour, de l'ombilic, puis qui s'est localisée, dans la fosse, iliaque, droite, avec une fièvre, à 38,5, des vomissements, et une perte, d'appétit. L'examen montre une défense, dans la fosse, iliaque, droite, avec un signe, de Blumberg, positif, douleur, à la décompression, et une hyperleucocytose, à 14 000, avec des polynucléaires, neutrophiles, à 80 pour cent.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ?</p>
+<p>Q2 : Quels sont les diagnostics différentiels ?</p>
+<p>Q3 : Quelle est la prise en charge ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Appendicite aiguë, avec une douleur, qui migre, de l'ombilic, vers la fosse, iliaque, droite, avec une fièvre, des vomissements, une anorexie, une défense, et un Blumberg, positif, qui signent, une irritation, péritonéale, et une hyperleucocytose, à polynucléaires, qui signe, une infection, bactérienne.</b> L'appendicite est la 1ère, cause, de douleur, abdominale, aiguë, chirurgicale, chez l'adulte, jeune, avec un pic, entre 10 et 30 ans, avec une obstruction, de l'appendice, par un stercolithe, qui donne une distension, une ischémie, et une infection, avec un risque, de perforation, et de péritonite, en 24 à 48 heures, si non, traitée, d'où l'urgence, chirurgicale.</p>
+<p><b>R2 : Diagnostics différentiels, avec la méthode, de la douleur, de la fosse, iliaque, droite.</b> Chez l'homme, colique, néphrétique, droite, avec une douleur, lombaire, qui irradie, vers les organes, génitaux, avec une hématurie, et une échographie, qui montre, un calcul, et diverticulite, de Meckel, qui est une anomalie, congénitale, qui donne, les mêmes, signes, que l'appendicite, avec un diagnostic, per-opératoire. Chez la femme, grossesse, extra-utérine, avec un retard, de règles, et un test, de grossesse, positif, avec une douleur, pelvienne, et un saignement, avec une échographie, qui montre, une masse, latéro-utérine, et une rupture, de kyste, ovarien, avec une douleur, brutale, et un épanchement, et une torsion, ovarienne, avec une douleur, brutale, et des vomissements, avec une échographie, qui montre, un ovaire, tordu, avec une urgence, chirurgicale, pour sauver, l'ovaire. Chez l'enfant, adénolymphite, mésentérique, avec une rhinopharyngite, et des adénopathies, mésentériques, qui donnent, les mêmes, signes, que l'appendicite, mais sans défense, avec un traitement, symptomatique, et une surveillance.</p>
+<p><b>R3 : Urgence, chirurgicale, avec un bilan, pré-opératoire, ionogramme, groupe, sanguin, et une échographie, ou un scanner, abdominal, qui montre, un appendice, épaissi, à plus, de 6 millimètres, avec un stercolithe, et une infiltration, de la graisse, avec une appendicectomie, par coelioscopie, en 1ère, intention, avec une ablation, de l'appendice, et un lavage, du péritoine, si perforation, avec des antibiotiques, en per-opératoire, et une surveillance, post-opératoire, avec une reprise, de l'alimentation, en 24 heures, et une sortie, en 2 à 3 jours, si non, compliquée, et en 5 à 7 jours, si péritonite, avec un suivi, anatomopathologique, qui confirme, le diagnostic, avec une appendicite, phlegmoneuse, ou gangréneuse, selon, la gravité.</b> Information, du patient, sur les signes, de complication, fièvre, douleur, qui augmente, et vomissements, qui doivent, faire consulter, en urgence, avec une prévention, par une consultation, précoce, devant, toute douleur, abdominale, qui dure, plus, de 6 heures, avec une fièvre, et une anorexie, car l'appendicite, est une urgence, qui ne doit, pas être, manquée, avec un risque, de péritonite, et de décès, si tardive.</p>
+
+<h2>8. POINTS CLÉS À RETENIR</h2>
+<p>✅ Interrogatoire, 80 pour cent, du diagnostic, examen, 15 pour cent, complémentaires, 5 pour cent. Douleur, OPPQRST, Onset, Provocation, Qualité, Radiation, Severity, Time, Symptômes, associés.</p>
+<p>✅ Examen, inspection, palpation, percussion, auscultation, systématique, comparatif, pudeur, consentement. Constantes, température, 36,5 à 37,5, pouls, 60 à 100, FR, 12 à 20, TA, inférieure, à 140 sur 90, saturation, supérieure, à 95, glycémie, 0,70 à 1,10.</p>
+<p>✅ Raisonnement, recueil, synthèse, hypothèses, 3 à 5, vérification, biais, ancrage, fermeture, prématurée, confirmation, et si ce n'était, pas ça.</p>
+<p>✅ Observation, 7 parties, identité, motif, histoire, antécédents, examen, hypothèses, conduite, à tenir, lisible, daté, signé, médico-légal.</p>
+<p>✅ Appendicite, douleur, qui migre, ombilic, vers fosse, iliaque, droite, fièvre, anorexie, défense, Blumberg, hyperleucocytose, neutrophiles, échographie, appendice, plus, de 6 millimètres, appendicectomie, coelioscopie, urgence, perforation, péritonite, en 24 à 48 heures.</p>
+<p>✅ Fosse, iliaque, droite, appendicite, colique, néphrétique, Meckel, grossesse, extra-utérine, kyste, ovarien, torsion, ovarienne, adénolymphite, mésentérique.</p>
+
+<h2>9. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'interrogatoire représente : A) 5 pour cent B) 15 pour cent C) 80 pour cent du diagnostic. Réponse : C</p>
+<p><b>Q2 :</b> Le signe de Blumberg est : A) Douleur à la palpation B) Douleur à la décompression C) Douleur à la percussion. Réponse : B</p>
+<p><b>Q3 :</b> L'appendice normal mesure moins de : A) 6 millimètres B) 10 millimètres C) 15 millimètres. Réponse : A</p>
+<p><b>Q4 :</b> La tension normale est inférieure à : A) 120 sur 80 B) 140 sur 90 C) 160 sur 100. Réponse : B</p>
+<p><b>Q5 :</b> Le biais d'ancrage est : A) Se fixer sur le 1er diagnostic B) Chercher tous les signes C) Faire trop d'examens. Réponse : A</p>
+</div>
 </div>
 
 
