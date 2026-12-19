@@ -6769,6 +6769,74 @@ return (
 <p><b>Q4 :</b> La tension normale est inférieure à : A) 120 sur 80 B) 140 sur 90 C) 160 sur 100. Réponse : B</p>
 <p><b>Q5 :</b> Le biais d'ancrage est : A) Se fixer sur le 1er diagnostic B) Chercher tous les signes C) Faire trop d'examens. Réponse : A</p>
 </div>
+{/* ============ SÉMIOLOGIE MODULE 2 : CARDIAQUE RESPIRATOIRE DIGESTIVE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🩺 SÉMIOLOGIE - MODULE 2 : SÉMIOLOGIE CARDIAQUE, RESPIRATOIRE ET DIGESTIVE</h1>
+<p style={{ textAlign: "center" }}>Module : Sémiologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire les signes cardiaques : douleur, dyspnée, oedèmes, souffle</p>
+<p>2. Décrire les signes respiratoires : toux, expectoration, dyspnée, hémoptysie</p>
+<p>3. Décrire les signes digestifs : douleur, vomissements, diarrhée, ictère, hématémèse</p>
+<p>4. Réaliser un examen cardiaque, respiratoire et abdominal</p>
+<p>5. Reconnaître les urgences</p>
+<p>6. Répondre à un cas clinique de dyspnée et de douleur thoracique</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le coeur, les poumons, et l'abdomen, ce sont les 3 systèmes, que tu examines, à chaque patient, avec un stéthoscope, et 2 mains. Un souffle, un râle, une défense, et tu as le diagnostic, avant même, les examens.</p>
+<p>Ce module te donne la sémiologie, par appareil, qui tombe, en stage, et en examen.</p>
+
+<h2>1. SÉMIOLOGIE CARDIAQUE</h2>
+<p><b>Douleur thoracique :</b> Avec l'OPPQRST, déjà vu, avec 3 causes, à ne pas manquer. <b>Infarctus,</b> constrictive, en étau, qui irradie, dans le bras, gauche, et la mâchoire, qui dure, plus, de 15 minutes, avec des sueurs, et une dyspnée, avec un ECG, en urgence, <b>embolie pulmonaire,</b> douleur, latéro-thoracique, qui augmente, à l'inspiration, avec une dyspnée, brutale, une tachycardie, et une tachypnée, avec un facteur, de risque, phlébite, immobilisation, et <b>dissection aortique,</b> douleur, déchirante, qui irradie, dans le dos, avec une asymétrie, tensionnelle, entre les 2 bras, et une hypertension, avec une urgence, chirurgicale.</p>
+<p><b>Dyspnée :</b> Gêne, respiratoire, avec 4 stades, NYHA, I, à l'effort, important, II, à l'effort, modéré, III, à l'effort, minime, et IV, au repos, avec une orthopnée, qui oblige, à dormir, avec 2 oreillers, et une dyspnée, paroxystique, nocturne, qui réveille, la nuit, avec un oedème, aigu, du poumon, OAP, qui est une urgence, avec des crachats, mousseux, rosés, et des râles, crépitants, aux 2 bases.</p>
+<p><b>Oedèmes :</b> Des membres, inférieurs, qui prennent, le godet, avec une cause, cardiaque, si bilatéraux, et symétriques, et qui remontent, avec l'insuffisance, cardiaque, et une cause, veineuse, si unilatéraux, et asymétriques, avec une phlébite, qui est une urgence, avec un risque, d'embolie, pulmonaire.</p>
+<p><b>Examen cardiaque :</b> Inspection, avec une turgescence, jugulaire, palpation, avec le choc, de pointe, qui est dévié, à gauche, si le coeur, est gros, auscultation, avec 4 foyers, mitral, aortique, pulmonaire, et tricuspide, avec des bruits, B1, et B2, et des souffles, systoliques, ou diastoliques, qui signent, une valvulopathie, avec un souffle, systolique, au foyer, aortique, qui irradie, dans les carotides, pour un rétrécissement, aortique, et un souffle, systolique, au foyer, mitral, qui irradie, dans l'aisselle, pour une insuffisance, mitrale.</p>
+
+<h2>2. SÉMIOLOGIE RESPIRATOIRE</h2>
+<p><b>Toux :</b> Sèche, ou productive, avec une expectoration, muqueuse, claire, purulente, jaune, ou verdâtre, ou hémoptoïque, avec du sang, avec une durée, aiguë, si moins, de 3 semaines, avec une infection, virale, ou bactérienne, et chronique, si plus, de 3 semaines, avec une bronchite, chronique, un tabac, ou une tuberculose, avec une toux, qui dure, plus, de 3 semaines, qui doit, faire chercher, une tuberculose, avec un crachat, BAAR, et une radiographie, du thorax.</p>
+<p><b>Hémoptysie :</b> Sang, qui vient, des poumons, avec une toux, et des crachats, sanglants, avec 3 causes, tuberculose, cancer, du poumon, et dilatation, des bronches, avec une hémoptysie, qui est une urgence, si elle est, abondante, avec un risque, d'asphyxie, et une hospitalisation, en urgence.</p>
+<p><b>Examen respiratoire :</b> Inspection, avec une fréquence, respiratoire, une cyanose, et un tirage, avec des muscles, accessoires, palpation, avec des vibrations, vocales, qui augmentent, si le poumon, est condensé, pneumonie, et qui diminuent, si il y a, de l'air, ou du liquide, pneumothorax, ou pleurésie, percussion, avec une matité, si liquide, ou condensation, et un tympanisme, si air, et auscultation, avec des murmures, vésiculaires, qui diminuent, si épanchement, et des râles, crépitants, fins, en fin, d'inspiration, pour un OAP, ou une fibrose, et des râles, sibilants, pour un asthme, et des ronchis, pour une bronchite.</p>
+
+<h2>3. SÉMIOLOGIE DIGESTIVE</h2>
+<p><b>Douleur abdominale :</b> Avec 9 quadrants, déjà vus, en anatomie, avec une douleur, qui se localise, selon, l'organe, épigastre, pour l'estomac, et le pancréas, hypochondre, droit, pour la vésicule, et le foie, fosse, iliaque, droite, pour l'appendice, et fosse, iliaque, gauche, pour le côlon, sigmoïde, avec une défense, qui signe, une irritation, péritonéale, et une contracture, qui signe, une péritonite, avec un ventre, de bois, qui est une urgence, chirurgicale.</p>
+<p><b>Vomissements :</b> Alimentaires, bilieux, verts, ou fécaloïdes, avec des matières, fécales, qui signent, une occlusion, avec une cause, mécanique, tumeur, ou bride, ou fonctionnelle, iléus, avec une absence, de gaz, et de selles, et un météorisme, avec un abdomen, distendu, et tympanique, avec une urgence, chirurgicale, si occlusion, avec un scanner, abdominal, qui montre, le niveau, de l'occlusion.</p>
+<p><b>Diarrhée :</b> Aiguë, si moins, de 2 semaines, avec une infection, virale, ou bactérienne, avec une déshydratation, qui est le risque, principal, chez l'enfant, déjà vue, et chronique, si plus, de 4 semaines, avec une maladie, inflammatoire, chronique, de l'intestin, MICI, ou une maladie, coeliaque, avec une malabsorption, et un amaigrissement, avec un bilan, des selles, coproculture, et une coloscopie, si chronique.</p>
+<p><b>Ictère :</b> Coloration, jaune, de la peau, et des conjonctives, avec 3 types, <b>pré-hépatique,</b> par hémolyse, avec une bilirubine, libre, élevée, et des urines, claires, <b>hépatique,</b> par hépatite, avec une bilirubine, libre, et conjuguée, élevées, et des transaminases, élevées, et <b>post-hépatique,</b> par obstruction, avec une bilirubine, conjuguée, élevée, des urines, foncées, et des selles, décolorées, avec des démangeaisons, par les sels, biliaires, et une échographie, qui montre, une dilatation, des voies, biliaires.</p>
+<p><b>Hématémèse et méléna :</b> Hématémèse, vomissement, de sang, rouge, ou noir, en marc, de café, qui signe, une hémorragie, digestive, haute, avec une urgence, avec une fibroscopie, et méléna, selles, noires, et nauséabondes, qui signent, une hémorragie, digestive, haute, avec un transit, lent, et rectorragie, sang, rouge, qui signe, une hémorragie, digestive, basse, avec une coloscopie, et une hospitalisation, en urgence, si hémorragie, abondante, avec un choc, hypovolémique.</p>
+
+<h2>4. EXAMEN ABDOMINAL</h2>
+<p>Inspection, avec une distension, une circulation, veineuse, collatérale, et des cicatrices, palpation, avec une sensibilité, une défense, une contracture, et des masses, avec une hépatomégalie, et une splénomégalie, qui se palpent, sous les côtes, percussion, avec une matité, hépatique, qui disparaît, si pneumopéritoine, avec un signe, de l'épaule, et un tympanisme, qui augmente, si occlusion, et auscultation, avec des bruits, hydro-aériques, qui diminuent, si iléus, et qui augmentent, si occlusion, mécanique, avec un toucher, rectal, qui est obligatoire, devant, toute douleur, abdominale, avec un doigtier, qui montre, du sang, ou une masse, avec un respect, de la pudeur, et une information, du patient.</p>
+
+<h2>5. URGENCES À NE PAS MANQUER</h2>
+<p><b>Douleur thoracique,</b> infarctus, embolie, dissection, avec un ECG, en 10 minutes, <b>dyspnée,</b> OAP, asthme, pneumothorax, avec une saturation, et une gazométrie, <b>hémoptysie,</b> abondante, avec un risque, d'asphyxie, <b>hématémèse,</b> avec un choc, hypovolémique, <b>douleur abdominale,</b> avec une défense, ou une contracture, péritonite, avec une chirurgie, en urgence, et <b>fièvre,</b> avec un purpura, fulminans, méningite, avec des antibiotiques, en urgence, sans attendre, les résultats, car chaque, minute, compte.</p>
+
+<h2>6. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une femme de 70 ans a depuis 2 jours une dyspnée, qui s'aggrave, avec une orthopnée, qui l'oblige, à dormir, assise, et des oedèmes, des jambes, qui remontent. Elle a une hypertension, et un infarctus, il y a 1 an. L'examen montre une tension, à 160 sur 100, une fréquence, respiratoire, à 28, une saturation, à 88 pour cent, des râles, crépitants, aux 2 bases, et des oedèmes, des membres, inférieurs, qui prennent, le godet.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Explique les signes et l'examen.</p>
+<p>Q3 : Quel est le traitement en urgence ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Oedème, aigu, du poumon, OAP, cardiogénique, avec une insuffisance, cardiaque, gauche, décompensée, par l'hypertension, et l'infarctus, ancien, qui a laissé, une cicatrice, qui ne se contracte, pas, avec une pression, qui augmente, dans les capillaires, pulmonaires, et un liquide, qui passe, dans les alvéoles, avec une dyspnée, et une hypoxémie.</b> L'OAP est une urgence, vitale, avec un traitement, qui doit, être donné, en minutes, avec une oxygénothérapie, des diurétiques, et des vasodilatateurs, pour baisser, la pression, et évacuer, le liquide, avec une surveillance, en soins, intensifs, cardiologiques.</p>
+<p><b>R2 : La dyspnée, avec une orthopnée, est due, à l'oedème, pulmonaire, qui s'aggrave, en position, couchée, car le sang, des jambes, revient, vers le coeur, et les poumons, avec une pression, qui augmente, et une dyspnée, qui s'aggrave, avec une position, assise, qui diminue, le retour, veineux, et qui soulage.</b> Les râles, crépitants, aux 2 bases, sont dus, à l'ouverture, des alvéoles, qui sont collées, par le liquide, avec des crépitants, fins, en fin, d'inspiration, qui sont typiques, de l'OAP, et les oedèmes, des jambes, sont dus, à l'insuffisance, cardiaque, droite, qui s'associe, à l'insuffisance, gauche, avec une pression, veineuse, qui augmente, et un liquide, qui passe, dans les tissus, avec une saturation, à 88, qui signe, une hypoxémie, sévère, qui nécessite, une oxygénothérapie, en urgence.</p>
+<p><b>R3 : Urgence, avec 3 axes, oxygène, diurétiques, et vasodilatateurs, avec une position, assise, jambes, pendantes, pour diminuer, le retour, veineux, et une oxygénothérapie, à 15 litres, avec un masque, à haute, concentration, pour remonter, la saturation, à plus, de 95, avec une ventilation, non, invasive, VNI, si dyspnée, persistante, avec des diurétiques, furosémide, en intraveineux, 40 milligrammes, en bolus, qui fait uriner, et qui évacue, le liquide, avec une surveillance, de la diurèse, et du potassium, et des vasodilatateurs, dérivés, nitrés, qui dilatent, les veines, et qui diminuent, la pression, avec une surveillance, de la tension, qui ne doit, pas baisser, trop, vite.</b> Bilan, avec un ECG, une radiographie, du thorax, qui montre, un oedème, pulmonaire, avec des opacités, en ailes, de papillon, et un coeur, gros, et une échographie, cardiaque, qui montre, une fraction, d'éjection, basse, avec une insuffisance, cardiaque, et un dosage, de BNP, qui est élevé, et qui confirme, l'origine, cardiaque, de la dyspnée, avec un traitement, de la cause, hypertension, infarctus, et un traitement, de fond, par IEC, bêtabloquants, et diurétiques, avec une éducation, pour un régime, sans sel, et une surveillance, du poids, qui augmente, si rétention, hydrosodée, avec un suivi, cardiologique, et une réadaptation, cardiaque, avec une activité, physique, adaptée.</p>
+
+<h2>7. POINTS CLÉS À RETENIR</h2>
+<p>✅ Douleur thoracique, infarctus, constrictive, plus de 15 minutes, embolie, latéro-thoracique, inspiratoire, dissection, déchirante, dos, asymétrie, tensionnelle, ECG, en 10 minutes.</p>
+<p>✅ Dyspnée, NYHA, I à IV, orthopnée, 2 oreillers, DPN, nuit, OAP, crachats, mousseux, rosés, râles, crépitants, 2 bases, oedèmes, godet, bilatéraux, cardiaque, unilatéral, phlébite.</p>
+<p>✅ Examen cardiaque, 4 foyers, mitral, aortique, pulmonaire, tricuspide, B1, B2, souffle, systolique, aortique, carotides, mitral, aisselle.</p>
+<p>✅ Toux, sèche, ou productive, aiguë, moins de 3 semaines, chronique, plus de 3 semaines, tuberculose, hémoptysie, tuberculose, cancer, dilatation, des bronches, urgence, si abondante.</p>
+<p>✅ Examen respiratoire, vibrations, vocales, augmentées, condensation, diminuées, air, ou liquide, percussion, matité, liquide, tympanisme, air, auscultation, crépitants, OAP, sibilants, asthme, ronchis, bronchite.</p>
+<p>✅ Douleur abdominale, 9 quadrants, défense, irritation, péritonéale, contracture, ventre, de bois, péritonite, vomissements, bilieux, fécaloïdes, occlusion, diarrhée, aiguë, moins de 2 semaines, chronique, plus de 4 semaines, ictère, pré-hépatique, hépatique, post-hépatique, hématémèse, haute, méléna, noir, rectorragie, rouge, basse.</p>
+
+<h2>8. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'OAP donne des râles : A) Sibilants B) Crépitants, aux 2 bases C) Ronchis. Réponse : B</p>
+<p><b>Q2 :</b> Un souffle systolique au foyer aortique irradie dans : A) L'aisselle B) Les carotides C) Le dos. Réponse : B</p>
+<p><b>Q3 :</b> Une toux de plus de 3 semaines doit faire chercher : A) Une bronchite B) Une tuberculose C) Une allergie. Réponse : B</p>
+<p><b>Q4 :</b> Un ictère post-hépatique donne : A) Des urines claires B) Des urines foncées, des selles décolorées C) Une bilirubine libre seule. Réponse : B</p>
+<p><b>Q5 :</b> Le méléna est : A) Des selles noires, nauséabondes, hémorragie haute B) Du sang rouge, hémorragie basse C) Un vomissement de sang. Réponse : A</p>
+</div>
 </div>
 
 
