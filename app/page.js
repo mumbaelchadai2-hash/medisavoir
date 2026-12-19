@@ -6837,6 +6837,75 @@ return (
 <p><b>Q4 :</b> Un ictère post-hépatique donne : A) Des urines claires B) Des urines foncées, des selles décolorées C) Une bilirubine libre seule. Réponse : B</p>
 <p><b>Q5 :</b> Le méléna est : A) Des selles noires, nauséabondes, hémorragie haute B) Du sang rouge, hémorragie basse C) Un vomissement de sang. Réponse : A</p>
 </div>
+{/* ============ SANTÉ PUBLIQUE MODULE 1 : ÉPIDÉMIOLOGIE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🌍 SANTÉ PUBLIQUE - MODULE 1 : ÉPIDÉMIOLOGIE, PRÉVENTION ET SYSTÈME DE SANTÉ</h1>
+<p style={{ textAlign: "center" }}>Module : Santé Publique | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Définir l'épidémiologie, la prévalence et l'incidence</p>
+<p>2. Expliquer les niveaux de prévention</p>
+<p>3. Décrire les types d'études épidémiologiques</p>
+<p>4. Expliquer les indicateurs de santé</p>
+<p>5. Décrire le système de santé et les soins primaires</p>
+<p>6. Répondre à un cas clinique d'épidémie de rougeole</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>La santé publique, ce n'est pas soigner 1 patient, c'est soigner une population, avec des vaccins, des dépistages, et des politiques, qui évitent, des milliers, de décès. Un médecin, qui ne connaît, pas la santé, publique, soigne, les malades, mais ne prévient, pas, les maladies.</p>
+<p>Ce module te donne les chiffres, qui tombent, à chaque examen, prévalence, incidence, et prévention.</p>
+
+<h2>1. ÉPIDÉMIOLOGIE - PRÉVALENCE ET INCIDENCE</h2>
+<p>L'<b>épidémiologie</b> est l'étude, de la distribution, et des déterminants, des maladies, dans une population, avec 2 mesures, fondamentales. La <b>prévalence</b> est le nombre, de cas, existants, à un moment, donné, avec une formule, nombre, de cas, divisé, par la population, totale, qui donne, une photo, à un instant, et l'<b>incidence</b> est le nombre, de nouveaux, cas, pendant, une période, avec une formule, nombre, de nouveaux, cas, divisé, par la population, à risque, pendant, la période, qui donne, un film, sur une période.</p>
+<p>Exemple : Si dans une ville, de 100 000 habitants, il y a 500 diabétiques, la prévalence, est de 0,5 pour cent, et si il y a 50 nouveaux, diabétiques, par an, l'incidence, est de 50 pour 100 000, par an. La prévalence, augmente, si la maladie, dure, longtemps, ou si on dépiste, mieux, et elle diminue, si la maladie, guérit, ou si les patients, décèdent, avec une relation, prévalence, égale, incidence, fois, durée, de la maladie, pour une maladie, stable.</p>
+<p>La <b>mortalité</b> est le nombre, de décès, par rapport, à la population, avec un taux, de mortalité, infantile, qui est le nombre, de décès, avant, 1 an, divisé, par le nombre, de naissances, vivantes, qui est un indicateur, du niveau, de santé, d'un pays, avec 15 pour 1000, en Tunisie, et 3 pour 1000, en France, et un taux, de mortalité, maternelle, qui est le nombre, de décès, maternels, divisé, par le nombre, de naissances, qui est un indicateur, de la qualité, des soins, obstétricaux.</p>
+
+<h2>2. NIVEAUX DE PRÉVENTION</h2>
+<p><b>Prévention primaire :</b> Éviter, que la maladie, apparaisse, avec la vaccination, qui évite, la rougeole, et le tétanos, l'éducation, pour l'hygiène, et le tabac, et la législation, pour la ceinture, de sécurité, et le port, du casque, avec une cible, la population, saine, et un coût, faible, pour un bénéfice, élevé.</p>
+<p><b>Prévention secondaire :</b> Dépister, la maladie, tôt, avant, les symptômes, pour la traiter, tôt, avec le dépistage, du cancer, du sein, par mammographie, du cancer, du col, par frottis, et du diabète, par glycémie, avec une cible, la population, à risque, et un dépistage, qui doit, être, sensible, spécifique, et acceptable, avec un traitement, qui existe, et qui est, plus, efficace, si précoce, avec les critères, de Wilson, et Jungner, qui définissent, les conditions, pour un dépistage, de masse.</p>
+<p><b>Prévention tertiaire :</b> Éviter, les complications, d'une maladie, déjà, installée, avec la rééducation, après, un AVC, le suivi, du diabétique, pour éviter, l'amputation, et le traitement, de l'insuffisance, cardiaque, pour éviter, l'OAP, avec une cible, les patients, malades, et un objectif, la qualité, de vie, et l'autonomie.</p>
+<p><b>Prévention quaternaire :</b> Éviter, la surmédicalisation, avec des examens, inutiles, qui donnent, des faux, positifs, et des traitements, qui font, plus, de mal, que de bien, avec une médecine, sobre, et une décision, partagée, avec le patient.</p>
+
+<h2>3. TYPES D'ÉTUDES</h2>
+<p><b>Étude transversale :</b> Photo, à un instant, qui donne, une prévalence, avec un questionnaire, et un examen, en 1 jour, avec un coût, faible, et une rapidité, mais sans, causalité, car on ne sait, pas, ce qui est, venu, en 1er.</p>
+<p><b>Étude cas-témoins :</b> On compare, des malades, cas, et des sains, témoins, avec une recherche, rétrospective, des facteurs, d'exposition, avec un odds, ratio, OR, qui mesure, l'association, avec un OR, supérieur, à 1, qui veut, dire, que l'exposition, augmente, le risque, et un OR, inférieur, à 1, qui veut, dire, qu'elle protège, avec une étude, qui est adaptée, aux maladies, rares, mais avec un biais, de mémoire, car les patients, ne se souviennent, pas, de leur, exposition.</p>
+<p><b>Étude de cohorte :</b> On suit, des exposés, et des non, exposés, pendant, des années, avec une mesure, de l'incidence, et un risque, relatif, RR, qui mesure, le risque, avec un RR, de 2, qui veut, dire, que les exposés, ont 2 fois, plus, de risque, que les non, exposés, avec une étude, qui est adaptée, aux expositions, rares, mais avec un coût, élevé, et une durée, longue, comme l'étude, de Framingham, qui a suivi, 5000 personnes, pendant, 70 ans, pour le coeur.</p>
+<p><b>Essai randomisé, contrôlé :</b> Le gold, standard, avec une randomisation, qui répartit, les patients, au hasard, entre un groupe, traité, et un groupe, placebo, avec un double, aveugle, où ni le patient, ni le médecin, ne savent, qui reçoit, quoi, pour éviter, les biais, avec une preuve, de l'efficacité, d'un médicament, qui est nécessaire, pour une autorisation, de mise, sur le marché, AMM.</p>
+
+<h2>4. INDICATEURS DE SANTÉ</h2>
+<p><b>Espérance de vie :</b> Nombre, d'années, qu'un nouveau-né, peut, espérer, vivre, avec 77 ans, en Tunisie, et 83 ans, en France, avec une différence, entre les femmes, qui vivent, plus, longtemps, que les hommes, de 5 ans, en moyenne, par des facteurs, biologiques, et comportementaux, avec une espérance, de vie, en bonne, santé, qui est de 65 ans, en Tunisie, avec 12 ans, de vie, avec une incapacité, qui posent, la question, de la dépendance, et des soins, aux personnes, âgées.</p>
+<p><b>Charge de morbidité :</b> Avec les DALY, Disability, Adjusted, Life, Years, qui mesurent, les années, de vie, perdues, par la maladie, et le handicap, avec 1 DALY, égale, 1 année, de vie, en bonne, santé, perdue, avec un classement, des maladies, qui montre, que les maladies, cardiovasculaires, les cancers, et les accidents, de la route, sont les 1ères, causes, de DALY, en Tunisie, avec une transition, épidémiologique, des maladies, infectieuses, vers les maladies, chroniques, qui sont liées, au mode, de vie, tabac, obésité, sédentarité.</p>
+
+<h2>5. SYSTÈME DE SANTÉ ET SOINS PRIMAIRES</h2>
+<p>Le système, de santé, tunisien, est organisé, en 3 niveaux. <b>1ère ligne,</b> centres, de santé, de base, avec des médecins, généralistes, qui font, la prévention, le dépistage, et le suivi, des maladies, chroniques, avec une couverture, de 90 pour cent, de la population, <b>2ème ligne,</b> hôpitaux, régionaux, avec des spécialistes, qui font, les examens, et les hospitalisations, et <b>3ème ligne,</b> CHU, avec des spécialistes, sur-spécialisés, qui font, les greffes, et les cancers, avec un système, de référence, qui oriente, les patients, du 1er, vers le 2ème, et le 3ème, niveau, si besoin, avec un dossier, médical, qui suit, le patient.</p>
+<p>Les <b>soins, primaires</b> sont la base, du système, avec 5 principes, d'Alma-Ata, 1978, accessibilité, pour tous, sans, barrière, financière, ou géographique, continuité, avec un médecin, qui suit, le patient, dans le temps, globalité, avec une prise, en charge, de la personne, et non, d'un organe, coordination, avec les autres, niveaux, et participation, de la communauté, avec une éducation, pour la santé, qui permet, aux patients, de devenir, acteurs, de leur, santé.</p>
+
+<h2>6. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Dans une école, de 500 enfants, 20 enfants, ont une rougeole, avec une fièvre, une toux, et une éruption, qui a commencé, il y a 1 semaine. La couverture, vaccinale, ROR, dans l'école, est de 70 pour cent. Le médecin, scolaire, déclare, l'épidémie, à la direction, régionale, de la santé, et propose, une vaccination, de rattrapage.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Calcule la prévalence et l'incidence, et explique l'épidémie.</p>
+<p>Q2 : Quelle est la conduite à tenir, en urgence ?</p>
+<p>Q3 : Quelle est la prévention, à long terme ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Prévalence, de la rougeole, dans l'école, 20 divisé, par 500, soit 4 pour cent, avec une incidence, de 20 nouveaux, cas, en 1 semaine, soit 4 pour cent, par semaine, qui est élevée, car la rougeole, est très, contagieuse, avec un R0, de 15, qui veut, dire, qu'1 cas, contamine, 15 personnes, non, immunisées.</b> L'épidémie, est due, à une couverture, vaccinale, de 70 pour cent, qui est inférieure, au seuil, d'immunité, collective, de 95 pour cent, pour la rougeole, avec 30 pour cent, d'enfants, non, vaccinés, qui sont, susceptibles, et qui se contaminent, en chaîne, avec une épidémie, qui aurait, été, évitée, si la couverture, avait, été, de 95 pour cent, avec une protection, des nourrissons, qui ne peuvent, pas être, vaccinés, avant, 12 mois, et des immunodéprimés, qui ne peuvent, pas être, vaccinés.</p>
+<p><b>R2 : Urgence, avec 3 axes, déclaration, isolement, et vaccination.</b> Déclaration, obligatoire, de la rougeole, à la direction, régionale, de la santé, dans les 24 heures, avec une investigation, des contacts, et une recherche, des cas, dans les autres, écoles, et les familles, avec un isolement, des enfants, malades, pendant, 5 jours, après, le début, de l'éruption, avec une éviction, scolaire, et une information, des parents, sur les signes, de complication, pneumonie, encéphalite, qui doivent, faire consulter, en urgence, et une vaccination, de rattrapage, des enfants, non, vaccinés, et des contacts, non, immunisés, dans les 72 heures, après, le contact, avec un ROR, qui peut, encore, protéger, si donné, tôt, avec une vitamine, A, pour les enfants, malades, qui diminue, la mortalité, par rougeole, de 50 pour cent, dans les pays, en développement.</p>
+<p><b>R3 : Prévention, à long, terme, avec une couverture, vaccinale, à 95 pour cent, avec 2 doses, de ROR, à 12 mois, et à 18 mois, en Tunisie, avec un rattrapage, des enfants, qui ont, manqué, une dose, avec un carnet, de vaccination, vérifié, à chaque, rentrée, scolaire, et une sensibilisation, des parents, sur les bénéfices, de la vaccination, et les risques, de la rougeole, avec une lutte, contre, la désinformation, qui fait, baisser, la couverture, et qui fait, revenir, des maladies, qui avaient, presque, disparu, comme la rougeole, avec une épidémie, en Europe, et en Tunisie, en 2023, avec des décès, évitables, par la vaccination.</b> Suivi, avec un bilan, de la couverture, vaccinale, dans l'école, et un renforcement, de la surveillance, épidémiologique, avec une déclaration, de chaque, cas, et une investigation, pour casser, la chaîne, de transmission, avec une éducation, pour la santé, dans les écoles, avec des messages, simples, qui expliquent, que la vaccination, protège, l'enfant, et les autres, avec une solidarité, collective, qui est la base, de la santé, publique.</p>
+
+<h2>7. POINTS CLÉS À RETENIR</h2>
+<p>✅ Prévalence, cas, existants, photo, incidence, nouveaux, cas, film, prévalence, égale, incidence, fois, durée, mortalité, infantile, 15 pour 1000, en Tunisie, maternelle, qualité, des soins, obstétricaux.</p>
+<p>✅ Prévention, primaire, éviter, que la maladie, apparaisse, vaccin, secondaire, dépister, tôt, mammographie, frottis, tertiaire, éviter, les complications, rééducation, quaternaire, éviter, la surmédicalisation.</p>
+<p>✅ Études, transversale, prévalence, cas-témoins, OR, maladies, rares, cohorte, RR, expositions, rares, essai, randomisé, gold, standard, double, aveugle, AMM.</p>
+<p>✅ Espérance, de vie, 77 ans, en Tunisie, DALY, années, de vie, en bonne, santé, perdues, transition, épidémiologique, infectieuses, vers chroniques, cardiovasculaires, cancers, accidents, de la route.</p>
+<p>✅ Système, de santé, 1ère, ligne, centres, de santé, de base, 2ème, ligne, hôpitaux, régionaux, 3ème, ligne, CHU, soins, primaires, Alma-Ata, 1978, accessibilité, continuité, globalité, coordination, participation.</p>
+<p>✅ Rougeole, R0, 15, immunité, collective, 95 pour cent, déclaration, obligatoire, 24 heures, isolement, 5 jours, vaccination, de rattrapage, 72 heures, vitamine, A, mortalité, moins, 50 pour cent.</p>
+
+<h2>8. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La prévalence est : A) Les nouveaux cas B) Les cas existants, à un moment C) Les décès. Réponse : B</p>
+<p><b>Q2 :</b> La vaccination est une prévention : A) Primaire B) Secondaire C) Tertiaire. Réponse : A</p>
+<p><b>Q3 :</b> L'immunité collective pour la rougeole est de : A) 70 pour cent B) 80 pour cent C) 95 pour cent. Réponse : C</p>
+<p><b>Q4 :</b> L'essai randomisé est : A) Le gold standard B) Une étude transversale C) Une étude cas-témoins. Réponse : A</p>
+<p><b>Q5 :</b> Le dépistage du cancer du sein est une prévention : A) Primaire B) Secondaire C) Tertiaire. Réponse : B</p>
+</div>
 </div>
 
 
