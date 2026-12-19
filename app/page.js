@@ -5612,6 +5612,97 @@ return (
 <p><b>Q4 :</b> La fente labiale se ferme à : A) 3 mois B) 3 ans C) À la naissance. Réponse : A</p>
 <p><b>Q5 :</b> Le cordon a : A) 1 artère, 2 veines B) 2 artères, 1 veine C) 2 artères, 2 veines. Réponse : B</p>
 </div>
+{/* ============ BIOLOGIE CELLULAIRE MODULE 1 : LA CELLULE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🔬 BIOLOGIE CELLULAIRE - MODULE 1 : LA CELLULE, LA MEMBRANE ET LES ORGANITES</h1>
+<p style={{ textAlign: "center" }}>Module : Biologie Cellulaire | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire la structure de la cellule eucaryote</p>
+<p>2. Expliquer la membrane plasmique, le modèle mosaïque fluide</p>
+<p>3. Décrire les organites et leurs fonctions</p>
+<p>4. Expliquer les transports membranaires : diffusion, osmose, transport actif</p>
+<p>5. Décrire le cytosquelette et la communication cellulaire</p>
+<p>6. Répondre à un cas clinique de mucoviscidose et de maladie lysosomale</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Ton corps a 37 000 milliards de cellules, toutes venues d'une seule cellule, le zygote. Chaque cellule est une usine miniature, avec une membrane, une centrale, des chaînes de fabrication, des camions, des poubelles, et un centre de commande, le noyau.</p>
+<p>Comprendre la cellule, c'est comprendre toutes les maladies : le cancer, c'est une cellule qui ne meurt plus, la mucoviscidose, c'est un canal de la membrane qui ne marche plus, la maladie d'Alzheimer, c'est une protéine qui s'accumule.</p>
+
+<h2>1. LA CELLULE EUCARYOTE</h2>
+<p>Une cellule eucaryote a un noyau, entouré d'une membrane, avec de l'ADN, et des organites, dans un cytoplasme, ou cytosol, avec du cytosquelette. Elle mesure 10 à 30 micromètres, invisible à l'oeil nu, visible au microscope optique, et en détail au microscope électronique.</p>
+<p>La cellule procaryote, bactérie, n'a pas de noyau, pas d'organites, son ADN est libre, en cercle, avec des plasmides, et elle a une paroi, qui est la cible des antibiotiques, pénicillines, qui bloquent la paroi, déjà vu en pharmacologie.</p>
+<p>Les cellules se différencient, une cellule souche donne des globules rouges, des neurones, des muscles, avec le même ADN, mais avec des gènes différents qui s'expriment, c'est l'expression différentielle. La taille, la forme, et les organites suivent la fonction : un plasmocyte a un RER énorme, car il fabrique des anticorps, un muscle a beaucoup de mitochondries, car il consomme de l'énergie, un neurone a un long axone, pour transmettre.</p>
+
+<h2>2. MEMBRANE PLASMIQUE - MOSAÏQUE FLUIDE</h2>
+<p>La membrane plasmique est une double couche de lipides, phospholipides, avec une tête hydrophile, qui aime l'eau, en dehors, et 2 queues hydrophobes, qui fuient l'eau, en dedans, avec du cholestérol, qui donne la fluidité et la rigidité, et des protéines, qui traversent, protéines transmembranaires, ou qui sont accrochées, périphériques.</p>
+<p>C'est le <b>modèle mosaïque fluide</b>, de Singer et Nicolson, 1972, la membrane est fluide, les lipides et les protéines bougent latéralement, comme des icebergs dans la mer, et en mosaïque, avec des protéines, des glucides, et des lipides différents, qui forment des radeaux, rafts, qui concentrent les récepteurs.</p>
+<p>Les fonctions de la membrane : barrière, qui sépare l'intérieur de l'extérieur, échanges, qui laissent passer l'eau, les ions, les nutriments, communication, avec des récepteurs, qui reçoivent les hormones et les neurotransmetteurs, reconnaissance, avec des marqueurs, CMH, groupe sanguin, et adhésion, avec des jonctions, déjà vues en histologie.</p>
+<p>Le glycocalyx est une couche de sucres, sur la face externe, qui protège, qui retient l'eau, et qui porte les antigènes, groupe ABO, et les récepteurs.</p>
+
+<h2>3. ORGANITES</h2>
+<p><b>Noyau :</b> Le centre de commande, avec une enveloppe nucléaire, à double membrane, avec des pores, qui laissent passer l'ARN et les protéines, une chromatine, ADN plus histones, qui se condense en chromosomes pendant la mitose, et un nucléole, qui fabrique les ribosomes. L'ADN ne sort jamais du noyau, c'est l'ARN messager qui sort, avec l'information.</p>
+<p><b>Réticulum endoplasmique rugueux, RER :</b> Avec des ribosomes, qui fabriquent les protéines destinées à sortir, ou à aller dans la membrane, anticorps, hormones, enzymes. Il est très développé dans les cellules sécrétrices.</p>
+<p><b>Réticulum endoplasmique lisse, REL :</b> Sans ribosomes, qui fabrique les lipides, les stéroïdes, qui détoxifie, dans le foie, et qui stocke le calcium, dans le muscle, réticulum sarcoplasmique, pour la contraction.</p>
+<p><b>Appareil de Golgi :</b> Empilement de saccules, qui reçoit les protéines du RER, qui les modifie, glycosylation, qui ajoute des sucres, sulfatation, qui les trie, et qui les envoie, par des vésicules, vers la membrane, les lysosomes, ou l'extérieur, par exocytose.</p>
+<p><b>Mitochondrie :</b> La centrale énergétique, avec une double membrane, externe, lisse, et interne, avec des crêtes, qui augmentent la surface, et une matrice, avec son propre ADN, circulaire, d'origine maternelle, et ses propres ribosomes. Elle fabrique l'ATP, par la phosphorylation oxydative, avec la chaîne respiratoire, déjà vue en biochimie. Dans les maladies mitochondriales, l'énergie manque, surtout dans le muscle, le cerveau, le coeur, avec une acidose lactique, une faiblesse, une surdité, une atteinte oculaire, et une transmission maternelle, car l'ovocyte apporte les mitochondries, le spermatozoïde n'en apporte presque pas.</p>
+<p><b>Lysosome :</b> La poubelle, avec des enzymes acides, hydrolases, qui digèrent les débris, les bactéries, les organites usés, autophagie. Dans les maladies lysosomales, une enzyme manque, le substrat s'accumule, maladie de Gaucher, avec des macrophages qui s'accumulent dans la rate et la moelle, maladie de Tay-Sachs, avec une accumulation dans le cerveau, retard mental, et une tache rouge cerise sur la rétine.</p>
+<p><b>Peroxysome :</b> Qui détoxifie, avec la catalase, qui détruit le peroxyde d'hydrogène, H2O2, et qui oxyde les acides gras à très longue chaîne. Dans le syndrome de Zellweger, les peroxysomes ne se forment pas, avec une hypotonie, des malformations, et un décès précoce.</p>
+<p><b>Ribosome :</b> Petite usine, avec 2 sous-unités, qui lit l'ARN messager et fabrique les protéines, traduction, déjà vue en biochimie. Les antibiotiques, comme les aminosides, bloquent les ribosomes des bactéries, mais pas ceux de l'homme, car ils sont différents, 70S contre 80S.</p>
+<p><b>Centrosome et centrioles :</b> Qui organisent le fuseau mitotique, pour la division, et qui donnent les cils et les flagelles.</p>
+
+<h2>4. CYTOSQUELETTE</h2>
+<p>Le cytosquelette est le squelette de la cellule, avec 3 éléments.</p>
+<p><b>Microfilaments d'actine :</b> Les plus fins, 7 nanomètres, qui permettent la contraction, le mouvement, la division, la phagocytose, et qui forment les microvillosités, avec un axe d'actine, déjà vu en histologie.</p>
+<p><b>Microtubules :</b> Les plus gros, 25 nanomètres, formés de tubuline, qui transportent les vésicules, avec des moteurs, kinésine et dynéine, qui forment le fuseau mitotique, et les cils et flagelles, avec une structure 9 plus 2. Les médicaments, colchicine, pour la goutte, et vincristine, pour le cancer, bloquent les microtubules, et empêchent la division.</p>
+<p><b>Filaments intermédiaires :</b> De taille moyenne, 10 nanomètres, qui donnent la résistance mécanique, kératine, dans la peau, vimentine, dans le conjonctif, neurofilaments, dans les neurones, lamines, dans le noyau. Ils servent en immunohistochimie, pour typer les tumeurs, cytokératines pour les carcinomes, vimentine pour les sarcomes, déjà vu.</p>
+
+<h2>5. TRANSPORTS MEMBRANAIRES</h2>
+<p><b>Diffusion simple :</b> Passage sans énergie, du plus concentré vers le moins concentré, pour les petites molécules liposolubles, oxygène, dioxyde de carbone, et l'eau, par osmose, à travers la membrane.</p>
+<p><b>Diffusion facilitée :</b> Avec un transporteur ou un canal, sans énergie, pour le glucose, avec GLUT, et les ions, avec des canaux, qui s'ouvrent et se ferment, voltage-dépendants, ligand-dépendants.</p>
+<p><b>Osmose :</b> Passage de l'eau, du moins concentré en solutés vers le plus concentré, à travers une membrane semi-perméable. En milieu hypotonique, l'eau entre, la cellule gonfle, elle peut éclater, hémolyse, en milieu hypertonique, l'eau sort, la cellule se ratatine, crénation. Le sérum physiologique, 0,9 pour cent de NaCl, est isotonique, il ne fait ni gonfler ni ratatiner les globules rouges.</p>
+<p><b>Transport actif :</b> Avec de l'énergie, ATP, contre le gradient, du moins concentré vers le plus concentré, pompe Na-K ATPase, qui fait sortir 3 Na et entrer 2 K, pour maintenir le potentiel de membrane, et pompe à calcium, qui fait rentrer le calcium dans le réticulum. La ouabaïne bloque la pompe Na-K, et la digoxine, déjà vue, la bloque partiellement, pour augmenter le calcium et la contraction du coeur.</p>
+<p><b>Endocytose :</b> La membrane s'invagine et avale, phagocytose, pour les grosses particules, bactéries, par les macrophages, pinocytose, pour les liquides, et endocytose à récepteurs, pour le LDL, le fer, avec la transferrine. <b>Exocytose :</b> La vésicule fusionne et libère, hormones, neurotransmetteurs, enzymes.</p>
+
+<h2>6. COMMUNICATION CELLULAIRE</h2>
+<p>Les cellules communiquent par des signaux, avec un ligand, qui se lie à un récepteur, qui déclenche une réponse. 4 types : <b>endocrine</b>, à distance, par le sang, hormones, <b>paracrine</b>, à côté, histamine, <b>autocrine</b>, sur elle-même, facteurs de croissance, et <b>juxtacrine</b>, par contact, jonctions.</p>
+<p>Les récepteurs sont de 3 types : membranaires, avec une protéine G, qui active un second messager, AMPc, ou avec une activité enzymatique, tyrosine kinase, pour l'insuline, et intracellulaires, pour les hormones stéroïdes, qui traversent la membrane et vont dans le noyau, pour activer les gènes.</p>
+<p>Le cycle cellulaire, déjà vu, est contrôlé par des cyclines et des kinases, avec des points de contrôle, qui vérifient l'ADN, et qui déclenchent l'apoptose, si l'ADN est trop abîmé, ou l'arrêt, pour réparer. Dans le cancer, ces contrôles sont perdus, la cellule se divise sans arrêt.</p>
+
+<h2>7. EXAMENS</h2>
+<p><b>Microscopie optique et électronique :</b> Pour voir les cellules et les organites.</p>
+<p><b>Culture cellulaire :</b> Pour étudier les cellules, tester les médicaments, faire la FIV.</p>
+<p><b>Test de la sueur :</b> Pour la mucoviscidose, avec un chlore élevé, plus de 60 millimoles par litre.</p>
+<p><b>Dosage enzymatique :</b> Pour les maladies lysosomales, avec un déficit enzymatique.</p>
+<p><b>Génétique :</b> Pour les maladies mitochondriales et lysosomales.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un garçon de 3 ans a depuis la naissance une toux grasse, des bronchites à répétition, des selles grasses, volumineuses, nauséabondes, et un retard de croissance. Sa sueur est salée, sa mère le remarque quand elle l'embrasse. Le test de la sueur montre un chlore à 95, et la génétique montre une mutation homozygote F508del, sur le gène CFTR.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Explique le mécanisme au niveau de la membrane.</p>
+<p>Q3 : Quel est le traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Mucoviscidose, maladie génétique autosomique récessive, la plus fréquente en Europe, 1 naissance sur 2500, par mutation du gène CFTR, sur le chromosome 7, avec une mutation F508del, dans 70 pour cent des cas, qui donne une protéine qui ne va pas à la membrane, ou qui ne fonctionne pas.</b> Les parents sont porteurs sains, hétérozygotes, avec un risque de 25 pour cent à chaque grossesse, si les 2 sont porteurs, avec un dépistage néonatal, par le test de Guthrie, et un diagnostic anténatal possible, si le couple est à risque.</p>
+<p><b>R2 : CFTR est un canal chlore, à la membrane des cellules épithéliales, dans le poumon, le pancréas, l'intestin, les glandes sudoripares. Normalement, il fait sortir le chlore, et l'eau suit, par osmose, le mucus reste fluide, et les cils l'évacuent.</b> Dans la mucoviscidose, le chlore ne sort pas, l'eau ne sort pas, le mucus devient épais, collant, il bouche les bronches, avec des infections, Pseudomonas, Staphylococcus, qui détruisent le poumon, avec une insuffisance respiratoire, et il bouche les canaux pancréatiques, le pancréas ne libère plus ses enzymes, malabsorption des graisses, selles grasses, retard de croissance, et il bouche les canaux biliaires, avec une cirrhose. Dans les glandes sudoripares, le chlore n'est pas réabsorbé, la sueur est salée, avec un chlore élevé, qui fait le diagnostic.</p>
+<p><b>R3 : Traitement multidisciplinaire, à vie, en centre spécialisé, CRCM.</b> Kinésithérapie respiratoire quotidienne, pour drainer le mucus, avec des aérosols, des mucolytiques, et des antibiotiques, pour les infections, avec une vaccination grippe et pneumocoque, et un bilan régulier, avec une spirométrie, pour suivre la fonction respiratoire. Extraits pancréatiques, avec chaque repas, pour remplacer les enzymes, avec des vitamines A, D, E, K, et un régime hypercalorique, hyperlipidique, pour compenser la malabsorption, avec un diététicien. Modulateurs de CFTR, ivacaftor, lumacaftor, elexacaftor, qui corrigent la protéine, et qui ont transformé le pronostic, avec une amélioration de la fonction respiratoire et de la croissance, mais avec un coût élevé, et un suivi hépatique. Greffe pulmonaire, en cas d'insuffisance respiratoire terminale. Dépistage des frères et soeurs, conseil génétique, et soutien psychologique, car c'est une maladie chronique, avec une espérance de vie qui est passée de 20 ans à plus de 50 ans, grâce aux modulateurs.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Cellule eucaryote avec noyau, procaryote sans noyau, sans organites, paroi cible des antibiotiques. Différenciation par expression différentielle.</p>
+<p>✅ Membrane mosaïque fluide, double couche de phospholipides, cholestérol, protéines, glycocalyx. Barrière, échanges, communication, reconnaissance.</p>
+<p>✅ Noyau ADN, RER protéines à exporter, REL lipides et détox, Golgi tri et glycosylation, mitochondrie ATP, ADN maternel, lysosome poubelle acide, peroxysome catalase, ribosome traduction.</p>
+<p>✅ Cytosquelette actine, microtubules tubuline, filaments intermédiaires kératine, vimentine. Colchicine et vincristine bloquent les microtubules.</p>
+<p>✅ Transports : diffusion, osmose, diffusion facilitée, actif, pompe Na-K 3 Na dehors, 2 K dedans, endocytose, exocytose. Sérum physiologique isotonique.</p>
+<p>✅ Mucoviscidose : CFTR canal chlore, F508del, mucus épais, test de la sueur, chlore plus de 60, modulateurs, kinésithérapie, enzymes pancréatiques.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La mitochondrie a un ADN : A) Paternel B) Maternel C) Nucléaire. Réponse : B</p>
+<p><b>Q2 :</b> Le RER fabrique : A) Les lipides B) Les protéines à exporter C) L'ATP. Réponse : B</p>
+<p><b>Q3 :</b> La pompe Na-K fait sortir : A) 2 Na, 3 K B) 3 Na, 2 K C) 1 Na, 1 K. Réponse : B</p>
+<p><b>Q4 :</b> La mucoviscidose est due à une mutation de : A) CFTR, canal chlore B) Hémoglobine C) Insuline. Réponse : A</p>
+<p><b>Q5 :</b> Les lysosomes contiennent : A) Des enzymes alcalines B) Des enzymes acides, hydrolases C) De l'ATP. Réponse : B</p>
+</div>
 </div>
 
 
