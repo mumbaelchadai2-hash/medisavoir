@@ -6490,6 +6490,81 @@ return (
 <p><b>Q4 :</b> Le SARM est résistant à : A) La pénicilline, par PBP modifiée B) La vancomycine C) Tous les antibiotiques. Réponse : A</p>
 <p><b>Q5 :</b> La prévention de la transmission se fait par : A) Le lavage des mains B) Les antibiotiques C) Les vaccins seuls. Réponse : A</p>
 </div>
+{/* ============ MICROBIOLOGIE MODULE 2 : VIRUS CHAMPIGNONS PARASITES ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🦠 MICROBIOLOGIE - MODULE 2 : VIRUS, CHAMPIGNONS ET PARASITES</h1>
+<p style={{ textAlign: "center" }}>Module : Microbiologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire la structure d'un virus et son cycle</p>
+<p>2. Reconnaître les grands virus : VIH, hépatites, grippe, rougeole, HPV</p>
+<p>3. Décrire les champignons et les mycoses</p>
+<p>4. Décrire les parasites et le paludisme</p>
+<p>5. Expliquer le diagnostic et la prévention</p>
+<p>6. Répondre à un cas clinique de paludisme</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Les virus, ce ne sont pas des bactéries, ce sont des parasites, obligatoires, qui ont besoin d'une cellule, pour se multiplier, et qui ne répondent pas aux antibiotiques. Les champignons, ce sont des eucaryotes, qui donnent des mycoses, et les parasites, ce sont des organismes, qui vivent aux dépens d'un autre, avec le paludisme, qui tue encore 600 000 personnes, par an.</p>
+<p>Ce module te donne les 3 familles, qui tombent en microbiologie, avec le paludisme, qui est incontournable, en Tunisie et en Afrique.</p>
+
+<h2>1. VIRUS - STRUCTURE ET CYCLE</h2>
+<p>Un virus mesure 20 à 300 nanomètres, invisible, au microscope, optique, visible, au microscope, électronique, avec un <b>génome</b>, ADN ou ARN, simple ou double brin, qui porte, l'information, <b>une capside</b>, en protéines, qui protège, le génome, et <b>une enveloppe</b>, pour certains, en lipides, qui vient, de la cellule, et qui est fragile, au savon, et à l'alcool, d'où le lavage, des mains, pour le Covid, qui est enveloppé.</p>
+<p>Le <b>cycle</b> est en 5 étapes. <b>Attachement,</b> le virus se lie, à un récepteur, avec une spécificité, VIH sur CD4, déjà vu, <b>pénétration,</b> il entre, dans la cellule, <b>décapsidation,</b> il libère, son génome, <b>réplication,</b> il utilise, la machinerie, de la cellule, pour fabriquer, des copies, et <b>libération,</b> par bourgeonnement, ou par lyse, de la cellule, qui meurt, avec des milliers, de nouveaux, virus, qui infectent, d'autres, cellules.</p>
+<p>Les virus peuvent être <b>latents</b>, ils dorment, dans la cellule, avec une réactivation, herpès, zona, ou <b>intégrés</b>, ils s'intègrent, dans l'ADN, avec un provirus, VIH, qui reste, à vie, malgré, les antirétroviraux, qui bloquent, la réplication, mais qui n'éliminent, pas le provirus, d'où l'absence, de guérison, et la nécessité, d'un traitement, à vie.</p>
+
+<h2>2. GRANDS VIRUS</h2>
+<p><b>VIH :</b> Virus, à ARN, enveloppé, qui infecte, les T CD4, avec une transmission, sexuelle, sanguine, et mère-enfant, avec une phase, aiguë, avec un syndrome, pseudo-grippal, une phase, latente, de 10 ans, sans symptômes, et une phase, SIDA, avec des CD4, inférieurs, à 200, et des infections, opportunistes, déjà vues, avec un diagnostic, par sérologie, et charge, virale, et un traitement, par antirétroviraux, 3 molécules, qui bloquent, la réplication, avec une charge, virale, indétectable, et une transmission, nulle, indétectable égale intransmissible.</p>
+<p><b>Hépatites :</b> <b>Hépatite A,</b> par voie, fécale-orale, avec une eau, contaminée, qui donne une hépatite, aiguë, qui guérit, sans chronicité, avec une vaccination, <b>hépatite B,</b> par voie, sexuelle, sanguine, et mère-enfant, qui donne une hépatite, chronique, dans 10 pour cent, des cas, avec une cirrhose, et un cancer, du foie, avec une vaccination, obligatoire, à la naissance, en Tunisie, <b>hépatite C,</b> par voie, sanguine, qui donne une hépatite, chronique, dans 80 pour cent, des cas, avec une cirrhose, et un cancer, avec un traitement, par antiviraux, directs, qui guérissent, en 3 mois, dans 95 pour cent, des cas.</p>
+<p><b>Grippe :</b> Virus, à ARN, enveloppé, avec une variation, antigénique, qui change, chaque année, avec une épidémie, hivernale, et une vaccination, annuelle, chez les personnes, à risque, avec un traitement, par oseltamivir, dans les 48 heures, si grave, avec une prévention, par le lavage, des mains, et les masques, en cas, d'épidémie.</p>
+<p><b>Rougeole :</b> Virus, très contagieux, avec 1 cas, qui contamine, 15 personnes, avec une fièvre, une toux, une conjonctivite, et une éruption, qui commence, au visage, et qui descend, avec un signe, de Koplik, dans la bouche, avec des complications, pneumonie, encéphalite, et un décès, dans 1 cas, sur 1000, avec une vaccination, ROR, qui protège, à 95 pour cent, avec 2 doses, et une immunité, collective, à 95 pour cent, pour éliminer, la rougeole.</p>
+<p><b>HPV, papillomavirus :</b> Virus, à ADN, qui donne des verrues, génitales, et un cancer, du col, de l'utérus, dans 99 pour cent, des cas, avec une vaccination, chez les filles, et les garçons, avant les 1ers, rapports, et un dépistage, par frottis, et test, HPV, tous, les 3 à 5 ans, avec une prévention, du cancer, par la vaccination, et le dépistage.</p>
+
+<h2>3. CHAMPIGNONS ET MYCOSES</h2>
+<p>Les champignons sont des eucaryotes, avec un noyau, une paroi, en chitine, et une membrane, en ergostérol, qui est la cible, des antifongiques, azolés, qui bloquent, l'ergostérol, avec une différence, avec les bactéries, qui n'ont, pas d'ergostérol, et avec l'homme, qui a du cholestérol, et non, de l'ergostérol, d'où une toxicité, sélective.</p>
+<p><b>Candida albicans :</b> Levure, dans la flore, normale, de la bouche, de l'intestin, et du vagin, qui devient, pathogène, si l'immunité, baisse, ou si les antibiotiques, tuent, les bactéries, qui la freinent, avec un muguet, dans la bouche, avec des plaques, blanches, une vulvovaginite, avec des pertes, blanches, et des démangeaisons, et une candidose, invasive, chez l'immunodéprimé, avec une septicémie, et un traitement, par fluconazole, ou échinocandine, si grave.</p>
+<p><b>Dermatophytes :</b> Champignons, qui attaquent, la peau, les ongles, et les cheveux, avec une teigne, du cuir, chevelu, chez l'enfant, avec une alopécie, et un traitement, par griséofulvine, ou terbinafine, en 6 à 8 semaines, avec une hygiène, pour éviter, la transmission, par les peignes, et les animaux, chats, chiens, qui portent, les dermatophytes.</p>
+<p><b>Aspergillus :</b> Moisissure, dans l'air, qui donne une aspergillose, invasive, chez l'immunodéprimé, avec une pneumonie, qui ne répond, pas aux antibiotiques, avec un diagnostic, par scanner, avec un signe, du halo, et un traitement, par voriconazole, en urgence, avec un pronostic, sombre, si tardif.</p>
+
+<h2>4. PARASITES ET PALUDISME</h2>
+<p>Les parasites sont des eucaryotes, avec des protozoaires, unicellulaires, et des helminthes, vers, pluricellulaires, qui vivent, aux dépens, d'un hôte, avec un cycle, qui passe, par un vecteur, moustique, ou par le sol, avec une transmission, fécale-orale, ou vectorielle.</p>
+<p><b>Paludisme :</b> Protozoaire, Plasmodium, avec 5 espèces, falciparum, la plus, grave, vivax, ovale, malariae, et knowlesi, transmis, par un moustique, Anophèles, qui pique, la nuit, avec un cycle, en 2 hôtes, l'homme, et le moustique, avec des sporozoïtes, qui vont, dans le foie, qui se multiplient, et qui libèrent, des mérozoïtes, qui infectent, les globules, rouges, qui éclatent, avec une fièvre, tierce, tous, les 2 jours, ou quarte, tous, les 3 jours, avec des frissons, des sueurs, une anémie, une splénomégalie, et un paludisme, grave, avec un neuropaludisme, avec un coma, une acidose, une hypoglycémie, et une insuffisance, rénale, qui tue, en 24 heures, si non, traité.</p>
+<p>Le diagnostic est par un <b>frottis sanguin</b>, et une <b>goutte épaisse</b>, qui montrent, les Plasmodium, dans les globules, rouges, et un <b>test, de diagnostic, rapide, TDR</b>, qui détecte, un antigène, en 15 minutes, avec un traitement, par <b>artémisinine</b>, en combinaison, ACT, en 3 jours, pour un paludisme, simple, et par artésunate, en intraveineux, pour un paludisme, grave, avec une prévention, par les moustiquaires, imprégnées, les répulsifs, et la chimioprophylaxie, pour les voyageurs, avec une prise, avant, pendant, et après, le séjour, en zone, endémique.</p>
+<p>Autres parasites : <b>Giardia,</b> qui donne des diarrhées, avec une eau, contaminée, <b>Entamoeba histolytica,</b> qui donne une amibiase, avec des diarrhées, sanglantes, et un abcès, du foie, <b>Toxoplasma,</b> qui donne une toxoplasmose, avec un chat, et une viande, crue, avec un risque, pour la femme, enceinte, qui peut, transmettre, au foetus, avec une malformation, et <b>oxyures,</b> vers, qui donnent des démangeaisons, anales, chez l'enfant, avec un traitement, par flubendazole, et une hygiène, des mains, et des ongles, pour éviter, la réinfestation.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Sérologie :</b> IgM, infection, récente, IgG, infection, ancienne, ou vaccination, avec une interprétation, selon, le contexte, et une avidité, des IgG, pour dater, l'infection, en cas, de toxoplasmose, pendant, la grossesse.</p>
+<p><b>PCR virale :</b> Pour le VIH, l'hépatite, le Covid, avec une charge, virale, qui guide, le traitement.</p>
+<p><b>Frottis et goutte épaisse :</b> Pour le paludisme, avec une identification, de l'espèce, et une parasitémie, qui guide, la gravité.</p>
+<p><b>TDR paludisme :</b> En 15 minutes, sur le terrain, sans, microscope, avec une sensibilité, de 95 pour cent.</p>
+<p><b>Examen des selles :</b> Pour les parasites, intestinaux, avec 3 prélèvements, à 3 jours, différents, car l'excrétion, est intermittente.</p>
+
+<h2>6. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un homme de 30 ans revient d'un voyage, au Sénégal, sans chimioprophylaxie, avec depuis 3 jours une fièvre, à 40, des frissons, des sueurs, des maux de tête, et des vomissements. Il n'a pas pris de moustiquaire. L'examen montre une pâleur, une splénomégalie, et une conscience, normale. Le bilan montre une hémoglobine, à 9, des plaquettes, à 80 000, et un TDR, paludisme, positif, à Plasmodium, falciparum, avec une parasitémie, à 2 pour cent.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Explique les signes et le bilan.</p>
+<p>Q3 : Quel est le traitement, et la prévention ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Paludisme, simple, à Plasmodium, falciparum, avec une parasitémie, à 2 pour cent, sans signes, de gravité, car la conscience, est normale, sans coma, sans acidose, sans insuffisance, rénale, et sans hypoglycémie.</b> Le paludisme est la 1ère, cause, de fièvre, au retour, d'une zone, endémique, avec un diagnostic, qui doit être, évoqué, devant, toute fièvre, après un voyage, en zone, endémique, même, des mois, après, le retour, car les hypnozoïtes, de vivax, et ovale, peuvent, se réactiver, avec une fièvre, des mois, après.</p>
+<p><b>R2 : La fièvre, les frissons, et les sueurs, sont dus, à l'éclatement, des globules, rouges, qui libèrent, des mérozoïtes, et des toxines, avec une fièvre, tierce, qui se répète, tous, les 2 jours, avec une anémie, par destruction, des globules, rouges, avec une hémoglobine, à 9, et une thrombopénie, par consommation, des plaquettes, avec des plaquettes, à 80 000, et une splénomégalie, par la phagocytose, des globules, rouges, infectés, dans la rate, avec un risque, de rupture, splénique, si traumatisme.</b> Le TDR, positif, à falciparum, confirme, le diagnostic, avec une parasitémie, à 2 pour cent, qui est modérée, avec un seuil, de gravité, à 4 pour cent, chez l'adulte, non, immun, et à 10 pour cent, chez l'enfant, avec un suivi, de la parasitémie, à J3, pour vérifier, l'efficacité, du traitement, avec une parasitémie, qui doit, disparaître, en 3 jours, sinon, il y a, une résistance, à l'artémisinine, avec un changement, de traitement.</p>
+<p><b>R3 : Traitement, par ACT, artémisinine, en combinaison, avec un autre, antipaludique, luméfantrine, ou pipéraquine, en 3 jours, avec 6 prises, à prendre, avec un repas, gras, pour améliorer, l'absorption, avec une surveillance, de la fièvre, de la parasitémie, et des signes, de gravité, avec une hospitalisation, de 24 à 48 heures, pour surveiller, l'évolution, car un paludisme, simple, peut, devenir, grave, en 24 heures, avec un neuropaludisme, qui tue, si non, traité.</b> Prévention, pour les futurs, voyages, avec une chimioprophylaxie, à prendre, avant, pendant, et après, le séjour, selon, la zone, avec une moustiquaire, imprégnée, des répulsifs, des vêtements, longs, le soir, et une climatisation, pour éviter, les piqûres, avec une information, sur les signes, de paludisme, fièvre, frissons, sueurs, qui doivent, faire consulter, en urgence, avec un TDR, et un frottis, car le paludisme, est une urgence, avec un traitement, qui doit, être donné, dans les 24 heures, après, le diagnostic, pour éviter, le décès. Suivi, avec un contrôle, à J7, et à J28, pour vérifier, la guérison, et l'absence, de rechute, avec une éducation, sur la prévention, et un dépistage, des autres, voyageurs, qui ont, voyagé, avec lui, et qui ont, les mêmes, symptômes.</p>
+
+<h2>7. POINTS CLÉS À RETENIR</h2>
+<p>✅ Virus, ADN ou ARN, capside, enveloppe, fragile, au savon, cycle, attachement, pénétration, réplication, libération, latence, herpès, zona, intégration, VIH, provirus, à vie.</p>
+<p>✅ VIH, CD4, transmission, sexuelle, sanguine, mère-enfant, SIDA, CD4 inférieurs à 200, antirétroviraux, indétectable égale intransmissible. Hépatite A, fécale-orale, B, sexuelle, sanguine, vaccin, C, sanguine, antiviraux, directs, guérison, 95 pour cent.</p>
+<p>✅ Grippe, variation, antigénique, vaccin, annuel, rougeole, 1 cas, 15 personnes, ROR, 95 pour cent, HPV, cancer, du col, vaccin, frottis.</p>
+<p>✅ Champignons, eucaryotes, paroi, chitine, membrane, ergostérol, azolés, Candida, muguet, vulvovaginite, dermatophytes, teigne, Aspergillus, invasive, voriconazole.</p>
+<p>✅ Parasites, protozoaires, helminthes, paludisme, Plasmodium, falciparum, grave, Anophèles, nuit, foie, globules rouges, fièvre, tierce, anémie, splénomégalie, frottis, goutte, épaisse, TDR, ACT, 3 jours, artésunate, grave, moustiquaire, chimioprophylaxie.</p>
+<p>✅ Fièvre, au retour, d'une zone, endémique, penser, au paludisme, en urgence, TDR, et frottis, traitement, dans les 24 heures.</p>
+
+<h2>8. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le VIH infecte les : A) B B) T CD4 C) Neutrophiles. Réponse : B</p>
+<p><b>Q2 :</b> Le paludisme est transmis par : A) Un moustique, Anophèles B) Une tique C) L'eau. Réponse : A</p>
+<p><b>Q3 :</b> Le traitement du paludisme simple est : A) Pénicilline B) ACT, artémisinine, en 3 jours C) Fluconazole. Réponse : B</p>
+<p><b>Q4 :</b> Le HPV donne : A) Un cancer du col B) Une hépatite C) Une pneumonie. Réponse : A</p>
+<p><b>Q5 :</b> Candida albicans donne : A) Un muguet B) Une teigne C) Un paludisme. Réponse : A</p>
+</div>
 </div>
 
 
