@@ -4484,6 +4484,93 @@ return (
 <p><b>Q4 :</b> Les benzodiazépines agissent sur : A) Les récepteurs GABA-A B) Les récepteurs mu C) Les COX. Réponse : A</p>
 <p><b>Q5 :</b> La codéine est contre-indiquée chez : A) L'adulte B) L'enfant de moins de 12 ans C) La personne âgée. Réponse : B</p>
 </div>
+{/* ============ PHARMACOLOGIE MODULE 7 : RESPIRATOIRE DIGESTIF ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🌬️ PHARMACOLOGIE - MODULE 7 : RESPIRATOIRE, DIGESTIF, ANTIHISTAMINIQUES ET HORMONES</h1>
+<p style={{ textAlign: "center" }}>Module : Pharmacologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Classer les médicaments de l'asthme : bronchodilatateurs et anti-inflammatoires</p>
+<p>2. Expliquer le traitement de la BPCO et de la rhinite allergique</p>
+<p>3. Classer les médicaments digestifs : antiacides, IPP, antiémétiques, laxatifs</p>
+<p>4. Expliquer les antihistaminiques et leurs effets sédatifs</p>
+<p>5. Citer les hormones thyroïdiennes et leurs traitements</p>
+<p>6. Répondre à un cas clinique d'anaphylaxie et d'hémorragie digestive</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>L'asthme touche 300 millions de personnes, le reflux et l'ulcère touchent 1 personne sur 5, l'allergie touche 1 personne sur 3. Les médicaments de ce module sont parmi les plus vendus au monde, et aussi parmi les plus mal utilisés : corticoïdes inhalés arrêtés quand on va mieux, IPP pris à vie sans raison, antihistaminiques qui endorment au volant.</p>
+<p>Ce module te donne les règles de bon usage, et l'urgence qui sauve : l'adrénaline dans l'anaphylaxie.</p>
+
+<h2>1. ASTHME - BRONCHODILATATEURS</h2>
+<p>L'asthme est une inflammation chronique des bronches, avec bronchoconstriction réversible, hyperréactivité, et mucus. Le traitement a 2 piliers : soulager la crise, et contrôler l'inflammation de fond.</p>
+<p><b>Bêta-2 agonistes de courte durée, SABA :</b> Salbutamol, terbutaline, en inhalation, effet en 5 minutes, durée 4 à 6 heures, pour la crise, 2 à 4 bouffées, à répéter. Ils dilatent les bronches en relâchant les muscles lisses. Effets : tremblements, palpitations, tachycardie, par stimulation bêta-1 à forte dose. Un patient qui utilise son salbutamol plus de 2 fois par semaine, ou plus d'une cartouche par mois, a un asthme mal contrôlé, il faut revoir le traitement de fond, pas augmenter le salbutamol.</p>
+<p><b>Bêta-2 agonistes de longue durée, LABA :</b> Formotérol, salmétérol, en inhalation, durée 12 heures, pour le fond, toujours associés à un corticoïde inhalé, jamais seuls, car ils masquent l'inflammation et augmentent le risque de crise grave. Le formotérol agit vite, il peut aussi servir en secours dans certains schémas, SMART, avec budésonide et formotérol.</p>
+<p><b>Anticholinergiques inhalés :</b> Ipratropium, de courte durée, pour la crise, en association avec le salbutamol, et tiotropium, de longue durée, pour la BPCO et l'asthme sévère. Ils bloquent les récepteurs muscariniques, ils dilatent les bronches, avec peu d'effets systémiques, bouche sèche, rétention urinaire chez la personne âgée.</p>
+<p><b>Théophylline :</b> Ancienne, marge étroite, interactions, tremblements, troubles du rythme, convulsions en surdosage, rarement utilisée, sauf en dernier recours.</p>
+
+<h2>2. ASTHME - ANTI-INFLAMMATOIRES DE FOND</h2>
+<p><b>Corticoïdes inhalés, CSI :</b> Budésonide, fluticasone, béclométhasone, en inhalation quotidienne, ils sont le traitement de fond de l'asthme persistant, ils diminuent l'inflammation, les crises, les hospitalisations, et la mortalité. Ils agissent localement, avec peu d'effets systémiques à dose normale, mais il faut se rincer la bouche après pour éviter la candidose et l'enrouement, et utiliser une chambre d'inhalation chez l'enfant. Ils ne soulagent pas la crise, ils préviennent les crises, il faut les prendre tous les jours, même quand on va bien, c'est l'erreur la plus fréquente.</p>
+<p><b>Antileucotriènes :</b> Montélukast, en comprimés, 1 fois par jour le soir, il bloque les leucotriènes, médiateurs de l'inflammation et du bronchospasme, utile en association, surtout chez l'enfant et en cas de rhinite allergique. Effets : troubles neuropsychiques, cauchemars, agitation, dépression, à surveiller, surtout chez l'enfant.</p>
+<p><b>Biothérapies :</b> Omalizumab, anti-IgE, mépolizumab, anti-interleukine 5, pour l'asthme sévère allergique ou à éosinophiles, en injection sous-cutanée, en milieu spécialisé, très efficaces mais très chères.</p>
+<p><b>Éducation :</b> Plan d'action écrit, éviter les déclencheurs, allergènes, tabac, froid, effort, technique d'inhalation vérifiée à chaque consultation, chambre d'inhalation, débitmètre de pointe, vaccination grippe et pneumocoque.</p>
+<p><b>BPCO :</b> Bronchodilatateurs de longue durée, LABA plus LAMA, tiotropium, en première ligne, corticoïdes inhalés seulement si exacerbations fréquentes, car ils augmentent le risque de pneumonie dans la BPCO, arrêt du tabac, le seul traitement qui change l'évolution, réhabilitation respiratoire, oxygénothérapie si hypoxémie chronique, vaccination.</p>
+
+<h2>3. ANTIHISTAMINIQUES ET ANAPHYLAXIE</h2>
+<p>L'histamine, libérée par les mastocytes dans l'allergie, agit sur les récepteurs H1, démangeaisons, éternuements, rhinorrhée, urticaire, et H2, sécrétion acide gastrique.</p>
+<p><b>Antihistaminiques H1 de 1ère génération :</b> Chlorphéniramine, hydroxyzine, prométhazine. Ils traversent la barrière hémato-encéphalique, ils donnent somnolence, troubles de la concentration, bouche sèche, constipation, rétention urinaire, effets anticholinergiques. Ils sont contre-indiqués chez le conducteur, le pilote, le travailleur en hauteur. L'hydroxyzine est aussi utilisée comme anxiolytique.</p>
+<p><b>Antihistaminiques H1 de 2ème génération :</b> Cétirizine, loratadine, fexofénadine, desloratadine. Ils traversent peu le cerveau, ils donnent peu de somnolence, ils sont le premier choix pour la rhinite allergique, l'urticaire, la conjonctivite allergique. Ils ne traitent pas l'anaphylaxie, ils sont trop lents et trop faibles.</p>
+<p><b>Anaphylaxie :</b> Réaction allergique grave, généralisée, avec atteinte de 2 organes ou plus, peau, urticaire, oedème, respiration, bronchospasme, oedème laryngé, circulation, hypotension, choc, et digestif, vomissements. C'est une urgence vitale, par libération massive d'histamine et de médiateurs. Le traitement est l'<b>adrénaline en intramusculaire</b>, dans la cuisse, 0,5 milligramme chez l'adulte, 0,01 milligramme par kilo chez l'enfant, à répéter toutes les 5 à 15 minutes si besoin, le plus tôt possible, elle vasoconstricte, elle dilate les bronches, elle stabilise les mastocytes. Les antihistaminiques et les corticoïdes ne remplacent jamais l'adrénaline, ils sont en 2ème ligne, pour les symptômes cutanés et pour prévenir la récidive biphasique. Le patient doit avoir un auto-injecteur d'adrénaline, Anapen, EpiPen, et un plan d'action, et être surveillé 6 à 24 heures, car une 2ème réaction peut survenir, réaction biphasique.</p>
+<p><b>Antihistaminiques H2 :</b> Famotidine, ranitidine retirée, ils bloquent la sécrétion acide gastrique, moins puissants que les IPP, utilisés pour le reflux léger et la prévention des ulcères.</p>
+
+<h2>4. MÉDICAMENTS DIGESTIFS - REFLUX ET ULCÈRE</h2>
+<p><b>Antiacides :</b> Hydroxyde d'aluminium, de magnésium, carbonate de calcium, ils neutralisent l'acide déjà présent, effet immédiat mais court, pour les brûlures occasionnelles. Ils perturbent l'absorption des autres médicaments, il faut les prendre à distance, 2 heures, et le magnésium donne de la diarrhée, l'aluminium de la constipation.</p>
+<p><b>Inhibiteurs de la pompe à protons, IPP :</b> Oméprazole, ésoméprazole, pantoprazole, lansoprazole. Ils bloquent de façon irréversible la pompe à protons des cellules pariétales gastriques, qui fabrique l'acide. Ils sont les plus puissants pour le reflux, l'ulcère, la gastrite, la prévention des ulcères sous AINS et anticoagulants. Ils se prennent le matin à jeun, 30 minutes avant le petit-déjeuner, 1 fois par jour, en cure de 4 à 8 semaines, pas à vie sauf indication, oesophagite sévère, syndrome de Zollinger-Ellison, prévention chez les patients à haut risque. Effets au long cours : hypomagnésémie, carence en B12, en fer, en calcium, fractures, infections digestives, Clostridioides, pneumonies, insuffisance rénale. Ils interagissent avec le clopidogrel, surtout l'oméprazole, qui bloque son activation par le CYP2C19, on préfère le pantoprazole.</p>
+<p><b>Éradication d'Helicobacter pylori :</b> Bactérie qui cause la plupart des ulcères, quadrithérapie, IPP plus 3 antibiotiques, pendant 14 jours, avec test de contrôle après, pour éviter la résistance et la récidive.</p>
+<p><b>Antiémétiques :</b> Métoclopramide, dompéridone, qui accélèrent la vidange gastrique, pour nausées et vomissements, mais avec un risque de syndrome extrapyramidal pour le métoclopramide, et d'allongement du QT pour la dompéridone. Ondansétron, anti-5HT3, pour les nausées de la chimiothérapie et post-opératoires, constipation, allongement du QT. Antihistaminiques, méclizine, et scopolamine en patch, pour le mal des transports.</p>
+<p><b>Laxatifs :</b> Osmotiques, lactulose, macrogol, qui retiennent l'eau dans l'intestin, première intention, doux. Stimulants, séné, bisacodyl, qui stimulent la motricité, en cure courte, car ils irritent et donnent des crampes. Lubrifiants, paraffine, à éviter chez la personne âgée, risque d'inhalation. La constipation se traite d'abord par l'eau, les fibres, l'activité, pas par les laxatifs à vie.</p>
+<p><b>Antidiarrhéiques :</b> Lopéramide, opioïde qui reste dans l'intestin, pour la diarrhée aiguë, jamais en cas de diarrhée sanglante, de fièvre, ou de colite à Clostridioides, déjà vu, et réhydratation orale, le traitement le plus important, avec des sels de réhydratation.</p>
+
+<h2>5. HORMONES THYROÏDIENNES ET AUTRES HORMONES</h2>
+<p><b>Hypothyroïdie :</b> Traitement par lévothyroxine, T4, 1 comprimé par jour, le matin à jeun, 30 minutes avant le petit-déjeuner, à la même heure, sans autre médicament, car le calcium, le fer, les antiacides bloquent l'absorption. La dose est adaptée selon la TSH, en 6 semaines, car la demi-vie est longue. Il ne faut jamais arrêter brutalement, ni changer de marque sans avis, car la biodisponibilité varie.</p>
+<p><b>Hyperthyroïdie :</b> Antithyroïdiens, carbimazole, thiamazole, qui bloquent la fabrication des hormones thyroïdiennes, pendant 12 à 18 mois, avec surveillance de la numération, risque d'agranulocytose, fièvre, angine, urgence, et du bilan hépatique. Bêta-bloquants, propranolol, pour les symptômes, palpitations, tremblements, en attendant l'effet. Iode radioactif ou chirurgie en cas d'échec ou de récidive.</p>
+<p><b>Corticoïdes de substitution :</b> Hydrocortisone pour l'insuffisance surrénalienne, déjà vu, avec fludrocortisone, minéralocorticoïde, qui retient le sodium.</p>
+<p><b>Hormones sexuelles :</b> Contraception hormonale, oestroprogestatifs, qui bloquent l'ovulation, avec un risque de thrombose veineuse, surtout chez la fumeuse de plus de 35 ans, et d'hypertension, et progestatifs seuls, plus sûrs pour le risque thrombotique. Traitement hormonal de la ménopause, oestrogènes plus progestérone si utérus présent, pour les bouffées de chaleur, avec un risque de cancer du sein et de thrombose, à discuter. Testostérone pour l'hypogonadisme masculin, avec surveillance de la prostate et de l'hématocrite.</p>
+<p><b>Insuline et glucagon :</b> Déjà vus en Module 5.</p>
+
+<h2>6. EXAMENS ET SURVEILLANCE</h2>
+<p><b>Débit expiratoire de pointe, spirométrie :</b> Pour l'asthme et la BPCO.</p>
+<p><b>TSH, T4 libre :</b> Pour la thyroïde, 6 semaines après tout changement de dose.</p>
+<p><b>Ionogramme, magnésium, B12 :</b> Sous IPP au long cours.</p>
+<p><b>Test respiratoire à l'urée, test des selles :</b> Pour Helicobacter pylori.</p>
+<p><b>Éducation thérapeutique :</b> Technique d'inhalation, plan d'action, auto-injecteur d'adrénaline.</p>
+
+<h2>7. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une femme de 28 ans, allergique aux arachides, mange par erreur un biscuit avec des cacahuètes. En 5 minutes, elle a des démangeaisons généralisées, un gonflement des lèvres, une voix rauque, des difficultés à respirer, des sifflements, des vomissements, et elle se sent mal, sa tension est à 80 sur 50, son pouls à 120.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic, et sa gravité ?</p>
+<p>Q2 : Quel est le traitement en urgence, dans l'ordre ?</p>
+<p>Q3 : Quelle est la prise en charge après l'urgence, et la prévention ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Anaphylaxie sévère, grade 3, par allergie à l'arachide.</b> Atteinte de 4 systèmes, peau, urticaire et oedème, respiration, oedème laryngé et bronchospasme, digestif, vomissements, et circulation, hypotension, choc anaphylactique, par libération massive d'histamine et de médiateurs par les mastocytes. C'est une urgence vitale, la mort survient par asphyxie, oedème laryngé, ou par choc, en quelques minutes.</p>
+<p><b>R2 : Appeler les secours, allonger la patiente, jambes surélevées, sauf si elle vomit ou a du mal à respirer, alors position demi-assise.</b> Adrénaline en intramusculaire dans la cuisse, 0,5 milligramme, à répéter toutes les 5 à 15 minutes si pas d'amélioration, c'est le seul traitement qui sauve, elle vasoconstricte, elle dilate les bronches, elle stabilise les mastocytes. Oxygène, perfusion de sérum salé pour l'hypotension, nébulisation de salbutamol si bronchospasme persistant, corticoïdes et antihistaminiques en 2ème ligne, pour les symptômes cutanés et pour prévenir la récidive biphasique, mais jamais à la place de l'adrénaline. Surveillance en réanimation, car une 2ème réaction peut survenir 6 à 24 heures plus tard, réaction biphasique.</p>
+<p><b>R3 : Bilan allergologique, avec tests cutanés et IgE spécifiques, 4 à 6 semaines après, pour confirmer l'allergie et chercher d'autres allergies croisées.</b> Éducation : éviction stricte de l'arachide, lecture des étiquettes, attention aux traces, aux restaurants, aux voyages, plan d'action écrit, 2 auto-injecteurs d'adrénaline toujours sur soi, avec formation de l'entourage, famille, école, travail, carte d'allergie, et suivi en allergologie pour discuter d'une désensibilisation orale à l'arachide, dans certains centres. La patiente doit être informée que les antihistaminiques seuls ne suffisent pas en cas d'anaphylaxie, et qu'il faut toujours utiliser l'adrénaline en premier.</p>
+
+<h2>8. POINTS CLÉS À RETENIR</h2>
+<p>✅ Asthme : SABA salbutamol pour la crise, CSI tous les jours pour le fond, jamais de LABA seul, se rincer la bouche après les CSI. BPCO : LABA plus LAMA, arrêt du tabac.</p>
+<p>✅ Anaphylaxie : adrénaline en intramusculaire dans la cuisse, le plus tôt possible, à répéter, antihistaminiques et corticoïdes en 2ème ligne, jamais à la place. Surveillance 6 à 24 heures, réaction biphasique.</p>
+<p>✅ IPP : le matin à jeun, cure de 4 à 8 semaines, pas à vie sauf indication, interactions avec le clopidogrel, carences au long cours. Antiacides à distance des autres médicaments.</p>
+<p>✅ Lévothyroxine : le matin à jeun, seule, dose adaptée sur la TSH, jamais d'arrêt brutal. Antithyroïdiens : risque d'agranulocytose, fièvre et angine, urgence.</p>
+<p>✅ Laxatifs : eau, fibres, activité d'abord. Lopéramide jamais en cas de diarrhée sanglante ou de colite à Clostridioides.</p>
+<p>✅ Antihistaminiques de 1ère génération : somnolence, anticholinergiques, contre-indiqués chez le conducteur. 2ème génération : premier choix.</p>
+
+<h2>9. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le traitement de première ligne de l'anaphylaxie est : A) Antihistaminique B) Adrénaline en intramusculaire C) Corticoïde. Réponse : B</p>
+<p><b>Q2 :</b> Les corticoïdes inhalés se prennent : A) Seulement en crise B) Tous les jours, même quand on va bien C) 1 fois par semaine. Réponse : B</p>
+<p><b>Q3 :</b> Les IPP se prennent : A) Le soir au coucher B) Le matin à jeun, 30 minutes avant le petit-déjeuner C) Avec les repas. Réponse : B</p>
+<p><b>Q4 :</b> La lévothyroxine se prend : A) Avec le calcium B) Le matin à jeun, seule C) Le soir avec le repas. Réponse : B</p>
+<p><b>Q5 :</b> Le signe que l'asthme est mal contrôlé est : A) Utilisation du salbutamol plus de 2 fois par semaine B) Utilisation des CSI tous les jours C) Une crise par an. Réponse : A</p>
+</div>
 </div>
 
 
