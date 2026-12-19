@@ -6636,6 +6636,74 @@ return (
 <p><b>Q4 :</b> La métaplasie de Barrett est : A) Un cancer B) Un changement d'épithélium, avec risque de cancer C) Une atrophie. Réponse : B</p>
 <p><b>Q5 :</b> La cicatrice atteint au maximum : A) 100 pour cent B) 80 pour cent C) 50 pour cent. Réponse : B</p>
 </div>
+{/* ============ ANATOMIE PATHOLOGIQUE MODULE 2 : TUMEURS ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🔬 ANATOMIE PATHOLOGIQUE - MODULE 2 : TUMEURS BÉNIGNES ET MALIGNES</h1>
+<p style={{ textAlign: "center" }}>Module : Anatomie Pathologique | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Différencier une tumeur bénigne et maligne</p>
+<p>2. Décrire la nomenclature des tumeurs</p>
+<p>3. Expliquer l'invasion, les métastases, le grading et le staging</p>
+<p>4. Reconnaître les grands cancers : sein, poumon, côlon, prostate</p>
+<p>5. Expliquer le diagnostic anatomopathologique</p>
+<p>6. Répondre à un cas clinique de nodule du sein</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Une tumeur, c'est une prolifération, anormale, de cellules, qui ne répond plus aux contrôles, avec une croissance, autonome. Certaines restent, sur place, et ne tuent pas, ce sont les bénignes, d'autres envahissent, et métastasent, et tuent, ce sont les malignes, les cancers.</p>
+<p>Ce module te donne la différence, qui est vitale, pour le pronostic, et le traitement.</p>
+
+<h2>1. TUMEUR BÉNIGNE VS MALIGNE</h2>
+<p><b>Bénigne :</b> Bien limitée, encapsulée, avec une croissance, lente, avec des cellules, différenciées, qui ressemblent, au tissu, normal, avec des mitoses, rares, et normales, sans invasion, sans métastase, avec une récidive, rare, après, exérèse, complète, et un pronostic, excellent, sauf si elle comprime, un organe, vital, cerveau, ou si elle sécrète, des hormones, adénome, hypophysaire, qui donne un acromégalie.</p>
+<p><b>Maligne, cancer :</b> Mal limitée, non encapsulée, avec une croissance, rapide, avec des cellules, peu différenciées, anaplasiques, avec des noyaux, gros, et irréguliers, des mitoses, nombreuses, et anormales, avec une invasion, locale, qui détruit, les tissus, voisins, et des métastases, à distance, par voie, lymphatique, et sanguine, avec une récidive, fréquente, et un pronostic, qui dépend, du type, du grade, et du stade, avec un traitement, par chirurgie, chimiothérapie, radiothérapie, et immunothérapie, déjà vues.</p>
+
+<h2>2. NOMENCLATURE</h2>
+<p>La nomenclature dépend, du tissu, d'origine, et du caractère, bénin, ou malin. <b>Bénigne :</b> On ajoute, le suffixe, ome, au tissu, lipome, pour le tissu, adipeux, adénome, pour une glande, fibrome, pour le tissu, fibreux, et léiomyome, pour le muscle, lisse, utérus, qui est le fibrome, utérin, le plus, fréquent, des tumeurs, bénignes, chez la femme.</p>
+<p><b>Maligne :</b> <b>Carcinome,</b> pour les épithéliums, adénocarcinome, pour les glandes, sein, côlon, poumon, carcinome, épidermoïde, pour les épithéliums, pavimenteux, peau, col, oesophage, <b>sarcome,</b> pour les tissus, conjonctifs, ostéosarcome, pour l'os, liposarcome, pour la graisse, <b>lymphome,</b> pour les lymphocytes, et <b>leucémie,</b> pour le sang, avec une prolifération, dans la moelle, et le sang, sans tumeur, solide, et <b>mélanome,</b> pour les mélanocytes, qui est un cancer, de la peau, très, agressif, avec des métastases, précoces, et une prévention, par la protection, solaire, et le dépistage, des grains, de beauté, suspects.</p>
+
+<h2>3. INVASION, MÉTASTASES, GRADING, STAGING</h2>
+<p>L'<b>invasion</b> est la pénétration, des cellules, cancéreuses, dans les tissus, voisins, avec une destruction, de la membrane, basale, par des enzymes, métalloprotéases, qui coupent, le collagène, et une migration, des cellules, avec une transition, épithélio-mésenchymateuse, qui les rend, mobiles.</p>
+<p>Les <b>métastases</b> sont des tumeurs, secondaires, à distance, avec 3 voies, <b>lymphatique,</b> dans les ganglions, avec une adénopathie, qui est le 1er, signe, de métastase, pour les carcinomes, <b>sanguine,</b> dans le foie, le poumon, l'os, et le cerveau, qui sont les 4 sites, les plus, fréquents, avec une dissémination, par le sang, et <b>par contiguïté,</b> dans la cavité, péritonéale, avec une carcinose, péritonéale, qui donne une ascite, et une occlusion, avec un pronostic, sombre.</p>
+<p>Le <b>grading</b> est le degré, de différenciation, avec un grade, 1, bien différencié, qui ressemble, au tissu, normal, avec un pronostic, meilleur, et un grade, 3, peu différencié, anaplasique, avec un pronostic, plus, sombre, avec une classification, de Scarff-Bloom-Richardson, pour le sein, qui donne un score, selon, la différenciation, les mitoses, et les atypies.</p>
+<p>Le <b>staging, TNM,</b> est l'extension, avec T, pour la taille, de la tumeur, et l'invasion, locale, N, pour les ganglions, avec le nombre, de ganglions, envahis, et M, pour les métastases, à distance, avec un stade, I, localisé, II, localement, avancé, III, avec des ganglions, et IV, avec des métastases, avec un pronostic, qui diminue, avec le stade, et un traitement, qui s'adapte, au stade, avec une chirurgie, seule, pour un stade, I, et une chimiothérapie, plus, chirurgie, pour un stade, III, ou IV.</p>
+
+<h2>4. GRANDS CANCERS</h2>
+<p><b>Cancer du sein :</b> Le plus, fréquent, chez la femme, 1 femme, sur 8, avec un dépistage, par mammographie, dès 50 ans, ou dès 40 ans, si facteurs, de risque, avec une tumeur, qui se palpe, comme un nodule, dur, irrégulier, et fixe, avec une rétraction, du mamelon, et un écoulement, sanglant, avec un diagnostic, par biopsie, et une immunohistochimie, avec des récepteurs, hormonaux, oestrogènes, et progestérone, et HER2, qui guident, le traitement, avec une hormonothérapie, si récepteurs, positifs, et un anti-HER2, trastuzumab, si HER2, positif, déjà vus, en génétique.</p>
+<p><b>Cancer du poumon :</b> Le plus, mortel, chez l'homme, et la femme, avec le tabac, dans 85 pour cent, des cas, avec 2 types, <b>à petites, cellules,</b> très, agressif, avec des métastases, précoces, et un traitement, par chimiothérapie, et <b>non, à petites, cellules,</b> adénocarcinome, et épidermoïde, avec un traitement, par chirurgie, chimiothérapie, et immunothérapie, avec un dépistage, par scanner, chez les gros, fumeurs, avec une prévention, par l'arrêt, du tabac, qui diminue, le risque, de 50 pour cent, en 5 ans.</p>
+<p><b>Cancer colorectal :</b> Le 2ème, plus, fréquent, avec des polypes, adénomateux, qui deviennent, cancers, en 10 ans, avec une séquence, adénome-cancer, qui permet, le dépistage, par coloscopie, et l'ablation, des polypes, qui prévient, le cancer, avec des symptômes, sang, dans les selles, troubles, du transit, et amaigrissement, avec un traitement, par chirurgie, et chimiothérapie, avec un pronostic, qui dépend, du stade, avec une survie, de 90 pour cent, à 5 ans, si stade, I, et de 10 pour cent, si stade, IV.</p>
+<p><b>Cancer de la prostate :</b> Le plus, fréquent, chez l'homme, après 50 ans, avec un dépistage, par PSA, et toucher, rectal, avec une tumeur, qui se palpe, comme un nodule, dur, dans la prostate, avec des métastases, osseuses, qui donnent des douleurs, osseuses, et une scintigraphie, qui montre, des fixations, multiples, avec un traitement, par chirurgie, radiothérapie, et hormonothérapie, qui bloque, la testostérone, car le cancer, de la prostate, est hormono-dépendant.</p>
+
+<h2>5. DIAGNOSTIC ANATOMOPATHOLOGIQUE</h2>
+<p>Le diagnostic repose, sur la <b>biopsie</b>, avec une fixation, une inclusion, en paraffine, une coupe, de 4 micromètres, et une coloration, HES, qui donne un diagnostic, en 2 à 3 jours, avec une <b>extemporanée</b>, en per-opératoire, avec une congélation, en 20 minutes, qui guide, le chirurgien, pour savoir, si la tumeur, est bénigne, ou maligne, et si les marges, sont saines, avec une <b>immunohistochimie</b>, qui marque, les protéines, pour typer, la tumeur, et une <b>biologie, moléculaire</b>, qui cherche, les mutations, EGFR, KRAS, BRCA, qui guident, le traitement, ciblé, déjà vu.</p>
+<p>Le compte-rendu, donne le type, histologique, le grade, le stade, les marges, et les facteurs, pronostiques, avec une réunion, de concertation, pluridisciplinaire, RCP, avec un chirurgien, un oncologue, un radiothérapeute, et un anatomopathologiste, qui décident, du traitement, ensemble, avec le patient, avec une information, sur le pronostic, et les effets, secondaires.</p>
+
+<h2>6. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une femme de 45 ans palpe un nodule, dur, de 2 centimètres, dans le sein, droit, avec une rétraction, du mamelon, et une adénopathie, axillaire, droite. La mammographie, montre une masse, spiculée, avec des microcalcifications, et la biopsie, montre un carcinome, canalaire, infiltrant, de grade, 2, avec des récepteurs, hormonaux, positifs, et HER2, négatif. Le bilan, d'extension, ne montre, pas de métastase.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic et le stade ?</p>
+<p>Q2 : Explique les signes et la biopsie.</p>
+<p>Q3 : Quel est le traitement, et le suivi ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Cancer, du sein, droit, carcinome, canalaire, infiltrant, de grade, 2, avec des récepteurs, hormonaux, positifs, HER2, négatif, avec une adénopathie, axillaire, et sans métastase, à distance, soit un stade, T2, N1, M0, stade, IIB.</b> Le carcinome, canalaire, infiltrant, est le plus, fréquent, des cancers, du sein, avec 80 pour cent, des cas, qui naît, dans les canaux, et qui infiltre, le tissu, voisin, avec une croissance, qui donne, un nodule, dur, et une rétraction, du mamelon, par la fibrose, qui tire, sur les ligaments, de Cooper, avec une adénopathie, qui signe, une métastase, ganglionnaire, qui est le 1er, site, de métastase, pour les carcinomes.</p>
+<p><b>R2 : Le nodule, dur, irrégulier, et fixe, est typique, d'un cancer, alors qu'un fibroadénome, bénin, est mobile, lisse, et élastique, avec une mammographie, qui montre, une masse, spiculée, avec des microcalcifications, qui sont des dépôts, de calcium, dans les canaux, qui signent, un cancer, in situ, ou infiltrant, avec une classification, BI-RADS, 5, qui veut, dire, cancer, probable, dans 95 pour cent, des cas, avec une biopsie, qui confirme, le diagnostic, avec un grade, 2, moyennement, différencié, avec des récepteurs, hormonaux, positifs, qui prédisent, une réponse, à l'hormonothérapie, et HER2, négatif, qui élimine, un anti-HER2.</b> Le bilan, d'extension, avec un scanner, et une scintigraphie, osseuse, ne montre, pas de métastase, avec un stade, IIB, qui a un pronostic, intermédiaire, avec une survie, de 75 pour cent, à 5 ans, si le traitement, est optimal.</p>
+<p><b>R3 : Traitement, multidisciplinaire, en RCP, avec une chirurgie, conservatrice, tumorectomie, avec un curage, ganglionnaire, axillaire, si ganglions, envahis, ou un ganglion, sentinelle, si ganglions, non, palpables, avec une radiothérapie, sur le sein, après, la chirurgie, pour éviter, la récidive, locale, et une chimiothérapie, adjuvante, pour éviter, la récidive, à distance, avec une hormonothérapie, par tamoxifène, ou inhibiteurs, de l'aromatase, pendant, 5 à 10 ans, car les récepteurs, sont positifs, avec une surveillance, des effets, secondaires, thromboses, pour le tamoxifène, et ostéoporose, pour les inhibiteurs, de l'aromatase.</b> Suivi, avec un examen, clinique, tous, les 6 mois, une mammographie, annuelle, et un bilan, d'extension, si symptômes, avec un soutien, psychologique, car le cancer, du sein, touche, l'image, de la femme, avec une reconstruction, mammaire, proposée, si mastectomie, et un dépistage, génétique, BRCA, si antécédents, familiaux, avec un conseil, génétique, pour la famille, et une prévention, par l'activité, physique, et l'arrêt, de l'alcool, qui diminuent, le risque, de récidive.</p>
+
+<h2>7. POINTS CLÉS À RETENIR</h2>
+<p>✅ Bénigne, bien limitée, encapsulée, lente, différenciée, sans invasion, sans métastase, récidive, rare, pronostic, excellent. Maligne, mal limitée, rapide, peu différenciée, invasion, métastases, récidive, fréquente.</p>
+<p>✅ Nomenclature, bénigne, ome, lipome, adénome, fibrome, léiomyome, maligne, carcinome, épithélium, sarcome, conjonctif, lymphome, lymphocytes, leucémie, sang, mélanome, mélanocytes.</p>
+<p>✅ Invasion, métalloprotéases, membrane, basale, métastases, lymphatique, ganglions, sanguine, foie, poumon, os, cerveau, contiguïté, carcinose, péritonéale.</p>
+<p>✅ Grading, 1, bien différencié, 3, peu différencié, staging, TNM, T, taille, N, ganglions, M, métastases, stade, I, localisé, IV, métastatique.</p>
+<p>✅ Sein, 1 sur 8, mammographie, nodule, dur, fixe, récepteurs, hormonaux, HER2, poumon, tabac, 85 pour cent, côlon, adénome-cancer, 10 ans, coloscopie, prostate, PSA, toucher, rectal, métastases, osseuses.</p>
+<p>✅ Biopsie, HES, 2 à 3 jours, extemporanée, 20 minutes, immunohistochimie, biologie, moléculaire, RCP, multidisciplinaire.</p>
+
+<h2>8. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Une tumeur bénigne est : A) Avec métastases B) Sans invasion, sans métastase, bien limitée C) Rapide. Réponse : B</p>
+<p><b>Q2 :</b> Un carcinome est une tumeur maligne de : A) L'épithélium B) Du conjonctif C) Du sang. Réponse : A</p>
+<p><b>Q3 :</b> Les 4 sites de métastases les plus fréquents sont : A) Foie, poumon, os, cerveau B) Peau, muscle, rein, rate C) Coeur, intestin, pancréas, thyroïde. Réponse : A</p>
+<p><b>Q4 :</b> Le TNM, M signifie : A) Métastases B) Marges C) Mitoses. Réponse : A</p>
+<p><b>Q5 :</b> Le cancer du poumon est dû au tabac dans : A) 10 pour cent B) 50 pour cent C) 85 pour cent. Réponse : C</p>
+</div>
 </div>
 
 
