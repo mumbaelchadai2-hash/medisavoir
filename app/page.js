@@ -6333,6 +6333,89 @@ return (
 <p><b>Q4 :</b> Un vaccin vivant est contre-indiqué chez : A) L'adulte sain B) L'immunodéprimé C) L'enfant de 1 an. Réponse : B</p>
 <p><b>Q5 :</b> Le SIDA est défini par des CD4 inférieurs à : A) 500 B) 350 C) 200. Réponse : C</p>
 </div>
+  {/* ============ IMMUNOLOGIE MODULE 2 : HYPERSENSIBILITÉ AUTO-IMMUNITÉ ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🛡️ IMMUNOLOGIE - MODULE 2 : HYPERSENSIBILITÉ, AUTO-IMMUNITÉ ET GREFFES</h1>
+<p style={{ textAlign: "center" }}>Module : Immunologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire les 4 types d'hypersensibilité de Gell et Coombs</p>
+<p>2. Expliquer l'anaphylaxie, l'allergie, et sa prise en charge</p>
+<p>3. Décrire les maladies auto-immunes</p>
+<p>4. Expliquer le rejet de greffe et les immunosuppresseurs</p>
+<p>5. Décrire l'immunologie des tumeurs</p>
+<p>6. Répondre à un cas clinique d'anaphylaxie et de lupus</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Ton système immunitaire peut se tromper, de 2 façons : il attaque ce qui ne devrait pas l'attaquer, un aliment, un pollen, c'est l'allergie, ou il attaque ton propre corps, c'est l'auto-immunité. Et quand on met un organe d'un autre, il l'attaque, c'est le rejet.</p>
+<p>Ce module te donne les 4 types d'hypersensibilité, qui tombent à chaque examen, avec l'anaphylaxie, qui est une urgence vitale.</p>
+
+<h2>1. HYPERSENSIBILITÉ TYPE I - IMMÉDIATE, IgE</h2>
+<p>L'hypersensibilité de type I est immédiate, en minutes, avec des IgE, qui se lient aux mastocytes, et aux basophiles, avec une 1ère rencontre, sensibilisation, sans symptômes, et une 2ème rencontre, qui déclenche la dégranulation, avec libération d'histamine, qui donne une vasodilatation, une perméabilité, et une bronchoconstriction.</p>
+<p>Exemples : <b>anaphylaxie,</b> avec un choc, une chute de la tension, un oedème de Quincke, de la langue et du larynx, qui étouffe, et un bronchospasme, qui empêche de respirer, avec un traitement, par adrénaline, en intramusculaire, en urgence, <b>asthme allergique,</b> avec un bronchospasme, une dyspnée, une toux, avec un traitement, par bronchodilatateurs, et corticoïdes, <b>rhinite allergique,</b> avec des éternuements, un nez qui coule, des yeux qui grattent, avec un traitement, par antihistaminiques, et <b>allergie alimentaire,</b> arachide, lait, oeuf, avec des urticaires, des vomissements, et un risque d'anaphylaxie, avec une éviction, et un stylo d'adrénaline, en poche.</p>
+
+<h2>2. HYPERSENSIBILITÉ TYPE II - CYTOTOXIQUE, IgG ET IgM</h2>
+<p>Le type II est cytotoxique, avec des IgG et des IgM, qui se lient à un antigène, sur une cellule, et qui la détruisent, par le complément, ou par les NK, avec une destruction, en heures.</p>
+<p>Exemples : <b>anémie hémolytique auto-immune,</b> avec des anticorps, anti-globules rouges, qui détruisent les globules rouges, avec une anémie, un ictère, une splénomégalie, <b>maladie de Basedow,</b> déjà vue, avec des anticorps, qui stimulent la thyroïde, qui fabrique trop d'hormones, <b>myasthénie,</b> déjà vue, avec des anticorps, anti-récepteurs de l'acétylcholine, qui bloquent la jonction, <b>syndrome de Goodpasture,</b> avec des anticorps, anti-membrane basale, qui attaquent le rein et le poumon, avec une hémorragie, alvéolaire, et une insuffisance rénale, et <b>incompatibilité Rh,</b> déjà vue, avec des anticorps, anti-Rh, qui détruisent les globules rouges, du foetus, avec une maladie hémolytique, du nouveau-né, avec une prévention, par anti-D, à la naissance.</p>
+
+<h2>3. HYPERSENSIBILITÉ TYPE III - COMPLEXES IMMUNS</h2>
+<p>Le type III est par des complexes immuns, avec des anticorps, qui se lient à des antigènes, solubles, qui forment des complexes, qui se déposent, dans les vaisseaux, les reins, les articulations, et la peau, qui activent le complément, et qui donnent une inflammation, en heures à jours.</p>
+<p>Exemples : <b>lupus érythémateux disséminé,</b> avec des anticorps, anti-ADN, qui forment des complexes, qui se déposent, dans le rein, avec une glomérulonéphrite, dans la peau, avec un érythème, en ailes de papillon, dans les articulations, avec une arthrite, et dans le sang, avec une anémie, une leucopénie, <b>polyarthrite rhumatoïde,</b> déjà vue, avec des complexes, dans les articulations, avec une destruction, et <b>maladie sérique,</b> avec des complexes, après une injection, de sérum, avec de la fièvre, des arthralgies, et une urticaire, 7 à 10 jours, après l'injection.</p>
+
+<h2>4. HYPERSENSIBILITÉ TYPE IV - RETARDÉE, CELLULAIRE</h2>
+<p>Le type IV est retardé, en 24 à 72 heures, avec des lymphocytes T, sans anticorps, avec une infiltration, de macrophages, et de T, qui donnent une inflammation, granulomateuse.</p>
+<p>Exemples : <b>eczéma de contact,</b> avec du nickel, du chrome, avec des vésicules, des démangeaisons, 48 heures, après le contact, avec une éviction, et des corticoïdes, locaux, <b>tuberculose,</b> avec une réaction, à la tuberculine, IDR, qui donne une induration, en 72 heures, avec un granulome, qui contient le bacille, <b>rejet de greffe,</b> avec des T, qui attaquent le greffon, et <b>diabète de type 1,</b> avec des T, qui détruisent les cellules bêta, du pancréas, qui fabriquent l'insuline, avec une hyperglycémie, et une cétoacidose, à l'adolescence.</p>
+
+<h2>5. MALADIES AUTO-IMMUNES</h2>
+<p>Les maladies auto-immunes sont dues à une perte de tolérance, avec des lymphocytes, qui attaquent le soi, avec des facteurs, génétiques, HLA, qui prédisposent, et environnementaux, virus, tabac, qui déclenchent.</p>
+<p><b>Spécifiques d'organe :</b> Diabète de type 1, avec les îlots, thyroïdite de Hashimoto, avec la thyroïde, qui donne une hypothyroïdie, avec des anticorps, anti-TPO, maladie de Basedow, avec une hyperthyroïdie, sclérose en plaques, avec la myéline, du cerveau et de la moelle, avec des poussées, et des rémissions, et myasthénie, avec la jonction, neuromusculaire.</p>
+<p><b>Systémiques :</b> Lupus, avec la peau, le rein, les articulations, le sang, le cerveau, avec des anticorps, anti-ADN, et anti-nucléaires, ANA, positifs, dans 95 pour cent des cas, polyarthrite rhumatoïde, avec les articulations, et le facteur rhumatoïde, et le syndrome de Sjögren, avec les glandes, salivaires et lacrymales, qui donnent une bouche sèche, et des yeux secs, avec des anticorps, anti-SSA et anti-SSB.</p>
+<p>Le traitement repose sur les immunosuppresseurs, corticoïdes, qui bloquent l'inflammation, méthotrexate, qui bloque la division, des lymphocytes, et les biothérapies, anti-TNF, anti-CD20, qui ciblent, avec un risque, d'infections, et de cancers, car l'immunité est bloquée, avec une surveillance, et une vaccination, avant le traitement.</p>
+
+<h2>6. IMMUNOLOGIE DES GREFFES</h2>
+<p>Le rejet est dû au CMH, HLA, qui est différent, entre le donneur et le receveur, avec 3 types. <b>Rejet hyperaigu,</b> en minutes, avec des anticorps, préformés, qui détruisent le greffon, avec une thrombose, et une nécrose, avec une prévention, par un cross-match, qui vérifie qu'il n'y a pas d'anticorps, <b>rejet aigu,</b> en jours à semaines, avec des T, qui attaquent le greffon, avec une fièvre, une douleur, et une baisse de la fonction, avec un traitement, par des bolus, de corticoïdes, et une augmentation, des immunosuppresseurs, et <b>rejet chronique,</b> en mois à années, avec une fibrose, et une vasculopathie, qui détruit le greffon, lentement, avec un traitement, qui ne marche pas, avec une re-greffe, si possible.</p>
+<p>Les <b>immunosuppresseurs</b> bloquent les T. <b>Ciclosporine et tacrolimus,</b> qui bloquent la calcineurine, qui active les T, avec une néphrotoxicité, et une hypertension, <b>azathioprine et mycophénolate,</b> qui bloquent la division, des lymphocytes, avec une leucopénie, et des infections, et <b>corticoïdes,</b> qui bloquent l'inflammation, avec un diabète, une ostéoporose, et une prise de poids, avec une surveillance, et un traitement, à vie, car le greffon est toujours étranger, avec une observance, qui est vitale, car un arrêt, donne un rejet, et une perte du greffon.</p>
+
+<h2>7. IMMUNOLOGIE DES TUMEURS</h2>
+<p>Les tumeurs expriment des antigènes, qui sont reconnus, par les T CD8, qui tuent les cellules cancéreuses, avec une immunosurveillance, qui élimine les tumeurs, au début, mais qui échoue, si la tumeur échappe, en exprimant des molécules, qui freinent les T, PD-L1, qui se lie à PD-1, sur les T, et qui les bloque, avec un point de contrôle, checkpoint, qui est exploité, par la tumeur.</p>
+<p>Les <b>immunothérapies</b> bloquent les checkpoints, anti-PD1, nivolumab, pembrolizumab, et anti-CTLA4, ipilimumab, qui réactivent les T, qui tuent la tumeur, avec des résultats, spectaculaires, dans le mélanome, le cancer du poumon, et le cancer du rein, avec des effets secondaires, auto-immuns, colite, thyroïdite, pneumopathie, par réactivation, de l'immunité, contre le soi, avec une surveillance, et un traitement, par corticoïdes, si besoin.</p>
+
+<h2>8. EXAMENS</h2>
+<p><b>IgE totales et spécifiques :</b> Pour l'allergie, avec une augmentation, en cas d'allergie.</p>
+<p><b>Tests cutanés, prick tests :</b> Pour l'allergie, avec une papule, en 15 minutes, si le patient est allergique.</p>
+<p><b>ANA, anti-ADN :</b> Pour le lupus, avec des ANA positifs, dans 95 pour cent des cas, et des anti-ADN, spécifiques, du lupus.</p>
+<p><b>Facteur rhumatoïde, anti-CCP :</b> Pour la polyarthrite rhumatoïde, avec des anti-CCP, spécifiques, et précoces.</p>
+<p><b>Cross-match :</b> Avant une greffe, pour vérifier qu'il n'y a pas d'anticorps, contre le donneur.</p>
+<p><b>Typage HLA :</b> Pour choisir un donneur, compatible, avant une greffe.</p>
+
+<h2>9. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une fille de 16 ans a depuis 6 mois une fatigue, une fièvre, des douleurs articulaires, un érythème, en ailes de papillon, sur le visage, qui s'aggrave au soleil, et une protéinurie, à la bandelette. Le bilan montre une anémie, une leucopénie, des ANA positifs, à 1 sur 1280, des anti-ADN positifs, un complément C3 et C4 bas, et une créatinine normale.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Explique les signes et le bilan.</p>
+<p>Q3 : Quel est le traitement, et le suivi ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Lupus érythémateux disséminé, avec une atteinte, cutanée, articulaire, rénale, et hématologique, avec des critères, de classification, et un bilan, immunologique, positif.</b> Le lupus est une maladie auto-immune, systémique, avec des complexes immuns, de type III, qui se déposent, dans les organes, avec une prédominance, chez la femme jeune, 9 femmes pour 1 homme, avec un pic, entre 15 et 44 ans, et une association, avec HLA DR2 et DR3, et des facteurs, déclenchants, soleil, virus, hormones, avec une évolution, par poussées, et rémissions, avec une espérance de vie, qui s'est améliorée, avec un suivi, et un traitement, adapté.</p>
+<p><b>R2 : L'érythème, en ailes de papillon, est typique, avec une photosensibilité, qui s'aggrave, au soleil, avec des arthralgies, qui sont inflammatoires, avec une raideur, matinale, et une protéinurie, qui signe une atteinte, rénale, avec une glomérulonéphrite, lupique, qui est la 1ère cause, de mortalité, avec une biopsie, rénale, pour classer, et adapter, le traitement.</b> L'anémie et la leucopénie sont dues à la destruction, par les anticorps, et à l'inflammation, avec un complément, C3 et C4, bas, car il est consommé, par les complexes, avec une corrélation, avec l'activité, de la maladie, plus le complément est bas, plus la maladie est active, et des ANA, positifs, qui sont sensibles, mais pas spécifiques, avec des anti-ADN, qui sont spécifiques, du lupus, et qui corrèlent, avec l'atteinte, rénale.</p>
+<p><b>R3 : Traitement, avec des antipaludéens, hydroxychloroquine, en fond, pour toutes les patientes, qui diminue les poussées, et qui protège, le rein, et la peau, avec une surveillance, ophtalmologique, pour la rétine, et des corticoïdes, pour les poussées, avec une dose, adaptée, à la gravité, et des immunosuppresseurs, mycophénolate, ou cyclophosphamide, pour la néphrite, lupique, avec une surveillance, et une vaccination, avant le traitement.</b> Mesures générales, avec une photoprotection, crème solaire, chapeau, éviter le soleil, avec une contraception, car les immunosuppresseurs sont tératogènes, et une grossesse, qui doit être programmée, en rémission, avec un suivi, spécialisé, car le lupus s'aggrave, pendant la grossesse, avec un risque, de prééclampsie, et de fausse couche, avec des anticorps, anti-phospholipides, qui donnent des thromboses, et des fausses couches, à répétition, avec un traitement, par aspirine, et héparine, pendant la grossesse. Suivi, avec un bilan, tous les 3 mois, protéinurie, créatinine, complément, anti-ADN, hémogramme, avec une éducation, pour reconnaître, les signes, de poussée, fièvre, fatigue, douleurs, éruption, et pour consulter, vite, avec un soutien, psychologique, car c'est une maladie, chronique, qui touche, une adolescente, avec un retentissement, sur la scolarité, l'image, et la fertilité, avec une vie, normale, si le traitement est suivi, et si la néphrite est contrôlée.</p>
+
+<h2>10. POINTS CLÉS À RETENIR</h2>
+<p>✅ Type I, IgE, immédiate, minutes, histamine, anaphylaxie, asthme, rhinite, allergie alimentaire, adrénaline IM, en urgence.</p>
+<p>✅ Type II, IgG et IgM, cytotoxique, heures, anémie hémolytique, Basedow, myasthénie, Goodpasture, Rh.</p>
+<p>✅ Type III, complexes immuns, heures à jours, lupus, polyarthrite, maladie sérique, dépôts, rein, articulations, peau, complément bas.</p>
+<p>✅ Type IV, T, retardée, 24 à 72 heures, eczéma de contact, tuberculose, rejet, diabète de type 1, IDR 72 heures.</p>
+<p>✅ Auto-immunes, spécifiques d'organe, diabète type 1, Hashimoto, Basedow, SEP, myasthénie, systémiques, lupus, polyarthrite, Sjögren, bouche sèche, yeux secs.</p>
+<p>✅ Greffe, hyperaigu minutes, anticorps, aigu jours à semaines, T, chronique mois à années, fibrose, immunosuppresseurs ciclosporine, tacrolimus, mycophénolate, corticoïdes, à vie, observance vitale.</p>
+<p>✅ Tumeurs, immunosurveillance, PD-L1, checkpoints, anti-PD1, anti-CTLA4, effets secondaires auto-immuns.</p>
+
+<h2>11. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'anaphylaxie est une hypersensibilité de type : A) I B) II C) III D) IV. Réponse : A</p>
+<p><b>Q2 :</b> Le traitement de l'anaphylaxie est : A) Antihistaminique B) Adrénaline IM C) Corticoïdes seuls. Réponse : B</p>
+<p><b>Q3 :</b> Le lupus est une hypersensibilité de type : A) I B) II C) III D) IV. Réponse : C</p>
+<p><b>Q4 :</b> L'eczéma de contact est une hypersensibilité de type : A) I B) II C) III D) IV. Réponse : D</p>
+<p><b>Q5 :</b> Le rejet hyperaigu survient en : A) Minutes B) Jours C) Mois. Réponse : A</p>
+</div>
 </div>
 
 
