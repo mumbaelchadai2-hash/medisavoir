@@ -5869,6 +5869,84 @@ return (
 <p><b>Q4 :</b> La drépanocytose est due à : A) Une délétion B) Un faux-sens, glutamate en valine C) Une translocation. Réponse : B</p>
 <p><b>Q5 :</b> La translocation 9-22 donne : A) BCR-ABL, LMC B) CFTR C) Hémoglobine S. Réponse : A</p>
 </div> 
+{/* ============ BIOPHYSIQUE MODULE 1 : FLUIDES PRESSION OSMOSE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>💧 BIOPHYSIQUE - MODULE 1 : LES FLUIDES, LA PRESSION ET L'OSMOSE</h1>
+<p style={{ textAlign: "center" }}>Module : Biophysique | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire les compartiments liquidiens du corps</p>
+<p>2. Expliquer l'osmose, l'osmolarité, la tonicité</p>
+<p>3. Expliquer la pression hydrostatique et oncotique, loi de Starling</p>
+<p>4. Décrire la loi de Poiseuille et la viscosité du sang</p>
+<p>5. Expliquer le pH, les tampons, et l'équilibre acido-basique</p>
+<p>6. Répondre à un cas clinique de déshydratation et d'oedème</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Ton corps, c'est 60 pour cent d'eau, avec des compartiments, qui échangent en permanence. Un déséquilibre, et tu as une déshydratation, un oedème, une acidose, un choc. La biophysique, c'est la physique du corps, avec des formules simples, qui expliquent la clinique.</p>
+<p>Ce module te donne les 3 lois à connaître par coeur : Starling, Poiseuille, Henderson-Hasselbalch.</p>
+
+<h2>1. COMPARTIMENTS LIQUIDIENS</h2>
+<p>Pour un adulte de 70 kilos, l'eau totale est de 42 litres, 60 pour cent du poids. <b>Liquide intracellulaire, LIC,</b> 28 litres, 40 pour cent, dans les cellules, avec du potassium, K, et du phosphate, et <b>liquide extracellulaire, LEC,</b> 14 litres, 20 pour cent, en dehors, avec du sodium, Na, et du chlore, Cl, qui se divise en <b>plasma</b>, 3,5 litres, dans les vaisseaux, et <b>liquide interstitiel</b>, 10,5 litres, entre les cellules, avec un 3ème secteur, transcellulaire, 1 litre, liquide céphalorachidien, liquide pleural, péritonéal, synovial.</p>
+<p>Le sodium est l'ion du LEC, il détermine le volume du LEC, le potassium est l'ion du LIC, il détermine le volume du LIC. La membrane est perméable à l'eau, mais pas au sodium, d'où les mouvements d'eau, qui suivent le sodium, pour équilibrer l'osmolarité.</p>
+<p>Chez le nouveau-né, l'eau est de 75 pour cent, avec un LEC plus grand, d'où une sensibilité à la déshydratation, chez la personne âgée, l'eau est de 50 pour cent, avec une masse musculaire plus faible, d'où une sensibilité aussi. Chez la femme, l'eau est plus faible, car le tissu adipeux a moins d'eau que le muscle.</p>
+
+<h2>2. OSMOSE, OSMOLARITÉ, TONICITÉ</h2>
+<p>L'<b>osmose</b> est le passage de l'eau, du moins concentré en solutés vers le plus concentré, à travers une membrane semi-perméable, qui laisse passer l'eau, mais pas les solutés. La <b>pression osmotique</b> est la pression qui arrête l'osmose, elle dépend du nombre de particules, pas de leur taille.</p>
+<p>L'<b>osmolarité</b> est le nombre de particules par litre, en milliosmoles par litre, mosm par litre, normale 285 à 295, avec une formule, 2 fois Na, plus glycémie, plus urée, en millimoles par litre, qui donne l'osmolarité calculée, à comparer avec l'osmolarité mesurée, avec un trou osmolaire, si la différence est grande, avec un toxique, éthanol, méthanol, éthylène glycol.</p>
+<p>La <b>tonicité</b> est l'effet sur la cellule, avec 3 solutions. <b>Isotonique,</b> même osmolarité que le plasma, 285, sérum physiologique, 0,9 pour cent NaCl, qui ne fait ni gonfler ni ratatiner les globules rouges, et qui reste dans le LEC. <b>Hypotonique,</b> moins concentrée, sérum glucosé 5 pour cent, qui devient hypotonique, après que le glucose est métabolisé, l'eau entre dans les cellules, qui gonflent, avec un risque d'hyponatrémie, et d'oedème cérébral. <b>Hypertonique,</b> plus concentrée, sérum salé 3 pour cent, qui fait sortir l'eau des cellules, qui se ratatinent, utilisé en cas d'hypertension intracrânienne, pour faire sortir l'eau du cerveau, avec un risque d'hypernatrémie.</p>
+<p>Dans la <b>déshydratation</b>, on distingue la déshydratation extracellulaire, perte de sodium et d'eau, avec une soif, une peau qui plisse, une hypotension, une tachycardie, et une déshydratation intracellulaire, perte d'eau pure, avec une hypernatrémie, une soif intense, une sécheresse des muqueuses, une confusion, et une déshydratation globale, avec les 2.</p>
+
+<h2>3. LOI DE STARLING - LES ÉCHANGES CAPILLAIRES</h2>
+<p>La <b>loi de Starling</b> explique les échanges au niveau du capillaire, avec 4 pressions. <b>Pression hydrostatique capillaire,</b> qui pousse l'eau dehors, 30 millimètres de mercure, en début de capillaire, 15 en fin, <b>pression hydrostatique interstitielle,</b> qui pousse l'eau dedans, proche de 0, <b>pression oncotique capillaire,</b> qui retient l'eau dedans, par les protéines, albumine, 25 millimètres de mercure, et <b>pression oncotique interstitielle,</b> qui retient l'eau dehors, 5 millimètres de mercure.</p>
+<p>En début de capillaire, la pression hydrostatique est plus forte que l'oncotique, l'eau sort, filtration, en fin de capillaire, la pression hydrostatique baisse, l'oncotique devient plus forte, l'eau rentre, réabsorption. Le bilan est une filtration nette, qui est récupérée par les lymphatiques, qui ramènent l'eau et les protéines dans le sang.</p>
+<p>Les <b>oedèmes</b> surviennent si une pression change. Augmentation de la pression hydrostatique, insuffisance cardiaque, avec une pression veineuse élevée, ou insuffisance veineuse, avec des oedèmes des jambes, le soir. Diminution de la pression oncotique, hypoalbuminémie, par dénutrition, cirrhose, syndrome néphrotique, avec des oedèmes, déjà vu. Augmentation de la perméabilité, inflammation, avec des protéines qui sortent, oedème inflammatoire, avec une rougeur, une chaleur, une douleur. Blocage lymphatique, lymphoedème, après une chirurgie du sein, avec un bras qui gonfle, dur, qui ne prend pas le godet.</p>
+
+<h2>4. LOI DE POISEUILLE - LE DÉBIT SANGUIN</h2>
+<p>La <b>loi de Poiseuille</b> donne le débit, Q, qui est proportionnel à la différence de pression, delta P, et à la puissance 4 du rayon, r puissance 4, et inversement proportionnel à la viscosité, êta, et à la longueur, L. La formule est, Q égale pi fois delta P fois r puissance 4, divisé par 8 fois êta fois L.</p>
+<p>Le plus important, c'est le rayon, à la puissance 4. Si le rayon diminue de moitié, le débit diminue de 16 fois, 2 puissance 4, et si le rayon augmente de 2 fois, le débit augmente de 16 fois. C'est pourquoi une sténose, un rétrécissement, d'une artère, donne une ischémie, et pourquoi la vasoconstriction, qui diminue le rayon, augmente la tension, et la vasodilatation, qui augmente le rayon, la diminue.</p>
+<p>La <b>viscosité</b> du sang dépend de l'hématocrite, plus il y a de globules rouges, plus le sang est visqueux, plus le débit diminue, avec une polyglobulie, qui donne des thromboses, et moins il y a de globules rouges, moins le sang est visqueux, avec une anémie, qui donne une tachycardie, pour compenser. La viscosité dépend aussi de la température, le froid augmente la viscosité, avec un risque de thrombose, et de la vitesse, avec une agrégation des globules rouges, à basse vitesse, dans les veines, avec un risque de thrombose veineuse.</p>
+<p>La <b>loi de Laplace</b>, pour les vaisseaux et les alvéoles, dit que la tension, T, est égale à la pression, P, fois le rayon, r, divisé par 2, pour une sphère, ou par l'épaisseur, pour un cylindre. Dans un anévrisme, le rayon augmente, la tension augmente, le risque de rupture augmente, d'où la chirurgie, si le diamètre dépasse 5,5 centimètres, pour l'aorte. Dans l'alvéole, le surfactant diminue la tension, pour éviter le collapsus, déjà vu.</p>
+
+<h2>5. pH, TAMPONS, ÉQUILIBRE ACIDO-BASIQUE</h2>
+<p>Le pH est le logarithme négatif de la concentration en H plus, pH égale moins log de H plus, avec un pH normal, 7,38 à 7,42, dans le sang artériel. Une acidose, pH inférieur à 7,38, une alcalose, pH supérieur à 7,42, avec une acidémie, si le pH est bas, et une alcalémie, si le pH est haut.</p>
+<p>Le <b>système tampon bicarbonate</b> est le plus important, avec l'équation d'Henderson-Hasselbalch, pH égale 6,1 plus log de bicarbonate sur 0,03 fois PaCO2, avec un bicarbonate, HCO3 moins, normal 22 à 26, qui est régulé par le rein, et un PaCO2, normal 35 à 45, qui est régulé par le poumon. Si le bicarbonate baisse, acidose métabolique, si le PaCO2 augmente, acidose respiratoire, si le bicarbonate augmente, alcalose métabolique, si le PaCO2 baisse, alcalose respiratoire.</p>
+<p>Les autres tampons, protéines, hémoglobine, phosphates, et les compensations, poumon qui compense une acidose métabolique, en hyperventilant, pour baisser le PaCO2, et rein qui compense une acidose respiratoire, en réabsorbant du bicarbonate, en 2 à 3 jours. Le trou anionique, anion gap, est la différence entre les cations, Na plus K, et les anions, Cl plus HCO3, normal 8 à 12, avec une acidose à trou anionique élevé, par accumulation d'acides, lactique, cétoacidose, insuffisance rénale, et une acidose à trou anionique normal, par perte de bicarbonate, diarrhée, ou par excès de chlore, perfusion de sérum physiologique.</p>
+
+<h2>6. EXAMENS</h2>
+<p><b>Ionogramme sanguin :</b> Pour le sodium, le potassium, le chlore, le bicarbonate, l'urée, la créatinine, la glycémie, avec calcul de l'osmolarité.</p>
+<p><b>Gaz du sang :</b> Pour le pH, le PaCO2, le PaO2, le bicarbonate, le trou anionique, avec un diagnostic d'acidose ou d'alcalose.</p>
+<p><b>Protéinémie, albuminémie :</b> Pour la pression oncotique, les oedèmes.</p>
+<p><b>Hématocrite :</b> Pour la viscosité, la polyglobulie, l'anémie.</p>
+<p><b>Mesure de la pression veineuse centrale :</b> Pour le volume, en réanimation.</p>
+
+<h2>7. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un enfant de 2 ans a depuis 2 jours une diarrhée aiguë, avec 8 selles liquides par jour, des vomissements, une fièvre à 38,5, et il ne boit plus. À l'examen, il est somnolent, avec des yeux cernés, une fontanelle déprimée, une bouche sèche, un pli cutané, qui persiste, une tachycardie à 150, et une tension à 70 sur 40. Le bilan montre un sodium à 155, un potassium à 3, un bicarbonate à 12, un pH à 7,25, une urée élevée, et une créatinine élevée.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic, et le type de déshydratation ?</p>
+<p>Q2 : Explique les signes et le bilan.</p>
+<p>Q3 : Quel est le traitement en urgence ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Déshydratation aiguë sévère, globale, avec une déshydratation extracellulaire, par perte de sodium et d'eau, dans les selles, et une déshydratation intracellulaire, par perte d'eau, avec une hypernatrémie, à 155, et un choc hypovolémique, avec une hypotension, une tachycardie, une somnolence, par hypoperfusion cérébrale.</b> La diarrhée est la cause la plus fréquente de déshydratation chez l'enfant, avec un risque de décès, si elle n'est pas traitée, avec 500 000 décès par an, dans le monde, par gastroentérite, surtout par rotavirus, avec une prévention par le vaccin et l'hygiène.</p>
+<p><b>R2 : Les selles liquides font perdre de l'eau et du sodium, avec une perte de bicarbonate, d'où l'acidose métabolique, avec un pH à 7,25, un bicarbonate à 12, et une compensation respiratoire, avec une polypnée, pour baisser le PaCO2.</b> L'hypernatrémie, à 155, est due à une perte d'eau plus grande que la perte de sodium, avec une soif, une sécheresse des muqueuses, une somnolence, et un risque de convulsions, si la correction est trop rapide, avec un oedème cérébral. L'hypokaliémie, à 3, est due à la perte de potassium, dans les selles, et aux vomissements, avec un risque de troubles du rythme. L'urée et la créatinine élevées sont dues à l'insuffisance rénale fonctionnelle, par hypovolémie, avec un rein qui ne filtre plus, car il n'y a plus assez de sang, qui est réversible, si on réhydrate vite.</p>
+<p><b>R3 : Urgence, réhydratation, avec du sérum physiologique, ou du Ringer lactate, en bolus, 20 millilitres par kilo, en 20 minutes, à répéter, si le choc persiste, avec une surveillance, tension, pouls, diurèse, conscience, et un bilan, ionogramme, glycémie, gaz du sang, toutes les 4 heures.</b> Puis, réhydratation orale, avec des solutés de réhydratation orale, SRO, qui contiennent du sodium, du potassium, du glucose, qui permet l'absorption du sodium, par le cotransporteur, SGLT, déjà vu, avec une cuillère toutes les 5 minutes, si l'enfant boit, et une réalimentation précoce, avec du riz, des carottes, des bananes, pour le potassium, et un zinc, qui diminue la durée de la diarrhée. Pas d'antidiarrhéique, qui bloque le transit et qui garde les toxines, pas d'antibiotique, sauf si dysenterie, avec du sang, ou choléra, et une éducation, avec des mesures d'hygiène, lavage des mains, eau propre, et une vaccination rotavirus. Le suivi est de 24 à 48 heures, avec un contrôle du poids, qui est le meilleur marqueur de la déshydratation, avec une perte de 10 pour cent du poids, pour une déshydratation sévère, et un retour à domicile, si l'enfant boit, urine, et est alerte.</p>
+
+<h2>8. POINTS CLÉS À RETENIR</h2>
+<p>✅ Eau 60 pour cent, LIC 40 pour cent, K, LEC 20 pour cent, Na, plasma 3,5 litres, interstitiel 10,5 litres. Sodium volume du LEC, potassium volume du LIC.</p>
+<p>✅ Osmose, eau du moins concentré vers le plus concentré, osmolarité 285 à 295, 2 fois Na plus glycémie plus urée. Isotonique 0,9 pour cent NaCl, hypotonique glucosé 5 pour cent, hypertonique salé 3 pour cent.</p>
+<p>✅ Starling, 4 pressions, hydrostatique pousse dehors, oncotique retient dedans, oedème si hydrostatique augmente, oncotique baisse, perméabilité augmente, lymphatique bloqué.</p>
+<p>✅ Poiseuille, débit proportionnel à r puissance 4, rayon divisé par 2, débit divisé par 16. Laplace, tension égale pression fois rayon, anévrisme risque de rupture.</p>
+<p>✅ pH 7,38 à 7,42, Henderson-Hasselbalch, pH égale 6,1 plus log de bicarbonate sur 0,03 fois PaCO2, bicarbonate rein, PaCO2 poumon, trou anionique 8 à 12.</p>
+<p>✅ Déshydratation enfant, diarrhée, SRO, bolus 20 millilitres par kilo, poids meilleur marqueur, hypernatrémie correction lente, convulsions si trop rapide.</p>
+
+<h2>9. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'ion principal du LEC est : A) Potassium B) Sodium C) Calcium. Réponse : B</p>
+<p><b>Q2 :</b> Si le rayon d'un vaisseau diminue de moitié, le débit : A) Diminue de 2 fois B) Diminue de 16 fois C) Augmente de 16 fois. Réponse : B</p>
+<p><b>Q3 :</b> Un oedème par hypoalbuminémie est dû à : A) Augmentation de la pression hydrostatique B) Diminution de la pression oncotique C) Augmentation de la perméabilité. Réponse : B</p>
+<p><b>Q4 :</b> Le pH normal est : A) 7,0 à 7,2 B) 7,38 à 7,42 C) 7,8 à 8,0. Réponse : B</p>
+<p><b>Q5 :</b> Le meilleur marqueur de la déshydratation chez l'enfant est : A) La tension B) Le poids C) La fièvre. Réponse : B</p>
+</div>
 </div>
 
 
