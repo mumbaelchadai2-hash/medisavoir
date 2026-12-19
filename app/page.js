@@ -5204,6 +5204,89 @@ return (
 <p><b>Q4 :</b> La maladie coeliaque se traite par : A) Antibiotiques B) Régime sans gluten à vie C) Corticoïdes. Réponse : B</p>
 <p><b>Q5 :</b> La cellule de Kupffer est : A) Un hépatocyte B) Un macrophage du foie C) Une cellule de la bile. Réponse : B</p>
 </div>
+{/* ============ HISTOLOGIE MODULE 6 : RESPIRATOIRE URINAIRE NERVEUX ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🫁 HISTOLOGIE - MODULE 6 : RESPIRATOIRE, URINAIRE ET NERVEUX</h1>
+<p style={{ textAlign: "center" }}>Module : Histologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire l'appareil respiratoire : trachée, bronches, alvéoles, barrière alvéolo-capillaire</p>
+<p>2. Décrire le rein : néphron, glomérule, tubules, appareil juxtaglomérulaire</p>
+<p>3. Décrire les voies urinaires : uretère, vessie, urètre</p>
+<p>4. Décrire le neurone, la glie, la myéline, la synapse</p>
+<p>5. Reconnaître les lésions : pneumonie, glomérulonéphrite, sclérose en plaques</p>
+<p>6. Répondre à un cas clinique de syndrome néphrotique et de sclérose en plaques</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Trois organes, trois fonctions vitales : le poumon échange l'oxygène, le rein filtre le sang et fabrique l'urine, le cerveau commande tout. Leur histologie est très différente, mais elle repose sur le même principe : une architecture qui maximise les échanges, avec une barrière fine, alvéole, glomérule, synapse, et des cellules spécialisées, pneumocytes, podocytes, neurones.</p>
+<p>Ce module te donne les 3 barrières à connaître par coeur pour l'examen.</p>
+
+<h2>1. APPAREIL RESPIRATOIRE - VOIES AÉRIENNES</h2>
+<p>Les voies aériennes conduisent l'air, le réchauffent, l'humidifient, le filtrent, et les alvéoles échangent l'oxygène et le dioxyde de carbone.</p>
+<p><b>Fosses nasales :</b> Épithélium respiratoire, cylindrique pseudostratifié cilié, avec des cellules caliciformes, dans la partie respiratoire, et épithélium olfactif, avec des neurones olfactifs, dans la partie supérieure, pour l'odorat. Le mucus piège les poussières, les cils les remontent.</p>
+<p><b>Trachée et bronches :</b> Épithélium respiratoire, avec un chorion, des glandes séromuqueuses, et des anneaux de cartilage hyalin, en C, qui maintiennent la trachée ouverte, avec du muscle lisse en arrière, qui permet de tousser. Les bronches se divisent en bronches lobaires, segmentaires, puis en bronchioles, qui n'ont plus de cartilage, mais du muscle lisse, qui se contracte dans l'asthme, et un épithélium qui devient cubique, puis pavimenteux, avec des cellules de Clara, qui sécrètent du surfactant et détoxifient.</p>
+<p><b>Poumon :</b> Lobules, avec des bronchioles respiratoires, des canaux alvéolaires, et des alvéoles, petits sacs, de 200 micromètres, où se fait l'échange. La paroi alvéolaire est très fine, avec des capillaires, et 2 types de pneumocytes. <b>Pneumocytes de type I :</b> Cellules plates, qui recouvrent 95 pour cent de la surface, pour l'échange, très fines, 0,2 micromètre. <b>Pneumocytes de type II :</b> Cellules cubiques, qui fabriquent le surfactant, qui diminue la tension superficielle et empêche les alvéoles de se collaber, et qui se divisent pour remplacer les type I. Dans la maladie des membranes hyalines du prématuré, il n'y a pas assez de surfactant, les alvéoles se collabent, détresse respiratoire, traitement par surfactant exogène.</p>
+<p><b>Barrière alvéolo-capillaire :</b> En 4 couches, surfactant, pneumocyte de type I, membrane basale fusionnée, endothélium capillaire, avec un total de 0,5 micromètre, pour que l'oxygène diffuse vite. Dans l'oedème pulmonaire, du liquide s'accumule dans l'interstitium, la barrière s'épaissit, l'oxygène ne passe plus, dyspnée. Dans l'emphysème, les parois alvéolaires sont détruites, la surface d'échange s'effondre.</p>
+<p><b>Plèvre :</b> Mésothélium, qui recouvre le poumon et la paroi, avec un liquide qui permet le glissement. Dans la pleurésie, du liquide s'accumule, dans le pneumothorax, de l'air s'accumule, le poumon se collabe.</p>
+
+<h2>2. REIN - LE NÉPHRON</h2>
+<p>Le rein a 1 million de néphrons, chacun avec un glomérule, qui filtre, et un tubule, qui réabsorbe et sécrète.</p>
+<p><b>Glomérule :</b> Peloton de capillaires fenêtrés, entouré par la capsule de Bowman, avec 2 feuillets, pariétal, pavimenteux simple, et viscéral, avec des podocytes, cellules avec des prolongements, pédicelles, qui s'entrelacent et laissent des fentes de filtration. La <b>barrière de filtration glomérulaire</b> a 3 couches : endothélium fenêtré, membrane basale glomérulaire, épaisse, avec du collagène de type IV et des charges négatives, qui repoussent les protéines, et fentes de filtration entre les pédicelles, avec un diaphragme, néphrine. Elle laisse passer l'eau, les ions, le glucose, l'urée, mais pas les protéines, ni les cellules. Dans le syndrome néphrotique, la barrière est abîmée, les protéines passent, protéinurie massive, oedèmes, albumine basse, hyperlipidémie.</p>
+<p><b>Tubule contourné proximal :</b> Cellules cubiques, avec une bordure en brosse, microvillosités, pour réabsorber 65 pour cent du filtrat, glucose, acides aminés, sodium, eau, avec des mitochondries, éosinophiles. C'est le site de la réabsorption du glucose, par le SGLT2, déjà vu en pharmacologie, et de la toxicité de nombreux médicaments.</p>
+<p><b>Anse de Henlé :</b> Segment fin, avec des cellules plates, pour la concentration des urines, avec le système à contre-courant, et le furosémide qui agit sur la branche ascendante large.</p>
+<p><b>Tubule contourné distal :</b> Cellules cubiques, sans bordure en brosse, avec des invaginations basales, pour réabsorber le sodium, avec le cotransporteur NaCl, bloqué par les thiazidiques, et le calcium, sous l'action de la parathormone.</p>
+<p><b>Tubule collecteur :</b> Cellules principales, qui réabsorbent le sodium sous l'action de l'aldostérone, et l'eau sous l'action de l'ADH, avec des aquaporines, et cellules intercalées, qui sécrètent des protons et du potassium, pour l'équilibre acido-basique.</p>
+<p><b>Appareil juxtaglomérulaire :</b> Au point où le tubule distal touche le glomérule, avec 3 éléments : macula densa, cellules du tubule distal, qui détectent le sodium, cellules juxtaglomérulaires, dans la paroi de l'artériole afférente, qui fabriquent la rénine, et cellules mésangiales extraglomérulaires. Il régule la tension et la filtration, déjà vu en physiologie.</p>
+<p><b>Interstitium :</b> Tissu conjonctif, avec des fibroblastes qui fabriquent l'érythropoïétine, EPO, dans le cortex, et des vaisseaux, vasa recta, qui maintiennent le gradient de concentration dans la médullaire.</p>
+
+<h2>3. VOIES URINAIRES</h2>
+<p><b>Uretère, bassinet, calices :</b> Épithélium de transition, urothélium, avec un chorion, et une musculeuse avec 2 couches de muscle lisse, qui propulse l'urine par péristaltisme, vers la vessie. Dans les calculs rénaux, l'uretère se spasme, colique néphrétique, douleur atroce, en coup de poignard, dans le flanc, qui irradie vers l'aine.</p>
+<p><b>Vessie :</b> Urothélium, avec des cellules en parapluie, qui s'étirent quand la vessie se remplit, avec un chorion, et une musculeuse épaisse, détrusor, avec 3 couches, qui se contracte pour uriner, sous contrôle parasympathique, et un sphincter interne lisse, et externe strié, volontaire. Dans la cystite, la muqueuse est inflammée, avec des polynucléaires, douleurs, brûlures, envies fréquentes. Dans le cancer de la vessie, l'urothélium prolifère, avec des papilles, et du sang dans les urines, hématurie, surtout chez le fumeur.</p>
+<p><b>Urètre :</b> Chez la femme, court, 4 centimètres, épithélium de transition puis pavimenteux, d'où les cystites fréquentes, par contamination. Chez l'homme, long, 20 centimètres, avec une partie prostatique, membraneuse, et spongieuse, épithélium de transition, puis cylindrique, puis pavimenteux, avec des glandes, qui sécrètent du mucus.</p>
+
+<h2>4. SYSTÈME NERVEUX - NEURONE ET GLIE</h2>
+<p><b>Neurone :</b> Cellule qui reçoit, intègre, et transmet l'information, avec un corps cellulaire, péricaryon, avec un noyau rond, un nucléole, un RER très développé, corps de Nissl, basophile, car il fabrique beaucoup de protéines, des neurofilaments, et des dendrites, courtes, ramifiées, qui reçoivent, et un axone, long, unique, qui transmet, avec une gaine de myéline, ou sans.</p>
+<p>Les neurones sont de 3 types : <b>multipolaires</b>, les plus fréquents, avec plusieurs dendrites et un axone, motoneurones, neurones du cerveau, <b>bipolaires</b>, avec une dendrite et un axone, rétine, olfaction, <b>unipolaires</b>, ou pseudounipolaires, avec un seul prolongement qui se divise en 2, ganglions sensitifs, qui transmettent la sensibilité.</p>
+<p><b>Glie :</b> Cellules de soutien, 10 fois plus nombreuses que les neurones. <b>Astrocytes :</b> En étoile, avec des prolongements qui entourent les vaisseaux, pieds astrocytaires, qui forment la barrière hémato-encéphalique, qui nourrissent les neurones, qui captent le glutamate, et qui cicatrisent, gliose, après une lésion. <b>Oligodendrocytes :</b> Dans le système nerveux central, ils fabriquent la myéline, un oligodendrocyte myélinise plusieurs axones. <b>Cellules de Schwann :</b> Dans le système nerveux périphérique, une cellule myélinise un seul segment d'axone. <b>Microglie :</b> Macrophages du cerveau, qui mangent les débris et les microbes, et qui s'activent dans les maladies neurodégénératives. <b>Épendymocytes :</b> Qui tapissent les ventricules et fabriquent le liquide céphalorachidien.</p>
+<p><b>Myéline :</b> Gaine lipidique, qui isole l'axone et accélère la conduction, par sauts, conduction saltatoire, de noeud de Ranvier en noeud de Ranvier, où la membrane est à nu, avec des canaux sodiques. Dans la sclérose en plaques, l'immunité détruit la myéline, démyélinisation, avec des plaques, sclérose, dans la substance blanche, qui ralentissent la conduction, avec des poussées et des rémissions, troubles visuels, moteurs, sensitifs. Dans la neuropathie périphérique, la myéline des cellules de Schwann est détruite, syndrome de Guillain-Barré, paralysie ascendante.</p>
+<p><b>Synapse :</b> Jonction entre 2 neurones, avec un bouton présynaptique, avec des vésicules de neurotransmetteurs, une fente synaptique, de 20 nanomètres, et une membrane postsynaptique, avec des récepteurs. Le neurotransmetteur est libéré, il se lie au récepteur, il ouvre un canal, il dépolarise ou hyperpolarise le neurone postsynaptique. C'est la cible de la plupart des psychotropes, antidépresseurs, neuroleptiques, benzodiazépines, déjà vu en pharmacologie.</p>
+<p><b>Substance grise et blanche :</b> Substance grise, corps des neurones, dendrites, synapses, dans le cortex et les noyaux, substance blanche, axones myélinisés, qui relient les régions. Dans la moelle épinière, c'est l'inverse, substance grise au centre, en H, blanche en périphérie.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Biopsie rénale :</b> Pour le syndrome néphrotique, les glomérulonéphrites, avec microscopie optique, immunofluorescence, et électronique, pour voir la membrane basale et les dépôts.</p>
+<p><b>Protéinurie des 24 heures, albuminurie :</b> Pour la barrière de filtration, déjà vu.</p>
+<p><b>Scanner, IRM cérébrale :</b> Pour la sclérose en plaques, plaques en hypersignal, avec injection de gadolinium pour les plaques actives.</p>
+<p><b>Ponction lombaire :</b> Pour la sclérose en plaques, bandes oligoclonales, et pour les méningites, avec analyse du liquide céphalorachidien.</p>
+<p><b>Électromyogramme, EMG :</b> Pour les neuropathies, les myopathies, avec vitesse de conduction, ralentie si démyélinisation.</p>
+<p><b>Biopsie musculaire et nerveuse :</b> Pour les myopathies et les neuropathies.</p>
+
+<h2>6. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un enfant de 5 ans a depuis 2 semaines des oedèmes des paupières le matin, puis des jambes, un ventre qui gonfle, avec de l'ascite, et des urines mousseuses. Il est fatigué, il a pris 3 kilos en 2 semaines. Le bilan montre une protéinurie massive, 5 grammes par jour, une albumine basse, 18 grammes par litre, un cholestérol élevé, et une fonction rénale normale. La biopsie rénale montre une glomérulonéphrite à lésions minimes, avec une fusion des pédicelles des podocytes, sans dépôt, sans inflammation.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic, et son mécanisme ?</p>
+<p>Q2 : Explique les oedèmes, l'hyperlipidémie, et les urines mousseuses.</p>
+<p>Q3 : Quel est le traitement, et le pronostic ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Syndrome néphrotique à lésions minimes, la cause la plus fréquente de syndrome néphrotique chez l'enfant.</b> La barrière de filtration glomérulaire est abîmée, surtout au niveau des podocytes, dont les pédicelles fusionnent, effacement, et dont le diaphragme de filtration, néphrine, ne fonctionne plus, sans inflammation, sans dépôt, d'où le nom lésions minimes, car en microscopie optique, le glomérule semble normal, il faut la microscopie électronique pour voir la fusion des pédicelles. La cause est le plus souvent idiopathique, immunologique, avec des facteurs circulants qui attaquent les podocytes, parfois après une infection virale ou une allergie.</p>
+<p><b>R2 : Les protéines, surtout l'albumine, passent dans les urines, protéinurie massive, 5 grammes, les urines moussent, car les protéines font mousser, comme du savon.</b> L'albumine sanguine chute, à 18, la pression oncotique, qui retient l'eau dans les vaisseaux, chute, l'eau sort dans les tissus, oedèmes, d'abord des paupières, car la peau y est fine, puis des jambes, puis ascite, dans le péritoine, et épanchements pleuraux. Le foie compense en fabriquant plus de protéines, dont des lipoprotéines, d'où l'hyperlipidémie, avec un cholestérol élevé, et un risque de thrombose, car il fabrique aussi des facteurs de coagulation, et perd des anticoagulants dans les urines. L'enfant est aussi plus sensible aux infections, car il perd des immunoglobulines dans les urines.</p>
+<p><b>R3 : Traitement par corticoïdes, prednisone, à forte dose, pendant 4 à 6 semaines, puis décroissance, avec une réponse dans 90 pour cent des cas chez l'enfant, les oedèmes disparaissent, la protéinurie se normalise.</b> En cas de rechutes fréquentes ou de corticodépendance, immunosuppresseurs, cyclophosphamide, ciclosporine, tacrolimus, lévamisole, en milieu spécialisé, avec surveillance de la tension, de la glycémie, des infections. Régime pauvre en sel, diurétiques pour les oedèmes, mais avec prudence, car le volume sanguin est déjà bas, et anticoagulation si thrombose. Le pronostic est excellent chez l'enfant, avec une guérison dans la plupart des cas à l'adolescence, et une fonction rénale normale à long terme, contrairement au syndrome néphrotique de l'adulte, qui est plus souvent dû à une glomérulonéphrite avec dépôts, avec un risque d'insuffisance rénale. Le suivi est long, avec des rechutes possibles, surtout en cas d'infection, et un soutien psychologique de l'enfant et de la famille, car les corticoïdes donnent une prise de poids, un visage lunaire, et des troubles de l'humeur.</p>
+
+<h2>7. POINTS CLÉS À RETENIR</h2>
+<p>✅ Poumon : épithélium respiratoire, cartilage en C, bronchioles sans cartilage, alvéoles, pneumocytes I pour l'échange, II pour le surfactant, barrière alvéolo-capillaire 0,5 micromètre.</p>
+<p>✅ Rein : néphron, glomérule, barrière de filtration en 3 couches, endothélium fenêtré, membrane basale, fentes des podocytes, néphrine. Tubule proximal bordure en brosse, anse de Henlé, distal, collecteur, ADH et aldostérone. Appareil juxtaglomérulaire, rénine.</p>
+<p>✅ Vessie : urothélium, cellules en parapluie, détrusor. Uretère : urothélium, péristaltisme.</p>
+<p>✅ Neurone : corps, dendrites, axone, corps de Nissl. Glie : astrocytes barrière, oligodendrocytes myéline centrale, Schwann myéline périphérique, microglie macrophages. Myéline, conduction saltatoire, noeuds de Ranvier.</p>
+<p>✅ Sclérose en plaques : démyélinisation centrale, plaques, poussées et rémissions. Guillain-Barré : démyélinisation périphérique, paralysie ascendante.</p>
+<p>✅ Syndrome néphrotique : protéinurie massive, hypoalbuminémie, oedèmes, hyperlipidémie. Lésions minimes chez l'enfant, fusion des pédicelles, corticoïdes, excellent pronostic.</p>
+
+<h2>8. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le surfactant est fabriqué par : A) Pneumocytes I B) Pneumocytes II C) Cellules de Clara. Réponse : B</p>
+<p><b>Q2 :</b> La barrière de filtration glomérulaire a : A) 1 couche B) 3 couches C) 5 couches. Réponse : B</p>
+<p><b>Q3 :</b> La myéline du système nerveux central est fabriquée par : A) Schwann B) Oligodendrocytes C) Astrocytes. Réponse : B</p>
+<p><b>Q4 :</b> Le syndrome néphrotique associe : A) Protéinurie, hypoalbuminémie, oedèmes B) Hématurie, hypertension C) Anurie, fièvre. Réponse : A</p>
+<p><b>Q5 :</b> L'urothélium est dans : A) La trachée B) La vessie et l'uretère C) L'intestin. Réponse : B</p>
+</div>
 </div>
 
 
