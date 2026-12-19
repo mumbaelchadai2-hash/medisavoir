@@ -5703,6 +5703,88 @@ return (
 <p><b>Q4 :</b> La mucoviscidose est due à une mutation de : A) CFTR, canal chlore B) Hémoglobine C) Insuline. Réponse : A</p>
 <p><b>Q5 :</b> Les lysosomes contiennent : A) Des enzymes alcalines B) Des enzymes acides, hydrolases C) De l'ATP. Réponse : B</p>
 </div>
+{/* ============ BIOLOGIE CELLULAIRE MODULE 2 : DIVISION ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧬 BIOLOGIE CELLULAIRE - MODULE 2 : DIVISION, CYCLE CELLULAIRE ET APOPTOSE</h1>
+<p style={{ textAlign: "center" }}>Module : Biologie Cellulaire | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire le cycle cellulaire, interphase et mitose</p>
+<p>2. Expliquer les phases de la mitose</p>
+<p>3. Expliquer la méiose et la différence avec la mitose</p>
+<p>4. Décrire les contrôles du cycle, cyclines, p53, et le cancer</p>
+<p>5. Expliquer l'apoptose et la nécrose</p>
+<p>6. Répondre à un cas clinique de cancer et de trisomie 21</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Tes cellules se divisent 10 000 milliards de fois dans ta vie. Une erreur de division, et tu as un cancer, ou une trisomie. Un défaut de mort cellulaire, et tu as aussi un cancer. Un excès de mort, et tu as une maladie neurodégénérative.</p>
+<p>Ce module, c'est le coeur de la cancérologie et de la génétique.</p>
+
+<h2>1. CYCLE CELLULAIRE</h2>
+<p>Le cycle cellulaire a 2 grandes parties : l'interphase, longue, 90 pour cent du temps, où la cellule grandit et copie son ADN, et la mitose, courte, où elle se divise.</p>
+<p><b>Interphase :</b> <b>G1</b>, croissance, la cellule fabrique des protéines, des organites, elle vérifie si elle peut se diviser, avec un point de contrôle, G1-S, qui vérifie l'ADN. <b>S</b>, synthèse, l'ADN se réplique, chaque chromosome, avec 1 chromatide, donne un chromosome avec 2 chromatides soeurs, identiques, liées par le centromère. <b>G2</b>, préparation, la cellule vérifie que l'ADN est bien copié, avec un point de contrôle, G2-M, qui bloque si l'ADN est abîmé.</p>
+<p><b>G0 :</b> Phase de repos, où la cellule sort du cycle, pour se différencier, ou pour attendre, neurones, muscles, qui ne se divisent plus, cellules souches, qui attendent un signal. Certaines cellules peuvent revenir en G1, si on les stimule, d'autres ne reviennent jamais.</p>
+<p>Le cycle est contrôlé par des <b>cyclines</b>, qui montent et descendent, et des <b>kinases dépendantes des cyclines, CDK</b>, qui phosphorylent des cibles, pour avancer. Cycline D, CDK4 et 6, pour G1, cycline E, CDK2, pour G1-S, cycline A, CDK2, pour S, cycline B, CDK1, pour G2-M. Les inhibiteurs, p21, p27, bloquent les CDK, pour arrêter le cycle, si l'ADN est abîmé.</p>
+<p>Les médicaments anticancéreux, palbociclib, pour le cancer du sein, bloquent CDK4 et 6, et arrêtent le cycle en G1, déjà vu en pharmacologie.</p>
+
+<h2>2. MITOSE - LES 4 PHASES</h2>
+<p>La mitose donne 2 cellules filles, identiques, à 46 chromosomes, à partir d'une cellule mère à 46 chromosomes. Elle a 4 phases, avec un moyen mnémotechnique, Pro-Méta-Ana-Télo.</p>
+<p><b>Prophase :</b> La chromatine se condense en chromosomes, visibles, avec 2 chromatides, l'enveloppe nucléaire se rompt, le centrosome se dédouble, le fuseau mitotique se forme, avec des microtubules.</p>
+<p><b>Métaphase :</b> Les chromosomes s'alignent sur la plaque équatoriale, au milieu, avec les kinétochores, qui accrochent les microtubules. C'est la phase où on fait le caryotype, car les chromosomes sont bien visibles, et où on bloque avec la colchicine, pour les compter.</p>
+<p><b>Anaphase :</b> Les chromatides soeurs se séparent, elles migrent vers les pôles opposés, tirées par les microtubules, qui raccourcissent. C'est la phase la plus importante, si les chromatides ne se séparent pas, non-disjonction, on aura une trisomie ou une monosomie.</p>
+<p><b>Télophase :</b> Les chromosomes arrivent aux pôles, ils se décondensent, l'enveloppe nucléaire se reforme, le fuseau disparaît, puis la <b>cytocinèse</b>, le cytoplasme se divise, par un anneau d'actine, qui étrangle la cellule, en 2 cellules filles.</p>
+<p>La mitose est utilisée pour la croissance, le renouvellement, la réparation, et la reproduction asexuée, chez les organismes unicellulaires. Une erreur de mitose, après la fécondation, donne une mosaïque, avec 2 populations de cellules, une normale, une anormale, dans le même individu.</p>
+
+<h2>3. MÉIOSE - LA DIVISION DES GAMÈTES</h2>
+<p>La méiose donne 4 cellules, gamètes, à 23 chromosomes, haploïdes, à partir d'une cellule à 46 chromosomes, diploïde, avec 2 divisions, méiose I, réductionnelle, et méiose II, équationnelle, sans réplication entre les 2.</p>
+<p><b>Méiose I :</b> Prophase I, longue, avec 5 stades, où les chromosomes homologues, un du père, un de la mère, s'apparient, synapsis, et échangent des fragments, crossing-over, qui mélange les gènes, avec une recombinaison, puis métaphase I, où les paires s'alignent, avec une ségrégation aléatoire, indépendante, qui donne 2 puissance 23 combinaisons, anaphase I, où les homologues se séparent, mais les chromatides soeurs restent ensemble, et télophase I, qui donne 2 cellules à 23 chromosomes, avec 2 chromatides.</p>
+<p><b>Méiose II :</b> Comme une mitose, sans réplication, avec séparation des chromatides soeurs, qui donne 4 gamètes, à 23 chromosomes, avec 1 chromatide, tous différents, grâce au crossing-over et à la ségrégation aléatoire, c'est la diversité génétique.</p>
+<p>Chez la femme, la méiose commence avant la naissance, elle se bloque en prophase I, dans les ovocytes, elle reprend à chaque ovulation, elle se bloque en métaphase II, et elle ne se termine que si l'ovocyte est fécondé, d'où le risque de non-disjonction, qui augmente avec l'âge, car les ovocytes vieillissent, avec un risque de trisomie 21, qui passe de 1 sur 1500 à 20 ans, à 1 sur 100 à 40 ans. Chez l'homme, la méiose est continue, de la puberté à la mort, avec des millions de spermatozoïdes par jour.</p>
+
+<h2>4. CONTRÔLE DU CYCLE ET CANCER</h2>
+<p>Le cycle est contrôlé par 2 gènes, qui sont les gardiens : <b>p53</b>, le gardien du génome, qui détecte les lésions de l'ADN, qui arrête le cycle, en activant p21, pour réparer, ou qui déclenche l'apoptose, si la lésion est trop grave, et <b>Rb</b>, rétinoblastome, qui bloque le passage G1-S, tant qu'il n'est pas phosphorylé par les CDK. Si p53 est muté, la cellule ne s'arrête plus, elle accumule des mutations, elle devient cancéreuse. p53 est muté dans 50 pour cent des cancers, c'est le gène le plus muté.</p>
+<p>Les <b>proto-oncogènes</b> sont des gènes normaux, qui stimulent la division, RAS, MYC, HER2, qui deviennent des <b>oncogènes</b>, quand ils sont mutés ou amplifiés, avec une division sans frein, comme un accélérateur bloqué. Les <b>gènes suppresseurs de tumeur</b> sont des freins, p53, Rb, BRCA1 et BRCA2, qui réparent l'ADN, qui deviennent inactifs, quand ils sont mutés, comme un frein coupé. Le cancer naît de l'accumulation de plusieurs mutations, 5 à 10, dans ces gènes, avec le temps, d'où l'augmentation du risque avec l'âge.</p>
+<p>Les <b>télomères</b> sont les extrémités des chromosomes, qui raccourcissent à chaque division, avec une limite, limite de Hayflick, 50 divisions, puis la cellule entre en sénescence, elle vieillit, et elle meurt. Les cellules cancéreuses réactivent la <b>télomérase</b>, qui rallonge les télomères, elles deviennent immortelles, elles se divisent sans limite, c'est une des caractéristiques du cancer.</p>
+
+<h2>5. APOPTOSE ET NÉCROSE</h2>
+<p><b>Apoptose :</b> Mort cellulaire programmée, propre, sans inflammation, avec une condensation du noyau, une fragmentation de l'ADN, en échelle, une formation de corps apoptotiques, qui sont mangés par les macrophages, sans libérer leur contenu. Elle est déclenchée par 2 voies, extrinsèque, avec des récepteurs de mort, Fas, TNF, et intrinsèque, mitochondriale, avec le cytochrome C, qui active les caspases, qui sont des protéases, qui coupent les protéines et l'ADN. L'apoptose est indispensable, pour éliminer les cellules abîmées, les cellules immunitaires qui attaquent le soi, les doigts palmés, qui se séparent par apoptose, et les cellules en excès.</p>
+<p><b>Nécrose :</b> Mort cellulaire accidentelle, sale, avec inflammation, par manque d'oxygène, toxique, infection, avec un gonflement de la cellule, une rupture de la membrane, une libération du contenu, qui déclenche l'inflammation, avec des polynucléaires, et une cicatrice. Dans l'infarctus, les cellules meurent par nécrose, de coagulation, avec une perte de la structure, et une cicatrice fibreuse, déjà vue en histologie.</p>
+<p>Dans la maladie d'Alzheimer, il y a trop d'apoptose des neurones, avec une perte de mémoire, dans le cancer, il n'y a pas assez d'apoptose, les cellules ne meurent plus, et dans les maladies auto-immunes, l'apoptose des lymphocytes qui attaquent le soi ne se fait pas.</p>
+
+<h2>6. EXAMENS</h2>
+<p><b>Caryotype :</b> Pour compter les chromosomes, en métaphase, avec la colchicine, pour la trisomie 21, 18, 13, et les translocations.</p>
+<p><b>Test de dépistage de la trisomie 21 :</b> Clarté nucale, marqueurs sériques, DPNI, ADN foetal circulant, avec confirmation par amniocentèse.</p>
+<p><b>Immunohistochimie :</b> Ki-67, marqueur de prolifération, qui montre le pourcentage de cellules qui se divisent, dans un cancer, avec un pronostic, plus il est élevé, plus le cancer est agressif.</p>
+<p><b>Cytométrie en flux :</b> Pour compter les cellules, analyser le cycle, et typer les leucémies.</p>
+<p><b>Test TUNEL :</b> Pour l'apoptose, en recherche, avec une fragmentation de l'ADN.</p>
+
+<h2>7. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une femme de 38 ans, enceinte de 12 semaines, a un dépistage de la trisomie 21 avec un risque élevé, 1 sur 50, avec une clarté nucale à 3,5 millimètres, augmentée, et des marqueurs sériques anormaux. L'amniocentèse montre un caryotype 47,XX,plus 21, avec 3 chromosomes 21. Le couple est en choc, il demande ce que cela signifie, et ce qu'il faut faire.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Explique le mécanisme de la trisomie 21.</p>
+<p>Q2 : Quels sont les signes chez l'enfant ?</p>
+<p>Q3 : Quelle est la prise en charge, et le conseil génétique ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Trisomie 21 libre, par non-disjonction en méiose I, chez la mère, le plus souvent, avec l'âge.</b> Les 2 chromosomes 21 homologues ne se séparent pas en anaphase I, ils partent ensemble dans le même ovocyte, qui aura 24 chromosomes, avec 2 chromosomes 21, et qui, fécondé par un spermatozoïde normal, à 23 chromosomes, avec 1 chromosome 21, donnera un zygote à 47 chromosomes, avec 3 chromosomes 21. Le risque augmente avec l'âge maternel, car les ovocytes vieillissent, avec une méiose bloquée depuis la naissance, avec des protéines de cohésion qui se dégradent, et des erreurs de ségrégation. Il faut aussi chercher une translocation, robertsonienne, chez les parents, avec un caryotype parental, car si un parent est porteur d'une translocation, le risque de récidive est plus élevé, et il faut un conseil génétique.</p>
+<p><b>R2 : Syndrome de Down, avec une dysmorphie, faciès rond, fentes palpébrales obliques en haut et en dehors, épicanthus, petit nez, macroglossie, grosse langue, mains courtes, avec un pli palmaire unique, et un retard mental, variable, de léger à modéré, avec une hypotonie, et un retard psychomoteur.</b> Malformations associées, cardiopathie, CIV et canal atrioventriculaire, dans 50 pour cent des cas, avec une insuffisance cardiaque, atrésie duodénale, avec des vomissements, hypothyroïdie, leucémie, avec un risque multiplié par 20, maladie d'Alzheimer précoce, après 40 ans, et une espérance de vie, qui est passée de 20 ans à 60 ans, grâce à la chirurgie cardiaque et aux soins.</p>
+<p><b>R3 : Accompagnement, sans jugement, avec une annonce en équipe, avec un généticien, un pédiatre, et un psychologue, avec des informations claires, sur le syndrome, les malformations, le développement, et les aides, avec un suivi, échographie morphologique, pour chercher une cardiopathie, avec une échocardiographie foetale, et une préparation à l'accouchement, en centre avec réanimation néonatale.</b> Le couple a le choix, de poursuivre la grossesse, avec un suivi, et une prise en charge précoce, avec une rééducation, une orthophonie, une scolarité adaptée, et un suivi, cardiologie, thyroïde, ORL, ophtalmologie, ou d'interrompre médicalement la grossesse, IMG, si les malformations sont majeures, avec une décision libre et éclairée, sans pression, avec un soutien psychologique, et un conseil génétique, pour les grossesses suivantes, avec un risque de récidive de 1 pour cent, plus le risque lié à l'âge, et un diagnostic prénatal systématique, avec une amniocentèse ou une biopsie du trophoblaste, à la prochaine grossesse. Le dépistage de la trisomie 21 est proposé à toutes les femmes, avec un consentement éclairé, et une information sur les limites du dépistage, qui n'est pas un diagnostic, et qui doit être confirmé par un test invasif.</p>
+
+<h2>8. POINTS CLÉS À RETENIR</h2>
+<p>✅ Cycle : G1, S, G2, M, G0 repos. Cyclines et CDK, points de contrôle G1-S et G2-M, p53 gardien, Rb frein. Palbociclib bloque CDK4 et 6.</p>
+<p>✅ Mitose : Pro-Méta-Ana-Télo, 2 cellules à 46 chromosomes, identiques, croissance et réparation. Méiose : 2 divisions, 4 gamètes à 23 chromosomes, différents, crossing-over et ségrégation aléatoire, diversité.</p>
+<p>✅ Non-disjonction en méiose I, trisomie 21, risque avec l'âge maternel, 1 sur 100 à 40 ans. Non-disjonction en mitose, mosaïque.</p>
+<p>✅ Cancer : proto-oncogènes accélérateur, gènes suppresseurs freins, p53 muté dans 50 pour cent des cancers, télomérase immortelle.</p>
+<p>✅ Apoptose propre, sans inflammation, caspases, cytochrome C, doigts qui se séparent, nécrose sale, avec inflammation, infarctus.</p>
+<p>✅ Caryotype en métaphase, colchicine, Ki-67 prolifération, DPNI ADN foetal.</p>
+
+<h2>9. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La réplication de l'ADN a lieu en phase : A) G1 B) S C) M. Réponse : B</p>
+<p><b>Q2 :</b> La méiose donne : A) 2 cellules à 46 chromosomes B) 4 gamètes à 23 chromosomes C) 2 gamètes à 23 chromosomes. Réponse : B</p>
+<p><b>Q3 :</b> p53 est : A) Un oncogène B) Un gène suppresseur de tumeur, gardien du génome C) Une cycline. Réponse : B</p>
+<p><b>Q4 :</b> L'apoptose est : A) Une mort sale, avec inflammation B) Une mort propre, programmée, sans inflammation C) Une division. Réponse : B</p>
+<p><b>Q5 :</b> La trisomie 21 est le plus souvent due à : A) Une non-disjonction en méiose I maternelle B) Une mutation C) Un virus. Réponse : A</p>
+</div>
 </div>
 
 
