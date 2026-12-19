@@ -6026,6 +6026,80 @@ return (
 <p><b>Q4 :</b> L'IRM est : A) Irradiante B) Non irradiante, avec un champ magnétique C) Avec des rayons X. Réponse : B</p>
 <p><b>Q5 :</b> Un nodule chaud à la scintigraphie est : A) Hyperfonctionnel, faible risque de cancer B) Non fonctionnel, haut risque de cancer C) Normal. Réponse : A</p>
 </div>
+{/* ============ BIOPHYSIQUE MODULE 3 : VISION AUDITION ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>👁️ BIOPHYSIQUE - MODULE 3 : VISION, AUDITION ET ÉLECTROPHYSIOLOGIE</h1>
+<p style={{ textAlign: "center" }}>Module : Biophysique | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire l'optique de l'oeil, la réfraction, l'accommodation</p>
+<p>2. Expliquer les amétropies : myopie, hypermétropie, astigmatisme, presbytie</p>
+<p>3. Décrire l'acoustique, l'oreille, la transmission du son</p>
+<p>4. Expliquer les surdités de transmission et de perception</p>
+<p>5. Décrire les potentiels, ECG, EEG, et l'électrophysiologie</p>
+<p>6. Répondre à un cas clinique de myopie et de surdité</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Tu vois, tu entends, ton coeur bat, ton cerveau pense, tout ça, c'est de la physique. L'oeil est un appareil photo, l'oreille est un microphone, le coeur est une pile, qui fabrique un courant, que l'on enregistre avec l'ECG.</p>
+<p>Ce module te donne la physique de tes sens, et de l'ECG, qui tombe en cardiologie.</p>
+
+<h2>1. OPTIQUE DE L'OEIL</h2>
+<p>L'oeil est un système optique, avec 2 lentilles, la <b>cornée</b>, qui fait 2 tiers de la réfraction, 43 dioptries, et le <b>cristallin</b>, qui fait 1 tiers, 20 dioptries, et qui change de forme, pour l'accommodation. La lumière traverse la cornée, l'humeur aqueuse, le cristallin, le vitré, et elle arrive sur la <b>rétine</b>, avec une image inversée, qui est redressée par le cerveau.</p>
+<p>La <b>dioptrie</b> est l'unité de puissance, avec une formule, 1 divisé par la distance focale, en mètres. Un oeil normal, emmétrope, a une puissance de 60 dioptries, avec une image nette sur la rétine, sans accommodation, pour voir de loin. Pour voir de près, le cristallin se bombe, par le muscle ciliaire, qui se contracte, qui détend la zonule, qui laisse le cristallin se bomber, avec une augmentation de la puissance, de 10 à 15 dioptries, chez l'enfant, et de 1 à 2 dioptries, chez la personne âgée, d'où la presbytie.</p>
+<p>La <b>rétine</b> a 2 types de photorécepteurs, <b>bâtonnets</b>, pour la vision nocturne, en noir et blanc, avec la rhodopsine, qui est sensible à la lumière, et qui se régénère avec la vitamine A, d'où la cécité nocturne, héméralopie, en cas de carence en vitamine A, et <b>cônes</b>, pour la vision diurne, en couleur, avec 3 types, rouge, vert, bleu, qui donnent le trichromatisme. Dans le daltonisme, un cône manque, le plus souvent le rouge ou le vert, lié à l'X, avec 8 pour cent des hommes, et 0,5 pour cent des femmes, qui ne voient pas le rouge et le vert.</p>
+
+<h2>2. AMÉTROPIES</h2>
+<p><b>Myopie :</b> Oeil trop long, ou trop puissant, l'image se forme en avant de la rétine, le patient voit flou de loin, net de près, avec une correction par un verre divergent, concave, négatif, en dioptries, moins 2, moins 5, avec un risque de décollement de rétine, si la myopie est forte, plus de 6 dioptries, car la rétine est étirée, et une chirurgie, LASIK, qui sculpte la cornée, pour diminuer sa puissance.</p>
+<p><b>Hypermétropie :</b> Oeil trop court, ou pas assez puissant, l'image se forme en arrière de la rétine, le patient voit flou de près, et de loin, si l'hypermétropie est forte, avec une accommodation permanente, qui donne des maux de tête, une fatigue visuelle, et un strabisme, chez l'enfant, avec une correction par un verre convergent, convexe, positif, en dioptries, plus 2, plus 3.</p>
+<p><b>Astigmatisme :</b> Cornée non sphérique, en ballon de rugby, avec 2 puissances différentes, selon le méridien, l'image est floue, déformée, avec des lettres qui se confondent, avec une correction par un verre cylindrique, avec un axe, en degrés, qui compense le méridien.</p>
+<p><b>Presbytie :</b> Perte de l'accommodation, avec l'âge, le cristallin durcit, il ne se bombe plus, le patient voit flou de près, après 40 ans, avec une correction par des verres progressifs, ou des lunettes de près, plus 1 à plus 3, qui s'ajoutent à la correction de loin.</p>
+<p><b>Cataracte :</b> Opacification du cristallin, avec une vision floue, un éblouissement, une baisse de la vision, avec un traitement par chirurgie, ablation du cristallin, et mise en place d'un implant, avec une récupération de la vision, en 1 jour, l'opération la plus faite au monde. <b>Glaucome :</b> Augmentation de la pression intraoculaire, avec une destruction du nerf optique, et une perte de la vision périphérique, irréversible, avec un dépistage, par la mesure de la tension oculaire, et un traitement, par collyres, qui diminuent la pression, ou par laser, ou chirurgie.</p>
+
+<h2>3. ACOUSTIQUE ET OREILLE</h2>
+<p>Le son est une vibration, qui se propage dans l'air, avec une fréquence, en hertz, Hz, qui donne la hauteur, grave ou aigu, et une intensité, en décibels, dB, qui donne le volume. L'oreille humaine entend de 20 Hz à 20 000 Hz, avec une sensibilité maximale, à 1000 à 4000 Hz, pour la parole. Un bruit de plus de 85 dB, pendant 8 heures, donne une surdité, avec une prévention, bouchons, casque, et une surdité par les écouteurs, qui est en augmentation chez les jeunes.</p>
+<p><b>Oreille externe :</b> Pavillon, qui capte, conduit auditif externe, qui amplifie, avec un tympan, qui vibre. <b>Oreille moyenne :</b> Caisse du tympan, avec 3 osselets, marteau, enclume, étrier, qui amplifient la pression, de 22 fois, pour passer de l'air, à faible impédance, au liquide, à forte impédance, de l'oreille interne, avec une trompe d'Eustache, qui équilibre la pression, entre l'oreille moyenne et le nez, et qui s'ouvre quand on déglutit, ou quand on bâille. <b>Oreille interne :</b> Cochlée, en spirale, avec un liquide, périlymphe et endolymphe, et des cellules ciliées, qui se courbent avec les vibrations, qui ouvrent des canaux, qui dépolarisent, et qui envoient un signal, par le nerf auditif, VIII, vers le cerveau.</p>
+<p>Les <b>surdités</b> sont de 2 types. <b>Surdité de transmission,</b> par atteinte de l'oreille externe ou moyenne, bouchon de cérumen, otite, otospongiose, avec une perte des graves, et une voix qui résonne, avec un test de Rinne, négatif, l'os entend mieux que l'air, et un test de Weber, qui latéralise du côté malade, avec un traitement, qui corrige la cause, ablation du bouchon, antibiotiques, chirurgie, avec une bonne récupération. <b>Surdité de perception,</b> par atteinte de l'oreille interne ou du nerf, presbyacousie, avec l'âge, surdité par le bruit, médicaments ototoxiques, aminosides, furosémide, avec une perte des aigus, et une voix qui ne résonne pas, avec un test de Rinne, positif, l'air entend mieux que l'os, et un test de Weber, qui latéralise du côté sain, avec un traitement, par appareillage, avec des prothèses auditives, ou par implant cochléaire, qui stimule directement le nerf, si la surdité est profonde.</p>
+
+<h2>4. ÉLECTROPHYSIOLOGIE - POTENTIELS ET ECG</h2>
+<p>Une cellule excitable, neurone, muscle, a un potentiel de repos, moins 70 millivolts, avec du potassium dedans, et du sodium dehors, maintenu par la pompe Na-K, déjà vue. Si on la stimule, elle se dépolarise, le sodium entre, le potentiel monte, à plus 30, puis elle se repolarise, le potassium sort, le potentiel redescend, avec une période réfractaire, où elle ne peut pas se dépolariser, pour éviter une tétanie.</p>
+<p>L'<b>ECG</b> enregistre l'activité électrique du coeur, avec 12 dérivations, qui voient le coeur sous différents angles, avec une onde P, dépolarisation des oreillettes, un complexe QRS, dépolarisation des ventricules, et une onde T, repolarisation des ventricules. La fréquence, normale 60 à 100, le rythme, régulier, l'axe, et les anomalies, infarctus, avec un sus-décalage du ST, trouble du rythme, avec une fibrillation auriculaire, sans onde P, avec un rythme irrégulier, et un bloc, avec un QRS large, seront détaillés en cardiologie.</p>
+<p>L'<b>EEG</b> enregistre l'activité électrique du cerveau, avec des ondes, alpha, 8 à 13 Hz, au repos, yeux fermés, bêta, 14 à 30 Hz, en activité, thêta, 4 à 7 Hz, en sommeil, et delta, 0,5 à 3 Hz, en sommeil profond, avec une indication, épilepsie, avec des pointes, et un coma, avec un tracé plat. L'<b>EMG</b> enregistre l'activité musculaire, avec une indication, myopathie, neuropathie, déjà vue.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Acuité visuelle :</b> Avec une échelle, de Monoyer, à 5 mètres, avec 10 dixièmes, normal 10 sur 10, et une échelle de Parinaud, pour la vision de près.</p>
+<p><b>Réfractométrie :</b> Pour mesurer la correction, avec un autoréfractomètre, et un test subjectif, avec des verres d'essai.</p>
+<p><b>Tonométrie :</b> Pour la pression intraoculaire, normale 10 à 21, avec un dépistage du glaucome.</p>
+<p><b>Audiométrie :</b> Pour mesurer la surdité, avec des fréquences, et des intensités, avec un audiogramme, qui montre une surdité de transmission ou de perception.</p>
+<p><b>Tests de Rinne et Weber :</b> Avec un diapason, à 512 Hz, pour différencier une surdité de transmission et de perception, au lit du patient.</p>
+<p><b>ECG 12 dérivations :</b> Pour le coeur, avec un enregistrement de 10 secondes, sans douleur.</p>
+
+<h2>6. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un garçon de 10 ans a depuis 1 an des difficultés à voir le tableau, il se rapproche, il plisse les yeux, il a des maux de tête, en fin de journée, et il a une baisse des notes. Son père est myope, moins 4. L'examen montre une acuité à 4 sur 10, aux 2 yeux, avec une correction à 10 sur 10, avec un verre de moins 2, et un fond d'oeil normal.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Explique la myopie et son évolution.</p>
+<p>Q3 : Quelle est la prise en charge, et la prévention ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Myopie, bilatérale, de moins 2 dioptries, avec une acuité corrigée à 10 sur 10, et un fond d'oeil normal, sans complication.</b> La myopie est la plus fréquente des amétropies, avec une augmentation, dans le monde, par les écrans, le travail de près, et le manque de lumière extérieure, avec un facteur génétique, si les parents sont myopes, le risque est multiplié par 3, et un facteur environnemental, avec une progression, pendant la croissance, jusqu'à 18 à 20 ans, puis une stabilisation.</p>
+<p><b>R2 : L'oeil est trop long, l'image se forme en avant de la rétine, le patient voit flou de loin, net de près, avec une accommodation, qui compense un peu, mais qui fatigue, avec des maux de tête, et un plissement des yeux, pour diminuer l'aberration, avec un effet sténopéïque, qui améliore la vision.</b> La myopie progresse avec la croissance de l'oeil, avec une augmentation de 0,5 dioptrie par an, en moyenne, et un risque de complications, si elle est forte, décollement de rétine, cataracte précoce, glaucome, avec un fond d'oeil à surveiller, et une longueur axiale, à mesurer, en cas de myopie forte.</p>
+<p><b>R3 : Correction optique, avec des lunettes, avec un verre divergent, concave, moins 2, avec un contrôle, tous les 6 à 12 mois, pour adapter la correction, car la myopie progresse, avec une éducation, porter les lunettes en classe, pour voir le tableau, et ne pas forcer, avec des pauses, règle 20-20-20, toutes les 20 minutes, regarder à 20 pieds, 6 mètres, pendant 20 secondes, et une activité en extérieur, 2 heures par jour, qui ralentit la progression, avec une lumière naturelle, qui libère de la dopamine, qui freine la croissance de l'oeil.</b> Freination de la myopie, avec des gouttes d'atropine, à faible dose, 0,01 pour cent, le soir, ou des verres spéciaux, ou des lentilles, orthokératologie, la nuit, qui aplatissent la cornée, en centre spécialisé, avec un suivi, et une chirurgie, LASIK, après 18 ans, si la myopie est stable, avec une correction définitive, mais avec un risque, sécheresse, halo, et un coût, non remboursé. Dépistage, avec une acuité, à l'école, et une consultation, en ophtalmologie, si l'enfant se rapproche, plisse les yeux, ou a des maux de tête, car une myopie non corrigée donne un retard scolaire, et une amblyopie, si elle est asymétrique, avec un oeil qui ne voit pas, et qui ne se développe pas.</p>
+
+<h2>7. POINTS CLÉS À RETENIR</h2>
+<p>✅ Oeil 60 dioptries, cornée 43, cristallin 20, accommodation, cristallin se bombe, muscle ciliaire, presbytie après 40 ans, cristallin durcit.</p>
+<p>✅ Myopie oeil trop long, image en avant, verre divergent, négatif, hypermétropie oeil trop court, image en arrière, verre convergent, positif, astigmatisme cornée en ballon de rugby, verre cylindrique, avec axe.</p>
+<p>✅ Rétine bâtonnets nuit, noir et blanc, rhodopsine, vitamine A, cônes jour, couleur, rouge, vert, bleu, daltonisme lié à l'X, rouge et vert.</p>
+<p>✅ Oreille externe, moyenne, osselets, amplifient 22 fois, trompe d'Eustache, cochlée, cellules ciliées, nerf VIII. Surdité de transmission, Rinne négatif, Weber du côté malade, de perception, Rinne positif, Weber du côté sain.</p>
+<p>✅ Potentiel de repos moins 70, dépolarisation Na entre, repolarisation K sort, ECG P oreillettes, QRS ventricules, T repolarisation, EEG alpha, bêta, thêta, delta.</p>
+<p>✅ Myopie enfant, lunettes, 20-20-20, extérieur 2 heures, atropine 0,01 pour cent, LASIK après 18 ans, si stable.</p>
+
+<h2>8. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La myopie se corrige par : A) Un verre convergent B) Un verre divergent C) Un verre cylindrique. Réponse : B</p>
+<p><b>Q2 :</b> La presbytie apparaît après : A) 20 ans B) 40 ans C) 60 ans. Réponse : B</p>
+<p><b>Q3 :</b> Une surdité de transmission a un Rinne : A) Positif B) Négatif C) Normal. Réponse : B</p>
+<p><b>Q4 :</b> L'onde QRS correspond à : A) Dépolarisation des oreillettes B) Dépolarisation des ventricules C) Repolarisation des ventricules. Réponse : B</p>
+<p><b>Q5 :</b> Le daltonisme est le plus souvent lié à : A) L'autosome B) L'X, rouge et vert C) L'Y. Réponse : B</p>
+</div>
 </div>
 
 
