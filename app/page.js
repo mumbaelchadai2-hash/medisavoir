@@ -5947,6 +5947,85 @@ return (
 <p><b>Q4 :</b> Le pH normal est : A) 7,0 à 7,2 B) 7,38 à 7,42 C) 7,8 à 8,0. Réponse : B</p>
 <p><b>Q5 :</b> Le meilleur marqueur de la déshydratation chez l'enfant est : A) La tension B) Le poids C) La fièvre. Réponse : B</p>
 </div>
+{/* ============ BIOPHYSIQUE MODULE 2 : RAYONNEMENTS IMAGERIE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>☢️ BIOPHYSIQUE - MODULE 2 : RAYONNEMENTS, RADIOACTIVITÉ ET IMAGERIE</h1>
+<p style={{ textAlign: "center" }}>Module : Biophysique | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire les rayonnements ionisants et non ionisants</p>
+<p>2. Expliquer la radioactivité, la demi-vie, la décroissance</p>
+<p>3. Décrire les effets des radiations sur la cellule et l'ADN</p>
+<p>4. Expliquer la radioprotection</p>
+<p>5. Décrire les principes de la radiographie, du scanner, de l'IRM, de l'échographie</p>
+<p>6. Répondre à un cas clinique de scintigraphie et d'irradiation</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Les rayonnements, tu les utilises tous les jours, sans le voir, radiographie pour une fracture, scanner pour un traumatisme, scintigraphie pour la thyroïde, radiothérapie pour un cancer. Ils peuvent soigner, mais ils peuvent aussi tuer, si on ne les protège pas.</p>
+<p>Ce module te donne la physique de l'imagerie, pour comprendre ce que tu vois sur une radio, un scanner, une IRM.</p>
+
+<h2>1. RAYONNEMENTS IONISANTS ET NON IONISANTS</h2>
+<p>Un rayonnement est une énergie, qui se propage, sous forme d'ondes, ou de particules. On distingue les <b>rayonnements non ionisants</b>, qui n'arrachent pas d'électrons, lumière visible, infrarouge, ondes radio, ultrasons, avec une énergie faible, et les <b>rayonnements ionisants</b>, qui arrachent des électrons, et qui ionisent la matière, rayons X, rayons gamma, particules alpha, bêta, avec une énergie élevée, qui peuvent casser l'ADN.</p>
+<p>Les <b>rayons X</b> sont des ondes électromagnétiques, qui traversent le corps, avec une atténuation, qui dépend de la densité, l'os arrête les rayons X, il est blanc, l'air ne les arrête pas, il est noir, et les tissus mous sont gris. Ils sont fabriqués par un tube à rayons X, avec un filament, qui émet des électrons, qui frappent une anode, et qui produisent des rayons X, avec une tension, en kilovolts, qui détermine la pénétration, et une intensité, en milliampères, qui détermine la quantité.</p>
+<p>Les <b>rayons gamma</b> sont émis par les noyaux radioactifs, avec une énergie plus élevée, et une pénétration plus grande, utilisés en scintigraphie et en radiothérapie.</p>
+<p>Les <b>particules alpha</b> sont des noyaux d'hélium, lourdes, qui pénètrent peu, quelques centimètres dans l'air, arrêtées par une feuille de papier, mais très ionisantes, si elles sont ingérées, avec un risque de cancer, radon, dans les maisons. Les <b>particules bêta</b> sont des électrons, qui pénètrent plus, quelques mètres dans l'air, arrêtées par une plaque d'aluminium, utilisées en scintigraphie, iode 131, pour la thyroïde.</p>
+
+<h2>2. RADIOACTIVITÉ ET DEMI-VIE</h2>
+<p>La <b>radioactivité</b> est la désintégration spontanée d'un noyau instable, qui émet un rayonnement, et qui devient stable, ou moins instable. L'<b>activité</b> est le nombre de désintégrations par seconde, en becquerels, Bq, avec 1 Bq égale 1 désintégration par seconde, et 1 curie, Ci, égale 37 milliards de Bq, ancienne unité.</p>
+<p>La <b>demi-vie, ou période</b>, est le temps pour que l'activité diminue de moitié, avec une décroissance exponentielle, qui suit la loi, N égale N0 fois exponentielle de moins lambda fois t, avec lambda, la constante de désintégration, qui est égale à 0,693 divisé par la demi-vie. Après 1 demi-vie, il reste 50 pour cent, après 2, 25 pour cent, après 3, 12,5 pour cent, après 10, moins de 0,1 pour cent, on considère que le produit a disparu.</p>
+<p>Exemples : iode 131, demi-vie 8 jours, utilisé pour la thyroïde, technétium 99m, demi-vie 6 heures, utilisé pour la scintigraphie, car il disparaît vite, avec une irradiation faible, carbone 14, demi-vie 5730 ans, utilisé pour la datation, uranium 238, demi-vie 4,5 milliards d'années.</p>
+<p>La <b>dose</b> est l'énergie déposée par unité de masse, en grays, Gy, avec 1 Gy égale 1 joule par kilo, et la <b>dose équivalente</b>, en sieverts, Sv, qui tient compte du type de rayonnement, avec un facteur de pondération, 1 pour les X et gamma, 20 pour les alpha, qui sont plus dangereux. La dose naturelle, par an, est de 2 à 3 millisieverts, par le sol, le ciel, les aliments, et la dose d'une radiographie du thorax est de 0,02 millisievert, d'un scanner abdominal, de 8 millisieverts, soit 400 radiographies du thorax, d'où la justification, ne faire un scanner que si c'est nécessaire.</p>
+
+<h2>3. EFFETS SUR LA CELLULE ET L'ADN</h2>
+<p>Les rayonnements ionisants agissent par 2 effets : <b>effet direct</b>, ils cassent l'ADN, avec des cassures simple brin, qui se réparent, et double brin, qui se réparent mal, avec des mutations, des translocations, et <b>effet indirect</b>, ils ionisent l'eau, qui forme des radicaux libres, qui attaquent l'ADN, les protéines, les membranes, avec un effet qui est majoritaire, 70 pour cent, et qui est aggravé par l'oxygène, qui fixe les lésions, d'où la radiosensibilité des tissus oxygénés.</p>
+<p>Les tissus les plus sensibles sont ceux qui se divisent vite, moelle osseuse, intestin, gonades, peau, cristallin, avec des effets <b>déterministes</b>, qui dépendent de la dose, avec un seuil, et une gravité qui augmente avec la dose, brûlure, cataracte, stérilité, et des effets <b>stochastiques</b>, qui n'ont pas de seuil, avec une probabilité qui augmente avec la dose, mais une gravité indépendante, cancer, leucémie, malformation, avec un risque qui persiste des années.</p>
+<p>Les cellules les plus résistantes sont les neurones, les muscles, qui ne se divisent plus, avec une radiosensibilité qui suit la loi de Bergonié et Tribondeau, plus une cellule se divise, moins elle est différenciée, plus elle est radiosensible.</p>
+
+<h2>4. RADIOPROTECTION</h2>
+<p>La radioprotection repose sur 3 principes : <b>justification</b>, ne faire un examen irradiant que si le bénéfice est supérieur au risque, avec une alternative non irradiante, échographie, IRM, si possible, surtout chez l'enfant et la femme enceinte, <b>optimisation</b>, ALARA, As Low As Reasonably Achievable, avec la dose la plus faible possible, qui donne une image de qualité, avec des protocoles adaptés, et <b>limitation</b>, ne pas dépasser les doses réglementaires, pour les professionnels, 20 millisieverts par an, en moyenne, avec un dosimètre, qui mesure la dose reçue.</p>
+<p>Les moyens : distance, la dose diminue avec le carré de la distance, si on double la distance, la dose est divisée par 4, temps, diminuer le temps d'exposition, et écrans, tablier de plomb, qui arrête les rayons X, cache thyroïde, pour la thyroïde, et cache gonades, pour les gonades, avec une protection de la femme enceinte, avec un tablier, et une information, sur le risque, qui est faible, si la dose est faible, mais qui doit être évité, surtout au 1er trimestre, avec une échographie préférée.</p>
+
+<h2>5. IMAGERIE - RADIO, SCANNER, IRM, ÉCHO</h2>
+<p><b>Radiographie :</b> Rayons X, qui traversent, avec une image en 2D, en noir et blanc, avec 4 densités, air noir, graisse gris foncé, eau gris clair, os blanc, avec une indication, fracture, pneumonie, occlusion, et une limite, superposition, qui cache les lésions, avec 2 incidences, face et profil, pour voir en 3D.</p>
+<p><b>Scanner, tomodensitométrie, TDM :</b> Rayons X, qui tournent autour du patient, avec une reconstruction en coupes, en 3D, avec des unités Hounsfield, UH, qui mesurent la densité, air moins 1000, eau 0, sang 40, os plus 1000, avec une injection de produit de contraste iodé, qui opacifie les vaisseaux et les tumeurs, avec un risque d'allergie, et d'insuffisance rénale, avec une indication, traumatisme, hémorragie, cancer, et une irradiation élevée, à justifier.</p>
+<p><b>IRM, imagerie par résonance magnétique :</b> Non irradiante, avec un champ magnétique, qui aligne les protons de l'eau, et des ondes radio, qui les font basculer, avec une image qui dépend de la teneur en eau, avec une excellente résolution pour les tissus mous, cerveau, moelle, muscles, articulations, avec des séquences, T1, T2, qui montrent différemment les lésions, et des contre-indications, pacemaker, corps étrangers métalliques, claustrophobie, avec un bruit fort, et une durée longue, 20 à 40 minutes.</p>
+<p><b>Échographie :</b> Non irradiante, avec des ultrasons, qui sont émis par une sonde, qui rebondissent sur les organes, et qui reviennent, avec une image en temps réel, qui montre les organes, les vaisseaux, avec le Doppler, qui montre le sens et la vitesse du sang, avec une indication, grossesse, vésicule, coeur, avec une limite, l'air et l'os bloquent les ultrasons, on ne voit pas le poumon, ni le cerveau, à travers le crâne, sauf chez le nouveau-né, avec la fontanelle.</p>
+<p><b>Scintigraphie :</b> Médecine nucléaire, avec un produit radioactif, qui se fixe sur un organe, et qui émet des rayons gamma, qui sont détectés par une gamma-caméra, avec une image fonctionnelle, qui montre si l'organe fonctionne, et non seulement s'il est beau, avec une indication, thyroïde, os, poumon, coeur, avec une irradiation faible, car la demi-vie est courte.</p>
+<p><b>TEP, tomographie par émission de positons :</b> Avec du glucose radioactif, FDG, qui se fixe sur les cellules qui consomment du glucose, cancers, infections, avec une image qui montre l'activité métabolique, couplée au scanner, TEP-TDM, pour localiser, avec une indication, bilan d'extension d'un cancer, avec un coût élevé.</p>
+
+<h2>6. EXAMENS</h2>
+<p><b>Dosimètre :</b> Pour les professionnels exposés, avec une lecture mensuelle.</p>
+<p><b>Test de grossesse :</b> Avant tout examen irradiant, chez la femme en âge de procréer, avec une information.</p>
+<p><b>Créatininémie :</b> Avant une injection de produit de contraste iodé, pour vérifier la fonction rénale.</p>
+<p><b>Allergie :</b> Interroger sur les allergies, avant une injection de produit de contraste.</p>
+
+<h2>7. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une femme de 45 ans a une hyperthyroïdie, avec une perte de poids, une tachycardie, des tremblements, et une thyroïde qui grossit, avec un nodule chaud, à la scintigraphie, qui fixe beaucoup l'iode. Elle a déjà eu un traitement par antithyroïdiens, qui n'a pas marché, et elle ne veut pas de chirurgie. Le médecin propose un traitement par iode 131.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Explique le principe de la scintigraphie thyroïdienne.</p>
+<p>Q2 : Explique le traitement par iode 131.</p>
+<p>Q3 : Quelles sont les précautions et la radioprotection ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Scintigraphie thyroïdienne, avec du technétium 99m, ou de l'iode 123, qui se fixent sur la thyroïde, comme l'iode, et qui émettent des rayons gamma, qui sont détectés.</b> Un nodule chaud fixe plus que le reste, il est hyperfonctionnel, il fabrique trop d'hormones, avec un risque de cancer faible, un nodule froid fixe moins, il ne fonctionne pas, avec un risque de cancer plus élevé, et une thyroïde qui fixe partout, c'est une maladie de Basedow, avec des anticorps qui stimulent la thyroïde. La scintigraphie est fonctionnelle, elle montre si la thyroïde fonctionne, alors que l'échographie est morphologique, elle montre si la thyroïde est grosse, avec des nodules, avec une complémentarité.</p>
+<p><b>R2 : Iode 131, avec une demi-vie de 8 jours, qui émet des rayons bêta, qui détruisent les cellules thyroïdiennes, sur quelques millimètres, sans toucher les autres organes, car la thyroïde est le seul organe qui capte l'iode.</b> Il est donné en gélule, à l'hôpital, en médecine nucléaire, avec une dose calculée, selon la taille de la thyroïde et la fixation, avec une destruction progressive, en 2 à 3 mois, avec une hypothyroïdie, dans 50 pour cent des cas, qui est traitée par lévothyroxine, à vie, avec un suivi, TSH, T4, tous les 3 mois. Il est contre-indiqué pendant la grossesse et l'allaitement, car il passe dans le placenta et le lait, avec un risque pour le foetus et le nourrisson, et il est déconseillé chez l'enfant, avec une chirurgie préférée.</p>
+<p><b>R3 : Radioprotection, avec un isolement, de 2 à 3 jours, dans une chambre plombée, avec une évacuation des urines, qui contiennent l'iode, avec des toilettes spéciales, et une information, pour ne pas contaminer l'entourage, avec une distance, de 1 mètre, pendant 1 semaine, éviter les contacts prolongés, avec les enfants et les femmes enceintes, pendant 2 semaines, et ne pas partager les toilettes, les serviettes, pendant quelques jours.</b> Le patient doit boire beaucoup, pour éliminer l'iode, et uriner souvent, avec une surveillance, de la thyroïde, de la salive, avec une sécheresse de la bouche, par irradiation des glandes salivaires, qui captent aussi l'iode, et une surveillance, de la fonction thyroïdienne, avec un risque de thyroïdite, au début, avec des douleurs, de la fièvre, traitée par des anti-inflammatoires. Le traitement est efficace, avec une guérison, dans 80 pour cent des cas, avec une 2ème dose, si besoin, et un coût faible, par rapport à la chirurgie.</p>
+
+<h2>8. POINTS CLÉS À RETENIR</h2>
+<p>✅ Rayonnements ionisants X, gamma, alpha, bêta, qui cassent l'ADN, non ionisants lumière, ultrasons, ondes radio. Radioactivité, activité en Bq, demi-vie, temps pour diviser par 2, après 10 demi-vies, disparu.</p>
+<p>✅ Dose en Gy, dose équivalente en Sv, facteur 1 pour X et gamma, 20 pour alpha. Dose naturelle 2 à 3 millisieverts par an, radio thorax 0,02, scanner abdominal 8 millisieverts.</p>
+<p>✅ Effets déterministes, avec seuil, brûlure, cataracte, stérilité, stochastiques, sans seuil, cancer, leucémie, malformation. Loi de Bergonié, plus une cellule se divise, plus elle est radiosensible.</p>
+<p>✅ Radioprotection, justification, optimisation ALARA, limitation, distance, temps, écrans, tablier de plomb, dosimètre, 20 millisieverts par an.</p>
+<p>✅ Radio air noir, graisse gris foncé, eau gris clair, os blanc, 2 incidences. Scanner coupes, UH, air moins 1000, eau 0, os plus 1000, contraste iodé. IRM non irradiante, tissus mous, contre-indication pacemaker. Écho non irradiante, temps réel, Doppler, air et os bloquent. Scintigraphie fonctionnelle, TEP glucose, cancer.</p>
+<p>✅ Iode 131, demi-vie 8 jours, bêta, thyroïde, nodule chaud hyperfonctionnel, nodule froid risque de cancer, isolement, grossesse contre-indication.</p>
+
+<h2>9. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La demi-vie du technétium 99m est : A) 8 jours B) 6 heures C) 5730 ans. Réponse : B</p>
+<p><b>Q2 :</b> Le rayonnement le plus pénétrant est : A) Alpha B) Bêta C) Gamma. Réponse : C</p>
+<p><b>Q3 :</b> La dose d'un scanner abdominal est d'environ : A) 0,02 millisievert B) 8 millisieverts C) 20 millisieverts. Réponse : B</p>
+<p><b>Q4 :</b> L'IRM est : A) Irradiante B) Non irradiante, avec un champ magnétique C) Avec des rayons X. Réponse : B</p>
+<p><b>Q5 :</b> Un nodule chaud à la scintigraphie est : A) Hyperfonctionnel, faible risque de cancer B) Non fonctionnel, haut risque de cancer C) Normal. Réponse : A</p>
+</div>
 </div>
 
 
