@@ -6174,6 +6174,91 @@ return (
 <p><b>Q4 :</b> Un père malade, lié à l'X, transmet à : A) Tous ses fils B) Toutes ses filles C) Aucun enfant. Réponse : B</p>
 <p><b>Q5 :</b> La phénylcétonurie se dépiste par : A) Le test de Guthrie, à J3 B) L'échographie C) Le scanner. Réponse : A</p>
 </div>
+{/* ============ GÉNÉTIQUE MODULE 2 : CHROMOSOMES CANCERS ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧬 GÉNÉTIQUE - MODULE 2 : ANOMALIES CHROMOSOMIQUES ET GÉNÉTIQUE DES CANCERS</h1>
+<p style={{ textAlign: "center" }}>Module : Génétique | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire le caryotype normal et les anomalies de nombre</p>
+<p>2. Expliquer les trisomies 21, 18, 13, et les anomalies des chromosomes sexuels</p>
+<p>3. Décrire les anomalies de structure : délétion, duplication, translocation</p>
+<p>4. Expliquer la génétique des cancers : oncogènes, suppresseurs, réparation</p>
+<p>5. Décrire les cancers héréditaires : BRCA, Lynch, polypose</p>
+<p>6. Répondre à un cas clinique de cancer du sein héréditaire</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un chromosome en plus, un morceau en moins, un échange entre 2 chromosomes, et tu as une trisomie, un retard mental, ou un cancer. La génétique des chromosomes, c'est la cytogénétique, et la génétique des cancers, c'est l'oncogénétique, qui permet de dépister, de prévenir, et de traiter, avec une médecine personnalisée.</p>
+<p>Ce module te donne les 3 trisomies, les 3 anomalies des chromosomes sexuels, et les 3 cancers héréditaires, qui tombent à chaque examen.</p>
+
+<h2>1. CARYOTYPE NORMAL</h2>
+<p>Le caryotype est la photo des chromosomes, en métaphase, avec 46 chromosomes, 23 paires, 22 paires d'autosomes, numérotés de 1 à 22, du plus grand au plus petit, et 1 paire de chromosomes sexuels, XX chez la femme, XY chez l'homme. La formule est, 46,XX, pour une femme normale, et 46,XY, pour un homme normal.</p>
+<p>Les chromosomes ont un centromère, qui les divise en 2 bras, p, petit, et q, grand, avec des bandes, qui permettent de les identifier, avec une résolution, de 5 à 10 mégabases, pour le caryotype standard, et de 100 kilobases, pour la CGH-array, qui détecte les microdélétions et les microduplications, avec une résolution plus fine.</p>
+<p>Le caryotype se fait sur des lymphocytes, du sang, ou sur des cellules foetales, par amniocentèse ou biopsie du trophoblaste, avec une culture, de 3 à 7 jours, et une coloration, en bandes G, qui donne des bandes claires et sombres, avec un résultat, en 1 à 2 semaines.</p>
+
+<h2>2. ANOMALIES DE NOMBRE - TRISOMIES</h2>
+<p>Une anomalie de nombre est due à une non-disjonction, en méiose, déjà vue, avec un chromosome en plus, trisomie, ou en moins, monosomie, avec une formule, 47,XX,plus 21, pour une trisomie 21, chez une fille.</p>
+<p><b>Trisomie 21, syndrome de Down :</b> La plus fréquente, 1 sur 700 naissances, avec une dysmorphie, déjà vue, un retard mental, une cardiopathie, dans 50 pour cent des cas, une hypothyroïdie, une leucémie, et une espérance de vie, de 60 ans, avec un dépistage, par la clarté nucale, les marqueurs, le DPNI, et un diagnostic, par amniocentèse, avec un accompagnement, sans jugement.</p>
+<p><b>Trisomie 18, syndrome d'Edwards :</b> 1 sur 3000, avec un retard de croissance, une microcéphalie, une micrognathie, petit menton, des mains serrées, avec l'index qui chevauche les autres doigts, des pieds bots, une cardiopathie, dans 90 pour cent des cas, avec un pronostic très sombre, 90 pour cent de décès, dans la 1ère année, avec des soins palliatifs, et un accompagnement, des parents, qui doivent décider, entre des soins intensifs, et des soins de confort.</p>
+<p><b>Trisomie 13, syndrome de Patau :</b> 1 sur 5000, avec une holoprosencéphalie, le cerveau ne se divise pas, une fente labio-palatine, une polydactylie, une cardiopathie, avec un pronostic très sombre, 80 pour cent de décès, dans le 1er mois, avec des soins palliatifs.</p>
+<p>Les trisomies 21, 18, 13, sont les seules trisomies autosomiques viables, car les autres, trisomie 16, par exemple, donnent une fausse couche, avec 50 pour cent des fausses couches, qui sont dues à une anomalie chromosomique, le plus souvent une trisomie, qui est incompatible avec la vie.</p>
+
+<h2>3. ANOMALIES DES CHROMOSOMES SEXUELS</h2>
+<p><b>Syndrome de Turner, 45,X :</b> 1 fille sur 2500, avec un seul X, par perte d'un X, avec une petite taille, un cou palmé, avec un ptérygium, des oreilles basses, une aménorrhée primaire, par dysgénésie gonadique, avec des ovaires en bandelettes, qui ne fabriquent pas d'oestrogènes, une stérilité, et des malformations, coarctation de l'aorte, avec une hypertension, et un rein en fer à cheval, avec un traitement, par hormone de croissance, pour la taille, et par oestrogènes, pour la puberté, avec un suivi, cardiologie, néphrologie, et une prise en charge, de la fertilité, avec un don d'ovocytes, si la patiente veut un enfant.</p>
+<p><b>Syndrome de Klinefelter, 47,XXY :</b> 1 garçon sur 1000, avec un X en plus, avec une grande taille, une gynécomastie, des testicules petits, une azoospermie, pas de spermatozoïdes, une stérilité, et un retard mental, léger, avec un traitement, par testostérone, à la puberté, pour la virilisation, et une prise en charge, de la fertilité, avec une extraction de spermatozoïdes, TESE, si possible, et un suivi, avec un risque de cancer du sein, de diabète, et d'ostéoporose.</p>
+<p><b>Syndrome du triple X, 47,XXX, et du XYY, 47,XYY :</b> Souvent asymptomatiques, avec une grande taille, et un retard mental, léger, avec un diagnostic, le plus souvent, fortuit, par un caryotype, pour une infertilité, ou un retard, avec un conseil génétique, pour rassurer, car le pronostic est bon, avec une vie normale.</p>
+
+<h2>4. ANOMALIES DE STRUCTURE</h2>
+<p><b>Délétion :</b> Perte d'un fragment, avec une formule, 46,XX,del,5p, pour une délétion du bras court du chromosome 5, qui donne le <b>syndrome du cri du chat</b>, avec un cri aigu, comme un chat, à la naissance, une microcéphalie, un retard mental, et une dysmorphie, avec un diagnostic, par caryotype, ou CGH-array, et une prise en charge, par rééducation, avec un suivi, sans traitement curatif.</p>
+<p><b>Duplication :</b> Gain d'un fragment, avec une trisomie partielle, qui donne des malformations, selon le fragment, avec un diagnostic, par CGH-array.</p>
+<p><b>Translocation :</b> Échange de fragments, entre 2 chromosomes, avec 2 types, <b>réciproque</b>, échange entre 2 chromosomes, avec un porteur, équilibré, qui est sain, car il n'a ni perte ni gain, mais qui a un risque de fausse couche, et de trisomie, chez ses enfants, car la ségrégation, en méiose, donne des gamètes déséquilibrés, et <b>robertsonienne</b>, fusion de 2 chromosomes acrocentriques, 13, 14, 15, 21, 22, qui ont un centromère en bout, avec un porteur, à 45 chromosomes, qui est sain, mais qui a un risque de trisomie 21, par translocation, chez ses enfants, avec un risque de 10 à 15 pour cent, si la mère est porteuse, et de 3 pour cent, si le père est porteur, avec un caryotype parental, systématique, en cas de trisomie 21, pour chercher une translocation.</p>
+<p><b>Inversion :</b> Retournement d'un fragment, avec un porteur, équilibré, qui est sain, mais qui a un risque de fausse couche, et de malformation, chez ses enfants, par crossing-over, anormal, en méiose.</p>
+
+<h2>5. GÉNÉTIQUE DES CANCERS</h2>
+<p>Le cancer est une maladie génétique, somatique, avec des mutations, dans les cellules, qui ne sont pas transmises, sauf si elles sont germinales, avec 5 à 10 mutations, qui s'accumulent, avec le temps, et qui donnent 6 caractéristiques, prolifération sans frein, insensibilité aux signaux d'arrêt, résistance à l'apoptose, angiogenèse, invasion, et métastase, avec une immortalité, par la télomérase, déjà vue.</p>
+<p><b>Oncogènes :</b> Gènes qui stimulent la division, RAS, MYC, HER2, EGFR, BCR-ABL, qui deviennent actifs, par mutation, amplification, ou translocation, avec un effet dominant, 1 seul allèle muté, suffit, comme un accélérateur bloqué. Les traitements ciblés bloquent les oncogènes, imatinib, pour BCR-ABL, trastuzumab, pour HER2, cetuximab, pour EGFR, avec une efficacité, si la tumeur a la mutation, d'où le séquençage, de la tumeur, pour choisir le traitement, médecine personnalisée.</p>
+<p><b>Gènes suppresseurs de tumeur :</b> Gènes qui freinent la division, p53, Rb, BRCA1, BRCA2, APC, qui deviennent inactifs, par mutation, avec un effet récessif, il faut que les 2 allèles soient mutés, selon l'hypothèse des 2 hits, de Knudson, avec un 1er hit, germinal, dans les cancers héréditaires, ou somatique, dans les cancers sporadiques, et un 2ème hit, somatique, qui inactive le 2ème allèle, avec une tumeur, qui apparaît, plus tôt, dans les cancers héréditaires, car le 1er hit est déjà là, à la naissance.</p>
+<p><b>Gènes de réparation :</b> Gènes qui réparent l'ADN, MLH1, MSH2, dans le syndrome de Lynch, BRCA1 et BRCA2, dans le cancer du sein, qui réparent les cassures double brin, avec un déficit, qui donne une instabilité génomique, avec des mutations, qui s'accumulent, et un cancer, avec un traitement, par inhibiteurs de PARP, olaparib, qui bloquent une autre voie de réparation, avec une létalité synthétique, qui tue les cellules cancéreuses, qui n'ont plus aucune réparation, mais qui épargne les cellules normales, qui ont une réparation, déjà vu en pharmacologie.</p>
+
+<h2>6. CANCERS HÉRÉDITAIRES</h2>
+<p><b>Cancer du sein et de l'ovaire, BRCA1 et BRCA2 :</b> Autosomique dominant, avec une pénétrance incomplète, avec un risque de cancer du sein, de 70 pour cent, à 70 ans, si BRCA1 muté, contre 12 pour cent, dans la population générale, et un risque de cancer de l'ovaire, de 40 pour cent, si BRCA1, et de 20 pour cent, si BRCA2, avec un risque de cancer de la prostate, et du pancréas, chez les hommes, avec un dépistage, par IRM mammaire, dès 30 ans, et une chirurgie préventive, mastectomie, et annexectomie, à 40 ans, après les grossesses, avec un conseil génétique, et un soutien psychologique, car le test pose des questions, pour la famille, avec un risque de 50 pour cent, pour les frères et soeurs, et les enfants.</p>
+<p><b>Syndrome de Lynch, HNPCC :</b> Autosomique dominant, avec une mutation, des gènes de réparation, MLH1, MSH2, MSH6, PMS2, qui donne un cancer colorectal, avant 50 ans, avec un risque de 70 pour cent, et un cancer de l'endomètre, de l'ovaire, de l'estomac, avec un dépistage, par coloscopie, tous les 1 à 2 ans, dès 25 ans, et une chirurgie, si un polype, ou un cancer, avec un conseil génétique, et un test, sur la tumeur, avec une instabilité des microsatellites, MSI, qui oriente vers Lynch.</p>
+<p><b>Polypose adénomateuse familiale, PAF :</b> Autosomique dominant, avec une mutation, du gène APC, qui donne des centaines de polypes, dans le côlon, dès l'adolescence, avec un cancer colorectal, à 40 ans, dans 100 pour cent des cas, si on ne traite pas, avec une colectomie, préventive, à 20 ans, avec une surveillance, de l'estomac, du duodénum, de la thyroïde, et un conseil génétique, pour la famille.</p>
+
+<h2>7. EXAMENS</h2>
+<p><b>Caryotype :</b> Pour les trisomies, les translocations, avec une résolution de 5 à 10 mégabases.</p>
+<p><b>CGH-array :</b> Pour les microdélétions et les microduplications, avec une résolution de 100 kilobases, en 1ère intention, pour un retard mental, une dysmorphie.</p>
+<p><b>Séquençage NGS :</b> Pour les mutations, BRCA, Lynch, avec un panel, ou un exome.</p>
+<p><b>Test MSI :</b> Pour le syndrome de Lynch, sur la tumeur, avec une instabilité des microsatellites.</p>
+<p><b>Conseil génétique :</b> Avant tout test, avec un consentement, une information, sur les bénéfices, les risques, et les implications, pour la famille, avec un soutien, psychologique.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une femme de 32 ans a un cancer du sein, triple négatif, à 32 ans, avec une mère qui a eu un cancer du sein, à 38 ans, et une grand-mère maternelle, qui a eu un cancer de l'ovaire, à 50 ans. Elle a une fille de 5 ans, et elle demande si c'est héréditaire, et ce qu'il faut faire pour sa fille.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic génétique le plus probable ?</p>
+<p>Q2 : Quels sont les examens proposés ?</p>
+<p>Q3 : Quelle est la prise en charge, et le conseil pour la famille ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Cancer du sein héréditaire, avec une mutation BRCA1, probable, car le cancer est triple négatif, avant 35 ans, avec 3 cas, dans la famille, sur 2 générations, du côté maternel, avec un cancer du sein, et un cancer de l'ovaire, qui sont les 2 cancers, de BRCA1.</b> La transmission est autosomique dominante, avec une pénétrance incomplète, avec un risque de 50 pour cent, pour les frères et soeurs, et les enfants, de porter la mutation, et un risque de cancer, qui est élevé, mais qui n'est pas de 100 pour cent, car la pénétrance est incomplète, avec des porteuses, qui ne seront jamais malades, et des facteurs, hormonaux, environnementaux, qui modulent le risque.</p>
+<p><b>R2 : Conseil génétique, avec un oncogénéticien, avec un arbre généalogique, une information, sur le test, et un consentement, puis un test, par séquençage, de BRCA1 et BRCA2, sur le sang, avec un résultat, en 1 à 2 mois, avec un accompagnement, psychologique, car le résultat peut être anxiogène, avec un test, qui peut être positif, avec une mutation, négatif, sans mutation, ou avec un variant, de signification inconnue, VUS, qui ne permet pas de conclure, avec un suivi, et une réévaluation, avec le temps.</b> Si le test est positif, on propose un test, ciblé, aux apparentés, mère, frères et soeurs, et à la fille, quand elle sera majeure, à 18 ans, car on ne teste pas les mineurs, pour un cancer de l'adulte, avec un principe, d'autonomie, et de non-malfaisance, sauf si le test change la prise en charge, pendant l'enfance, ce qui n'est pas le cas, pour BRCA.</p>
+<p><b>R3 : Prise en charge du cancer, par chirurgie, chimiothérapie, radiothérapie, avec un traitement, par inhibiteurs de PARP, olaparib, si BRCA muté, qui améliore le pronostic, avec un suivi, oncologique, et une surveillance, de l'autre sein, et des ovaires, avec une IRM mammaire, tous les ans, et une annexectomie, à 40 ans, après les grossesses, pour prévenir le cancer de l'ovaire, qui est difficile à dépister, avec un risque, de ménopause précoce, et d'ostéoporose, à prévenir, par un traitement hormonal, si possible.</b> Pour la famille, un test, ciblé, pour les apparentés, avec un dépistage, par IRM, dès 30 ans, ou 5 ans, avant l'âge du plus jeune cas, dans la famille, et une chirurgie préventive, mastectomie, et annexectomie, à discuter, avec un soutien, psychologique, et une information, pour la fille, quand elle sera majeure, avec un accompagnement, pour qu'elle décide, en toute connaissance, sans pression, avec un risque, qui est de 50 pour cent, de porter la mutation, si sa mère est porteuse, et un risque, qui est nul, si sa mère n'est pas porteuse, car la mutation vient de la mère, et non du père, dans ce cas, avec un conseil, qui doit être adapté, à chaque famille, avec une empathie, et une écoute.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Caryotype 46,XX, 46,XY, 22 paires d'autosomes, 1 paire de sexuels, bras p petit, q grand, bandes G, CGH-array 100 kilobases, pour les microdélétions.</p>
+<p>✅ Trisomie 21, 1 sur 700, cardiopathie 50 pour cent, trisomie 18, mains serrées, 90 pour cent de décès à 1 an, trisomie 13, holoprosencéphalie, 80 pour cent de décès à 1 mois. Seules trisomies autosomiques viables.</p>
+<p>✅ Turner 45,X, petite taille, cou palmé, aménorrhée, coarctation, Klinefelter 47,XXY, grande taille, gynécomastie, testicules petits, azoospermie, testostérone.</p>
+<p>✅ Délétion cri du chat, 5p, translocation réciproque et robertsonienne, porteur équilibré sain, mais risque de fausse couche et de trisomie, caryotype parental, si trisomie 21.</p>
+<p>✅ Cancer, 5 à 10 mutations, oncogènes dominant, accélérateur, suppresseurs récessif, 2 hits, Knudson, réparation, BRCA, Lynch, PARP, létalité synthétique.</p>
+<p>✅ BRCA1 et 2, sein 70 pour cent, ovaire 40 pour cent, IRM dès 30 ans, annexectomie à 40 ans, Lynch, côlon 70 pour cent, coloscopie tous les 1 à 2 ans, dès 25 ans, PAF, APC, centaines de polypes, colectomie à 20 ans.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le syndrome de Turner est : A) 47,XXY B) 45,X C) 47,XXX. Réponse : B</p>
+<p><b>Q2 :</b> La trisomie la plus fréquente est : A) 13 B) 18 C) 21. Réponse : C</p>
+<p><b>Q3 :</b> Un porteur de translocation équilibrée est : A) Malade B) Sain, mais à risque de fausse couche C) Stérile. Réponse : B</p>
+<p><b>Q4 :</b> BRCA1 donne un risque de cancer du sein de : A) 12 pour cent B) 40 pour cent C) 70 pour cent. Réponse : C</p>
+<p><b>Q5 :</b> Le syndrome de Lynch est dû à une mutation des gènes de : A) Réparation de l'ADN B) Oncogènes C) Suppresseurs. Réponse : A</p>
+</div>
 </div>
 
 
