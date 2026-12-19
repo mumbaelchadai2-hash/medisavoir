@@ -5287,6 +5287,91 @@ return (
 <p><b>Q4 :</b> Le syndrome néphrotique associe : A) Protéinurie, hypoalbuminémie, oedèmes B) Hématurie, hypertension C) Anurie, fièvre. Réponse : A</p>
 <p><b>Q5 :</b> L'urothélium est dans : A) La trachée B) La vessie et l'uretère C) L'intestin. Réponse : B</p>
 </div>
+{/* ============ HISTOLOGIE MODULE 7 : ENDOCRINE PEAU ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧴 HISTOLOGIE - MODULE 7 : ENDOCRINE, REPRODUCTEUR, PEAU ET LYMPHOIDE</h1>
+<p style={{ textAlign: "center" }}>Module : Histologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire les glandes endocrines : thyroïde, surrénale, hypophyse, pancréas</p>
+<p>2. Décrire l'appareil reproducteur masculin et féminin</p>
+<p>3. Décrire la peau : épiderme, derme, annexes</p>
+<p>4. Décrire le système lymphoïde : ganglion, rate, thymus, MALT</p>
+<p>5. Reconnaître les lésions : goitre, mélanome, lymphome</p>
+<p>6. Répondre à un cas clinique de cancer du sein et de mélanome</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Ce dernier module d'histologie te donne les organes qui restent : les glandes qui fabriquent les hormones, les organes qui fabriquent les gamètes, la peau qui nous protège, et le système immunitaire qui nous défend. C'est la base de l'endocrinologie, de la gynécologie, de la dermatologie, et de l'hématologie.</p>
+<p>Après ce module, tu auras fait tout le programme d'histologie de 1ère année, avec 7 modules, et tu pourras reconnaître n'importe quelle lame d'examen.</p>
+
+<h2>1. GLANDES ENDOCRINES</h2>
+<p>Les glandes endocrines n'ont pas de canal, elles déversent leurs hormones directement dans le sang, elles sont très vascularisées, avec des capillaires fenêtrés, et leurs cellules sont organisées en cordons, en îlots, ou en follicules, autour des vaisseaux.</p>
+<p><b>Hypophyse :</b> Petite glande, à la base du cerveau, avec 2 parties, antéhypophyse, adénohypophyse, épithéliale, qui fabrique 6 hormones, GH, prolactine, TSH, ACTH, FSH, LH, avec des cellules acidophiles, GH et prolactine, basophiles, TSH, ACTH, FSH, LH, et chromophobes, et posthypophyse, neurohypophyse, nerveuse, qui stocke et libère l'ADH et l'ocytocine, fabriquées dans l'hypothalamus. Dans l'adénome hypophysaire, tumeur bénigne, la glande grossit, elle comprime le chiasma optique, troubles visuels, et elle sécrète trop d'une hormone, acromégalie pour la GH, maladie de Cushing pour l'ACTH, hyperprolactinémie pour la prolactine.</p>
+<p><b>Thyroïde :</b> Glande en papillon, dans le cou, avec des follicules, sphères, avec une paroi de cellules folliculaires, qui fabriquent la thyroglobuline, et un centre, colloïde, qui stocke la thyroglobuline iodée, pour fabriquer T3 et T4. Entre les follicules, des cellules C, parafolliculaires, qui fabriquent la calcitonine. Dans l'hypothyroïdie, les follicules sont petits, avec peu de colloïde, dans l'hyperthyroïdie, maladie de Basedow, ils sont hyperplasiques, avec des papilles, et dans le goitre, ils sont gros, avec beaucoup de colloïde. Dans le cancer papillaire de la thyroïde, le plus fréquent, les cellules ont des noyaux en verre dépoli, avec des incisures, et des psammomes, calcifications en couches d'oignon.</p>
+<p><b>Parathyroïdes :</b> 4 petites glandes, derrière la thyroïde, avec des cellules principales, qui fabriquent la parathormone, PTH, et des cellules oxyphiles, plus grosses, éosinophiles. Dans l'hyperparathyroïdie, adénome, la PTH est trop élevée, hypercalcémie, calculs rénaux, ostéoporose, fatigue.</p>
+<p><b>Surrénale :</b> 2 parties, cortex, 90 pour cent, et médullaire, 10 pour cent. <b>Cortex :</b> 3 zones, glomérulée, en amas, qui fabrique l'aldostérone, minéralocorticoïde, fasciculée, en cordons, cellules avec beaucoup de lipides, spongiocytes, qui fabriquent le cortisol, glucocorticoïde, et réticulée, en réseau, qui fabrique les androgènes. <b>Médullaire :</b> Cellules chromaffines, qui fabriquent l'adrénaline et la noradrénaline, avec des grains, qui se colorent en brun avec le chrome, réaction chromaffine. Dans la maladie d'Addison, insuffisance surrénalienne, le cortex est détruit, par auto-immunité, hypotension, hyperpigmentation, par excès d'ACTH, qui stimule la mélanine. Dans le phéochromocytome, tumeur de la médullaire, l'adrénaline est sécrétée en excès, crises d'hypertension, palpitations, sueurs, maux de tête.</p>
+<p><b>Pancréas endocrine :</b> Îlots de Langerhans, déjà vu, bêta insuline au centre, alpha glucagon en périphérie, delta somatostatine, PP polypeptide pancréatique.</p>
+
+<h2>2. APPAREIL REPRODUCTEUR MASCULIN</h2>
+<p><b>Testicule :</b> Avec des lobules, des tubes séminifères, où se fait la spermatogenèse, avec des cellules germinales, qui se divisent, spermatogonies, spermatocytes, spermatides, spermatozoïdes, et des cellules de Sertoli, qui nourrissent, soutiennent, et forment la barrière hémato-testiculaire, qui protège les spermatozoïdes du système immunitaire. Entre les tubes, du tissu conjonctif, avec des cellules de Leydig, qui fabriquent la testostérone, sous l'action de la LH, avec un REL très développé. Dans la cryptorchidie, testicule non descendu, la spermatogenèse est bloquée par la température, infertilité, et risque de cancer, séminome, d'où la descente chirurgicale avant 2 ans.</p>
+<p><b>Voies génitales :</b> Épididyme, où les spermatozoïdes mûrissent, avec un épithélium cylindrique pseudostratifié, avec des stéréocils, canal déférent, avec une musculeuse épaisse, pour propulser, vésicules séminales, prostate, qui fabriquent le liquide séminal, avec des glandes tubulo-alvéolaires, et un stroma fibromusculaire, qui grossit avec l'âge, hyperplasie bénigne de la prostate, et qui peut devenir cancéreuse, adénocarcinome, avec un PSA élevé.</p>
+<p><b>Pénis :</b> 2 corps caverneux, et un corps spongieux, avec des espaces vasculaires, qui se remplissent de sang pour l'érection, sous contrôle parasympathique, avec du monoxyde d'azote, NO, déjà vu en biochimie, cible du sildénafil, Viagra, qui bloque la phosphodiestérase 5, et prolonge l'érection.</p>
+
+<h2>3. APPAREIL REPRODUCTEUR FÉMININ</h2>
+<p><b>Ovaire :</b> Avec un cortex, qui contient les follicules, et une médullaire, vasculaire. Les follicules évoluent : primordial, avec un ovocyte et une couche de cellules folliculaires plates, primaire, avec des cellules cubiques, secondaire, avec plusieurs couches et une zone pellucide, tertiaire, avec une cavité, antrum, rempli de liquide, et de Graaf, mature, qui ovule. Après l'ovulation, le follicule devient le corps jaune, qui fabrique la progestérone, pour préparer l'utérus, puis il dégénère en corps blanc, si pas de grossesse. Dans le syndrome des ovaires polykystiques, SOPK, il y a beaucoup de follicules bloqués, avec une hyperandrogénie, acné, hirsutisme, et une anovulation, infertilité.</p>
+<p><b>Trompe :</b> Avec un épithélium cylindrique cilié, qui transporte l'ovocyte vers l'utérus, et un épithélium sécrétoire, qui nourrit l'embryon. Dans la grossesse extra-utérine, l'embryon s'implante dans la trompe, rupture, hémorragie, urgence.</p>
+<p><b>Utérus :</b> 3 couches, endomètre, muqueuse, qui se renouvelle à chaque cycle, avec des glandes tubuleuses, qui sécrètent, et un stroma, myomètre, muscle lisse épais, qui se contracte à l'accouchement, et périmètre, séreuse. L'endomètre a 2 couches, fonctionnelle, qui desquame à chaque règle, et basale, qui régénère. Dans l'endométriose, l'endomètre est en dehors de l'utérus, ovaires, péritoine, douleurs, infertilité. Dans le cancer de l'endomètre, les glandes prolifèrent, avec des atypies, saignements après la ménopause.</p>
+<p><b>Col de l'utérus :</b> Avec une zone de jonction, entre l'épithélium cylindrique de l'endocol, et l'épithélium pavimenteux de l'exocol, zone de transformation, où naissent les dysplasies et les cancers, par le papillomavirus, HPV, d'où le frottis et la vaccination anti-HPV. <b>Vagin :</b> Épithélium pavimenteux stratifié non kératinisé, avec du glycogène, qui est fermenté par les lactobacilles, pH acide, qui protège.</p>
+<p><b>Sein :</b> Glande apocrine modifiée, avec des lobules, acini, qui fabriquent le lait, et des canaux galactophores, qui le transportent vers le mamelon, avec des cellules myoépithéliales, qui se contractent sous l'action de l'ocytocine, réflexe d'éjection. Dans le cancer du sein, le plus fréquent chez la femme, le carcinome canalaire, déjà vu, naît dans les canaux, avec des récepteurs hormonaux et HER2, qui guident le traitement. Le dépistage par mammographie, à partir de 50 ans, sauve des vies.</p>
+
+<h2>4. PEAU</h2>
+<p>La peau est le plus grand organe, 2 mètres carrés, avec 3 couches, épiderme, derme, hypoderme.</p>
+<p><b>Épiderme :</b> Épithélium pavimenteux stratifié kératinisé, avec 5 couches, de la profondeur vers la surface : basale, avec des cellules souches, qui se divisent, et des mélanocytes, qui fabriquent la mélanine, qui protège des UV, épineuse, avec des desmosomes, qui donnent un aspect en épines, granuleuse, avec des grains de kératohyaline, claire, dans la peau épaisse, paume, plante, et cornée, avec des cellules mortes, kératinisées, qui desquament, qui forment la barrière. La peau épaisse, paume, plante, a une couche cornée épaisse, et pas de poils, la peau fine, le reste, a une couche cornée fine, et des poils.</p>
+<p><b>Derme :</b> Tissu conjonctif, avec un derme papillaire, lâche, avec des papilles, qui nourrissent l'épiderme, et un derme réticulaire, dense, avec du collagène et des fibres élastiques, qui donnent la résistance et l'élasticité, avec des vaisseaux, des nerfs, des glandes sudoripares, eccrines, qui fabriquent la sueur, et apocrines, dans les aisselles, et sébacées, qui fabriquent le sébum, avec les poils.</p>
+<p><b>Hypoderme :</b> Tissu adipeux, qui isole, protège, stocke l'énergie.</p>
+<p><b>Annexes :</b> Poils, avec un follicule, une matrice, qui fabrique le poil, et une papille, avec des vaisseaux, ongles, avec une matrice, qui fabrique la kératine dure, glandes sudoripares, qui régulent la température, glandes sébacées, qui lubrifient.</p>
+<p>Les maladies de la peau : psoriasis, hyperprolifération de l'épiderme, avec des squames, eczéma, inflammation, avec des vésicules, mélanome, cancer des mélanocytes, le plus agressif, avec une tache asymétrique, bords irréguliers, couleur hétérogène, diamètre plus de 6 millimètres, évolution, règle ABCDE, à biopsier en urgence, car il métastase vite, carcinome basocellulaire, le plus fréquent, qui ne métastase presque jamais, et carcinome épidermoïde, lié au soleil, qui métastase.</p>
+
+<h2>5. SYSTÈME LYMPHOÏDE</h2>
+<p>Le système lymphoïde défend le corps, avec des organes primaires, où les lymphocytes naissent et mûrissent, moelle osseuse, pour les B, et thymus, pour les T, et des organes secondaires, où ils rencontrent les antigènes, ganglions, rate, MALT, tissu lymphoïde associé aux muqueuses, amygdales, plaques de Peyer, appendice.</p>
+<p><b>Ganglion lymphatique :</b> Petit organe, en haricot, avec une capsule, un cortex, avec des follicules lymphoïdes, B, avec un centre germinatif, clair, où les B se multiplient et mutent, et une paracorticale, T, et une médullaire, avec des cordons et des sinus, où la lymphe circule. Dans une infection, le ganglion grossit, adénopathie, avec des follicules hyperplasiques, dans un lymphome, cancer des lymphocytes, l'architecture est détruite, avec des cellules anormales, et dans une métastase, des cellules cancéreuses envahissent le ganglion.</p>
+<p><b>Rate :</b> Avec une pulpe blanche, lymphoïde, autour des artérioles, manchons, et une pulpe rouge, avec des sinusoïdes, qui filtre le sang, qui détruit les globules rouges usés, et qui stocke les plaquettes. Dans la drépanocytose, la rate grossit puis s'atrophie, par infarctus, et dans la mononucléose, elle grossit, avec un risque de rupture.</p>
+<p><b>Thymus :</b> Dans le thorax, devant le coeur, avec un cortex, dense en lymphocytes T immatures, et une médullaire, avec des corpuscules de Hassall, en couches d'oignon, qui éduquent les T à ne pas attaquer le soi, tolérance. Il est actif chez l'enfant, il involue à la puberté, il est remplacé par de la graisse. Dans la myasthénie, le thymus est hyperplasique ou tumoral, thymome, et il fabrique des anticorps anti-récepteurs à l'acétylcholine.</p>
+<p><b>MALT :</b> Tissu lymphoïde diffus, dans les muqueuses, intestin, bronches, qui surveille les microbes, avec des amygdales, qui forment l'anneau de Waldeyer, dans le pharynx, et qui s'infectent, angines, et qui peuvent donner un lymphome du MALT, lié à Helicobacter pylori dans l'estomac, qui régresse avec les antibiotiques.</p>
+
+<h2>6. EXAMENS</h2>
+<p><b>Frottis du col, mammographie, PSA :</b> Dépistage des cancers du col, du sein, de la prostate.</p>
+<p><b>Biopsie cutanée, ganglionnaire :</b> Pour le mélanome, le lymphome, avec immunohistochimie.</p>
+<p><b>Dosages hormonaux :</b> TSH, T4, cortisol, testostérone, oestrogènes, prolactine, pour les glandes endocrines.</p>
+<p><b>Échographie thyroïdienne, testiculaire :</b> Pour les nodules, les tumeurs.</p>
+
+<h2>7. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une femme de 32 ans, avec une peau claire, qui s'expose beaucoup au soleil, a une tache sur le dos, qui a changé en 6 mois, elle est devenue asymétrique, avec des bords irréguliers, 2 couleurs, marron et noir, un diamètre de 9 millimètres, et elle saigne parfois. Sa mère a eu un mélanome. La dermoscopie montre un réseau atypique, et la biopsie montre un mélanome, avec une épaisseur de Breslow de 1,2 millimètre, sans ulcération.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quels sont les signes qui doivent faire penser à un mélanome ?</p>
+<p>Q2 : Explique la règle ABCDE et l'indice de Breslow.</p>
+<p>Q3 : Quel est le traitement, et la prévention ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Mélanome, cancer des mélanocytes, le cancer de la peau le plus agressif.</b> Les signes d'alarme sont la règle ABCDE, et l'antécédent familial, et l'exposition solaire, surtout les coups de soleil dans l'enfance, qui augmentent le risque. La tache qui change, qui saigne, qui démange, est suspecte, il faut la biopsier en urgence, sans attendre, car le mélanome métastase vite, par les lymphatiques et le sang, vers les ganglions, le poumon, le foie, le cerveau.</p>
+<p><b>R2 : Règle ABCDE : A, asymétrie, la tache n'est pas symétrique, B, bords irréguliers, dentelés, C, couleur hétérogène, marron, noir, rouge, blanc, D, diamètre plus de 6 millimètres, comme une gomme de crayon, E, évolution, changement de taille, de couleur, de forme, saignement.</b> L'indice de Breslow est l'épaisseur de la tumeur, en millimètres, mesurée au microscope, du sommet à la base, c'est le facteur pronostique le plus important, plus la tumeur est épaisse, plus le risque de métastase est élevé. Ici, 1,2 millimètre, sans ulcération, stade intermédiaire, avec un pronostic encore bon si on l'enlève en entier. L'ulcération, perte de l'épiderme, aggrave le pronostic.</p>
+<p><b>R3 : Chirurgie, exérèse large, avec une marge de peau saine, de 1 centimètre pour 1,2 millimètre, et ganglion sentinelle, pour chercher une métastase ganglionnaire, avec un examen anatomopathologique complet.</b> Si le ganglion sentinelle est positif, curage ganglionnaire, et traitement adjuvant, immunothérapie, anti-PD1, ou thérapie ciblée, anti-BRAF, si la tumeur a une mutation BRAF, en milieu spécialisé. Suivi : examen de la peau tous les 3 à 6 mois, surveillance des ganglions, scanner, et éducation. Prévention : protection solaire, crème indice 50, chapeau, vêtements, éviter le soleil entre 11 heures et 16 heures, ne jamais utiliser les cabines de bronzage, surtout avant 18 ans, auto-examen de la peau tous les mois, avec des photos, et consultation en dermatologie pour les personnes à risque, peau claire, beaucoup de grains de beauté, antécédents familiaux, avec une dermoscopie annuelle. Le mélanome détecté tôt, de moins de 0,8 millimètre, a un taux de guérison de plus de 95 pour cent, d'où l'importance du dépistage.</p>
+
+<h2>8. POINTS CLÉS À RETENIR</h2>
+<p>✅ Endocrines : sans canal, très vascularisées, cordons, îlots, follicules. Thyroïde follicules avec colloïde, surrénale cortex 3 zones, médullaire chromaffine, hypophyse antérieure 6 hormones, postérieure ADH et ocytocine.</p>
+<p>✅ Testicule : tubes séminifères, Sertoli barrière, Leydig testostérone. Ovaire : follicules, corps jaune progestérone. Utérus : endomètre qui desquame, myomètre, col zone de jonction, HPV, frottis. Sein : lobules, canaux, cancer canalaire, récepteurs.</p>
+<p>✅ Peau : épiderme 5 couches, basale, épineuse, granuleuse, claire, cornée, mélanocytes, derme papillaire et réticulaire, hypoderme adipeux. Mélanome ABCDE, Breslow, exérèse large.</p>
+<p>✅ Lymphoïde : ganglion cortex B, paracorticale T, médullaire, rate pulpe blanche et rouge, thymus cortex et médullaire, corpuscules de Hassall, MALT.</p>
+<p>✅ Goitre thyroïde, Addison surrénale, phéochromocytome médullaire, acromégalie hypophyse, SOPK ovaire, endométriose, fibrome utérin, à revoir.</p>
+<p>✅ Vaccination anti-HPV, frottis, mammographie, PSA, dépistage des cancers hormonaux.</p>
+
+<h2>9. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La cellule de Leydig fabrique : A) Les spermatozoïdes B) La testostérone C) L'insuline. Réponse : B</p>
+<p><b>Q2 :</b> La zone fasciculée de la surrénale fabrique : A) Aldostérone B) Cortisol C) Adrénaline. Réponse : B</p>
+<p><b>Q3 :</b> La règle ABCDE du mélanome inclut : A) Âge B) Asymétrie, bords, couleur, diamètre, évolution C) Allergie. Réponse : B</p>
+<p><b>Q4 :</b> Le corpuscule de Hassall est dans : A) La rate B) Le thymus C) Le ganglion. Réponse : B</p>
+<p><b>Q5 :</b> Le cancer du col naît le plus souvent dans : A) L'endomètre B) La zone de jonction, par HPV C) L'ovaire. Réponse : B</p>
+</div>
 </div>
 
 
