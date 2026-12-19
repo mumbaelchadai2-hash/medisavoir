@@ -6971,6 +6971,71 @@ return (
 <p><b>Q4 :</b> La dépression est : A) Rare B) La 1ère cause d'incapacité C) Un manque de volonté. Réponse : B</p>
 <p><b>Q5 :</b> Le lavage des mains diminue les diarrhées de : A) 5 pour cent B) 40 pour cent C) 90 pour cent. Réponse : B</p>
 </div>
+{/* ============ PSYCHOLOGIE MÉDICALE MODULE 1 : RELATION ANNONCE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧠 PSYCHOLOGIE MÉDICALE - MODULE 1 : RELATION MÉDECIN-PATIENT ET ANNONCE</h1>
+<p style={{ textAlign: "center" }}>Module : Psychologie Médicale | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire les modèles de la relation médecin-patient</p>
+<p>2. Expliquer l'écoute active et l'empathie</p>
+<p>3. Décrire les principes éthiques : autonomie, bienfaisance, non-malfaisance, justice</p>
+<p>4. Annoncer une mauvaise nouvelle</p>
+<p>5. Reconnaître l'anxiété, la dépression et le deuil</p>
+<p>6. Répondre à un cas clinique d'annonce d'un cancer</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un bon médecin, ce n'est pas que celui, qui connaît, les maladies, c'est celui, qui sait, écouter, expliquer, et accompagner. Un patient, qui se sent, écouté, suit, mieux, son traitement, et guérit, mieux, qu'un patient, qui se sent, jugé.</p>
+<p>Ce module te donne la psychologie, et l'éthique, qui font, la différence, entre un technicien, et un médecin.</p>
+
+<h2>1. RELATION MÉDECIN-PATIENT</h2>
+<p>La relation a évolué, en 3 modèles. <b>Paternaliste,</b> le médecin, décide, et le patient, obéit, avec un patient, passif, qui ne participe, pas, et qui est, infantilisée, <b>informatif,</b> le médecin, informe, et le patient, décide, seul, avec un patient, qui est, livré, à lui-même, sans, soutien, et <b>délibératif,</b> le modèle, actuel, avec une décision, partagée, où le médecin, apporte, son expertise, médicale, et le patient, apporte, ses valeurs, et ses préférences, avec une discussion, qui aboutit, à une décision, qui respecte, le patient, et qui est, médicalement, justifiée.</p>
+<p>La <b>confiance</b> repose, sur 3 piliers, la compétence, avec un diagnostic, et un traitement, justes, la bienveillance, avec une écoute, et une empathie, et l'honnêteté, avec une information, vraie, et claire, sans, mensonge, même, pieux, avec un secret, médical, qui protège, les informations, du patient, et qui ne peut, être, levé, que si le patient, est, en danger, ou si la loi, l'exige, avec une maladie, à déclaration, obligatoire, déjà vue.</p>
+
+<h2>2. ÉCOUTE ACTIVE ET EMPATHIE</h2>
+<p>L'<b>écoute active</b> est en 4 temps, <b>écouter,</b> sans couper, le patient, avec un silence, qui laisse, le patient, parler, <b>reformuler,</b> avec ses mots, pour vérifier, qu'on a compris, si j'ai, bien, compris, vous avez, mal, depuis, 2 jours, <b>clarifier,</b> avec des questions, ouvertes, pouvez-vous, me dire, plus, sur cette, douleur, et <b>valider,</b> les émotions, je comprends, que vous, soyez, inquiet, c'est normal, avec une communication, non, verbale, qui compte, pour 70 pour cent, de la communication, avec un regard, un hochement, de tête, et une posture, ouverte, qui montrent, qu'on écoute.</p>
+<p>L'<b>empathie</b> n'est pas, la sympathie. La sympathie, c'est ressentir, ce que le patient, ressent, avec une fusion, qui épuise, le médecin, et qui fait, perdre, son objectivité, et l'empathie, c'est comprendre, ce que le patient, ressent, sans le ressentir, avec une distance, qui protège, le médecin, et qui permet, d'aider, le patient, avec une phrase, type, je vois, que c'est, difficile, pour vous, qui montre, qu'on a compris, sans se, noyer, dans l'émotion.</p>
+
+<h2>3. PRINCIPES ÉTHIQUES</h2>
+<p><b>Autonomie :</b> Le patient, a le droit, de décider, pour son corps, avec un consentement, éclairé, qui doit, être, libre, et éclairé, avec une information, sur les bénéfices, les risques, et les alternatives, et un refus, qui doit, être, respecté, même, si le médecin, n'est, pas, d'accord, avec un refus, qui doit, être, tracé, dans le dossier, et un patient, qui doit, être, informé, qu'il peut, changer, d'avis, à tout, moment.</p>
+<p><b>Bienfaisance :</b> Faire, le bien, du patient, avec un traitement, qui apporte, plus, de bénéfices, que de risques, avec une balance, bénéfice-risque, qui guide, chaque, décision, <b>non-malfaisance,</b> ne pas, nuire, avec le principe, primum, non, nocere, d'abord, ne pas, nuire, qui interdit, les examens, et les traitements, qui font, plus, de mal, que de bien, déjà vu, en santé, publique, avec la prévention, quaternaire, et <b>justice,</b> traiter, tous, les patients, de façon, équitable, sans, discrimination, avec une allocation, juste, des ressources, rares, comme les greffons, et les lits, de réanimation, qui doivent, être, attribués, selon, des critères, médicaux, et non, sociaux, ou financiers.</p>
+
+<h2>4. ANNONCE D'UNE MAUVAISE NOUVELLE</h2>
+<p>L'annonce se fait, avec le protocole, SPIKES, en 6 étapes. <b>Setting,</b> cadre, avec un lieu, calme, sans, interruption, avec un proche, si le patient, le veut, et avec du temps, <b>Perception,</b> on demande, au patient, ce qu'il, sait, déjà, que savez-vous, de votre, maladie, <b>Invitation,</b> on demande, au patient, ce qu'il, veut, savoir, voulez-vous, que je, vous, dise, tout, ou préférez-vous, que je, dise, à un proche, <b>Knowledge,</b> on donne, l'information, par petites, doses, avec des mots, simples, sans, jargon, avec un silence, après, l'annonce, pour laisser, le patient, intégrer, <b>Emotions,</b> on accueille, les émotions, avec de l'empathie, je vois, que c'est, un choc, pour vous, et <b>Strategy,</b> on propose, un plan, avec les prochaines, étapes, et un rendez-vous, de suivi, avec un soutien, psychologique, et une personne, de confiance, qui peut, accompagner, le patient.</p>
+<p>Les <b>réactions</b> sont, le choc, le déni, je ne, peux, pas, y croire, la colère, pourquoi, moi, la tristesse, et l'acceptation, avec des étapes, qui ne sont, pas, linéaires, et qui peuvent, se répéter, avec un médecin, qui doit, accepter, les émotions, sans les, juger, et sans, les minimiser, avec un soutien, qui se poursuit, dans le temps, car l'annonce, n'est, pas, un moment, c'est un processus, qui dure, des semaines, et des mois.</p>
+
+<h2>5. ANXIÉTÉ, DÉPRESSION, DEUIL</h2>
+<p><b>Anxiété :</b> Peur, excessive, et disproportionnée, avec des palpitations, des sueurs, et une insomnie, avec un trouble, anxieux, généralisé, qui dure, plus, de 6 mois, et un trouble, panique, avec des crises, brutales, qui font, croire, à un infarctus, avec un traitement, par psychothérapie, et anxiolytiques, si besoin, avec une écoute, et une respiration, qui calment, la crise.</p>
+<p><b>Dépression :</b> Tristesse, qui dure, plus, de 2 semaines, avec une perte, d'intérêt, une fatigue, une insomnie, ou une hypersomnie, une perte, d'appétit, et des idées, noires, avec un risque, suicidaire, qui doit, être, recherché, systématiquement, avez-vous, pensé, à vous, faire, du mal, avec un traitement, par psychothérapie, et antidépresseurs, si modérée, ou sévère, avec une hospitalisation, si risque, suicidaire, élevé, et une surveillance, rapprochée.</p>
+<p><b>Deuil :</b> Réaction, normale, à la perte, d'un proche, avec un chagrin, qui dure, des mois, et qui s'atténue, avec le temps, avec un deuil, pathologique, si il dure, plus, de 1 an, avec une incapacité, à fonctionner, et une dépression, qui s'installe, avec un accompagnement, qui écoute, et qui ne, médicalise, pas, un deuil, normal, avec un soutien, et un groupe, de parole, si besoin.</p>
+
+<h2>6. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une femme de 50 ans a une biopsie, du sein, qui montre, un carcinome, canalaire, infiltrant, de grade, 2. Elle vient, avec son mari, pour le résultat. Elle est anxieuse, et elle dit, docteur, dites-moi, la vérité, est-ce, que c'est, un cancer.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Comment annoncer le diagnostic ?</p>
+<p>Q2 : Quelles sont les réactions possibles, et comment les gérer ?</p>
+<p>Q3 : Quel est le suivi, et le soutien ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Annonce, avec le protocole, SPIKES, dans un cadre, calme, avec son mari, car elle, le veut, avec du temps, sans, interruption, et avec un début, par ce qu'elle, sait, déjà, que savez-vous, de votre, biopsie, puis par ce qu'elle, veut, savoir, voulez-vous, que je, vous, dise, tout, aujourd'hui, avec une annonce, par petites, doses, avec des mots, simples, oui, c'est, un cancer, du sein, qui est, localisé, et qui se, traite, avec un silence, après, l'annonce, pour laisser, intégrer, et une reformulation, pour vérifier, qu'elle, a compris.</b> Il ne faut, pas, mentir, même, pour protéger, car le mensonge, détruit, la confiance, et il ne faut, pas, donner, trop, d'informations, d'un coup, car le patient, ne retient, que 20 pour cent, de ce qu'on, lui, dit, après, une annonce, avec un document, écrit, qui résume, le diagnostic, et les prochaines, étapes, et un rendez-vous, de suivi, dans 1 semaine, pour répondre, aux questions, qui vont, venir, après, l'annonce.</p>
+<p><b>R2 : Réactions, possibles, choc, avec un silence, et des larmes, déni, ce n'est, pas, possible, vous, vous, êtes, trompé, colère, pourquoi, moi, et tristesse, avec un accueil, des émotions, sans les, juger, et sans les, minimiser, avec de l'empathie, je vois, que c'est, un choc, pour vous, c'est, normal, et avec une présence, qui ne, fuit, pas, l'émotion, avec un mouchoir, un verre, d'eau, et du temps, pour pleurer, et avec une information, sur le pronostic, qui est, bon, si le cancer, est, localisé, avec une survie, de 90 pour cent, à 5 ans, si stade, I, et un traitement, qui existe, avec une chirurgie, une radiothérapie, et une hormonothérapie, qui guérissent, dans la plupart, des cas.</b> Il faut, éviter, les phrases, qui minimisent, ce n'est, pas, grave, vous, allez, vous, en sortir, et les phrases, qui culpabilisent, vous, auriez, dû, consulter, plus, tôt, avec des phrases, qui soutiennent, nous, allons, vous, accompagner, à chaque, étape, avec une équipe, qui est, là, pour vous, et avec un proche, qui peut, poser, les questions, que la patiente, n'ose, pas, poser.</p>
+<p><b>R3 : Suivi, avec un plan, qui donne, des repères, avec une consultation, d'annonce, avec un infirmier, qui reprend, l'information, et qui répond, aux questions, avec une réunion, de concertation, pluridisciplinaire, RCP, qui décide, du traitement, avec la patiente, avec une décision, partagée, qui respecte, ses valeurs, et ses préférences, avec une chirurgie, conservatrice, ou une mastectomie, selon, son choix, et un soutien, psychologique, avec un psychologue, et une association, de patientes, qui ont, vécu, la même, chose, et qui peuvent, partager, leur, expérience.</b> Soutien, pour le mari, qui est, aussi, en souffrance, et qui a, besoin, d'être, écouté, avec un accompagnement, pour les enfants, qui doivent, être, informés, avec des mots, adaptés, à leur, âge, et un suivi, à long, terme, avec une surveillance, du traitement, et une prévention, des effets, secondaires, avec une vie, qui continue, avec un travail, une activité, physique, et une sexualité, qui doivent, être, abordés, sans, tabou, avec un médecin, qui reste, disponible, et qui ne, laisse, pas, la patiente, seule, face, à sa maladie.</p>
+
+<h2>7. POINTS CLÉS À RETENIR</h2>
+<p>✅ Relation, paternaliste, médecin, décide, informatif, patient, décide, seul, délibératif, décision, partagée, actuel, confiance, compétence, bienveillance, honnêteté, secret, médical.</p>
+<p>✅ Écoute, active, écouter, sans couper, reformuler, clarifier, valider, émotions, communication, non, verbale, 70 pour cent, empathie, comprendre, sans ressentir, sympathie, ressentir, fusion, épuisement.</p>
+<p>✅ Éthique, autonomie, consentement, éclairé, libre, refus, respecté, bienfaisance, faire, le bien, non-malfaisance, primum, non, nocere, justice, équitable, sans, discrimination, ressources, rares.</p>
+<p>✅ Annonce, SPIKES, Setting, Perception, Invitation, Knowledge, Emotions, Strategy, cadre, calme, petites, doses, mots, simples, silence, empathie, plan, rendez-vous, suivi.</p>
+<p>✅ Anxiété, peur, excessive, plus, de 6 mois, dépression, tristesse, plus, de 2 semaines, perte, d'intérêt, idées, noires, risque, suicidaire, recherché, systématiquement, deuil, normal, mois, pathologique, plus, de 1 an.</p>
+<p>✅ Cancer, du sein, annonce, SPIKES, ne pas, mentir, ne pas, minimiser, ne pas, culpabiliser, document, écrit, RCP, décision, partagée, soutien, psychologique, association, patientes.</p>
+
+<h2>8. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le modèle actuel de la relation est : A) Paternaliste B) Informatif C) Délibératif, décision partagée. Réponse : C</p>
+<p><b>Q2 :</b> L'empathie est : A) Ressentir ce que le patient ressent B) Comprendre sans ressentir C) Ignorer les émotions. Réponse : B</p>
+<p><b>Q3 :</b> Le principe primum non nocere est : A) Bienfaisance B) Non-malfaisance C) Autonomie. Réponse : B</p>
+<p><b>Q4 :</b> L'annonce se fait avec : A) SPIKES B) OPPQRST C) TNM. Réponse : A</p>
+<p><b>Q5 :</b> Le risque suicidaire doit être : A) Recherché systématiquement B) Jamais abordé C) Laissé au patient. Réponse : A</p>
+</div>
 </div>
 
 
