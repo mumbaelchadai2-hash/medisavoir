@@ -4664,6 +4664,105 @@ return (
 <p><b>Q4 :</b> Avant la primaquine, on teste : A) La glycémie B) Le G6PD C) La TSH. Réponse : B</p>
 <p><b>Q5 :</b> La PPE au VIH doit commencer : A) Dans les 72 heures, idéalement 4 heures B) Après 1 semaine C) Après 1 mois. Réponse : A</p>
 </div>
+{/* ============ PHARMACOLOGIE MODULE 9 : ANTICANCEREUX ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🎗️ PHARMACOLOGIE - MODULE 9 : ANTICANCEREUX, IMMUNOSUPPRESSEURS ET TOXICOLOGIE</h1>
+<p style={{ textAlign: "center" }}>Module : Pharmacologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer le principe de la chimiothérapie et ses toxicités</p>
+<p>2. Citer les thérapies ciblées et les immunothérapies</p>
+<p>3. Expliquer les immunosuppresseurs et le rejet de greffe</p>
+<p>4. Expliquer les principes de la toxicologie : antidotes, décontamination</p>
+<p>5. Citer les antidotes des principales intoxications</p>
+<p>6. Répondre à un cas clinique d'intoxication au monoxyde de carbone et à la digoxine</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>La chimiothérapie tue les cellules qui se divisent vite, cancéreuses, mais aussi normales, moelle, cheveux, intestin. Les thérapies ciblées et les immunothérapies ont révolutionné le cancer, en attaquant une mutation précise ou en réveillant le système immunitaire. Les immunosuppresseurs permettent les greffes, mais au prix d'infections et de cancers.</p>
+<p>La toxicologie, c'est la science des poisons, avec une règle : toute substance est un poison, c'est la dose qui fait le poison. Ce module te donne les antidotes à connaître par coeur pour l'examen et pour les urgences.</p>
+
+<h2>1. CHIMIOTHÉRAPIE - PRINCIPES</h2>
+<p>La chimiothérapie utilise des médicaments cytotoxiques, qui tuent les cellules en division, en bloquant la réplication de l'ADN, la division cellulaire, ou la fabrication des protéines. Elle est donnée en cures, avec des intervalles, pour laisser la moelle et les muqueuses récupérer, et en associations, pour éviter la résistance.</p>
+<p>Les toxicités sont prédictibles, car elles touchent les tissus qui se renouvellent vite : <b>moelle osseuse</b>, leucopénie, neutropénie, infections, anémie, thrombopénie, saignements, avec un nadir, point le plus bas, 7 à 14 jours après la cure, d'où la surveillance de la numération. <b>Tube digestif</b>, nausées, vomissements, mucite, aphtes, diarrhée. <b>Cheveux</b>, alopécie, réversible, très mal vécue. <b>Gonades</b>, infertilité, d'où la préservation de la fertilité avant le traitement, congélation de sperme ou d'ovocytes. <b>Foetus</b>, tératogénicité, contraception obligatoire pendant et après le traitement.</p>
+<p>Les nausées sont prévenues par les antiémétiques, ondansétron, aprépitant, corticoïdes, en association, avant la chimiothérapie. La neutropénie fébrile, fièvre avec neutrophiles très bas, est une urgence, antibiotiques à large spectre en moins d'une heure, sans attendre les résultats, car le patient n'a plus de défense.</p>
+
+<h2>2. FAMILLES DE CHIMIOTHÉRAPIE</h2>
+<p><b>Agents alkylants :</b> Cyclophosphamide, chlorambucil, cisplatine. Ils se lient à l'ADN et le cassent, en créant des ponts entre les brins. Toxicités : myélosuppression, nausées, cystite hémorragique pour le cyclophosphamide, par un métabolite, l'acroléine, prévenue par le mesna, qui neutralise l'acroléine, et par une hydratation abondante. Le cisplatine donne une néphrotoxicité, une ototoxicité, et des nausées majeures, avec hydratation et antiémétiques.</p>
+<p><b>Antimétabolites :</b> Méthotrexate, 5-fluorouracile, cytarabine, gemcitabine. Ce sont des faux nucléotides ou des bloqueurs des folates, qui bloquent la synthèse de l'ADN. Le méthotrexate bloque la dihydrofolate réductase, donc les folates, il est utilisé dans les leucémies, les lymphomes, mais aussi, à faible dose, dans la polyarthrite rhumatoïde et le psoriasis, avec de l'acide folique pour diminuer les effets secondaires. Toxicités : myélosuppression, mucite, hépatotoxicité, pneumopathie, tératogénicité. Antidote : acide folinique, leucovorine, qui contourne le blocage. Le 5-fluorouracile donne une mucite, une diarrhée, une cardiotoxicité, et une toxicité accrue chez les patients avec un déficit en DPD, enzyme qui le dégrade, on teste avant.</p>
+<p><b>Anthracyclines :</b> Doxorubicine, épirubicine. Elles s'intercalent dans l'ADN et bloquent la topoisomérase, très efficaces, mais cardiotoxiques, dose cumulée maximale, insuffisance cardiaque, irréversible, avec surveillance de la fraction d'éjection, et coloration rouge des urines, à ne pas confondre avec une hématurie.</p>
+<p><b>Poisons du fuseau :</b> Vincristine, vinblastine, paclitaxel, docétaxel. Ils bloquent les microtubules, donc la division cellulaire. La vincristine donne une neuropathie, paresthésies, constipation, et ne doit jamais être donnée en intrathécale, dans le liquide céphalorachidien, c'est mortel, elle est réservée à la voie intraveineuse. Le paclitaxel donne une neuropathie, une myélosuppression, et des réactions allergiques, d'où une prémédication par corticoïdes et antihistaminiques.</p>
+<p><b>Autres :</b> Bléomycine, toxicité pulmonaire, fibrose, inhibiteurs de la topoisomérase, irinotécan, diarrhée, etoposide, alopécie.</p>
+
+<h2>3. THÉRAPIES CIBLÉES ET IMMUNOTHÉRAPIES</h2>
+<p>Les <b>thérapies ciblées</b> bloquent une protéine précise de la cellule cancéreuse, mutée ou surexprimée, avec moins de toxicité que la chimiothérapie, mais avec des résistances. Les anticorps monoclonaux, qui se terminent en mab, trastuzumab, anti-HER2, pour le cancer du sein HER2 positif, rituximab, anti-CD20, pour les lymphomes, bévacizumab, anti-VEGF, qui bloque la fabrication des vaisseaux de la tumeur, avec un risque d'hypertension, de saignements, de perforation intestinale. Les inhibiteurs de tyrosine kinase, qui se terminent en nib, imatinib, pour la leucémie myéloïde chronique avec chromosome Philadelphie, qui a transformé une leucémie mortelle en maladie chronique, erlotinib, pour le cancer du poumon avec mutation EGFR, avec des éruptions cutanées et des diarrhées.</p>
+<p>Les <b>immunothérapies</b> réveillent le système immunitaire, qui était freiné par la tumeur. Les inhibiteurs de points de contrôle, anti-PD1, nivolumab, pembrolizumab, et anti-CTLA4, ipilimumab, bloquent les freins du système immunitaire, les lymphocytes T attaquent la tumeur, avec des réponses durables, parfois des guérisons, mais avec des effets auto-immuns, colite, pneumopathie, hépatite, thyroïdite, hypophysite, qui peuvent être graves et qui imposent l'arrêt et des corticoïdes.</p>
+<p>Les <b>CAR-T</b>, cellules T modifiées en laboratoire pour reconnaître la tumeur, sont une révolution pour certaines leucémies et lymphomes résistants, mais avec un risque de syndrome de relargage des cytokines, fièvre, hypotension, choc, et de toxicité neurologique, en réanimation.</p>
+<p>L'<b>hormonothérapie</b> bloque les hormones qui nourrissent certains cancers : tamoxifène, qui bloque les récepteurs aux oestrogènes, pour le cancer du sein, avec un risque de thrombose et de cancer de l'endomètre, inhibiteurs de l'aromatase, létrozole, anastrozole, qui bloquent la fabrication d'oestrogènes chez la femme ménopausée, avec ostéoporose et douleurs articulaires, analogues de la GnRH, pour le cancer de la prostate, qui bloquent la testostérone, avec bouffées de chaleur, ostéoporose, syndrome métabolique.</p>
+
+<h2>4. IMMUNOSUPPRESSEURS ET GREFFES</h2>
+<p>Après une greffe, rein, foie, coeur, poumon, le système immunitaire reconnaît l'organe comme étranger et le rejette. Les immunosuppresseurs bloquent cette réponse, à vie, au prix d'infections, de cancers, et de toxicités.</p>
+<p><b>Corticoïdes :</b> Prednisone, en induction et en poussée de rejet, déjà vu, avec tous leurs effets secondaires.</p>
+<p><b>Inhibiteurs de la calcineurine :</b> Ciclosporine, tacrolimus. Ils bloquent l'activation des lymphocytes T, très efficaces, mais néphrotoxiques, hypertensifs, diabétogènes, neurotoxiques, tremblements, avec une marge étroite, surveillance des concentrations, et beaucoup d'interactions par le CYP3A4, pamplemousse, kétoconazole, qui augmentent les concentrations, rifampicine, qui les diminue et fait rejeter la greffe.</p>
+<p><b>Antiprolifératifs :</b> Mycophénolate, azathioprine. Ils bloquent la prolifération des lymphocytes, avec un risque de myélosuppression, d'infections, de diarrhée pour le mycophénolate, d'hépatotoxicité pour l'azathioprine, et de tératogénicité, contraception obligatoire.</p>
+<p><b>Autres :</b> Sirolimus, évérolimus, inhibiteurs de mTOR, pour les greffes rénales, avec un risque de pneumopathie et de retard de cicatrisation, basiliximab, anticorps anti-récepteur de l'interleukine 2, en induction, et immunoglobulines antilymphocytaires, pour les rejets sévères.</p>
+<p>La prévention du rejet repose sur l'observance parfaite, un seul oubli peut faire rejeter la greffe, la vaccination, éviter les infections, et la surveillance des concentrations, de la fonction rénale, de la glycémie, de la tension, et des cancers cutanés, très fréquents chez les transplantés, avec protection solaire.</p>
+
+<h2>5. TOXICOLOGIE - PRINCIPES</h2>
+<p>La toxicologie a 4 étapes : <b>1. Évaluer</b>, quoi, combien, quand, avec quels symptômes, avec les boîtes, les ordonnances, les témoins, et appeler le centre antipoison. <b>2. Soutenir</b>, ABC, voies aériennes, respiration, circulation, oxygène, perfusion, monitorage, glycémie, ECG, car la plupart des intoxications se traitent par le soutien, pas par un antidote. <b>3. Décontaminer</b>, charbon activé, 1 gramme par kilo, dans l'heure, si le patient est conscient ou protégé, et si le toxique est adsorbable, jamais pour les caustiques, les hydrocarbures, le fer, le lithium, le potassium, et jamais chez un patient somnolent sans protection des voies aériennes, risque d'inhalation. <b>4. Antidote</b>, seulement pour certaines intoxications, et élimination, alcalinisation des urines, hémodialyse, pour les toxiques dialysables, méthanol, éthylène glycol, salicylés, lithium, valproate.</p>
+<p>Ne jamais faire vomir, ne jamais donner de lait, ne jamais attendre les signes pour traiter une intoxication au paracétamol, au fer, au méthanol, car les signes arrivent trop tard.</p>
+
+<h2>6. TABLEAU DES ANTIDOTES À CONNAÎTRE PAR COEUR</h2>
+<p><b>Paracétamol :</b> N-acétylcystéine, NAC, dans les 8 heures.</p>
+<p><b>Opioïdes :</b> Naloxone, à répéter, surveillance 6 à 24 heures.</p>
+<p><b>Benzodiazépines :</b> Flumazénil, en milieu hospitalier, risque de convulsions.</p>
+<p><b>Anticoagulants :</b> Vitamine K et PCC pour les AVK, protamine pour l'héparine, idarucizumab pour le dabigatran, andexanet pour les anti-Xa.</p>
+<p><b>Antiplaquettaires :</b> Pas d'antidote spécifique, transfusion de plaquettes, desmopressine.</p>
+<p><b>Bêta-bloquants :</b> Glucagon, qui contourne le récepteur, calcium, insuline-glucose.</p>
+<p><b>Inhibiteurs calciques :</b> Calcium, glucagon, insuline-glucose, en réanimation.</p>
+<p><b>Digoxine :</b> Anticorps antidigoxine, Fab, en cas de trouble du rythme grave ou d'hyperkaliémie, plus atropine, et éviter le calcium en perfusion, qui aggrave la toxicité.</p>
+<p><b>Organophosphorés :</b> Atropine, à forte dose, plus pralidoxime, oxime, tôt, avant le vieillissement de l'enzyme.</p>
+<p><b>Cyanure :</b> Hydroxocobalamine, vitamine B12, qui capte le cyanure, plus thiosulfate, en réanimation.</p>
+<p><b>Monoxyde de carbone :</b> Oxygène pur à haut débit, et oxygénothérapie hyperbare dans les formes graves.</p>
+<p><b>Méthanol et éthylène glycol :</b> Éthanol ou fomépizole, qui bloquent l'alcool déshydrogénase, plus hémodialyse, pour éliminer le toxique et l'acidose. L'éthylène glycol, antigel, donne des cristaux d'oxalate dans les urines et une insuffisance rénale.</p>
+<p><b>Fer :</b> Déféroxamine, qui chélate le fer, en perfusion, urines roses.</p>
+<p><b>Méthotrexate :</b> Acide folinique, leucovorine, qui contourne le blocage.</p>
+<p><b>Warfarine, déjà vu, et héparine, déjà vu.</b></p>
+<p><b>Anticholinergiques, atropine, antidépresseurs tricycliques :</b> Physostigmine, en milieu spécialisé, avec prudence, car elle peut donner des convulsions et des troubles du rythme.</p>
+<p><b>Magnésium :</b> Calcium, en perfusion, qui antagonise le magnésium.</p>
+
+<h2>7. EXAMENS EN TOXICOLOGIE</h2>
+<p><b>Glycémie, ionogramme, gaz du sang, lactate, ECG, osmolarité :</b> Pour toutes les intoxications, avec calcul du trou anionique et du trou osmolaire, pour le méthanol et l'éthylène glycol.</p>
+<p><b>Dosages spécifiques :</b> Paracétamolémie, salicylémie, digoxinémie, lithémie, carboxyhémoglobine, méthémoglobine.</p>
+<p><b>Bilan hépatique, rénal, coagulation :</b> Pour les intoxications graves.</p>
+<p><b>Scanner cérébral :</b> En cas de coma, de convulsions, de traumatisme, pour éliminer une autre cause.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une femme de 78 ans, sous digoxine pour une fibrillation atriale, et sous furosémide, diurétique, est amenée aux urgences pour nausées, vomissements, vision jaune, confusion, et un pouls à 38, avec des extrasystoles. Sa créatinine est élevée, son potassium est à 2,8, sa digoxinémie est à 4, très élevée. Sa fille dit qu'elle a pris 2 fois sa dose hier, car elle avait oublié si elle l'avait prise.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic, et les facteurs favorisants ?</p>
+<p>Q2 : Explique la toxicité de la digoxine.</p>
+<p>Q3 : Quel est le traitement, et la prévention ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Intoxication à la digoxine, digitalique, avec toxicité cardiaque et extracardiaque.</b> Facteurs favorisants : âge, 78 ans, insuffisance rénale, qui diminue l'élimination de la digoxine, hypokaliémie à 2,8 par le furosémide, qui augmente la fixation de la digoxine sur la pompe sodium-potassium, déshydratation, et double dose par oubli. La digoxine a une marge thérapeutique très étroite, entre 0,8 et 2, une petite erreur de dose suffit à intoxiquer.</p>
+<p><b>R2 : La digoxine bloque la pompe sodium-potassium ATPase, dans le coeur et les autres cellules.</b> Le sodium s'accumule dans la cellule, l'échangeur sodium-calcium fait entrer plus de calcium, la force de contraction augmente, effet inotrope positif, mais à forte dose, le calcium s'accumule, l'excitabilité augmente, troubles du rythme, extrasystoles, tachycardie ventriculaire, fibrillation ventriculaire, et le noeud auriculo-ventriculaire est bloqué, bradycardie à 38, bloc. En dehors du coeur, nausées, vomissements, anorexie, par stimulation du centre du vomissement, vision jaune, halos, troubles de la vision des couleurs, par toxicité rétinienne, confusion, délirium, par toxicité cérébrale, surtout chez la personne âgée. L'hyperkaliémie, qui apparaît dans les intoxications aiguës massives, est un signe de gravité, car le potassium sort des cellules quand la pompe est bloquée.</p>
+<p><b>R3 : Urgence, réanimation, monitorage ECG continu, arrêter la digoxine et le furosémide, corriger le potassium, avec prudence, car une correction trop rapide peut aggraver les troubles du rythme, corriger le magnésium, éviter le calcium en perfusion, qui aggrave la toxicité en augmentant le calcium intracellulaire, et donner les anticorps antidigoxine, Fab, qui captent la digoxine dans le sang et la retirent des tissus, en cas de trouble du rythme grave, de bradycardie symptomatique, d'hyperkaliémie, ou de digoxinémie très élevée.</b> Atropine pour la bradycardie, stimulation cardiaque si nécessaire, charbon activé si ingestion récente et patient protégé. Surveillance prolongée, car la digoxine redistribue. Prévention : pilulier, avec les doses par jour, jamais de double dose si oubli, on saute la dose, contrôle régulier de la digoxinémie, de la créatinine, du potassium, surtout après tout changement de traitement, diurétique, amiodarone, qui augmente la digoxine, et éducation du patient et de la famille, avec une liste écrite des médicaments, et une alarme pour ne pas oublier.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Chimiothérapie : tue les cellules qui se divisent vite, moelle, intestin, cheveux, gonades. Neutropénie fébrile, urgence, antibiotiques en moins d'une heure. Méthotrexate, antidote acide folinique. Cyclophosphamide, cystite hémorragique, mesna. Anthracyclines, cardiotoxicité cumulée.</p>
+<p>✅ Thérapies ciblées : anticorps en mab, inhibiteurs en nib, moins de toxicité, mais résistances. Immunothérapies : anti-PD1 et anti-CTLA4, effets auto-immuns graves, colite, pneumopathie, hépatite.</p>
+<p>✅ Immunosuppresseurs : ciclosporine et tacrolimus, néphrotoxiques, marge étroite, interactions CYP3A4, observance parfaite, un oubli peut faire rejeter la greffe.</p>
+<p>✅ Toxicologie : ABC, soutien, charbon activé dans l'heure si protégé, jamais de vomissement provoqué, antidotes à connaître par coeur, centre antipoison.</p>
+<p>✅ Digoxine : marge étroite, hypokaliémie et insuffisance rénale favorisent la toxicité, bradycardie, vision jaune, antidote Fab, éviter le calcium.</p>
+<p>✅ Paracétamol, opioïdes, benzodiazépines, bêta-bloquants, AVK, héparine, organophosphorés, cyanure, monoxyde de carbone, méthanol, fer, méthotrexate, antidotes à revoir.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'antidote du méthotrexate est : A) NAC B) Acide folinique C) Naloxone. Réponse : B</p>
+<p><b>Q2 :</b> La neutropénie fébrile est : A) Une urgence, antibiotiques en moins d'une heure B) Bénigne C) Un effet attendu sans traitement. Réponse : A</p>
+<p><b>Q3 :</b> L'antidote de la digoxine est : A) Calcium B) Anticorps Fab C) Vitamine K. Réponse : B</p>
+<p><b>Q4 :</b> Le charbon activé se donne : A) Toujours, même après 24 heures B) Dans l'heure, si patient protégé C) Pour les caustiques. Réponse : B</p>
+<p><b>Q5 :</b> L'immunothérapie anti-PD1 donne des effets : A) Seulement digestifs B) Auto-immuns, colite, pneumopathie, hépatite C) Aucun. Réponse : B</p>
+</div>
 </div>
 
 
