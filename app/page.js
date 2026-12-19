@@ -4216,6 +4216,90 @@ return (
 <p><b>Q4 :</b> Dans la colite à Clostridioides, on ne donne pas : A) Vancomycine orale B) Lopéramide C) Fidaxomicine. Réponse : B</p>
 <p><b>Q5 :</b> Les tétracyclines sont contre-indiquées chez : A) L'adulte B) L'enfant de moins de 8 ans et la femme enceinte C) La personne âgée. Réponse : B</p>
 </div>
+ {/* ============ PHARMACOLOGIE MODULE 4 : CARDIOVASCULAIRE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>❤️ PHARMACOLOGIE - MODULE 4 : ANTIHYPERTENSEURS ET ANTITHROMBOTIQUES</h1>
+<p style={{ textAlign: "center" }}>Module : Pharmacologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Classer les antihypertenseurs par mécanisme et citer leurs effets secondaires</p>
+<p>2. Expliquer le système rénine-angiotensine-aldostérone et ses bloqueurs</p>
+<p>3. Différencier antiplaquettaires, anticoagulants, fibrinolytiques</p>
+<p>4. Expliquer la surveillance de la warfarine, des héparines et des AOD</p>
+<p>5. Citer les antidotes des anticoagulants</p>
+<p>6. Répondre à un cas clinique d'infarctus et de fibrillation atriale</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>L'hypertension, les thromboses et l'athérosclérose sont les premières causes de décès. Les médicaments cardiovasculaires sont parmi les plus prescrits au monde, et aussi parmi les plus dangereux si on se trompe de dose, car ils jouent sur la tension, la coagulation, le rythme cardiaque.</p>
+<p>Ce module te donne les 5 familles d'antihypertenseurs et les 3 familles d'antithrombotiques, avec leurs antidotes, ce qui suffit pour la plupart des questions d'examen et des situations d'urgence.</p>
+
+<h2>1. RAPPEL - SYSTÈME RÉNINE-ANGIOTENSINE-ALDOSTÉRONE</h2>
+<p>Quand la tension baisse ou que le sodium baisse, le rein libère de la rénine, qui transforme l'angiotensinogène, fabriqué par le foie, en angiotensine I. L'enzyme de conversion, ECA, surtout dans le poumon, transforme l'angiotensine I en angiotensine II, très puissante : elle vasoconstricte, elle stimule la sécrétion d'aldostérone par la surrénale, qui réabsorbe du sodium et de l'eau dans le rein, elle stimule la soif et la sécrétion d'ADH, elle favorise le remodelage cardiaque et vasculaire.</p>
+<p>Les médicaments qui bloquent ce système baissent la tension, protègent le coeur et le rein, surtout chez le diabétique, et sont la base du traitement de l'insuffisance cardiaque.</p>
+
+<h2>2. LES 5 FAMILLES D'ANTIHYPERTENSEURS</h2>
+<p><b>1. Inhibiteurs de l'enzyme de conversion, IEC :</b> Énalapril, lisinopril, ramipril, périndopril. Ils bloquent la fabrication d'angiotensine II, et augmentent aussi la bradykinine, vasodilatatrice. Indications : hypertension, insuffisance cardiaque, après infarctus, néphropathie diabétique. Effets secondaires : toux sèche, par accumulation de bradykinine, oedème de Quincke, angio-oedème, rare mais grave, surtout chez les patients d'origine africaine, hyperkaliémie, baisse de la fonction rénale, surtout si sténose des artères rénales ou déshydratation. Contre-indiqués pendant la grossesse, tératogènes, et en cas d'angio-oedème antérieur. Ne jamais associer 2 bloqueurs du système rénine-angiotensine, IEC plus ARA2 plus aliskiren, risque d'hyperkaliémie et d'insuffisance rénale sans bénéfice.</p>
+<p><b>2. Antagonistes des récepteurs de l'angiotensine II, ARA2, sartans :</b> Losartan, valsartan, irbésartan, candésartan. Ils bloquent le récepteur AT1 de l'angiotensine II, sans augmenter la bradykinine, donc moins de toux et moins d'angio-oedème que les IEC, mais mêmes précautions pour le potassium, le rein, et la grossesse. Souvent choisis si toux sous IEC.</p>
+<p><b>3. Inhibiteurs calciques :</b> Amlodipine, nifédipine, diltiazem, vérapamil. Ils bloquent les canaux calciques des muscles lisses vasculaires, vasodilatation, et pour le diltiazem et le vérapamil, du coeur, ralentissement et baisse de la force. Indications : hypertension, angor, troubles du rythme pour diltiazem et vérapamil. Effets secondaires : oedèmes des chevilles, flush, maux de tête, pour les dihydropyridines, amlodipine, constipation et bradycardie pour le vérapamil. Ne jamais associer vérapamil et bêta-bloquant, risque de bloc cardiaque complet.</p>
+<p><b>4. Diurétiques :</b> Thiazidiques, hydrochlorothiazide, indapamide, pour l'hypertension, ils font perdre du sodium et de l'eau, baissent le volume sanguin. Effets : hypokaliémie, hyponatrémie, hypercalcémie, hyperglycémie, hyperuricémie, goutte, impuissance. Diurétiques de l'anse, furosémide, pour l'insuffisance cardiaque et l'oedème pulmonaire, effet rapide et puissant, hypokaliémie, déshydratation, surdité à forte dose. Diurétiques épargneurs de potassium, spironolactone, amiloride, qui bloquent l'aldostérone, hyperkaliémie, gynécomastie pour la spironolactone.</p>
+<p><b>5. Bêta-bloquants :</b> Aténolol, bisoprolol, métoprolol, propranolol, carvédilol. Ils bloquent les récepteurs bêta-1 cardiaques, ralentissent le coeur, baissent la force, baissent la rénine. Indications : hypertension, angor, après infarctus, insuffisance cardiaque, troubles du rythme, hyperthyroïdie, tremblement essentiel, migraine en prévention, glaucome en collyre, timolol. Effets : bradycardie, fatigue, bronchospasme chez l'asthmatique, masquage des signes d'hypoglycémie, dépression, impuissance, phénomène de Raynaud. Contre-indiqués dans l'asthme, le bloc auriculo-ventriculaire, la bradycardie sévère. Jamais d'arrêt brutal, rebond, déjà vu.</p>
+<p>En pratique, la plupart des hypertendus ont besoin de 2 ou 3 médicaments, en association, par exemple IEC plus inhibiteur calcique plus diurétique, pour atteindre la cible, en général en dessous de 140 sur 90, et en dessous de 130 sur 80 chez le diabétique et l'insuffisant rénal, selon les recommandations et l'âge.</p>
+
+<h2>3. ANTIPLAQUETTAIRES</h2>
+<p>Les plaquettes s'agrègent pour former le caillot blanc, surtout dans les artères, infarctus, AVC ischémique, stents. Les antiplaquettaires empêchent cette agrégation.</p>
+<p><b>Aspirine :</b> À faible dose, 75 à 100 milligrammes, elle bloque de façon irréversible la cyclooxygénase 1 des plaquettes, qui n'ont pas de noyau pour refabriquer l'enzyme, donc plus de thromboxane A2, vasoconstricteur et agrégant, pendant toute la vie de la plaquette, 7 à 10 jours. Indication : prévention secondaire après infarctus, AVC, angor, stent. Effets : saignements, surtout digestifs, ulcère, allergie, asthme, syndrome de Reye chez l'enfant avec une infection virale, contre-indication absolue. Ne jamais arrêter l'aspirine avant une chirurgie sans avis, risque de thrombose du stent.</p>
+<p><b>Inhibiteurs du récepteur P2Y12 :</b> Clopidogrel, prasugrel, ticagrélor. Ils bloquent l'activation des plaquettes par l'ADP. Le clopidogrel est une prodrogue, activée par le CYP2C19, les métaboliseurs lents y répondent mal. Le ticagrélor agit plus vite, il est réversible, il donne plus de dyspnée et de bradycardie. En double antiagrégation, aspirine plus P2Y12, après un infarctus ou un stent, pendant 6 à 12 mois, puis aspirine seule, pour éviter la thrombose du stent, au prix d'un risque hémorragique plus élevé.</p>
+<p><b>Autres :</b> Inhibiteurs des GP IIb IIIa, en perfusion en cardiologie interventionnelle, dipyridamole, en association, surtout pour l'AVC.</p>
+
+<h2>4. ANTICOAGULANTS</h2>
+<p>Les anticoagulants empêchent la formation de fibrine, le caillot rouge, surtout dans les veines, thrombose veineuse, embolie pulmonaire, et dans le coeur, fibrillation atriale, prothèses valvulaires.</p>
+<p><b>Héparines :</b> Héparine non fractionnée, HNF, en perfusion, et héparines de bas poids moléculaire, HBPM, énoxaparine, en injection sous-cutanée, 1 à 2 fois par jour. Elles activent l'antithrombine, qui bloque la thrombine et le facteur Xa. Indications : thrombose veineuse, embolie pulmonaire, syndrome coronarien aigu, prévention post-opératoire, grossesse, car elles ne traversent pas le placenta, contrairement à la warfarine. Surveillance : numération plaquettaire, pour la thrombopénie induite par l'héparine, TIH, réaction immunologique grave, qui paradoxalement donne des thromboses. Antidote : sulfate de protamine, qui neutralise l'héparine, en perfusion lente, risque d'allergie et d'hypotension.</p>
+<p><b>Antivitamine K, AVK :</b> Warfarine, acénocoumarol, fluindione. Ils bloquent le recyclage de la vitamine K, donc la fabrication des facteurs II, VII, IX, X, et des protéines C et S. Début d'action lent, 2 à 3 jours, durée longue, surveillance par l'INR, cible 2 à 3 pour la plupart, 2,5 à 3,5 pour les valves mécaniques. Interactions très nombreuses, déjà vues, alimentation en vitamine K régulière, antibiotiques, plantes. Antidotes : vitamine K, lente, et concentré de complexe prothrombique, PCC, rapide, pour les hémorragies graves. Contre-indiqués pendant la grossesse, tératogènes, surtout au 1er trimestre.</p>
+<p><b>Anticoagulants oraux directs, AOD :</b> Apixaban, rivaroxaban, dabigatran, édoxaban. Ils bloquent directement le facteur Xa, apixaban, rivaroxaban, édoxaban, ou la thrombine, dabigatran. Avantages : début rapide, dose fixe, pas de surveillance de l'INR en routine, moins d'interactions alimentaires, moins d'hémorragies intracrâniennes que la warfarine. Inconvénients : contre-indiqués en insuffisance rénale sévère, pour les valves mécaniques, et pendant la grossesse, pas de surveillance facile, coût plus élevé. Antidotes spécifiques : idarucizumab pour le dabigatran, andexanet pour les anti-Xa, sinon PCC en urgence. En cas d'oubli, ne jamais doubler la dose, reprendre la dose suivante.</p>
+<p>Le choix entre warfarine et AOD dépend de l'indication, de la fonction rénale, des interactions, du risque hémorragique, de l'observance, et de la préférence du patient. Les AOD sont maintenant le premier choix pour la fibrillation atriale et la maladie thromboembolique veineuse, sauf valves mécaniques et syndrome des antiphospholipides.</p>
+
+<h2>5. FIBRINOLYTIQUES - THROMBOLYTIQUES</h2>
+<p>Ils dissolvent un caillot déjà formé, en transformant le plasminogène en plasmine, qui coupe la fibrine. Altéplase, ténectéplase, streptokinase. Indications : infarctus avec sus-décalage du ST, dans les 12 premières heures, si l'angioplastie n'est pas disponible rapidement, AVC ischémique dans les 4,5 premières heures, embolie pulmonaire massive avec choc. Risque majeur : hémorragie, surtout cérébrale, 1 pour cent, contre-indications : hémorragie active, chirurgie récente, AVC hémorragique, ulcère, hypertension non contrôlée. Ils ne sont utilisés qu'en milieu spécialisé, avec imagerie cérébrale avant pour l'AVC.</p>
+
+<h2>6. MÉDICAMENTS DE L'INSUFFISANCE CARDIAQUE</h2>
+<p>À connaître en plus : les 4 piliers de l'insuffisance cardiaque à fraction d'éjection réduite, qui réduisent la mortalité : IEC ou ARA2 ou sacubitril plus valsartan, ARNIs, qui bloque à la fois l'angiotensine et la néprilysine qui dégrade les peptides natriurétiques, bêta-bloquant, bisoprolol, carvédilol, métoprolol, antagoniste des récepteurs minéralocorticoïdes, spironolactone, éplérénone, et inhibiteur du SGLT2, dapagliflozine, empagliflozine, qui font perdre du glucose et du sodium dans les urines et protègent le coeur et le rein.</p>
+<p>La digoxine, digitalique, augmente la force de contraction et ralentit le coeur, marge thérapeutique très étroite, toxicité, troubles du rythme, nausées, vision jaune, surtout en cas d'hypokaliémie, car le potassium et la digoxine se disputent la même pompe. On la dose, et on surveille le potassium.</p>
+<p>Les diurétiques de l'anse, furosémide, soulagent la congestion, oedèmes, dyspnée, mais ne changent pas la mortalité seuls, ils sont associés aux 4 piliers.</p>
+
+<h2>7. EXAMENS ET SURVEILLANCE</h2>
+<p><b>Tension artérielle, fréquence cardiaque, ECG, poids :</b> Pour tous les médicaments cardiovasculaires.</p>
+<p><b>INR :</b> Pour les AVK, avant tout geste invasif, tout changement de traitement.</p>
+<p><b>Ionogramme, créatinine, potassium :</b> Pour les IEC, ARA2, diurétiques, spironolactone, surtout après le début ou l'augmentation de dose.</p>
+<p><b>Numération plaquettaire :</b> Sous héparine, pour la TIH.</p>
+<p><b>Hémoglobine, signes de saignement :</b> Sous antiplaquettaires et anticoagulants.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un homme de 68 ans, avec une fibrillation atriale, sous apixaban, 5 milligrammes 2 fois par jour, est amené aux urgences après une chute avec un traumatisme crânien, il est confus, il vomit, sa tension baisse. Le scanner montre un hématome sous-dural aigu. Sa dernière prise d'apixaban date de 3 heures. Sa créatinine est normale.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Pourquoi l'hématome est-il plus grave sous anticoagulant ?</p>
+<p>Q2 : Quelle est la conduite urgente ?</p>
+<p>Q3 : Quand et comment reprendre l'anticoagulation ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : L'apixaban bloque le facteur Xa, donc la formation de thrombine et de fibrine.</b> Un petit saignement veineux sous-dural, qui se serait arrêté seul, continue de saigner, l'hématome grossit, il comprime le cerveau, hypertension intracrânienne, engagement, mort. Le risque hémorragique est le prix de la prévention des AVC ischémiques par la fibrillation atriale, qui, sans anticoagulant, donnerait un caillot dans l'oreillette, qui partirait au cerveau. Le bénéfice net reste en faveur de l'anticoagulation chez la plupart des patients, mais il faut évaluer le risque hémorragique, HAS-BLED, tension, fonction rénale, âge, chutes, alcool, autres médicaments.</p>
+<p><b>R2 : Urgence neurochirurgicale, réanimation, arrêt de l'apixaban, bilan, hémoglobine, coagulation, créatinine, groupe sanguin.</b> Surveillance neurologique rapprochée, scanner de contrôle, correction de la tension, oxygénation, éviter l'hyperthermie et l'hypocapnie. Antidote spécifique, andexanet alfa, qui capte l'apixaban, si disponible, sinon concentré de complexe prothrombique, PCC, qui apporte les facteurs de coagulation, pour restaurer une coagulation minimale. Transfusion si anémie. Avis neurochirurgical pour évacuation de l'hématome si compression importante, en sachant que la chirurgie sous anticoagulant est très hémorragique, d'où l'importance de l'antidote. Éviter les ponctions, les injections intramusculaires, les AINS, qui aggravent le saignement.</p>
+<p><b>R3 : La reprise de l'anticoagulation est une décision difficile, multidisciplinaire, cardiologie, neurologie, neurochirurgie, gériatrie, avec le patient et sa famille.</b> Après un hématome sous-dural, on attend en général 2 à 4 semaines, parfois plus, selon le risque d'AVC, score CHA2DS2-VASc, et le risque de récidive hémorragique, avec un scanner de contrôle qui montre la résorption de l'hématome. On peut parfois reprendre avec un AOD à dose réduite, ou avec une fermeture de l'auricule gauche, dispositif qui bouche l'oreillette où se forment les caillots, pour éviter l'anticoagulation au long cours. Prévention des chutes : rééducation, chaussures, domicile, revue des médicaments sédatifs, traitement de l'hypertension, éviter l'alcool. Le patient ne doit jamais arrêter son anticoagulant seul, sans avis médical.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ 5 antihypertenseurs : IEC toux et angio-oedème, ARA2 moins de toux, inhibiteurs calciques oedèmes des chevilles, diurétiques potassium, bêta-bloquants bradycardie et bronchospasme, jamais d'arrêt brutal.</p>
+<p>✅ Aspirine bloque irréversiblement la COX-1 plaquettaire, 7 à 10 jours. Clopidogrel prodrogue CYP2C19. Double antiagrégation après stent.</p>
+<p>✅ Héparines activent l'antithrombine, ne traversent pas le placenta, TIH, antidote protamine. AVK bloquent la vitamine K, INR 2 à 3, antidotes vitamine K et PCC. AOD bloquent Xa ou thrombine, pas d'INR, antidotes idarucizumab et andexanet.</p>
+<p>✅ Fibrinolytiques dissolvent le caillot, infarctus et AVC précoce, risque d'hémorragie cérébrale.</p>
+<p>✅ Insuffisance cardiaque : 4 piliers, IEC ou ARNIs, bêta-bloquant, spironolactone, SGLT2. Digoxine marge étroite, hypokaliémie aggrave la toxicité.</p>
+<p>✅ Toujours vérifier potassium, créatinine, INR, signes de saignement, avant et après tout changement.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'effet secondaire typique des IEC est : A) Oedèmes des chevilles B) Toux sèche C) Constipation. Réponse : B</p>
+<p><b>Q2 :</b> L'antidote de l'héparine est : A) Vitamine K B) Protamine C) Naloxone. Réponse : B</p>
+<p><b>Q3 :</b> L'aspirine bloque les plaquettes pendant : A) 1 heure B) 7 à 10 jours C) 1 mois. Réponse : B</p>
+<p><b>Q4 :</b> L'INR cible pour la plupart des indications est : A) 1 B) 2 à 3 C) 5 à 6. Réponse : B</p>
+<p><b>Q5 :</b> Ne jamais associer : A) IEC et diurétique B) Vérapamil et bêta-bloquant C) Aspirine et clopidogrel. Réponse : B</p>
+</div> 
 </div>
 
 
