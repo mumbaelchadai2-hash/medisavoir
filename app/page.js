@@ -4129,6 +4129,93 @@ return (
 <p><b>Q4 :</b> La CE50 reflète : A) L'efficacité B) La puissance C) La toxicité. Réponse : B</p>
 <p><b>Q5 :</b> L'arrêt brutal d'un bêta-bloquant donne : A) Un rebond par up-regulation B) Rien C) Une bradycardie. Réponse : A</p>
 </div>
+  {/* ============ PHARMACOLOGIE MODULE 3 : ANTIBIOTIQUES ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🦠 PHARMACOLOGIE - MODULE 3 : LES ANTIBIOTIQUES</h1>
+<p style={{ textAlign: "center" }}>Module : Pharmacologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Différencier bactéricide, bactériostatique, spectre, CMI</p>
+<p>2. Classer les antibiotiques par mécanisme : paroi, protéines, ADN, métabolisme</p>
+<p>3. Citer les principales familles, leurs indications et leurs toxicités</p>
+<p>4. Expliquer les mécanismes de résistance bactérienne</p>
+<p>5. Expliquer les règles du bon usage et la prévention de la résistance</p>
+<p>6. Répondre à un cas clinique d'allergie à la pénicilline et de diarrhée à Clostridioides</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Les antibiotiques ont transformé la médecine, une pneumonie ou une infection urinaire qui tuait il y a 100 ans se traite en quelques jours. Mais les bactéries s'adaptent, elles deviennent résistantes, et certaines infections ne répondent plus à aucun antibiotique. La résistance aux antibiotiques est l'une des plus grandes menaces pour la santé mondiale, avec environ 1,3 million de morts par an attribuables à la résistance.</p>
+<p>Le bon usage, c'est prescrire le bon antibiotique, à la bonne dose, pour la bonne durée, seulement quand il faut, et jamais pour un virus. Un rhume, une grippe, une angine virale, une bronchite virale, ne guérissent pas avec un antibiotique, mais la résistance, oui.</p>
+
+<h2>1. DÉFINITIONS</h2>
+<p>Un antibiotique est une molécule, naturelle ou synthétique, qui tue les bactéries, bactéricide, ou qui empêche leur croissance, bactériostatique, en laissant le système immunitaire les éliminer. La distinction est utile en cas d'immunodépression ou d'infection grave, endocardite, méningite, où on préfère un bactéricide.</p>
+<p>Le <b>spectre</b> est l'ensemble des bactéries sensibles à un antibiotique. Spectre étroit, il ne tue que quelques espèces, il préserve le microbiote. Spectre large, il tue beaucoup d'espèces, utile en urgence quand on ne connaît pas encore le germe, mais il sélectionne plus de résistances et détruit le microbiote.</p>
+<p>La <b>CMI</b>, concentration minimale inhibitrice, est la plus petite concentration qui empêche la croissance visible de la bactérie en laboratoire. La bactérie est sensible, intermédiaire ou résistante selon des seuils, breakpoints, qui tiennent compte de la concentration atteignable dans le corps. L'antibiogramme teste plusieurs antibiotiques et guide le traitement.</p>
+<p>La <b>toxicité sélective</b> est le principe de base : l'antibiotique doit toucher une cible bactérienne qui n'existe pas chez l'homme, ou qui est très différente, paroi bactérienne, ribosome 70S, enzymes de réplication, pour tuer la bactérie sans tuer nos cellules. C'est pour ça que les antibiotiques ne tuent pas les virus, qui n'ont pas ces cibles.</p>
+
+<h2>2. ANTIBIOTIQUES DE LA PAROI - BÊTA-LACTAMINES</h2>
+<p>Les bêta-lactamines ont un anneau bêta-lactame, elles bloquent les PLP, protéines liant la pénicilline, enzymes qui fabriquent la paroi bactérienne, peptidoglycane. Sans paroi, la bactérie éclate par pression osmotique, effet bactéricide. Nous n'avons pas de paroi, donc toxicité sélective excellente.</p>
+<p><b>Pénicillines :</b> Pénicilline G en perfusion, pénicilline V orale, pour streptocoques, syphilis. Amoxicilline, spectre élargi, première intention pour angine bactérienne, otite, sinusite, pneumonie, infection urinaire, endocardite. Amoxicilline plus acide clavulanique, Augmentin, l'acide clavulanique bloque les bêta-lactamases, enzymes bactériennes qui détruisent les pénicillines. Oxacilline, cloxacilline, résistantes aux bêta-lactamases, pour staphylocoques sensibles. Pipéracilline plus tazobactam, très large, en réanimation.</p>
+<p><b>Céphalosporines :</b> En générations, 1ère génération, céfalexine, pour peau et urines. 2ème, céfuroxime. 3ème, ceftriaxone en injection, cefixime orale, pour pneumonie, méningite, pyélonéphrite, gonococcie. 4ème et 5ème, en milieu hospitalier, pour bactéries multirésistantes. Allergie croisée partielle avec les pénicillines, mais faible pour les céphalosporines de 3ème génération, à discuter selon le type d'allergie.</p>
+<p><b>Carbapénèmes :</b> Imipénème, méropénème, les plus larges, réservés aux infections graves à bactéries multirésistantes, en milieu hospitalier, à préserver.</p>
+<p>Toxicités des bêta-lactamines : allergie, la plus fréquente, urticaire, oedème, anaphylaxie, surtout pénicillines, diarrhée, candidose, par destruction du microbiote, convulsions à très forte dose, surtout si insuffisance rénale. La plupart des allergies déclarées à la pénicilline ne sont pas de vraies allergies, nausées, diarrhée, éruption virale, et elles privent le patient du meilleur antibiotique, il faut interroger précisément.</p>
+
+<h2>3. ANTIBIOTIQUES DES PROTÉINES - RIBOSOME</h2>
+<p>Les bactéries ont des ribosomes 70S, nous des 80S, d'où la sélectivité.</p>
+<p><b>Aminosides :</b> Gentamicine, amikacine, tobramycine, en injection, bactéricides, pour infections graves, pyélonéphrite, endocardite, en association. Ils entrent dans la bactérie grâce à l'oxygène, donc inefficaces en anaérobie. Toxicités : néphrotoxicité et ototoxicité, surdité et vertiges, irréversibles, d'où le dosage, la surveillance de la fonction rénale et de l'audition, et la dose unique journalière, qui est plus efficace et moins toxique.</p>
+<p><b>Macrolides :</b> Érythromycine, clarithromycine, azithromycine, bactériostatiques, pour pneumonies atypiques, mycoplasme, chlamydia, légionelle, coqueluche, infections ORL et génitales, alternative en cas d'allergie aux pénicillines. Toxicités : troubles digestifs, nausées, douleurs, allongement du QT sur l'ECG, risque de torsades de pointes, surtout avec d'autres médicaments qui allongent le QT, et inhibition du CYP3A4, interactions, déjà vu avec la warfarine.</p>
+<p><b>Tétracyclines :</b> Doxycycline, pour acné, infections génitales à chlamydia, maladie de Lyme, paludisme en prophylaxie, rickettsioses. Toxicités : coloration des dents et des os en croissance, contre-indiquées chez l'enfant de moins de 8 ans et la femme enceinte, photosensibilisation, troubles digestifs, ne pas prendre avec du lait, du calcium, du fer, qui bloquent l'absorption.</p>
+<p><b>Autres :</b> Chloramphénicol, très efficace mais anémie aplasique rare et mortelle, réservé. Lincomycine, clindamycine, pour anaérobies et staphylocoques, risque de diarrhée à Clostridioides difficile. Oxazolidinones, linézolide, pour staphylocoques résistants, en milieu hospitalier.</p>
+
+<h2>4. ANTIBIOTIQUES DE L'ADN ET DU MÉTABOLISME</h2>
+<p><b>Fluoroquinolones :</b> Ciprofloxacine, lévofloxacine, moxifloxacine, bactéricides, qui bloquent les ADN gyrases et topoisomérases bactériennes, pour infections urinaires, prostatites, pneumonies, infections digestives, tuberculose. Toxicités : tendinites, rupture du tendon d'Achille, surtout chez la personne âgée et sous corticoïdes, troubles du QT, troubles neuropsychiques, confusion, convulsions, photosensibilisation, contre-indiquées chez l'enfant et la femme enceinte sauf exception, car atteinte du cartilage de croissance chez l'animal. À réserver, car la résistance augmente vite.</p>
+<p><b>Sulfamides et triméthoprime :</b> Cotrimoxazole, sulfaméthoxazole plus triméthoprime, qui bloque en 2 points la synthèse des folates bactériens, nous fabriquons nos folates à partir de l'alimentation, donc sélectivité. Pour infections urinaires, toxoplasmose, pneumocystose chez l'immunodéprimé. Toxicités : allergie, éruptions, syndrome de Stevens-Johnson rare et grave, anémie, leucopénie, hyperkaliémie, interaction avec la warfarine et le méthotrexate.</p>
+<p><b>Métronidazole :</b> Pour anaérobies, parasites, amibiase, giardiase, trichomonase, infections dentaires, colites à Clostridioides. Toxicité : goût métallique, nausées, neuropathie en traitement prolongé, effet antabuse avec l'alcool, nausées, rougeur, palpitations, il faut éviter l'alcool pendant et 48 heures après.</p>
+<p><b>Glycopeptides :</b> Vancomycine, en perfusion, pour staphylocoques résistants à la méticilline, SARM, entérocoques résistants, et par voie orale pour la colite à Clostridioides, car elle n'est pas absorbée, elle reste dans l'intestin. Toxicité : syndrome de l'homme rouge, rougeur, démangeaisons, par perfusion trop rapide, néphrotoxicité, ototoxicité, surveillance des concentrations.</p>
+<p><b>Antituberculeux :</b> Quadrithérapie de 6 mois, rifampicine, isoniazide, pyrazinamide, éthambutol, pour éviter la résistance. Rifampicine, inducteur puissant des CYP, urines orange, isoniazide, neuropathie par carence en B6, hépatotoxicité, éthambutol, névrite optique, troubles de la vision des couleurs, pyrazinamide, hépatotoxicité, hyperuricémie, goutte. L'observance est critique, un traitement incomplet sélectionne des tuberculoses multirésistantes.</p>
+
+<h2>5. RÉSISTANCE BACTÉRIENNE</h2>
+<p>Les bactéries résistent par 4 mécanismes : production d'enzymes qui détruisent l'antibiotique, bêta-lactamases, y compris BLSE, bêta-lactamases à spectre étendu, et carbapénèmases, qui détruisent presque tout. Modification de la cible, PLP modifiées pour le SARM, ribosomes méthylés pour les macrolides. Diminution de la perméabilité, porines fermées, et pompes d'efflux qui rejettent l'antibiotique. Voie métabolique alternative, qui contourne l'antibiotique.</p>
+<p>La résistance se transmet par mutation, et surtout par transfert horizontal, plasmides, qui passent d'une bactérie à l'autre, même d'espèce différente, en quelques heures, dans l'intestin, dans l'hôpital, dans l'environnement. Chaque prise d'antibiotique sélectionne les bactéries résistantes, qui survivent et se multiplient, c'est la pression de sélection.</p>
+<p>Les bactéries les plus dangereuses : SARM, staphylocoque doré résistant à la méticilline, entérobactéries productrices de BLSE et de carbapénèmases, Pseudomonas et Acinetobacter multirésistants, tuberculose multirésistante, gonocoque résistant. Certaines infections ne répondent plus à aucun antibiotique disponible.</p>
+
+<h2>6. BON USAGE - RÈGLES D'OR</h2>
+<p>1. Prescrire un antibiotique seulement si infection bactérienne probable ou prouvée, pas pour un virus. 2. Prélever avant de traiter si possible, hémocultures, ECBU, prélèvement de plaie, pour adapter ensuite. 3. Choisir le spectre le plus étroit possible, selon les recommandations, le site, le germe probable, les allergies, la fonction rénale et hépatique, la grossesse. 4. Bonne dose, bonne durée, ni trop court, rechute, ni trop long, résistance et effets secondaires. 5. Réévaluer à 48 à 72 heures, avec l'antibiogramme, désescalader vers un spectre étroit, arrêter si pas d'infection. 6. Prévention : hygiène des mains, isolement des patients porteurs de bactéries multirésistantes, vaccination, grippe, pneumocoque, pour éviter les infections et les antibiotiques. 7. Ne jamais utiliser un antibiotique restant, ne jamais le donner à un autre, ne jamais arrêter avant la fin sans avis médical, sauf effet indésirable.</p>
+<p>La durée des traitements a beaucoup raccourci : cystite simple 3 à 5 jours, pneumonie 5 à 7 jours, la plupart des infections ne nécessitent plus 10 à 14 jours systématiquement.</p>
+
+<h2>7. EXAMENS</h2>
+<p><b>Antibiogramme :</b> CMI, sensibilité, résistance, pour adapter.</p>
+<p><b>Hémocultures, ECBU, prélèvements :</b> Avant l'antibiotique, si possible sans retarder le traitement en cas de sepsis.</p>
+<p><b>CRP, procalcitonine :</b> Marqueurs d'infection bactérienne, pour aider à décider et à arrêter.</p>
+<p><b>Bilan rénal, hépatique, ECG, audition :</b> Selon l'antibiotique.</p>
+<p><b>Test de grossesse :</b> Avant certains antibiotiques tératogènes, tétracyclines, fluoroquinolones.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une femme de 65 ans, hospitalisée pour une pneumonie, traitée par amoxicilline plus acide clavulanique puis par clindamycine, développe au 8ème jour une diarrhée aqueuse profuse, 10 selles par jour, avec fièvre, douleurs abdominales, et du sang dans les selles. Le bilan montre des globules blancs élevés, une CRP élevée, une créatinine qui monte par déshydratation.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable, et son mécanisme ?</p>
+<p>Q2 : Quel est le traitement, et ce qu'il ne faut pas faire ?</p>
+<p>Q3 : Quelle est la prévention, en hôpital et en ville ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Colite pseudomembraneuse à Clostridioides difficile, infection à Clostridioides difficile, ICD.</b> L'antibiotique a détruit le microbiote intestinal normal, qui protégeait contre Clostridioides. Les spores de Clostridioides, résistantes, germent, la bactérie se multiplie, elle produit 2 toxines, A et B, qui détruisent les cellules coliques, inflammation, pseudomembranes jaunâtres sur la muqueuse, diarrhée, douleurs, fièvre, leucocytose. Les antibiotiques les plus à risque sont les clindamycine, les céphalosporines, les fluoroquinolones, et l'amoxicilline plus acide clavulanique. Le diagnostic est confirmé par la recherche des toxines ou du gène dans les selles, et parfois par la coloscopie qui montre les pseudomembranes.</p>
+<p><b>R2 : Arrêter l'antibiotique en cause si possible, isoler la patiente, précautions contact, gants, blouse, hygiène des mains au savon, car les spores ne sont pas tuées par le gel hydroalcoolique.</b> Traitement : fidaxomicine ou vancomycine par voie orale, qui reste dans l'intestin, ou métronidazole dans les formes légères si les autres ne sont pas disponibles. Ne jamais donner un antidiarrhéique qui bloque le transit, lopéramide, qui retient les toxines et aggrave le mégacôlon toxique. Réhydratation, correction des électrolytes, surveillance de la distension abdominale, du côlon, de la fièvre, des globules blancs. Dans les formes graves, récidivantes, transplantation de microbiote fécal, qui restaure le microbiote et guérit plus de 80 pour cent des récidives. Chirurgie en cas de mégacôlon toxique, perforation, péritonite.</p>
+<p><b>R3 : En hôpital : hygiène des mains au savon, isolement, nettoyage des surfaces avec un produit sporicide, eau de Javel, car les spores survivent des mois.</b> En ville et à l'hôpital : ne prescrire des antibiotiques que si nécessaire, spectre étroit, durée courte, éviter la clindamycine et les céphalosporines quand on peut faire autrement, informer le patient de consulter si diarrhée pendant ou après un antibiotique, même 2 mois après, car les spores peuvent germer tard. Ne jamais s'automédiquer avec un antibiotique restant.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Bactéricide tue, bactériostatique bloque la croissance. Toxicité sélective par cible bactérienne absente chez l'homme.</p>
+<p>✅ Bêta-lactamines paroi, bactéricides, allergie fréquente. Aminosides néphro et ototoxiques. Macrolides QT et CYP3A4. Tétracyclines dents, contre-indiquées enfant et grossesse. Fluoroquinolones tendons et QT. Sulfamides folates. Vancomycine SARM et Clostridioides orale.</p>
+<p>✅ Résistance : bêta-lactamases, cible modifiée, imperméabilité, pompes d'efflux, plasmides, transfert horizontal. Chaque antibiotique sélectionne les résistants.</p>
+<p>✅ Bon usage : seulement si bactérie, prélèvement avant, spectre étroit, bonne dose et durée courte, réévaluation à 48 à 72 heures, désescalade.</p>
+<p>✅ Clostridioides après antibiotique, diarrhée, toxines, pseudomembranes, vancomycine ou fidaxomicine orale, jamais de lopéramide, hygiène des mains au savon.</p>
+<p>✅ Les antibiotiques ne traitent pas les virus, rhume, grippe, angine virale.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Les bêta-lactamines agissent sur : A) Le ribosome B) La paroi, les PLP C) L'ADN. Réponse : B</p>
+<p><b>Q2 :</b> L'antibiotique le plus néphro et ototoxique est : A) Amoxicilline B) Gentamicine C) Azithromycine. Réponse : B</p>
+<p><b>Q3 :</b> La résistance par plasmide se transmet : A) Seulement à la descendance B) Horizontalement entre bactéries C) Jamais. Réponse : B</p>
+<p><b>Q4 :</b> Dans la colite à Clostridioides, on ne donne pas : A) Vancomycine orale B) Lopéramide C) Fidaxomicine. Réponse : B</p>
+<p><b>Q5 :</b> Les tétracyclines sont contre-indiquées chez : A) L'adulte B) L'enfant de moins de 8 ans et la femme enceinte C) La personne âgée. Réponse : B</p>
+</div>
 </div>
 
 
