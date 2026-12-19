@@ -4852,6 +4852,95 @@ return (
 <p><b>Q4 :</b> La nécrose caséeuse est typique de : A) L'infarctus B) La tuberculose C) L'AVC. Réponse : B</p>
 <p><b>Q5 :</b> L'examen extemporané se fait par : A) Paraffine B) Congélation, résultat en 20 minutes C) Cytologie seule. Réponse : B</p>
 </div> 
+{/* ============ HISTOLOGIE MODULE 2 : EPITHELIUMS ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧱 HISTOLOGIE - MODULE 2 : LES EPITHELIUMS</h1>
+<p style={{ textAlign: "center" }}>Module : Histologie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Définir un épithélium, ses caractères généraux</p>
+<p>2. Classer les épithéliums de revêtement : simple, stratifié, pseudostratifié</p>
+<p>3. Décrire les spécialisations apicales : microvillosités, cils, stéréocils</p>
+<p>4. Décrire les jonctions intercellulaires et la membrane basale</p>
+<p>5. Classer les épithéliums glandulaires : exocrines, endocrines</p>
+<p>6. Répondre à un cas clinique de métaplasie et de cancer épithélial</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Les épithéliums recouvrent toutes les surfaces du corps, peau, bouche, intestin, bronches, vaisseaux, et forment les glandes. Ils sont la première barrière contre le monde extérieur, ils absorbent, ils sécrètent, ils protègent. Ils sont aussi à l'origine de 90 pour cent des cancers, les carcinomes, car ils se renouvellent vite et sont exposés aux agressions, tabac, soleil, virus.</p>
+<p>Reconnaître un épithélium sur une lame, c'est reconnaître son organe : un épithélium pavimenteux stratifié, c'est la peau ou l'oesophage, un épithélium cylindrique simple avec microvillosités, c'est l'intestin, un épithélium cylindrique cilié, c'est la trachée.</p>
+
+<h2>1. CARACTÈRES GÉNÉRAUX DES ÉPITHÉLIUMS</h2>
+<p>Un épithélium est un tissu formé de cellules jointives, sans vaisseaux sanguins, avasculaire, nourri par diffusion à partir du tissu conjonctif sous-jacent, avec très peu de substance intercellulaire, reposant sur une membrane basale, qui le sépare du conjonctif. Il est polarisé, avec un pôle apical, vers la lumière ou l'extérieur, et un pôle basal, vers la membrane basale, et des faces latérales, avec des jonctions.</p>
+<p>Les épithéliums se renouvellent vite, par des cellules souches, dans la couche basale, qui se divisent, migrent, se différencient, et desquament, meurent et tombent. La peau se renouvelle en 28 jours, l'intestin en 3 à 5 jours, d'où la sensibilité de ces tissus à la chimiothérapie et à la radiothérapie, qui tuent les cellules qui se divisent vite.</p>
+<p>On distingue les <b>épithéliums de revêtement</b>, qui recouvrent, peau, muqueuses, et les <b>épithéliums glandulaires</b>, qui sécrètent, glandes exocrines et endocrines, et les <b>épithéliums sensoriels</b>, rétine, olfaction, goût, qui reçoivent les stimuli.</p>
+
+<h2>2. CLASSIFICATION DES ÉPITHÉLIUMS DE REVÊTEMENT</h2>
+<p>On les classe selon le nombre de couches, et la forme des cellules de la couche superficielle.</p>
+<p><b>Épithélium simple :</b> Une seule couche de cellules, qui repose sur la membrane basale. <b>Pavimenteux simple :</b> Cellules plates, pour les échanges, endothélium des vaisseaux, mésothélium du péritoine et de la plèvre, alvéoles pulmonaires. <b>Cubique simple :</b> Cellules cubiques, pour la sécrétion et l'absorption, tubules rénaux, petits canaux des glandes. <b>Cylindrique simple :</b> Cellules hautes, pour l'absorption et la sécrétion, intestin, estomac, avec des microvillosités ou des cils selon l'organe.</p>
+<p><b>Épithélium stratifié :</b> Plusieurs couches, seule la couche basale touche la membrane basale, les autres s'empilent. <b>Pavimenteux stratifié :</b> Cellules plates en surface, pour la protection mécanique, peau, kératinisé, avec une couche cornée, et muqueuses, oesophage, bouche, vagin, non kératinisé, avec des cellules vivantes en surface. <b>Cylindrique stratifié :</b> Rare, grands canaux excréteurs des glandes, conjonctive.</p>
+<p><b>Épithélium pseudostratifié :</b> Il semble stratifié, car les noyaux sont à des hauteurs différentes, mais toutes les cellules touchent la membrane basale, c'est un épithélium simple, avec des cellules de hauteurs différentes. Le plus connu est l'<b>épithélium respiratoire</b>, cylindrique pseudostratifié cilié, avec des cellules caliciformes à mucus, dans la trachée et les bronches, qui piège les poussières et les microbes dans le mucus, et les remonte vers le pharynx par les cils, tapis roulant mucociliaire.</p>
+<p><b>Épithélium de transition, urothélium :</b> Spécial à la vessie, aux uretères, au bassinet, il change d'épaisseur selon que la vessie est vide ou pleine, avec des cellules en parapluie, en surface, qui s'étirent, et des cellules basales. Il est imperméable à l'urine, grâce à des plaques, uroplakines, et à des jonctions serrées.</p>
+<p>La forme suit la fonction : simple pour échanger, absorber, sécréter, stratifié pour protéger, pseudostratifié cilié pour nettoyer, transitionnel pour s'étirer et être étanche.</p>
+
+<h2>3. SPÉCIALISATIONS APICALES</h2>
+<p><b>Microvillosités :</b> Petites expansions de la membrane, avec un axe d'actine, qui multiplient par 20 la surface d'absorption, dans l'intestin, bordure en brosse, et dans le rein, tubule proximal. Au microscope optique, elles donnent un aspect en brosse, strié, à la surface des cellules. Dans la maladie coeliaque, les microvillosités sont détruites, atrophie villositaire, malabsorption.</p>
+<p><b>Cils vibratiles :</b> Expansions plus longues, avec un axe de microtubules, 9 plus 2, qui battent en coordination, pour déplacer le mucus dans les voies respiratoires, l'ovocyte dans la trompe, les spermatozoïdes avec leur flagelle, qui est un cil modifié. Dans la dyskinésie ciliaire primitive, syndrome de Kartagener, les cils ne battent pas, infections respiratoires chroniques, sinusites, otites, infertilité, et situs inversus, organes inversés, car les cils embryonnaires déterminent la latéralité.</p>
+<p><b>Stéréocils :</b> Longues microvillosités, non mobiles, dans l'épididyme, pour l'absorption, et dans l'oreille interne, cellules ciliées, pour l'audition, qui se courbent avec les vibrations et ouvrent des canaux.</p>
+<p><b>Pôle basal :</b> Invaginations de la membrane, avec des mitochondries, pour le transport actif, dans le rein, tubule distal, et les glandes salivaires.</p>
+
+<h2>4. JONCTIONS ET MEMBRANE BASALE</h2>
+<p>Les cellules épithéliales sont liées par des <b>jonctions</b>, qui assurent la cohésion et l'étanchéité.</p>
+<p><b>Jonctions serrées, tight junctions :</b> Tout en haut, entre les cellules, elles ferment l'espace intercellulaire, elles empêchent le passage entre les cellules, voie paracellulaire, et elles maintiennent la polarité, en séparant le pôle apical du pôle basal. Elles sont très serrées dans l'intestin, le cerveau, la vessie, plus lâches dans le rein proximal, pour laisser passer l'eau. Dans la maladie coeliaque et les maladies inflammatoires, elles s'ouvrent, intestin perméable, leaky gut.</p>
+<p><b>Jonctions adhérentes et desmosomes :</b> Elles lient mécaniquement les cellules, par des cadhérines, qui traversent la membrane et se lient à l'actine, pour les jonctions adhérentes, et aux filaments intermédiaires, kératine, pour les desmosomes, qui sont des boutons-pression, très résistants à la traction, dans la peau et le coeur. Dans le pemphigus, maladie auto-immune, des anticorps attaquent les desmogléines, les desmosomes lâchent, la peau se décolle en bulles.</p>
+<p><b>Jonctions communicantes, gap junctions :</b> Canaux qui relient les cytoplasmes de 2 cellules, qui laissent passer les ions et les petites molécules, pour synchroniser les cellules, dans le coeur, le muscle lisse, le foie. Elles sont formées de connexines, une mutation donne des surdités, des neuropathies.</p>
+<p><b>Hémidesmosomes :</b> Ils lient la cellule à la membrane basale, par des intégrines. Dans la pemphigoïde bulleuse, des anticorps attaquent les hémidesmosomes, la peau se décolle en bulles sous-épidermiques.</p>
+<p><b>Membrane basale :</b> Lame fine, en dessous de l'épithélium, formée de collagène de type IV, de laminine, de protéoglycanes, visible en PAS, en rose magenta, et en microscopie électronique, avec une lame claire et une lame dense. Elle soutient, elle filtre, dans le rein, glomérule, elle guide la régénération, et elle est une barrière contre l'invasion tumorale, un carcinome in situ n'a pas traversé la membrane basale, un carcinome infiltrant l'a traversée.</p>
+
+<h2>5. ÉPITHÉLIUMS GLANDULAIRES</h2>
+<p>Une glande est un épithélium qui sécrète. On distingue les glandes <b>exocrines</b>, qui déversent leur produit à l'extérieur, par un canal, sueur, salive, enzymes digestives, lait, sébum, et les glandes <b>endocrines</b>, sans canal, qui déversent leur produit, hormone, directement dans le sang, thyroïde, surrénale, hypophyse, parathyroïde, et les glandes <b>mixtes</b>, pancréas, exocrine pour les enzymes, endocrine pour l'insuline et le glucagon, foie, exocrine pour la bile, endocrine pour de nombreuses protéines.</p>
+<p>Les glandes exocrines se classent selon la forme de leur partie sécrétrice, tubuleuse, acineuse, en grappe, alvéolaire, et selon le mode de sécrétion. <b>Mérocrine :</b> La cellule libère son produit par exocytose, sans perdre de cytoplasme, la plupart des glandes, salivaires, pancréas, sueur. <b>Apocrine :</b> La cellule perd une partie de son cytoplasme apical, glande mammaire, glandes sudoripares apocrines. <b>Holocrine :</b> La cellule entière meurt et devient le produit, glande sébacée, sébum, avec renouvellement permanent.</p>
+<p>Les cellules sécrétrices ont un RER très développé pour les protéines, ou un REL très développé pour les stéroïdes, un Golgi très développé, et des grains de sécrétion, visibles au microscope. Les cellules à mucus, caliciformes, ont un cytoplasme clair, avec des grains de mucus, et un noyau basal, aplati.</p>
+<p>Les <b>cellules myoépithéliales</b>, autour des acini des glandes salivaires, mammaires, sudoripares, ont de l'actine, elles se contractent pour expulser la sécrétion.</p>
+
+<h2>6. MÉTAPLASIE, DYSPLASIE, CANCER</h2>
+<p>La <b>métaplasie</b> est le remplacement réversible d'un épithélium par un autre, mieux adapté à une agression chronique. Exemple : dans le tabagisme, l'épithélium respiratoire cylindrique cilié des bronches est remplacé par un épithélium pavimenteux stratifié, plus résistant à la fumée, mais sans cils, donc sans nettoyage, avec accumulation de mucus, et sans cellules caliciformes normales. C'est réversible si on arrête le tabac, mais si l'agression continue, la métaplasie peut évoluer vers la dysplasie, puis le cancer.</p>
+<p>Dans le reflux gastro-oesophagien chronique, l'épithélium pavimenteux de l'oesophage est remplacé par un épithélium cylindrique de type intestinal, avec des cellules caliciformes, c'est l'oesophage de Barrett, métaplasie intestinale, qui augmente le risque d'adénocarcinome de l'oesophage.</p>
+<p>La <b>dysplasie</b> est une prolifération anormale, avec des cellules atypiques, noyaux irréguliers, mitoses anormales, perte de la polarité, mais sans traverser la membrane basale. C'est une lésion précancéreuse, dysplasie légère, modérée, sévère, puis carcinome in situ, qui doit être surveillée et traitée.</p>
+<p>Le <b>carcinome</b> est un cancer épithélial, qui a traversé la membrane basale, il envahit, il métastase par les lymphatiques, d'abord, et par le sang, ensuite. On le classe selon l'épithélium d'origine : carcinome épidermoïde, à partir d'un épithélium pavimenteux, peau, bouche, oesophage, col, adénocarcinome, à partir d'un épithélium glandulaire, sein, prostate, côlon, estomac, et carcinome à petites cellules, poumon, très agressif.</p>
+
+<h2>7. EXAMENS</h2>
+<p><b>Frottis du col :</b> Dépistage du cancer du col, avec recherche d'HPV, virus qui donne la dysplasie et le cancer, et vaccination anti-HPV.</p>
+<p><b>Biopsie bronchique, digestive, cutanée :</b> Pour la métaplasie, la dysplasie, le cancer.</p>
+<p><b>Immunohistochimie :</b> Cytokératines, filaments intermédiaires des épithéliums, pour prouver qu'une tumeur est un carcinome, et pour trouver son origine.</p>
+<p><b>Endoscopie :</b> Pour voir les muqueuses, oesophage de Barrett, polypes, et biopsier.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un homme de 58 ans, fumeur depuis 30 ans, 1 paquet par jour, avec une toux chronique, des crachats, et des infections respiratoires à répétition, a une fibroscopie bronchique qui montre un épithélium pavimenteux stratifié à la place de l'épithélium respiratoire normal, avec des atypies, dysplasie modérée. Il a aussi un reflux gastro-oesophagien, avec une biopsie oesophagienne qui montre une métaplasie intestinale.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Explique la métaplasie bronchique et ses conséquences.</p>
+<p>Q2 : Explique l'oesophage de Barrett et son risque.</p>
+<p>Q3 : Quelle est la conduite, et la prévention ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Métaplasie pavimenteuse bronchique par tabagisme chronique.</b> La fumée agresse l'épithélium respiratoire cylindrique cilié, qui est fragile, il est remplacé par un épithélium pavimenteux stratifié, plus résistant, mais sans cils, donc le tapis roulant mucociliaire ne fonctionne plus, le mucus stagne, les microbes et les poussières ne sont plus éliminés, toux, crachats, infections à répétition, bronchite chronique. La dysplasie modérée signifie que les cellules métaplasiques ont déjà des atypies, c'est une lésion précancéreuse, avec un risque de carcinome épidermoïde bronchique, le cancer du poumon le plus lié au tabac.</p>
+<p><b>R2 : Oesophage de Barrett, métaplasie intestinale de l'oesophage par reflux acide chronique.</b> L'acide gastrique agresse l'épithélium pavimenteux de l'oesophage, il est remplacé par un épithélium cylindrique de type intestinal, avec des cellules caliciformes, plus résistant à l'acide, mais avec un risque de dysplasie, puis d'adénocarcinome de l'oesophage, surtout si le reflux continue et si le patient fume et boit de l'alcool. C'est une lésion précancéreuse, qui impose une surveillance endoscopique régulière, avec biopsies.</p>
+<p><b>R3 : Arrêt du tabac, le plus important, la métaplasie bronchique peut régresser si on arrête tôt, avant la dysplasie sévère, et le risque de cancer diminue avec le temps, même après 30 ans de tabagisme.</b> Traitement du reflux, IPP, en cure longue, perte de poids, éviter l'alcool, le tabac, les repas tardifs, surélever la tête du lit. Surveillance endoscopique bronchique et oesophagienne, avec biopsies, pour détecter une dysplasie sévère ou un carcinome in situ, qui peuvent être traités par endoscopie, résection, ou par chirurgie. Vaccination grippe et pneumocoque, kinésithérapie respiratoire, et soutien à l'arrêt du tabac, substituts nicotiniques, varénicline, consultation de tabacologie, avec l'entourage. Le patient doit comprendre que la métaplasie est réversible, mais que la dysplasie et le cancer ne le sont pas, et que l'arrêt du tabac est le seul traitement qui change vraiment le pronostic.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Épithélium : cellules jointives, avasculaire, sur membrane basale, polarisé, renouvellement rapide. Simple pour échanger, stratifié pour protéger, pseudostratifié cilié pour nettoyer, transitionnel pour s'étirer.</p>
+<p>✅ Microvillosités absorption, cils mouvement, stéréocils audition. Jonctions serrées étanchéité, desmosomes cohésion, gap junctions communication, hémidesmosomes ancrage.</p>
+<p>✅ Glandes exocrines avec canal, endocrines sans canal dans le sang, mixtes pancréas et foie. Sécrétion mérocrine, apocrine, holocrine.</p>
+<p>✅ Métaplasie : remplacement réversible par un épithélium plus résistant, tabac, reflux. Dysplasie : atypies précancéreuses. Carcinome : cancer épithélial, qui a traversé la membrane basale.</p>
+<p>✅ Pemphigus : anticorps anti-desmosomes, bulles. Pemphigoïde : anti-hémidesmosomes, bulles. Kartagener : cils immobiles, situs inversus.</p>
+<p>✅ Oesophage de Barrett : métaplasie intestinale par reflux, risque d'adénocarcinome, surveillance endoscopique.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'épithélium de la trachée est : A) Pavimenteux stratifié B) Cylindrique pseudostratifié cilié C) Cubique simple. Réponse : B</p>
+<p><b>Q2 :</b> Les microvillosités servent à : A) Bouger B) Augmenter la surface d'absorption C) Sécréter du mucus. Réponse : B</p>
+<p><b>Q3 :</b> La métaplasie est : A) Un cancer B) Un remplacement réversible d'un épithélium par un autre C) Une inflammation. Réponse : B</p>
+<p><b>Q4 :</b> Un carcinome in situ : A) A traversé la membrane basale B) N'a pas traversé la membrane basale C) A métastasé. Réponse : B</p>
+<p><b>Q5 :</b> L'urothélium est : A) Un épithélium de transition B) Un épithélium pavimenteux C) Un épithélium cylindrique simple. Réponse : A</p>
+</div>
 </div>
 
 
