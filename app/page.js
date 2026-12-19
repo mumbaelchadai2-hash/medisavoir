@@ -4300,6 +4300,94 @@ return (
 <p><b>Q4 :</b> L'INR cible pour la plupart des indications est : A) 1 B) 2 à 3 C) 5 à 6. Réponse : B</p>
 <p><b>Q5 :</b> Ne jamais associer : A) IEC et diurétique B) Vérapamil et bêta-bloquant C) Aspirine et clopidogrel. Réponse : B</p>
 </div> 
+  {/* ============ PHARMACOLOGIE MODULE 5 : ANTIDIABETIQUES ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>💉 PHARMACOLOGIE - MODULE 5 : ANTIDIABETIQUES, ANTI-INFLAMMATOIRES ET CORTICOIDES</h1>
+<p style={{ textAlign: "center" }}>Module : Pharmacologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Classer les antidiabétiques : insulines, sulfamides, metformine, GLP-1, SGLT2</p>
+<p>2. Expliquer les schémas d'insulinothérapie et les hypoglycémies</p>
+<p>3. Différencier AINS et corticoïdes, leurs mécanismes et leurs toxicités</p>
+<p>4. Citer les règles de la corticothérapie au long cours</p>
+<p>5. Expliquer les interactions des AINS avec les anticoagulants et les reins</p>
+<p>6. Répondre à un cas clinique de crise d'asthme et de surdosage au paracétamol</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le diabète, la douleur, l'inflammation et l'allergie sont les motifs de consultation les plus fréquents. Les médicaments qui les traitent, insuline, metformine, paracétamol, ibuprofène, prednisone, sont dans presque toutes les ordonnances, et aussi dans presque toutes les intoxications et les effets indésirables.</p>
+<p>Ce module te donne les règles qui évitent les 3 erreurs les plus graves : l'hypoglycémie, l'insuffisance surrénalienne à l'arrêt des corticoïdes, et l'hépatotoxicité du paracétamol.</p>
+
+<h2>1. INSULINES</h2>
+<p>L'insuline est le seul traitement du diabète de type 1, et un traitement du type 2 quand les autres ne suffisent plus. Elle se donne par voie sous-cutanée, car elle serait détruite dans l'estomac si on l'avalait, par pompe, ou en perfusion en urgence, jamais par voie orale.</p>
+<p>On distingue les insulines selon leur vitesse et leur durée : <b>rapides</b>, lispro, aspart, glulisine, début en 10 à 15 minutes, pic à 1 heure, durée 3 à 4 heures, pour les repas, à injecter juste avant de manger. <b>Ordinaire</b>, Actrapid, début en 30 minutes, pic à 2 heures, durée 6 heures, en perfusion en urgence. <b>Intermédiaires</b>, NPH, début en 1 à 2 heures, durée 12 heures, trouble, à bien agiter. <b>Lentes</b>, glargine, détémir, dégludec, début lent, sans pic, durée 24 à 42 heures, pour le fond, 1 injection par jour, le soir ou le matin.</p>
+<p>Les schémas : <b>basal-bolus</b>, le plus physiologique, une insuline lente pour le fond, plus une insuline rapide à chaque repas, 4 injections par jour, avec adaptation selon la glycémie, les glucides, l'activité. <b>Prémix</b>, mélange fixe de rapide et d'intermédiaire, 2 injections par jour, plus simple mais moins flexible. <b>Pompe</b>, perfusion continue d'insuline rapide, avec des bolus aux repas, plus précise, surtout chez l'enfant et l'adolescent.</p>
+<p>Les sites d'injection : ventre, cuisses, fesses, bras, à varier, rotation, pour éviter les lipodystrophies, boules de graisse qui perturbent l'absorption. L'insuline se conserve au réfrigérateur, 2 à 8 degrés, et le stylo en cours à température ambiante, 4 semaines maximum. Ne jamais congeler, ne jamais exposer au soleil.</p>
+<p>Effets secondaires : hypoglycémie, le plus fréquent et le plus dangereux, prise de poids, par stockage, réactions au point d'injection, rougeur, lipodystrophie, très rarement allergie. L'hypoglycémie est favorisée par une dose trop forte, un repas sauté, un effort, l'alcool, une erreur de dose, une insuline rapide à la place d'une lente.</p>
+
+<h2>2. ANTIDIABÉTIQUES ORAUX ET INJECTABLES NON INSULINIQUES</h2>
+<p><b>Metformine :</b> Premier choix dans le type 2, elle diminue la production hépatique de glucose, et améliore la sensibilité à l'insuline, sans donner d'hypoglycémie seule. Effets : troubles digestifs, nausées, diarrhée, surtout au début, à augmenter progressivement, avec les repas, goût métallique, carence en B12 au long cours. Risque rare mais grave : acidose lactique, surtout en cas d'insuffisance rénale, d'insuffisance cardiaque, de déshydratation, d'infection, d'hypoxie. On l'arrête avant un examen avec produit de contraste iodé, et avant une chirurgie, et on la reprend après vérification de la fonction rénale.</p>
+<p><b>Sulfamides hypoglycémiants :</b> Glibenclamide, gliclazide, glimépiride. Ils ferment les canaux potassiques des cellules bêta, ils font libérer de l'insuline même sans glucose, d'où un risque d'hypoglycémie, surtout chez la personne âgée, en cas de jeûne, d'alcool, d'insuffisance rénale. Ils font prendre du poids. Ils sont contre-indiqués dans le type 1, la grossesse, l'insuffisance hépatique ou rénale sévère.</p>
+<p><b>Glinides :</b> Répaglinide, même mécanisme que les sulfamides mais plus court, à prendre juste avant chaque repas, pour les hyperglycémies postprandiales.</p>
+<p><b>Inhibiteurs du SGLT2, gliflozines :</b> Dapagliflozine, empagliflozine. Ils bloquent la réabsorption du glucose dans le rein, le glucose part dans les urines, environ 60 à 80 grammes par jour, la glycémie baisse, le poids baisse, la tension baisse, et ils protègent le coeur et le rein, même chez les non diabétiques, en insuffisance cardiaque et rénale. Effets : infections génitales à champignons, surtout chez la femme, infections urinaires, déshydratation, hypotension, acidocétose euglycémique, acidocétose avec glycémie normale ou peu élevée, piège diagnostique, à rechercher devant des nausées, des vomissements, des douleurs abdominales sous SGLT2, même si la glycémie est normale. On les arrête avant une chirurgie ou un jeûne prolongé.</p>
+<p><b>Analogues du GLP-1 :</b> Sémaglutide, liraglutide, dulaglutide, en injection hebdomadaire ou quotidienne, ou en comprimés pour le sémaglutide. Ils imitent l'hormone intestinale GLP-1, ils augmentent la sécrétion d'insuline quand la glycémie monte, ils freinent le glucagon, ils ralentissent la vidange gastrique, ils coupent l'appétit, ils font perdre du poids, 5 à 15 pour cent, et ils protègent le coeur. Effets : nausées, vomissements, constipation, surtout au début, à augmenter progressivement, risque de pancréatite rare, contre-indiqués en cas de cancer médullaire de la thyroïde familial. Ils sont aussi utilisés dans l'obésité, à des doses plus élevées.</p>
+<p><b>Inhibiteurs de la DPP-4, gliptines :</b> Sitagliptine, vildagliptine. Ils bloquent la dégradation du GLP-1 naturel, effet plus modeste, bonne tolérance, pas d'hypoglycémie seule, pas de prise de poids, mais moins efficaces que les GLP-1.</p>
+<p><b>Autres :</b> Inhibiteurs de l'alpha-glucosidase, acarbose, qui ralentissent l'absorption des glucides dans l'intestin, flatulences, thiazolidinediones, pioglitazone, qui améliorent la sensibilité à l'insuline, mais rétention d'eau, insuffisance cardiaque, prise de poids, fractures.</p>
+
+<h2>3. PARACÉTAMOL</h2>
+<p>Le paracétamol est l'antalgique et l'antipyrétique de première intention, pour la douleur légère à modérée et la fièvre. Il agit au niveau central, il bloque la fabrication des prostaglandines dans le cerveau, il a peu d'effet anti-inflammatoire périphérique, et il n'agresse pas l'estomac comme les AINS.</p>
+<p>Dose : 500 à 1000 milligrammes par prise, maximum 3 à 4 grammes par jour chez l'adulte, 2 à 3 grammes chez la personne âgée, la personne de moins de 50 kilos, l'alcoolique, l'insuffisant hépatique. Chez l'enfant, 15 milligrammes par kilo par prise, 4 fois par jour maximum, avec 6 heures d'intervalle.</p>
+<p>Le surdosage est la première cause d'insuffisance hépatique aiguë dans les pays occidentaux. À forte dose, le foie fabrique un métabolite toxique, le NAPQI, qui détruit les cellules hépatiques quand le glutathion, qui le neutralise, est épuisé. Les signes n'apparaissent qu'après 24 à 48 heures, nausées, douleurs, puis ictère, insuffisance hépatique, coagulopathie, encéphalopathie. C'est une urgence, il ne faut pas attendre les signes. Antidote : N-acétylcystéine, NAC, qui reconstitue le glutathion, efficace si donnée dans les 8 premières heures, mais utile même plus tard. Le traitement repose sur le nomogramme de Rumack-Matthew, concentration de paracétamol en fonction du temps depuis l'ingestion, et sur la dose ingérée, plus de 150 milligrammes par kilo.</p>
+<p>Prévention : vérifier toutes les sources de paracétamol, beaucoup de médicaments contre le rhume, la grippe, la douleur en contiennent, ne pas dépasser la dose, ne pas associer 2 médicaments avec du paracétamol, attention chez l'alcoolique chronique et le patient dénutri, dont le glutathion est bas.</p>
+
+<h2>4. AINS - ANTI-INFLAMMATOIRES NON STÉROÏDIENS</h2>
+<p>Les AINS, ibuprofène, diclofénac, kétoprofène, naproxène, célécoxib, aspirine à forte dose, bloquent les cyclooxygénases, COX-1 et COX-2, donc la fabrication des prostaglandines, qui causent douleur, fièvre, inflammation, mais qui protègent aussi l'estomac, le rein, et qui agrègent les plaquettes.</p>
+<p>Indications : douleur inflammatoire, arthrose, arthrite, entorse, dysménorrhée, colique néphrétique, fièvre, en cure courte, à la plus petite dose efficace, avec un protecteur gastrique, IPP, si risque digestif.</p>
+<p>Effets secondaires, fréquents et graves : digestifs, gastrite, ulcère, hémorragie digestive, surtout chez la personne âgée, sous anticoagulant, sous corticoïdes, à jeun. Rénaux, insuffisance rénale aiguë, rétention d'eau, hyperkaliémie, surtout en cas de déshydratation, d'insuffisance rénale, d'insuffisance cardiaque, sous IEC et diurétiques, c'est la triple whammy, AINS plus IEC plus diurétique, qui bloque les 3 mécanismes de protection du rein. Cardiovasculaires, hypertension, insuffisance cardiaque, infarctus, surtout avec les COX-2 sélectifs, célécoxib, et à forte dose. Allergiques, asthme, urticaire, surtout chez l'asthmatique sensible à l'aspirine. Hématologiques, saignements, par inhibition de l'agrégation plaquettaire, réversible sauf pour l'aspirine.</p>
+<p>Contre-indications : ulcère actif, hémorragie, insuffisance rénale sévère, insuffisance cardiaque sévère, grossesse au 3ème trimestre, fermeture du canal artériel, oligoamnios, allergie à l'aspirine, varicelle, risque de surinfection cutanée grave.</p>
+<p>Ne jamais associer 2 AINS, ne jamais associer AINS et aspirine à dose antalgique, sauf avis, et toujours prendre les AINS avec de la nourriture et de l'eau, jamais à jeun, jamais sans boire en cas de déshydratation.</p>
+
+<h2>5. CORTICOÏDES</h2>
+<p>Les corticoïdes, prednisone, prednisolone, méthylprednisolone, dexaméthasone, hydrocortisone, imitent le cortisol, hormone surrénalienne. Ils ont un effet anti-inflammatoire et immunosuppresseur très puissant, par action sur les gènes, ils diminuent la fabrication des cytokines, des prostaglandines, des leucotriènes, et la migration des leucocytes.</p>
+<p>Indications : crises d'asthme, poussées de BPCO, allergies graves, maladies auto-immunes, polyarthrite rhumatoïde, lupus, maladies inflammatoires intestinales, oedème cérébral, certaines leucémies, insuffisance surrénalienne en remplacement, avec de l'hydrocortisone et de la fludrocortisone.</p>
+<p>En cure courte, moins de 2 semaines, les effets sont surtout : hyperglycémie, excitation, insomnie, augmentation de l'appétit, rétention d'eau, troubles digestifs. En cure longue, plus de 3 semaines, les effets sont nombreux et graves, c'est le syndrome de Cushing iatrogène.</p>
+<p>Effets de la corticothérapie prolongée : prise de poids, obésité facio-tronculaire, visage lunaire, bosse de bison, vergetures, fragilité cutanée, ecchymoses, acné, hyperglycémie, diabète cortisonique, hypertension, rétention d'eau, ostéoporose, fractures, surtout vertébrales, nécrose de la tête fémorale, myopathie proximale, faiblesse des cuisses, cataracte, glaucome, infections, réactivation de la tuberculose, de l'hépatite B, ulcère, troubles psychiatriques, euphorie, dépression, psychose, retard de croissance chez l'enfant, et insuffisance surrénalienne à l'arrêt, car la surrénale, mise au repos, ne fabrique plus de cortisol.</p>
+<p>Règles d'or : utiliser la plus petite dose efficace, le plus court temps possible, en une prise le matin, pour imiter le rythme du cortisol, jamais d'arrêt brutal après plus de 3 semaines, décroissance progressive, avec surveillance de la fonction surrénalienne. Supplémentation en calcium et vitamine D, et en cas de risque, traitement anti-ostéoporotique, pour la corticothérapie prolongée. Vaccination à jour, dépistage de la tuberculose et de l'hépatite B avant de commencer, surveillance de la glycémie, de la tension, du poids, des yeux, des os, des infections. Éducation du patient : carte de corticoïde, ne jamais arrêter seul, augmenter la dose en cas de stress, infection, chirurgie, maladie aiguë, car le corps ne peut pas fabriquer son cortisol, c'est la crise surrénalienne, hypotension, déshydratation, coma, mortelle.</p>
+<p>Les corticoïdes inhalés, budésonide, fluticasone, pour l'asthme, ont peu d'effets systémiques, mais il faut se rincer la bouche après pour éviter la candidose buccale et l'enrouement.</p>
+
+<h2>6. EXAMENS ET SURVEILLANCE</h2>
+<p><b>Glycémie, HbA1c, cétones :</b> Pour les antidiabétiques, surtout sous SGLT2.</p>
+<p><b>Fonction rénale, potassium :</b> Pour les AINS, la metformine, les SGLT2.</p>
+<p><b>Bilan hépatique, paracétamolémie :</b> En cas de surdosage au paracétamol.</p>
+<p><b>Glycémie, tension, poids, os, yeux :</b> Sous corticoïdes au long cours.</p>
+<p><b>Dosage du cortisol :</b> Pour l'insuffisance surrénalienne.</p>
+
+<h2>7. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un adolescent de 16 ans, asthmatique, est amené aux urgences en pleine nuit, en crise d'asthme sévère, il ne peut plus parler en phrases complètes, sa fréquence respiratoire est à 35, sa saturation à 88 pour cent, il a utilisé 10 bouffées de salbutamol sans amélioration. Il a pris pendant 3 mois de la prednisone, 40 milligrammes par jour, pour une poussée de sa maladie, arrêtée brutalement il y a 5 jours par sa mère, car il grossissait.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quels sont les 2 problèmes urgents ?</p>
+<p>Q2 : Quel est le traitement de la crise d'asthme sévère ?</p>
+<p>Q3 : Explique l'insuffisance surrénalienne à l'arrêt brutal des corticoïdes.</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Crise d'asthme sévère, avec détresse respiratoire, et insuffisance surrénalienne aiguë par arrêt brutal des corticoïdes.</b> La crise d'asthme est déclenchée par l'arrêt des corticoïdes, qui contrôlaient l'inflammation bronchique, et l'insuffisance surrénalienne aggrave le choc et l'hypotension. Les signes d'insuffisance surrénalienne : fatigue, nausées, vomissements, douleurs abdominales, hypotension, déshydratation, hypoglycémie, hyponatrémie, hyperkaliémie.</p>
+<p><b>R2 : Urgence, réanimation, oxygène pour saturation 92 à 95 pour cent, nébulisations de salbutamol en continu, avec de l'oxygène, plus bromure d'ipratropium, anticholinergique, qui dilate aussi les bronches, corticoïdes en perfusion, méthylprednisolone ou hydrocortisone, qui agissent en quelques heures sur l'inflammation, magnésium en perfusion, qui relâche les muscles bronchiques, en cas de crise sévère, et surveillance en soins intensifs, gaz du sang, pour détecter l'épuisement, la rétention de dioxyde de carbone, qui impose la ventilation.</b> On évite les sédatifs, qui dépriment la respiration, et on ne donne pas d'antibiotique sauf si infection prouvée. Le salbutamol seul ne suffit pas dans une crise sévère, car l'inflammation est majeure, il faut les corticoïdes.</p>
+<p><b>R3 : Après plus de 3 semaines de prednisone à forte dose, l'axe hypothalamo-hypophyso-surrénalien est freiné, la surrénale est atrophiée et ne fabrique plus de cortisol.</b> À l'arrêt brutal, le corps n'a plus de cortisol, ni exogène, ni endogène, il ne peut pas faire face au stress de la crise d'asthme, d'où hypotension, hypoglycémie, déshydratation, choc. Le traitement est l'hydrocortisone en urgence, en perfusion, plus réhydratation par sérum salé, plus glucose si hypoglycémie, et reprise d'une corticothérapie à dose de substitution, puis décroissance très progressive, sur des semaines, avec surveillance. Éducation : jamais d'arrêt brutal, carte de corticoïde, augmentation de la dose en cas de stress, infection, chirurgie, et suivi médical régulier.</p>
+
+<h2>8. POINTS CLÉS À RETENIR</h2>
+<p>✅ Insuline sous-cutanée, jamais orale, rapide pour les repas, lente pour le fond, basal-bolus le plus physiologique. Hypoglycémie, le principal risque, dose, repas sauté, effort, alcool.</p>
+<p>✅ Metformine première intention type 2, pas d'hypoglycémie seule, acidose lactique rare, arrêter avant contraste et chirurgie. Sulfamides font libérer l'insuline même sans glucose, hypoglycémie chez la personne âgée. SGLT2 glucose dans les urines, protègent coeur et rein, acidocétose euglycémique. GLP-1 perte de poids, nausées.</p>
+<p>✅ Paracétamol 3 à 4 grammes maximum par jour, surdosage, NAPQI, insuffisance hépatique après 24 à 48 heures, antidote N-acétylcystéine dans les 8 heures.</p>
+<p>✅ AINS bloquent les COX, ulcère, insuffisance rénale, hyperkaliémie, triple whammy avec IEC et diurétique, jamais 2 AINS, jamais au 3ème trimestre de grossesse.</p>
+<p>✅ Corticoïdes puissants, anti-inflammatoires et immunosuppresseurs, cure longue égale Cushing iatrogène, ostéoporose, diabète, infections. Jamais d'arrêt brutal après 3 semaines, décroissance progressive, augmentation en cas de stress.</p>
+<p>✅ Crise d'asthme sévère : oxygène, salbutamol en continu, ipratropium, corticoïdes, magnésium, réanimation.</p>
+
+<h2>9. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'antidote du surdosage au paracétamol est : A) Naloxone B) N-acétylcystéine C) Vitamine K. Réponse : B</p>
+<p><b>Q2 :</b> La triple whammy rénale est : A) AINS plus IEC plus diurétique B) Aspirine plus clopidogrel C) Metformine plus insuline. Réponse : A</p>
+<p><b>Q3 :</b> Les sulfamides agissent en : A) Bloquant le SGLT2 B) Fermant les canaux potassiques des cellules bêta C) Bloquant les COX. Réponse : B</p>
+<p><b>Q4 :</b> Après 3 semaines de corticoïdes, on ne doit pas : A) Diminuer progressivement B) Arrêter brutalement C) Surveiller la glycémie. Réponse : B</p>
+<p><b>Q5 :</b> L'acidocétose euglycémique est typique des : A) Sulfamides B) SGLT2 C) Metformine. Réponse : B</p>
+</div>
 </div>
 
 
