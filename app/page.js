@@ -4763,6 +4763,95 @@ return (
 <p><b>Q4 :</b> Le charbon activé se donne : A) Toujours, même après 24 heures B) Dans l'heure, si patient protégé C) Pour les caustiques. Réponse : B</p>
 <p><b>Q5 :</b> L'immunothérapie anti-PD1 donne des effets : A) Seulement digestifs B) Auto-immuns, colite, pneumopathie, hépatite C) Aucun. Réponse : B</p>
 </div>
+ {/* ============ HISTOLOGIE MODULE 1 : LA CELLULE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🔬 HISTOLOGIE - MODULE 1 : LA CELLULE ET LES METHODES D'ETUDE</h1>
+<p style={{ textAlign: "center" }}>Module : Histologie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire la structure de la cellule et de ses organites au microscope</p>
+<p>2. Expliquer les techniques d'histologie : fixation, inclusion, coloration</p>
+<p>3. Différencier microscope optique et électronique</p>
+<p>4. Décrire le noyau, le cytoplasme, la membrane, le cytosquelette</p>
+<p>5. Reconnaître les cellules en mitose et en apoptose</p>
+<p>6. Répondre à un cas clinique de biopsie et de cytologie</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>L'histologie, c'est l'anatomie au microscope. L'anatomie te montre un foie, l'histologie te montre les hépatocytes, les sinusoïdes, les canaux biliaires, qui expliquent comment le foie fonctionne. La pathologie, c'est l'histologie malade, le cancer, c'est des cellules qui ont perdu leur architecture normale.</p>
+<p>Ce module te donne la base : comment on prépare une lame, comment on regarde une cellule, et comment on reconnaît une cellule normale d'une cellule anormale. C'est la clé pour tous les modules suivants, épithéliums, tissus conjonctifs, sang, organes.</p>
+
+<h2>1. MÉTHODES D'ÉTUDE - DE L'ORGANE À LA LAME</h2>
+<p>Pour voir un tissu au microscope, il faut le préparer, car un organe est opaque et mou, et les cellules sont transparentes.</p>
+<p><b>Prélèvement :</b> Biopsie, petit fragment prélevé chez un patient vivant, avec une aiguille ou une pince, pour le diagnostic, ou pièce opératoire, organe enlevé en chirurgie, ou autopsie, après le décès, pour la recherche et l'enseignement.</p>
+<p><b>Fixation :</b> On plonge le fragment dans un fixateur, le plus souvent du formol, qui tue les cellules en conservant leur structure, en créant des ponts entre les protéines, pour éviter qu'elles ne se décomposent. Sans fixation, le tissu pourrit en quelques heures.</p>
+<p><b>Inclusion :</b> On déshydrate le tissu, on le remplace par de la paraffine, cire, qui durcit, pour pouvoir le couper en tranches très fines, de 3 à 5 micromètres, avec un microtome, lame très tranchante. Pour un examen extemporané, en urgence pendant une chirurgie, on congèle le tissu, on le coupe au cryostat, on a un résultat en 20 minutes, pour savoir si la tumeur est bénigne ou maligne, et si les marges sont saines, mais la qualité est moins bonne que la paraffine.</p>
+<p><b>Coloration :</b> Les cellules sont transparentes, on les colore pour voir les structures. La coloration de base est l'<b>hématoxyline-éosine, HE</b> : l'hématoxyline colore les structures acides en bleu violet, noyau, ADN, ARN, on dit basophile, l'éosine colore les structures basiques en rose, cytoplasme, protéines, collagène, on dit acidophile ou éosinophile. C'est la coloration de routine, 90 pour cent des diagnostics se font en HE.</p>
+<p><b>Colorations spéciales :</b> PAS, acide périodique Schiff, qui colore en rose magenta les glucides, glycogène, mucus, membranes basales, utile pour le diabète, les mycoses, les membranes. Trichrome de Masson, qui colore le collagène en bleu ou vert, le muscle en rouge, pour la fibrose. Perls, qui colore le fer en bleu, pour l'hémochromatose. Réticuline, qui colore les fibres de réticuline en noir, pour l'architecture du foie. Ziehl-Neelsen, qui colore les bacilles de la tuberculose en rouge, car ils résistent à la décoloration, bacilles acido-alcoolo-résistants.</p>
+<p><b>Immunohistochimie, IHC :</b> On utilise un anticorps qui reconnaît une protéine précise, avec un marqueur coloré, pour identifier le type de cellule, cancer du sein HER2 positif, lymphome CD20 positif, ou un microbe, CMV, Helicobacter. C'est devenu indispensable en cancérologie, pour choisir le traitement ciblé.</p>
+<p><b>Microscope optique :</b> Avec la lumière, grossissement jusqu'à 1000 fois, résolution de 0,2 micromètre, on voit les cellules, les noyaux, les tissus, mais pas les organites fins. <b>Microscope électronique :</b> Avec des électrons, grossissement jusqu'à 1 million de fois, résolution de 1 nanomètre, on voit les mitochondries, le réticulum, les ribosomes, les virus, mais la préparation est longue, le tissu est mort et fixé, et on ne voit qu'un tout petit fragment. En transmission, on voit l'intérieur, en balayage, on voit la surface en 3D.</p>
+<p><b>Cytologie :</b> On étudie des cellules isolées, sans architecture, frottis du col de l'utérus, pour le dépistage du cancer du col, ponction d'un nodule thyroïdien, liquide pleural, urines. C'est plus rapide et moins invasif qu'une biopsie, mais moins précis, car on ne voit pas l'architecture.</p>
+
+<h2>2. LA CELLULE - VUE D'ENSEMBLE</h2>
+<p>La cellule est l'unité de base du vivant, environ 10 à 30 micromètres, avec un noyau, un cytoplasme, et une membrane. Le corps humain a environ 37 000 milliards de cellules, de plus de 200 types, toutes issues d'une seule cellule, l'oeuf fécondé, par division et différenciation.</p>
+<p>La <b>membrane plasmique</b> est une double couche de phospholipides, avec des protéines, récepteurs, canaux, transporteurs, et du cholestérol, qui la stabilise. Elle est semi-perméable, elle protège, elle échange, elle communique, elle reconnaît. Au microscope électronique, elle apparaît comme 2 lignes sombres avec une ligne claire au milieu, trilamellaire.</p>
+<p>Le <b>cytoplasme</b> est tout ce qui est entre la membrane et le noyau, avec le cytosol, liquide, et les organites. Le <b>noyau</b> contient l'ADN, sous forme de chromatine, avec un nucléole, qui fabrique les ribosomes, visible comme une tache sombre dans le noyau. La membrane nucléaire a des pores, qui laissent passer les ARNm et les protéines.</p>
+
+<h2>3. LES ORGANITES</h2>
+<p><b>Mitochondries :</b> En forme de haricot, avec une membrane externe lisse et une membrane interne repliée en crêtes, qui fabriquent l'ATP, déjà vu en biochimie. Elles sont nombreuses dans les cellules qui consomment beaucoup d'énergie, muscle, coeur, rein, foie. En HE, elles donnent au cytoplasme un aspect granuleux, éosinophile, rose.</p>
+<p><b>Réticulum endoplasmique rugueux, RER :</b> Saccules aplatis, avec des ribosomes à leur surface, qui donnent un aspect rugueux, il fabrique les protéines destinées à être sécrétées, exportées, ou mises dans les membranes, et les protéines lysosomales. Il est très développé dans les cellules sécrétrices, plasmocytes qui fabriquent les anticorps, cellules pancréatiques qui fabriquent les enzymes digestives. En HE, le cytoplasme est basophile, bleu violet, car l'ARN des ribosomes attire l'hématoxyline.</p>
+<p><b>Réticulum endoplasmique lisse, REL :</b> Tubules sans ribosomes, il fabrique les lipides, les stéroïdes, il détoxifie les médicaments dans le foie, il stocke le calcium dans le muscle, réticulum sarcoplasmique. Il est très développé dans les cellules qui fabriquent des stéroïdes, surrénale, gonades, et dans le foie.</p>
+<p><b>Appareil de Golgi :</b> Empilement de saccules, en forme de croissant, près du noyau, il modifie, trie, emballe les protéines du RER, il ajoute des sucres, glycosylation, il fabrique les lysosomes, et les vésicules de sécrétion. En microscopie optique, il apparaît comme une zone claire, juxtanucléaire, car il ne se colore pas bien en HE.</p>
+<p><b>Lysosomes :</b> Petites vésicules avec des enzymes digestives acides, qui digèrent les débris, les bactéries, les organites usés, autophagie. Un déficit en enzyme lysosomale donne une maladie de surcharge, déjà vu, Gaucher, Pompe, Tay-Sachs.</p>
+<p><b>Peroxysomes :</b> Petites vésicules avec la catalase, qui détruit le peroxyde d'hydrogène, et qui oxydent les acides gras à très longue chaîne. Un déficit donne le syndrome de Zellweger, grave, avec atteinte cérébrale et hépatique.</p>
+<p><b>Cytosquelette :</b> 3 types de filaments, qui donnent la forme, la rigidité, le mouvement. Microfilaments d'actine, 7 nanomètres, sous la membrane, pour la contraction, les microvillosités, les pseudopodes. Filaments intermédiaires, 10 nanomètres, kératine dans l'épithélium, vimentine dans le conjonctif, neurofilaments dans les neurones, desmine dans le muscle, ils résistent à la traction, et ils servent de marqueurs en immunohistochimie pour identifier l'origine d'un cancer. Microtubules, 25 nanomètres, tubuline, pour le transport, les cils, les flagelles, et le fuseau mitotique, cible des chimiothérapies, vincristine, paclitaxel.</p>
+<p><b>Ribosomes :</b> Petites granulations, 2 sous-unités, qui fabriquent les protéines, libres dans le cytosol pour les protéines intracellulaires, ou liées au RER pour les protéines sécrétées.</p>
+<p><b>Centrioles :</b> 2 cylindres perpendiculaires, qui organisent le fuseau mitotique et les cils.</p>
+<p><b>Inclusions :</b> Glycogène, gouttelettes lipidiques, pigments, mélanine, lipofuscine, pigment de vieillissement, qui s'accumule dans les neurones et le coeur, et hémosidérine, fer, dans les macrophages après une hémorragie.</p>
+
+<h2>4. LE NOYAU ET LE CYCLE CELLULAIRE</h2>
+<p>Le noyau est le centre de commande, il contient l'ADN, sous forme de chromatine, décondensée pendant l'interphase, pour être lue, et condensée en chromosomes pendant la mitose, pour être répartie. Le nucléole, souvent unique, fabrique l'ARN ribosomique, il est gros dans les cellules qui fabriquent beaucoup de protéines.</p>
+<p>La forme du noyau aide au diagnostic : noyau rond et régulier dans une cellule normale, noyau gros, irrégulier, hyperchromatique, très sombre, avec un gros nucléole, dans une cellule cancéreuse, car l'ADN est augmenté et l'activité est élevée. Le rapport nucléo-cytoplasmique, taille du noyau par rapport au cytoplasme, augmente dans le cancer.</p>
+<p>Le <b>cycle cellulaire</b> a 4 phases : G1, croissance, S, synthèse de l'ADN, duplication, G2, préparation, M, mitose, division. La mitose a 4 étapes : prophase, condensation des chromosomes, métaphase, alignement, anaphase, séparation, télophase, reformation des noyaux, puis cytokinèse, séparation des cytoplasmes. On compte les mitoses sur une lame pour évaluer l'agressivité d'une tumeur, index mitotique, plus il y a de mitoses, plus la tumeur est agressive.</p>
+<p>La <b>différenciation</b> est la spécialisation d'une cellule, elle perd sa capacité à se diviser pour fabriquer ses protéines spécifiques. Une cellule différenciée, neurone, muscle, ne se divise plus, ou très peu, d'où la difficulté de réparer le cerveau et le coeur. Une cellule souche, en revanche, peut se diviser et donner plusieurs types de cellules, elle est à l'origine du renouvellement, moelle, peau, intestin.</p>
+
+<h2>5. MORT CELLULAIRE - APOPTOSE ET NÉCROSE</h2>
+<p><b>L'apoptose</b> est une mort cellulaire programmée, propre, physiologique, pour éliminer les cellules usées, en excès, ou anormales, sans inflammation. La cellule se rétracte, son noyau se condense, pycnose, se fragmente, caryorrhexis, elle se divise en corps apoptotiques, qui sont mangés par les macrophages, sans libérer leur contenu. C'est essentiel dans le développement embryonnaire, disparition de la palmure entre les doigts, dans l'immunité, élimination des lymphocytes autoréactifs, et dans la lutte contre le cancer, par le gène p53, qui déclenche l'apoptose si l'ADN est trop abîmé. Quand l'apoptose est bloquée, les cellules cancéreuses survivent.</p>
+<p><b>La nécrose</b> est une mort cellulaire pathologique, par agression, ischémie, toxique, infection, avec gonflement de la cellule, rupture de la membrane, libération du contenu, inflammation, et cicatrice. En histologie, on voit des cellules fantômes, sans noyau, avec un cytoplasme éosinophile, et un infiltrat inflammatoire. La nécrose de coagulation, la plus fréquente, dans l'infarctus, conserve l'architecture pendant quelques jours, la nécrose de liquéfaction, dans le cerveau, dissout le tissu, la nécrose caséeuse, dans la tuberculose, donne un aspect de fromage blanc, caséum.</p>
+<p>La différence apoptose et nécrose est une question classique d'examen : apoptose, propre, programmée, sans inflammation, nécrose, sale, pathologique, avec inflammation.</p>
+
+<h2>6. EXAMENS</h2>
+<p><b>Biopsie et examen anatomopathologique :</b> Le diagnostic de certitude pour la plupart des cancers, avec le type, le grade, le stade, et les marges.</p>
+<p><b>Cytologie :</b> Frottis du col, ponction, pour un diagnostic rapide, moins invasif.</p>
+<p><b>Immunohistochimie :</b> Pour typer un cancer, pour choisir un traitement ciblé, HER2, CD20, PD-L1.</p>
+<p><b>Microscopie électronique :</b> Pour certains diagnostics difficiles, maladies rénales, ciliopathies, tumeurs.</p>
+
+<h2>7. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une femme de 45 ans a un nodule du sein, de 2 centimètres, dur, irrégulier, découvert à la mammographie. On fait une biopsie à l'aiguille, sous échographie. Le compte-rendu d'anatomopathologie dit : carcinome canalaire infiltrant, grade 2, récepteurs aux oestrogènes positifs, récepteurs à la progestérone positifs, HER2 négatif, Ki67 à 20 pour cent, marges non évaluables sur biopsie.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Que signifient biopsie, carcinome, infiltrant, grade ?</p>
+<p>Q2 : Que signifient les récepteurs et le Ki67, et quel est le traitement ?</p>
+<p>Q3 : Pourquoi faut-il une chirurgie après la biopsie, et quel est le suivi ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : La biopsie est un prélèvement de tissu, avec une aiguille, pour l'examen au microscope, c'est le seul moyen de faire le diagnostic de cancer avec certitude.</b> Carcinome, cancer qui naît dans un épithélium, ici les canaux du sein, par opposition au sarcome, qui naît dans le conjonctif, et au lymphome, qui naît dans les lymphocytes. Infiltrant, la tumeur a traversé la membrane basale et envahi le tissu voisin, par opposition à in situ, qui reste dans le canal, sans invasion, avec un pronostic meilleur. Grade 2, différenciation intermédiaire, les cellules ressemblent encore un peu aux cellules normales, mais avec des atypies, grade 1 bien différencié, meilleur pronostic, grade 3 peu différencié, plus agressif.</p>
+<p><b>R2 : Les récepteurs aux oestrogènes et à la progestérone positifs signifient que la tumeur dépend des hormones pour grandir, elle répondra à l'hormonothérapie, tamoxifène ou inhibiteur de l'aromatase, qui bloquent les oestrogènes.</b> HER2 négatif signifie que la tumeur ne surexprime pas la protéine HER2, elle ne répondra pas au trastuzumab, anti-HER2. Ki67 à 20 pour cent signifie que 20 pour cent des cellules sont en division, index de prolifération intermédiaire, plus il est élevé, plus la tumeur est agressive et plus elle répond à la chimiothérapie. Le traitement sera décidé en réunion multidisciplinaire, chirurgie, chimiothérapie, radiothérapie, hormonothérapie, selon la taille, les ganglions, et les récepteurs.</p>
+<p><b>R3 : La biopsie ne permet pas d'évaluer les marges, c'est-à-dire si la tumeur a été enlevée en entier, ni les ganglions, ni la taille exacte.</b> Il faut une chirurgie, tumorectomie, enlèvement de la tumeur avec une marge de tissu sain, plus curage ganglionnaire, ou ganglion sentinelle, pour le stade, qui détermine le pronostic et le traitement. Le suivi sera clinique, mammographique, et biologique, avec surveillance des effets de l'hormonothérapie, bouffées de chaleur, thrombose, ostéoporose, et soutien psychologique. Le diagnostic précoce par mammographie est la clé, car un cancer du sein détecté tôt, de moins de 2 centimètres, sans ganglion, a un taux de guérison de plus de 90 pour cent.</p>
+
+<h2>8. POINTS CLÉS À RETENIR</h2>
+<p>✅ Histologie : fixation au formol, inclusion en paraffine, coupe de 3 à 5 micromètres, coloration HE, hématoxyline bleu violet pour le noyau, éosine rose pour le cytoplasme. Immunohistochimie pour typer.</p>
+<p>✅ RER basophile, fabrique les protéines sécrétées, REL lipides et stéroïdes, Golgi modifie et emballe, lysosomes digèrent, mitochondries ATP, cytosquelette actine, filaments intermédiaires, microtubules.</p>
+<p>✅ Noyau cancéreux : gros, irrégulier, hyperchromatique, gros nucléole, rapport nucléo-cytoplasmique augmenté, mitoses nombreuses.</p>
+<p>✅ Apoptose : propre, programmée, sans inflammation, corps apoptotiques mangés par les macrophages. Nécrose : sale, pathologique, avec inflammation, nécrose de coagulation, de liquéfaction, caséeuse.</p>
+<p>✅ Biopsie : diagnostic de certitude, avec type, grade, récepteurs, marges. Cytologie : cellules isolées, plus rapide, moins précise.</p>
+<p>✅ Examen extemporané : congélation, résultat en 20 minutes pendant la chirurgie, pour les marges.</p>
+
+<h2>9. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'hématoxyline colore en bleu violet : A) Le cytoplasme B) Le noyau, ADN et ARN C) Le collagène. Réponse : B</p>
+<p><b>Q2 :</b> Le RER est très développé dans : A) Les cellules qui fabriquent des stéroïdes B) Les plasmocytes qui fabriquent des anticorps C) Les adipocytes. Réponse : B</p>
+<p><b>Q3 :</b> L'apoptose se caractérise par : A) Inflammation B) Pas d'inflammation, mort programmée C) Rupture de la membrane. Réponse : B</p>
+<p><b>Q4 :</b> La nécrose caséeuse est typique de : A) L'infarctus B) La tuberculose C) L'AVC. Réponse : B</p>
+<p><b>Q5 :</b> L'examen extemporané se fait par : A) Paraffine B) Congélation, résultat en 20 minutes C) Cytologie seule. Réponse : B</p>
+</div> 
 </div>
 
 
