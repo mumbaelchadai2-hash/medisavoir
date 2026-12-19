@@ -4388,6 +4388,102 @@ return (
 <p><b>Q4 :</b> Après 3 semaines de corticoïdes, on ne doit pas : A) Diminuer progressivement B) Arrêter brutalement C) Surveiller la glycémie. Réponse : B</p>
 <p><b>Q5 :</b> L'acidocétose euglycémique est typique des : A) Sulfamides B) SGLT2 C) Metformine. Réponse : B</p>
 </div>
+{/* ============ PHARMACOLOGIE MODULE 6 : ANTALGIQUES ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧠 PHARMACOLOGIE - MODULE 6 : ANTALGIQUES, OPIOIDES ET PSYCHOTROPES</h1>
+<p style={{ textAlign: "center" }}>Module : Pharmacologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Classer les antalgiques par paliers OMS et expliquer leurs mécanismes</p>
+<p>2. Expliquer les effets des opioïdes, leur tolérance, leur dépendance et leur surdosage</p>
+<p>3. Classer les psychotropes : antidépresseurs, anxiolytiques, neuroleptiques</p>
+<p>4. Expliquer le syndrome sérotoninergique et le syndrome malin des neuroleptiques</p>
+<p>5. Expliquer les anesthésiques locaux et généraux</p>
+<p>6. Répondre à un cas clinique de surdosage aux opioïdes et aux benzodiazépines</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>La douleur est le premier motif de consultation. Les opioïdes soulagent les douleurs les plus fortes, mais ils sont aussi à l'origine d'une épidémie de surdosages, surtout aux États-Unis, avec plus de 100 000 morts par an. Les psychotropes traitent la dépression et l'anxiété, qui touchent 1 personne sur 5, mais ils ont des effets de sevrage et des interactions graves si on les arrête brutalement ou si on les associe mal.</p>
+<p>Ce module te donne les règles de sécurité qui sauvent des vies : naloxone pour les opioïdes, flumazénil pour les benzodiazépines, jamais d'arrêt brutal.</p>
+
+<h2>1. LES 3 PALIERS DE L'OMS</h2>
+<p>La douleur se traite par paliers, selon son intensité, évaluée par une échelle, EVA de 0 à 10, ou échelle des visages chez l'enfant.</p>
+<p><b>Palier 1 :</b> Douleur légère, EVA 1 à 3, paracétamol et AINS, déjà vus, en cure courte, avec les précautions hépatiques et digestives.</p>
+<p><b>Palier 2 :</b> Douleur modérée, EVA 4 à 6, opioïdes faibles, codéine, tramadol, en association avec le palier 1, pour un effet synergique. La codéine est une prodrogue, transformée en morphine par le CYP2D6, les métaboliseurs ultra-rapides font trop de morphine, risque de dépression respiratoire, surtout chez l'enfant, la codéine est contre-indiquée chez l'enfant de moins de 12 ans. Le tramadol agit aussi sur la sérotonine et la noradrénaline, il donne des nausées, des vertiges, des convulsions, et un syndrome sérotoninergique en association avec les antidépresseurs.</p>
+<p><b>Palier 3 :</b> Douleur sévère, EVA 7 à 10, opioïdes forts, morphine, oxycodone, fentanyl, hydromorphone, en association avec le palier 1, pour diminuer les doses. La morphine reste la référence, pour la douleur cancéreuse, post-opératoire, l'infarctus, la dyspnée en soins palliatifs.</p>
+<p>Les co-antalgiques, qui ne sont pas des antalgiques mais qui aident : antidépresseurs tricycliques et antiépileptiques, gabapentine, prégabaline, pour les douleurs neuropathiques, brûlures, décharges électriques, corticoïdes pour les douleurs inflammatoires et les oedèmes, biphosphonates pour les métastases osseuses.</p>
+
+<h2>2. OPIOÏDES - MÉCANISME ET EFFETS</h2>
+<p>Les opioïdes se lient aux récepteurs mu, delta, kappa, dans le cerveau, la moelle épinière, l'intestin, et bloquent la transmission de la douleur, en diminuant la libération des neurotransmetteurs de la douleur.</p>
+<p>Effets thérapeutiques : analgésie, sédation, euphorie, antitussif, codéine, antidiarrhéique, lopéramide, qui ne passe pas dans le cerveau, il reste dans l'intestin.</p>
+<p>Effets secondaires, presque constants : constipation, le plus fréquent, il ne faut jamais prescrire un opioïde sans laxatif, nausées, vomissements, surtout au début, somnolence, confusion, surtout chez la personne âgée, rétention urinaire, myosis, pupilles en tête d'épingle, signe de surdosage, démangeaisons, par libération d'histamine, et dépression respiratoire, le plus grave, la respiration devient lente et superficielle, puis s'arrête.</p>
+<p>Il n'y a pas de plafond pour l'analgésie des opioïdes purs, plus on augmente la dose, plus l'effet augmente, mais aussi les effets secondaires. La tolérance apparaît en quelques jours à quelques semaines, il faut augmenter la dose pour le même effet, surtout pour l'euphorie, moins pour la constipation, qui persiste. La dépendance physique apparaît aussi, avec un syndrome de sevrage à l'arrêt brutal : anxiété, sueurs, larmes, diarrhée, douleurs, insomnie, envie irrépressible, craving. La dépendance psychique, addiction, est la perte de contrôle, la poursuite malgré les conséquences, elle est plus fréquente chez les patients avec des antécédents d'addiction, mais elle peut toucher tout le monde.</p>
+<p>Le fentanyl est 50 à 100 fois plus puissant que la morphine, il est utilisé en anesthésie, en patch transdermique pour les douleurs chroniques, et il est détourné, il est responsable de la plupart des surdosages mortels actuels, car une dose minime suffit à arrêter la respiration. Le carfentanil, pour les animaux, est encore plus puissant.</p>
+<p>La méthadone et la buprénorphine sont utilisées pour le traitement de substitution de la dépendance aux opioïdes, elles évitent le manque sans donner le même effet euphorisant, et elles bloquent l'héroïne. La méthadone a une demi-vie longue et variable, risque d'accumulation et de troubles du QT. La buprénorphine est un agoniste partiel, avec un plafond pour la dépression respiratoire, donc plus sûre en surdosage, mais elle peut précipiter un sevrage si on la donne trop tôt après de l'héroïne.</p>
+
+<h2>3. SURDOSAGE AUX OPIOÏDES - TRIAD</h2>
+<p>La triade du surdosage aux opioïdes est : myosis, pupilles en tête d'épingle, dépression respiratoire, respiration lente et superficielle, et troubles de la conscience, somnolence, coma. C'est une urgence vitale, la mort survient par arrêt respiratoire.</p>
+<p>Traitement : appeler les secours, stimuler, oxygène, ventilation au masque si nécessaire, et <b>naloxone</b>, antagoniste des récepteurs mu, en intranasal ou en intramusculaire, qui réveille en 2 à 3 minutes. La naloxone a une demi-vie courte, 30 à 60 minutes, plus courte que la plupart des opioïdes, le patient peut se rendormir et refaire une dépression respiratoire, il faut le surveiller plusieurs heures, et répéter les doses, ou mettre une perfusion de naloxone. La naloxone peut précipiter un syndrome de sevrage aigu, agitation, vomissements, douleurs, mais elle ne tue pas, elle sauve. Elle est disponible en pharmacie, sans ordonnance dans de nombreux pays, pour les proches des usagers d'opioïdes, c'est le Take-Home Naloxone.</p>
+<p>Ne jamais laisser seul un patient qui a fait un surdosage, ne jamais le laisser conduire, ne jamais lui donner d'autres sédatifs, alcool, benzodiazépines, qui aggravent la dépression respiratoire.</p>
+
+<h2>4. ANTIDÉPRESSEURS</h2>
+<p>Les antidépresseurs augmentent la disponibilité de la sérotonine, de la noradrénaline, ou des deux, dans la synapse, en bloquant leur recapture ou leur dégradation. Ils n'agissent pas tout de suite, il faut 2 à 4 semaines pour l'effet antidépresseur, mais les effets secondaires apparaissent dès les premiers jours, d'où le risque d'arrêt précoce et d'aggravation transitoire de l'anxiété et du risque suicidaire au début.</p>
+<p><b>ISRS, inhibiteurs sélectifs de la recapture de la sérotonine :</b> Sertraline, fluoxétine, paroxétine, escitalopram, citalopram. Première intention, bonne tolérance, pas de toxicité cardiaque majeure. Effets : nausées, troubles sexuels, baisse de la libido, troubles de l'éjaculation, insomnie ou somnolence, hyponatrémie chez la personne âgée, syndrome de sevrage à l'arrêt brutal, sensations de décharge électrique, vertiges, anxiété. La fluoxétine a une demi-vie très longue, elle interagit avec beaucoup de médicaments par le CYP2D6.</p>
+<p><b>IRSN, inhibiteurs de la recapture de la sérotonine et de la noradrénaline :</b> Venlafaxine, duloxétine. Pour la dépression, l'anxiété, les douleurs neuropathiques, la duloxétine. Effets : hypertension, sueurs, nausées, syndrome de sevrage marqué à l'arrêt brutal.</p>
+<p><b>Tricycliques :</b> Amitriptyline, clomipramine, imipramine. Anciens, très efficaces, mais très toxiques en surdosage, cardiotoxicité, troubles du rythme, et effets anticholinergiques, bouche sèche, constipation, rétention urinaire, confusion, surtout chez la personne âgée. Ils sont encore utilisés pour les douleurs neuropathiques, à faible dose, et les migraines.</p>
+<p><b>IMAO, inhibiteurs de la monoamine oxydase :</b> Iproniazide, moclobémide. Ils bloquent la dégradation de la sérotonine, de la noradrénaline, de la dopamine. Risque de crise hypertensive avec les aliments riches en tyramine, fromages fermentés, vin rouge, charcuterie, et de syndrome sérotoninergique avec les ISRS, à ne jamais associer, avec un délai de lavage de 2 à 5 semaines entre les deux.</p>
+<p><b>Autres :</b> Mirtazapine, qui augmente l'appétit et fait dormir, utile chez le patient dénutri et insomniaque, bupropion, qui ne donne pas de troubles sexuels, mais risque de convulsions, pour l'arrêt du tabac.</p>
+<p>Le <b>syndrome sérotoninergique</b> est une urgence, par excès de sérotonine, en associant 2 médicaments sérotoninergiques, ISRS plus tramadol, plus triptan, plus IMAO, plus millepertuis. Triade : troubles mentaux, agitation, confusion, hyperactivité autonome, fièvre, sueurs, tachycardie, hypertension, et hyperactivité neuromusculaire, tremblements, myoclonies, hyperréflexie, rigidité. Traitement : arrêter tous les sérotoninergiques, refroidir, benzodiazépines, cyproheptadine, antagoniste sérotoninergique, en réanimation.</p>
+
+<h2>5. ANXIOLYTIQUES ET HYPNOTIQUES - BENZODIAZÉPINES</h2>
+<p>Les benzodiazépines, diazépam, lorazépam, alprazolam, clonazépam, zolpidem, agissent sur les récepteurs GABA-A, ils augmentent l'effet du GABA, neurotransmetteur inhibiteur, d'où anxiolyse, sédation, myorelaxation, anticonvulsivant, amnésie antérograde, oubli de ce qui se passe après la prise.</p>
+<p>Indications : anxiété aiguë, insomnie de courte durée, convulsions, état de mal épileptique, diazépam, sevrage alcoolique, prémédication. Elles ne doivent jamais être prescrites au long cours, plus de 4 semaines, car elles donnent tolérance, dépendance, troubles de la mémoire, chutes chez la personne âgée, et un syndrome de sevrage à l'arrêt brutal, anxiété rebond, insomnie, tremblements, convulsions, délirium.</p>
+<p>Le surdosage seul est rarement mortel, somnolence, confusion, mais associé à l'alcool ou aux opioïdes, il devient mortel par dépression respiratoire. Antidote : <b>flumazénil</b>, antagoniste des benzodiazépines, qui réveille en minutes, mais avec un risque de convulsions et de sevrage aigu, à utiliser en milieu hospitalier, avec surveillance, car sa demi-vie est courte et le patient peut se rendormir.</p>
+<p>Les alternatives non addictives : antidépresseurs pour l'anxiété chronique, thérapie cognitivo-comportementale, règles d'hygiène du sommeil, mélatonine.</p>
+
+<h2>6. NEUROLEPTIQUES - ANTIPSYCHOTIQUES</h2>
+<p>Les neuroleptiques bloquent les récepteurs dopaminergiques D2, dans le cerveau, pour traiter la schizophrénie, les troubles bipolaires, les délires. Les anciens, halopéridol, chlorpromazine, sont plus efficaces sur les symptômes positifs, hallucinations, délires, mais donnent plus d'effets extrapyramidaux. Les nouveaux, atypiques, rispéridone, olanzapine, quétiapine, clozapine, aripiprazole, bloquent aussi la sérotonine, ils donnent moins d'effets extrapyramidaux, mais plus de prise de poids, diabète, dyslipidémie, syndrome métabolique.</p>
+<p>Effets secondaires : syndrome extrapyramidal, tremblement parkinsonien, rigidité, akathisie, impatience, impossibilité de rester assis, dyskinésies tardives, mouvements involontaires de la bouche et de la langue, irréversibles après des années, hyperprolactinémie, galactorrhée, troubles des règles, impuissance, sédation, hypotension, allongement du QT, syndrome métabolique.</p>
+<p>Le <b>syndrome malin des neuroleptiques</b> est une urgence rare et mortelle, par blocage brutal de la dopamine, fièvre très élevée, rigidité en tuyau de plomb, confusion, rhabdomyolyse, insuffisance rénale, troubles autonomiques, tachycardie, sueurs. Traitement : arrêter le neuroleptique, refroidir, réhydrater, dantrolène, bromocriptine, agoniste dopaminergique, en réanimation. À ne pas confondre avec le syndrome sérotoninergique, qui a des myoclonies et une hyperréflexie, et une fièvre moins élevée.</p>
+<p>La clozapine, réservée aux schizophrénies résistantes, donne une agranulocytose, disparition des globules blancs, mortelle, d'où une surveillance hebdomadaire puis mensuelle de la numération.</p>
+
+<h2>7. ANESTHÉSIQUES</h2>
+<p><b>Anesthésiques locaux :</b> Lidocaïne, bupivacaïne, ropivacaïne. Ils bloquent les canaux sodiques des nerfs, ils empêchent la propagation de l'influx douloureux. Ils sont utilisés pour les sutures, les dents, la péridurale, les blocs nerveux. Toxicité : si injection intravasculaire accidentelle, ou surdosage, troubles neurologiques, acouphènes, convulsions, puis troubles cardiaques, arrêt cardiaque, surtout avec la bupivacaïne. Antidote : émulsion lipidique en perfusion, qui capte l'anesthésique. L'adrénaline ajoutée à l'anesthésique local prolonge l'effet et diminue le saignement, mais elle est contre-indiquée aux extrémités, doigts, orteils, nez, oreilles, pénis, risque de nécrose par vasoconstriction.</p>
+<p><b>Anesthésiques généraux :</b> Propofol, kétamine, sévoflurane, midazolam, morphine, curares. Ils induisent une perte de conscience, une analgésie, une amnésie, une myorelaxation. Ils ne sont utilisés qu'en bloc opératoire, avec ventilation contrôlée, car ils dépriment la respiration et la tension. La kétamine, qui bloque les récepteurs NMDA, ne déprime pas la respiration, elle est utilisée en urgence et en pédiatrie, et elle est aussi utilisée à faible dose pour la dépression résistante.</p>
+<p><b>Curares :</b> Ils bloquent la jonction neuromusculaire, paralysie des muscles, pour intuber et opérer, mais ils ne donnent ni sommeil ni analgésie, le patient doit être endormi avant. Antidotes : néostigmine, qui augmente l'acétylcholine, ou sugammadex, qui capte le rocuronium.</p>
+
+<h2>8. EXAMENS ET SURVEILLANCE</h2>
+<p><b>Échelle de douleur, sédation, respiration :</b> Pour les opioïdes et les benzodiazépines.</p>
+<p><b>Numération, bilan métabolique :</b> Pour la clozapine, les neuroleptiques, les antidépresseurs.</p>
+<p><b>ECG :</b> Pour les médicaments qui allongent le QT, tricycliques, neuroleptiques, méthadone.</p>
+<p><b>Évaluation psychiatrique :</b> Risque suicidaire, surtout au début d'un antidépresseur.</p>
+
+<h2>9. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un homme de 32 ans, avec une dépendance aux opioïdes, est retrouvé inconscient dans sa voiture, avec une seringue à côté. Il respire 4 fois par minute, ses pupilles sont en tête d'épingle, ses lèvres sont bleues, il ne réagit pas à la douleur. Un passant a déjà donné une dose de naloxone en spray nasal, il s'est réveillé 2 minutes, puis il s'est rendormi.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic, et pourquoi s'est-il rendormi ?</p>
+<p>Q2 : Quel est le traitement en urgence, et la surveillance ?</p>
+<p>Q3 : Quelle est la prise en charge après l'urgence, et la prévention des récidives ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Surdosage aux opioïdes, probablement au fentanyl, avec dépression respiratoire.</b> Triade, myosis, dépression respiratoire à 4 par minute, coma, cyanose. Il s'est rendormi car la naloxone a une demi-vie courte, 30 à 60 minutes, alors que le fentanyl ou la morphine ont une demi-vie plus longue, 3 à 6 heures, quand la naloxone s'élimine, l'opioïde reprend le dessus et la dépression respiratoire revient. C'est le piège classique, on croit que le patient est sauvé, on le laisse partir, il meurt 1 heure plus tard.</p>
+<p><b>R2 : Appeler les secours, ne pas le laisser seul, oxygène, ventilation au masque si nécessaire, naloxone en doses répétées, en intranasal ou en intramusculaire, toutes les 2 à 3 minutes, jusqu'à une respiration suffisante, plus de 10 par minute, puis perfusion de naloxone en réanimation si besoin, avec surveillance continue de la respiration, de la saturation, de la conscience, pendant au moins 6 heures, et 24 heures si méthadone ou fentanyl à libération prolongée.</b> Ne pas donner de flumazénil, qui ne sert à rien pour les opioïdes, ne pas donner d'autres sédatifs, rechercher une co-intoxication, alcool, benzodiazépines, qui aggrave la dépression respiratoire, et rechercher des complications, pneumonie d'inhalation, rhabdomyolyse, hypothermie.</p>
+<p><b>R3 : Après l'urgence, entretien sans jugement, évaluation de la dépendance, proposition d'un traitement de substitution, buprénorphine ou méthadone, avec suivi addictologique, psychologique et social, et d'un accompagnement pour les infections, VIH, hépatites, vaccination, et pour les troubles psychiatriques associés.</b> Prévention : distribution de naloxone Take-Home aux proches, avec formation, ne jamais consommer seul, ne jamais mélanger opioïdes, alcool et benzodiazépines, commencer par une petite dose après une période d'abstinence, car la tolérance chute vite, et appeler les secours immédiatement en cas de surdosage, sans craindre les poursuites, dans de nombreux pays, la loi protège celui qui appelle. Le patient doit être informé que le surdosage peut récidiver après la naloxone, et qu'il doit rester sous surveillance.</p>
+
+<h2>10. POINTS CLÉS À RETENIR</h2>
+<p>✅ Paliers OMS : 1 paracétamol et AINS, 2 codéine et tramadol, 3 morphine et fentanyl. Co-antalgiques pour les douleurs neuropathiques.</p>
+<p>✅ Opioïdes : constipation, nausées, sédation, myosis, dépression respiratoire. Tolérance, dépendance, sevrage à l'arrêt brutal. Toujours prescrire un laxatif avec un opioïde.</p>
+<p>✅ Surdosage aux opioïdes : triade myosis, dépression respiratoire, coma. Antidote naloxone, demi-vie courte, surveillance 6 à 24 heures, risque de récidive.</p>
+<p>✅ Antidépresseurs : effet en 2 à 4 semaines, jamais d'arrêt brutal, syndrome sérotoninergique si association de sérotoninergiques. Benzodiazépines : jamais au long cours, dépendance, antidote flumazénil.</p>
+<p>✅ Neuroleptiques : syndrome extrapyramidal, syndrome métabolique, syndrome malin, fièvre, rigidité en tuyau de plomb, rhabdomyolyse, urgence.</p>
+<p>✅ Anesthésiques locaux : blocage des canaux sodiques, toxicité cardiaque et neurologique, antidote émulsion lipidique. Adrénaline contre-indiquée aux extrémités.</p>
+
+<h2>11. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'antidote du surdosage aux opioïdes est : A) Flumazénil B) Naloxone C) Protamine. Réponse : B</p>
+<p><b>Q2 :</b> L'effet secondaire le plus constant des opioïdes est : A) Diarrhée B) Constipation C) Hypertension. Réponse : B</p>
+<p><b>Q3 :</b> Le syndrome sérotoninergique associe : A) Fièvre, myoclonies, hyperréflexie B) Rigidité en tuyau de plomb, fièvre C) Myosis, coma. Réponse : A</p>
+<p><b>Q4 :</b> Les benzodiazépines agissent sur : A) Les récepteurs GABA-A B) Les récepteurs mu C) Les COX. Réponse : A</p>
+<p><b>Q5 :</b> La codéine est contre-indiquée chez : A) L'adulte B) L'enfant de moins de 12 ans C) La personne âgée. Réponse : B</p>
+</div>
 </div>
 
 
