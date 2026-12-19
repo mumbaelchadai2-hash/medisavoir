@@ -7103,6 +7103,75 @@ return (
 <p><b>Q4 :</b> La thrombolyse pour l'AVC doit être donnée dans les : A) 1 heure B) 4,5 heures C) 24 heures. Réponse : B</p>
 <p><b>Q5 :</b> En cas de crise convulsive, il faut : A) Mettre un objet dans la bouche B) Mettre en PLS après la crise, ne pas retenir pendant C) Donner de l'eau. Réponse : B</p>
 </div>
+{/* ============ URGENCES MODULE 2 : CHOC INTOXICATIONS BRÛLURES ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🚨 MÉDECINE D'URGENCE - MODULE 2 : CHOC, INTOXICATIONS ET BRÛLURES</h1>
+<p style={{ textAlign: "center" }}>Module : Médecine d'Urgence | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire les 4 types de choc</p>
+<p>2. Expliquer le choc septique et anaphylactique</p>
+<p>3. Prendre en charge une intoxication</p>
+<p>4. Décrire les brûlures et leur gravité</p>
+<p>5. Reconnaître une noyade et une électrisation</p>
+<p>6. Répondre à un cas clinique de choc septique</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le choc, c'est quand, les organes, ne reçoivent, plus, assez, d'oxygène, avec une tension, qui chute, et une conscience, qui s'altère. Si tu ne, le reconnais, pas, en minutes, le patient, meurt, en heures.</p>
+<p>Ce module te donne les 4 chocs, les intoxications, et les brûlures, qui sont, des urgences, vitales.</p>
+
+<h2>1. LES 4 TYPES DE CHOC</h2>
+<p><b>Choc hypovolémique :</b> Par perte, de volume, hémorragie, déshydratation, ou brûlure, avec une tachycardie, une hypotension, une pâleur, et une soif, avec un traitement, par remplissage, avec du sérum, physiologique, ou du Ringer, lactate, et une transfusion, si hémorragie, avec une recherche, de la cause, et un arrêt, de l'hémorragie, déjà vu.</p>
+<p><b>Choc cardiogénique :</b> Par défaillance, du coeur, infarctus, trouble, du rythme, ou tamponnade, avec une dyspnée, des oedèmes, et une hypotension, avec un traitement, par des inotropes, qui augmentent, la contraction, et une revascularisation, si infarctus, avec une échographie, cardiaque, en urgence, qui montre, une fraction, d'éjection, basse.</p>
+<p><b>Choc distributif :</b> Par vasodilatation, avec 2 causes, <b>septique,</b> par infection, avec une fièvre, et une hypotension, qui ne répond, pas, au remplissage, et <b>anaphylactique,</b> par allergie, avec un oedème, de Quincke, et un bronchospasme, qui étouffe, avec un traitement, par adrénaline, en intramusculaire, en urgence, déjà vu, et <b>neurogénique,</b> par lésion, de la moelle, avec une bradycardie, et une hypotension, avec une paralysie, et une perte, de sensibilité.</p>
+<p><b>Choc obstructif :</b> Par obstacle, à la circulation, embolie, pulmonaire, massive, pneumothorax, compressif, ou tamponnade, avec une dyspnée, brutale, et une hypotension, avec un traitement, qui lève, l'obstacle, thrombolyse, pour l'embolie, exsufflation, pour le pneumothorax, et ponction, pour la tamponnade, avec une échographie, qui montre, l'épanchement, péricardique.</p>
+
+<h2>2. CHOC SEPTIQUE</h2>
+<p>Le <b>choc septique</b> est une infection, qui donne, une défaillance, d'organes, avec une hypotension, qui persiste, malgré, le remplissage, et un lactate, supérieur, à 2, avec des critères, Sepsis-3, qui définissent, le sepsis, comme une infection, avec un score, SOFA, qui augmente, de 2 points, avec une défaillance, d'organes, et le choc, septique, comme un sepsis, avec une hypotension, et un lactate, élevé, malgré, le remplissage, avec une mortalité, de 40 pour cent, si le traitement, est, tardif, et de 20 pour cent, si le traitement, est, précoce, d'où l'importance, du bundle, de la 1ère, heure.</p>
+<p>Le <b>bundle de la 1ère heure</b> est en 5 gestes, <b>hémocultures,</b> avant, les antibiotiques, <b>antibiotiques,</b> à large, spectre, dans l'heure, <b>remplissage,</b> avec 30 millilitres, par kilo, de cristalloïdes, en 3 heures, <b>lactate,</b> pour évaluer, la perfusion, et <b>vasopresseurs,</b> noradrénaline, si l'hypotension, persiste, malgré, le remplissage, avec une cible, de tension, artérielle, moyenne, supérieure, à 65, avec une surveillance, en réanimation, et un bilan, infectieux, qui cherche, la porte, d'entrée, urinaire, pulmonaire, ou digestive, avec une échographie, et un scanner, si besoin.</p>
+
+<h2>3. INTOXICATIONS</h2>
+<p>Les <b>intoxications</b> sont, volontaires, suicide, ou accidentelles, chez l'enfant, avec des médicaments, paracétamol, benzodiazépines, et des produits, ménagers, eau, de Javel, et des plantes, et des animaux, scorpions, serpents, avec une évaluation, en 3 temps, <b>quel, produit,</b> avec le nom, et la quantité, <b>quand,</b> avec l'heure, de l'ingestion, et <b>combien,</b> avec le nombre, de comprimés, ou le volume, avec un appel, au centre, antipoison, qui donne, la conduite, à tenir, pour chaque, produit, avec une hospitalisation, si intoxication, grave, ou si risque, suicidaire.</p>
+<p><b>Paracétamol :</b> Le plus, fréquent, avec une hépatotoxicité, qui apparaît, après, 24 heures, avec une dose, toxique, supérieure, à 10 grammes, chez l'adulte, avec un antidote, N-acétylcystéine, NAC, qui doit, être, donné, dans les 8 heures, pour protéger, le foie, avec un dosage, du paracétamol, et des transaminases, toutes, les 6 heures, et une surveillance, hépatique, avec une greffe, hépatique, si insuffisance, hépatique, aiguë, grave.</p>
+<p><b>Monoxyde de carbone, CO :</b> Gaz, incolore, et inodore, qui se lie, à l'hémoglobine, 250 fois, plus, que l'oxygène, avec une hypoxie, cellulaire, qui donne, des maux, de tête, des vomissements, et un coma, avec un diagnostic, par le dosage, de la carboxyhémoglobine, avec un traitement, par oxygène, à 100 pour cent, et une oxygénothérapie, hyperbare, si grave, avec une évacuation, des lieux, et une vérification, des chauffages, qui sont, la cause, la plus, fréquente, en hiver.</p>
+<p><b>Scorpion et serpent :</b> En Tunisie, avec des piqûres, et des morsures, qui donnent, une douleur, locale, et des signes, systémiques, avec un traitement, par un sérum, antivenimeux, en urgence, et une hospitalisation, en réanimation, avec une surveillance, cardiaque, et respiratoire, et une prévention, par des chaussures, fermées, et une lampe, torche, la nuit, dans les zones, rurales.</p>
+
+<h2>4. BRÛLURES</h2>
+<p>Les <b>brûlures</b> sont, classées, par profondeur, et par surface. <b>1er degré,</b> avec une rougeur, et une douleur, sans, cloque, avec une guérison, en 3 jours, <b>2ème degré, superficiel,</b> avec des cloques, et une douleur, vive, avec une guérison, en 10 jours, sans, cicatrice, <b>2ème degré, profond,</b> avec des cloques, et une douleur, moindre, car les nerfs, sont, détruits, avec une guérison, en 3 semaines, avec une cicatrice, et <b>3ème degré,</b> avec une peau, cartonnée, blanche, ou noire, sans, douleur, car les nerfs, sont, détruits, avec une greffe, cutanée, nécessaire, pour guérir.</p>
+<p>La <b>surface</b> est, évaluée, par la règle, des 9, de Wallace, avec la tête, 9 pour cent, chaque, bras, 9 pour cent, chaque, jambe, 18 pour cent, le tronc, avant, 18 pour cent, et le tronc, arrière, 18 pour cent, avec une brûlure, grave, si la surface, est, supérieure, à 10 pour cent, chez l'enfant, et à 15 pour cent, chez l'adulte, ou si la brûlure, est, profonde, ou si elle, touche, le visage, les mains, ou le périnée, avec une hospitalisation, en centre, des brûlés, avec un remplissage, selon, la formule, de Parkland, 4 millilitres, par kilo, par pour cent, de surface, brûlée, en 24 heures, avec la moitié, en 8 heures, et une prévention, de l'infection, qui est, la 1ère, cause, de décès, par brûlure, avec des pansements, stériles, et des antibiotiques, si infection.</p>
+<p>La <b>conduite, à tenir</b>, est, d'arroser, la brûlure, à l'eau, tiède, pendant, 15 minutes, pour refroidir, et limiter, la profondeur, de ne pas, percer, les cloques, de ne pas, mettre, de corps, gras, ou de dentifrice, qui infectent, et de couvrir, avec un linge, propre, et humide, avec une consultation, en urgence, si brûlure, grave, ou si visage, mains, ou périnée.</p>
+
+<h2>5. NOYADE ET ÉLECTRISATION</h2>
+<p><b>Noyade :</b> Asphyxie, par immersion, avec une hypoxie, qui donne, un arrêt, cardiaque, en 5 minutes, avec une RCP, qui doit, être, commencée, sur place, avec des insufflations, en 1er, car la cause, est, respiratoire, et non, cardiaque, avec une hospitalisation, pour surveillance, même, si le patient, semble, aller, mieux, car il y a, un risque, d'oedème, pulmonaire, secondaire, qui apparaît, après, 6 heures, avec une prévention, par la surveillance, des enfants, et l'apprentissage, de la natation, dès, 4 ans.</p>
+<p><b>Électrisation :</b> Passage, du courant, dans le corps, avec un risque, d'arrêt, cardiaque, par fibrillation, ventriculaire, et de brûlures, profondes, au point, d'entrée, et de sortie, avec une conduite, à tenir, qui est, de couper, le courant, avant, de toucher, la victime, avec un objet, isolant, et de faire, une RCP, si arrêt, cardiaque, avec une hospitalisation, pour surveillance, cardiaque, avec un ECG, et un bilan, rénal, car les muscles, détruits, libèrent, de la myoglobine, qui bloque, le rein, avec une hydratation, massive, pour protéger, le rein.</p>
+
+<h2>6. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un homme de 70 ans a depuis 2 jours une fièvre, à 39, une dysurie, et des brûlures, en urinant, avec une confusion, depuis, ce matin. L'examen montre une tension, à 80 sur 50, un pouls, à 120, une fréquence, respiratoire, à 28, et une saturation, à 92 pour cent. Le bilan montre un lactate, à 4, une créatinine, élevée, et un ECBU, positif, à E. coli.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Explique les signes et le bilan.</p>
+<p>Q3 : Quel est le traitement en urgence ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Choc, septique, d'origine, urinaire, avec une pyélonéphrite, qui donne, un sepsis, avec une défaillance, d'organes, et un choc, avec une hypotension, qui persiste, malgré, le remplissage, et un lactate, à 4, qui signe, une hypoperfusion, tissulaire.</b> Le choc, septique, est la 1ère, cause, de décès, en réanimation, avec une mortalité, de 40 pour cent, si le traitement, est, tardif, avec une urgence, qui nécessite, un bundle, de la 1ère, heure, déjà vu, avec des antibiotiques, dans l'heure, qui diminuent, la mortalité, de 7 pour cent, par heure, de retard, d'où l'importance, de ne pas, attendre, les résultats, pour donner, les antibiotiques.</p>
+<p><b>R2 : La fièvre, la dysurie, et les brûlures, sont, dus, à une infection, urinaire, qui est, montée, vers, le rein, avec une pyélonéphrite, qui libère, des bactéries, et des endotoxines, LPS, dans le sang, qui donnent, une vasodilatation, et une perméabilité, qui font, chuter, la tension, avec une tachycardie, qui compense, et une confusion, qui signe, une hypoperfusion, cérébrale, avec un lactate, à 4, qui signe, une hypoperfusion, tissulaire, et une créatinine, élevée, qui signe, une insuffisance, rénale, aiguë, par hypoperfusion, avec un ECBU, positif, à E. coli, qui confirme, la porte, d'entrée, urinaire.</b> Le choc, septique, donne, une défaillance, multi-viscérale, avec un rein, qui ne filtre, plus, un poumon, qui ne s'oxygène, plus, et un cerveau, qui ne fonctionne, plus, avec un score, SOFA, qui augmente, de 2 points, et qui prédit, la mortalité, avec un suivi, du lactate, qui doit, baisser, si le traitement, est, efficace, avec une clairance, du lactate, qui est, un marqueur, de la réanimation.</p>
+<p><b>R3 : Urgence, bundle, de la 1ère, heure, avec 5 gestes, hémocultures, avant, les antibiotiques, antibiotiques, à large, spectre, dans l'heure, avec une céphalosporine, de 3ème, génération, et un aminoside, qui couvrent, E. coli, remplissage, avec 30 millilitres, par kilo, de cristalloïdes, en 3 heures, soit 2 litres, pour un adulte, de 70 kilos, avec une surveillance, de la tension, et de la diurèse, lactate, pour évaluer, la perfusion, et noradrénaline, si l'hypotension, persiste, malgré, le remplissage, avec une cible, de tension, artérielle, moyenne, supérieure, à 65, et une hospitalisation, en réanimation, avec une surveillance, continue, et un bilan, infectieux, qui cherche, un obstacle, urinaire, avec une échographie, rénale, qui montre, un calcul, ou une dilatation, des cavités, qui nécessite, un drainage, en urgence, par une sonde, urétérale, ou une néphrostomie, pour lever, l'obstacle, et traiter, l'infection, avec un suivi, à long, terme, avec une prévention, des récidives, par une hydratation, et un traitement, des facteurs, de risque, hypertrophie, prostatique, chez l'homme, âgé, et un dépistage, des autres, foyers, infectieux, avec un bilan, dentaire, et cutané, pour éviter, une récidive.</b></p>
+
+<h2>7. POINTS CLÉS À RETENIR</h2>
+<p>✅ Choc, hypovolémique, perte, de volume, cardiogénique, coeur, distributif, vasodilatation, septique, anaphylactique, neurogénique, obstructif, obstacle, embolie, pneumothorax, tamponnade.</p>
+<p>✅ Choc, septique, sepsis, SOFA, plus, 2, hypotension, lactate, supérieur, à 2, bundle, 1ère, heure, hémocultures, antibiotiques, heure, remplissage, 30 millilitres, par kilo, lactate, noradrénaline, TAM, supérieure, à 65, mortalité, 40 pour cent, si tardif.</p>
+<p>✅ Intoxications, quel, produit, quand, combien, centre, antipoison, paracétamol, plus, de 10 grammes, NAC, 8 heures, CO, incolore, inodore, 250 fois, oxygène, hyperbare, scorpion, serpent, sérum, antivenimeux.</p>
+<p>✅ Brûlures, 1er, degré, rougeur, 2ème, superficiel, cloques, 2ème, profond, cicatrice, 3ème, cartonnée, sans, douleur, greffe, règle, des 9, Wallace, grave, plus, de 10 pour cent, enfant, 15 pour cent, adulte, Parkland, 4 millilitres, par kilo, par pour cent, eau, tiède, 15 minutes, ne pas, percer, les cloques.</p>
+<p>✅ Noyade, RCP, insufflations, en 1er, oedème, pulmonaire, secondaire, 6 heures, électrisation, couper, le courant, objet, isolant, RCP, myoglobine, rein, hydratation, massive.</p>
+<p>✅ Pyélonéphrite, choc, septique, E. coli, bundle, 1ère, heure, antibiotiques, heure, moins, 7 pour cent, de mortalité, par heure, de retard.</p>
+
+<h2>8. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le choc septique est défini par : A) Une hypotension et un lactate supérieur à 2, malgré le remplissage B) Une hémorragie C) Un infarctus. Réponse : A</p>
+<p><b>Q2 :</b> Le remplissage dans le choc septique est de : A) 10 millilitres par kilo B) 30 millilitres par kilo C) 50 millilitres par kilo. Réponse : B</p>
+<p><b>Q3 :</b> L'antidote du paracétamol est : A) La naloxone B) La NAC, N-acétylcystéine C) Le flumazénil. Réponse : B</p>
+<p><b>Q4 :</b> La règle des 9, la tête est : A) 9 pour cent B) 18 pour cent C) 27 pour cent. Réponse : A</p>
+<p><b>Q5 :</b> En cas de brûlure, il faut : A) Mettre du dentifrice B) Arroser à l'eau tiède, 15 minutes C) Percer les cloques. Réponse : B</p>
+</div>
 </div>
 
 
