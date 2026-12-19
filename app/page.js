@@ -6906,6 +6906,71 @@ return (
 <p><b>Q4 :</b> L'essai randomisé est : A) Le gold standard B) Une étude transversale C) Une étude cas-témoins. Réponse : A</p>
 <p><b>Q5 :</b> Le dépistage du cancer du sein est une prévention : A) Primaire B) Secondaire C) Tertiaire. Réponse : B</p>
 </div>
+{/* ============ SANTÉ PUBLIQUE MODULE 2 : NUTRITION ENVIRONNEMENT ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🌍 SANTÉ PUBLIQUE - MODULE 2 : NUTRITION, ENVIRONNEMENT ET SANTÉ MENTALE</h1>
+<p style={{ textAlign: "center" }}>Module : Santé Publique | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire les déterminants de la santé</p>
+<p>2. Expliquer la malnutrition, l'obésité et les carences</p>
+<p>3. Décrire les risques environnementaux : eau, air, tabac</p>
+<p>4. Expliquer la santé mentale et les addictions</p>
+<p>5. Décrire l'éducation pour la santé et la promotion</p>
+<p>6. Répondre à un cas clinique d'obésité infantile</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Ta santé, ce n'est pas que tes gènes, et tes médicaments, c'est ton alimentation, ton air, ton eau, ton travail, ton argent, et ton moral. 80 pour cent de ta santé, c'est ton mode, de vie, et ton environnement, et 20 pour cent, c'est les soins.</p>
+<p>Ce module te donne les déterminants, qui expliquent, pourquoi, 2 personnes, avec la même, maladie, n'ont, pas, le même, pronostic.</p>
+
+<h2>1. DÉTERMINANTS DE LA SANTÉ</h2>
+<p>Les déterminants sont en 4 niveaux, avec le modèle, de Dahlgren, et Whitehead. <b>Facteurs, individuels,</b> âge, sexe, génétique, qui ne se changent, pas, <b>mode, de vie,</b> alimentation, activité, physique, tabac, alcool, qui se changent, avec de la volonté, et du soutien, <b>réseaux, sociaux,</b> famille, amis, travail, qui protègent, ou qui isolent, avec un isolement, qui double, le risque, de décès, et <b>conditions, socio-économiques,</b> revenu, éducation, logement, eau, et accès, aux soins, qui expliquent, les inégalités, de santé, avec une espérance, de vie, qui varie, de 10 ans, entre les plus, riches, et les plus, pauvres, dans un même, pays.</p>
+<p>Les <b>inégalités</b> sont sociales, géographiques, et de genre, avec des femmes, qui vivent, plus, longtemps, mais avec plus, d'incapacité, et des populations, rurales, qui ont, moins, d'accès, aux soins, que les urbaines, avec une politique, qui doit, réduire, les inégalités, avec une couverture, universelle, qui garantit, l'accès, aux soins, pour tous, sans, barrière, financière, avec une assurance, maladie, qui rembourse, les soins, et les médicaments, essentiels.</p>
+
+<h2>2. NUTRITION - MALNUTRITION, OBÉSITÉ, CARENCES</h2>
+<p><b>Malnutrition :</b> Par excès, ou par défaut, avec une dénutrition, qui touche, 20 pour cent, des enfants, dans les pays, en développement, avec un retard, de croissance, une maigreur, et une immunité, qui baisse, avec des infections, à répétition, et une obésité, qui touche, 20 pour cent, des adultes, en Tunisie, avec un IMC, supérieur, à 30, qui donne un diabète, une hypertension, et un cancer, avec une double, charge, dans un même, pays, et parfois, dans une même, famille, avec un enfant, dénutri, et un parent, obèse, par une alimentation, de mauvaise, qualité, riche, en sucres, et en graisses, et pauvre, en nutriments.</p>
+<p><b>Carences :</b> <b>Fer,</b> avec une anémie, ferriprive, qui donne une fatigue, une pâleur, et un retard, scolaire, avec une supplémentation, en fer, et une alimentation, riche, en viande, et en légumes, verts, <b>vitamine A,</b> avec une cécité, nocturne, et une mortalité, infantile, qui augmente, avec une supplémentation, en vitamine, A, qui diminue, la mortalité, de 25 pour cent, <b>iode,</b> avec un goitre, et un retard, mental, avec du sel, iodé, qui prévient, et <b>vitamine D,</b> avec un rachitisme, chez l'enfant, et une ostéoporose, chez l'adulte, avec une exposition, au soleil, et une supplémentation, en hiver.</p>
+<p><b>Obésité infantile :</b> Avec une augmentation, de 3 fois, en 20 ans, en Tunisie, par les fast-foods, les sodas, et les écrans, avec un IMC, supérieur, au 97ème, percentile, sur les courbes, de croissance, avec un risque, de diabète, de type 2, dès, l'adolescence, et un risque, de stigmatisation, et de dépression, avec une prévention, par une alimentation, équilibrée, une activité, physique, 1 heure, par jour, et une limitation, des écrans, à 2 heures, par jour, avec une prise, en charge, familiale, et non, culpabilisante.</p>
+
+<h2>3. ENVIRONNEMENT - EAU, AIR, TABAC</h2>
+<p><b>Eau :</b> L'eau, potable, est un droit, avec 2 milliards, de personnes, qui n'ont, pas, d'eau, potable, dans le monde, avec des maladies, hydriques, diarrhées, choléra, et hépatite, A, qui tuent, 500 000 enfants, par an, avec une prévention, par l'accès, à l'eau, potable, l'assainissement, et le lavage, des mains, qui diminue, les diarrhées, de 40 pour cent.</p>
+<p><b>Air :</b> La pollution, de l'air, tue, 7 millions, de personnes, par an, avec des particules, fines, qui entrent, dans les poumons, et qui donnent, un asthme, une bronchite, et un cancer, du poumon, avec une pollution, intérieure, par le chauffage, au bois, et au charbon, qui touche, les femmes, et les enfants, avec une prévention, par des énergies, propres, et des transports, en commun, qui diminuent, les émissions.</p>
+<p><b>Tabac :</b> Le tabac, tue, 8 millions, de personnes, par an, avec 1 fumeur, sur 2, qui mourra, d'une maladie, liée, au tabac, avec un cancer, du poumon, dans 85 pour cent, des cas, déjà vu, une cardiopathie, ischémique, et une bronchite, chronique, avec une prévention, par l'interdiction, de fumer, dans les lieux, publics, l'augmentation, des taxes, qui diminue, la consommation, de 4 pour cent, pour 10 pour cent, d'augmentation, du prix, et l'aide, au sevrage, avec des substituts, nicotiniques, et un soutien, psychologique, avec un sevrage, qui diminue, le risque, de 50 pour cent, en 5 ans.</p>
+
+<h2>4. SANTÉ MENTALE ET ADDICTIONS</h2>
+<p>La <b>santé mentale</b> est un état, de bien-être, et non, l'absence, de maladie, avec 1 personne, sur 4, qui aura, un trouble, mental, dans sa vie, avec une dépression, qui est la 1ère, cause, d'incapacité, dans le monde, avec 300 millions, de personnes, dépressives, et un suicide, qui tue, 700 000 personnes, par an, avec une prévention, par le dépistage, de la dépression, par le médecin, généraliste, avec 2 questions, avez-vous, perdu, l'intérêt, pour les choses, que vous aimiez, et vous sentez-vous, triste, avec un traitement, par psychothérapie, et antidépresseurs, si grave, et une lutte, contre, la stigmatisation, qui empêche, les patients, de consulter, par honte, ou par peur, d'être, jugé.</p>
+<p>Les <b>addictions</b> sont des maladies, du cerveau, avec une dépendance, physique, et psychique, avec le tabac, l'alcool, qui tue, 3 millions, de personnes, par an, avec une cirrhose, et des accidents, de la route, le cannabis, qui donne, une schizophrénie, si consommé, tôt, et les écrans, et les jeux, qui donnent, une dépendance, comportementale, avec une prévention, par l'éducation, et un traitement, par le sevrage, et un soutien, psychologique, avec une rechute, qui fait, partie, de la maladie, et qui ne doit, pas, être, jugée, mais accompagnée.</p>
+
+<h2>5. ÉDUCATION POUR LA SANTÉ</h2>
+<p>L'éducation, pour la santé, n'est pas, de donner, des informations, c'est de donner, les moyens, de changer, avec 3 principes, <b>participation,</b> avec le patient, qui décide, et non, le médecin, qui impose, <b>autonomisation,</b> avec des compétences, pour gérer, sa maladie, comme un diabétique, qui adapte, son insuline, à sa glycémie, et <b>respect,</b> de la culture, et des croyances, avec une communication, qui s'adapte, au niveau, d'éducation, et à la langue, du patient, avec des messages, simples, et des images, pour les analphabètes, avec une évaluation, qui vérifie, que le patient, a compris, et qu'il peut, appliquer, ce qu'on, lui, a dit.</p>
+
+<h2>6. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un garçon de 10 ans a un IMC, à 28, avec un poids, de 50 kilos, pour 1,30 mètre, avec une tension, à 130 sur 85, une glycémie, à jeun, à 1,15, et un cholestérol, à 2,10. Il mange, 2 fast-foods, par semaine, boit, 1 litre, de soda, par jour, et passe, 4 heures, par jour, devant, les écrans, avec 0 heure, d'activité, physique. Ses parents, sont obèses, et sa mère, est diabétique, de type 2.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Explique les risques et le bilan.</p>
+<p>Q3 : Quelle est la prise en charge, et la prévention ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Obésité, infantile, sévère, avec un IMC, à 28, supérieur, au 97ème, percentile, avec un syndrome, métabolique, qui associe, une obésité, abdominale, une hypertension, une hyperglycémie, et une hypercholestérolémie, avec un risque, cardiovasculaire, qui commence, dès, l'enfance.</b> L'obésité, est due, à un déséquilibre, entre les apports, et les dépenses, avec une alimentation, hypercalorique, et une sédentarité, qui s'ajoutent, à un terrain, génétique, et familial, avec des parents, obèses, et une mère, diabétique, qui augmentent, le risque, de 3 fois, avec un environnement, obésogène, qui favorise, les fast-foods, et les écrans, et qui rend, difficile, le changement, si on ne, change, pas, l'environnement, familial.</p>
+<p><b>R2 : Les risques, sont, à court, terme, une stigmatisation, à l'école, avec des moqueries, et une dépression, avec une estime, de soi, qui baisse, et un retard, scolaire, et à long, terme, un diabète, de type 2, qui apparaît, dès, l'adolescence, avec une hypertension, qui donne, un infarctus, et un AVC, à 40 ans, et un cancer, du côlon, et du sein, qui sont, favorisés, par l'obésité, avec une espérance, de vie, qui diminue, de 10 ans, si l'obésité, persiste, à l'âge, adulte.</b> Le bilan, montre, une hypertension, à 130 sur 85, qui est élevée, pour un enfant, de 10 ans, avec une glycémie, à 1,15, qui est une intolérance, au glucose, avec un risque, de diabète, et un cholestérol, à 2,10, qui est élevé, avec un bilan, qui doit, être, complété, par une échographie, hépatique, pour chercher, une stéatose, hépatique, qui est fréquente, dans l'obésité, et une évaluation, psychologique, pour chercher, une dépression, et des troubles, du comportement, alimentaire.</p>
+<p><b>R3 : Prise, en charge, familiale, non, culpabilisante, avec 3 axes, alimentation, activité, physique, et écrans, avec une consultation, diététique, qui apprend, à l'enfant, et à la famille, à manger, équilibré, avec des fruits, des légumes, de l'eau, et non, des sodas, avec une suppression, des fast-foods, et des sodas, et une activité, physique, 1 heure, par jour, avec un sport, que l'enfant, aime, et une limitation, des écrans, à 2 heures, par jour, avec un remplacement, par des jeux, en extérieur, et un suivi, mensuel, avec un carnet, de suivi, du poids, de la tension, et de la glycémie, avec un objectif, de stabiliser, le poids, pendant, la croissance, et non, de perdre, du poids, car l'enfant, grandit, et son IMC, va, baisser, si son poids, se stabilise.</b> Prévention, avec une éducation, à l'école, avec des cantines, qui servent, des repas, équilibrés, et une activité, physique, à l'école, avec une limitation, des distributeurs, de sodas, dans les écoles, et une sensibilisation, des parents, sur les risques, des sodas, et des fast-foods, avec une politique, qui taxe, les sodas, et qui subventionne, les fruits, et les légumes, pour rendre, l'alimentation, saine, moins, chère, que l'alimentation, malsaine, avec un suivi, psychologique, pour l'enfant, et la famille, car l'obésité, est une maladie, chronique, qui nécessite, un accompagnement, à long, terme, avec une bienveillance, et sans, jugement.</p>
+
+<h2>7. POINTS CLÉS À RETENIR</h2>
+<p>✅ Déterminants, individuels, mode, de vie, réseaux, sociaux, conditions, socio-économiques, Dahlgren, Whitehead, inégalités, 10 ans, d'espérance, de vie, couverture, universelle.</p>
+<p>✅ Malnutrition, double, charge, dénutrition, 20 pour cent, obésité, 20 pour cent, carences, fer, anémie, vitamine, A, cécité, nocturne, iode, goitre, vitamine, D, rachitisme, ostéoporose.</p>
+<p>✅ Obésité, infantile, IMC, supérieur, au 97ème, percentile, syndrome, métabolique, fast-foods, sodas, écrans, activité, 1 heure, par jour, écrans, 2 heures, par jour, stabiliser, le poids, pendant, la croissance.</p>
+<p>✅ Eau, 2 milliards, sans eau, potable, diarrhées, choléra, lavage, des mains, moins, 40 pour cent, air, 7 millions, de décès, particules, fines, tabac, 8 millions, de décès, 1 fumeur, sur 2, sevrage, moins, 50 pour cent, en 5 ans.</p>
+<p>✅ Santé, mentale, 1 sur 4, dépression, 1ère, cause, d'incapacité, suicide, 700 000, par an, 2 questions, dépistage, psychothérapie, antidépresseurs, addictions, tabac, alcool, 3 millions, cannabis, écrans, rechute, accompagnée, non, jugée.</p>
+<p>✅ Éducation, pour la santé, participation, autonomisation, respect, culture, messages, simples, images, évaluation, compréhension.</p>
+
+<h2>8. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'obésité est définie par un IMC supérieur à : A) 25 B) 30 C) 35. Réponse : B</p>
+<p><b>Q2 :</b> Le tabac tue : A) 1 million B) 8 millions C) 20 millions de personnes par an. Réponse : B</p>
+<p><b>Q3 :</b> La carence en vitamine A donne : A) Un goitre B) Une cécité nocturne C) Une anémie. Réponse : B</p>
+<p><b>Q4 :</b> La dépression est : A) Rare B) La 1ère cause d'incapacité C) Un manque de volonté. Réponse : B</p>
+<p><b>Q5 :</b> Le lavage des mains diminue les diarrhées de : A) 5 pour cent B) 40 pour cent C) 90 pour cent. Réponse : B</p>
+</div>
 </div>
 
 
