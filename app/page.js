@@ -7172,6 +7172,70 @@ return (
 <p><b>Q4 :</b> La règle des 9, la tête est : A) 9 pour cent B) 18 pour cent C) 27 pour cent. Réponse : A</p>
 <p><b>Q5 :</b> En cas de brûlure, il faut : A) Mettre du dentifrice B) Arroser à l'eau tiède, 15 minutes C) Percer les cloques. Réponse : B</p>
 </div>
+{/* ============ PÉDIATRIE MODULE 1 : CROISSANCE DÉVELOPPEMENT ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>👶 PÉDIATRIE - MODULE 1 : CROISSANCE, DÉVELOPPEMENT ET VACCINATION</h1>
+<p style={{ textAlign: "center" }}>Module : Pédiatrie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire la croissance normale de l'enfant</p>
+<p>2. Expliquer le développement psychomoteur</p>
+<p>3. Décrire le calendrier vaccinal</p>
+<p>4. Reconnaître les signes d'alarme chez le nouveau-né</p>
+<p>5. Expliquer l'allaitement et la diversification</p>
+<p>6. Répondre à un cas clinique de retard de croissance</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>L'enfant, ce n'est pas, un petit, adulte. Il grandit, il se développe, et il a, des maladies, qui lui, sont, propres. Un retard, de croissance, qui n'est, pas, dépisté, à 2 ans, c'est, un retard, qui ne se, rattrape, plus, à 10 ans.</p>
+<p>Ce module te donne la croissance, et le développement, qui sont, la base, de toute, la pédiatrie.</p>
+
+<h2>1. CROISSANCE NORMALE</h2>
+<p>La croissance est, suivie, sur des courbes, avec 3 paramètres, <b>poids,</b> qui double, à 5 mois, triple, à 1 an, et quadruple, à 2 ans, avec un poids, de naissance, de 3,3 kilos, en moyenne, <b>taille,</b> qui est, de 50 centimètres, à la naissance, de 75 centimètres, à 1 an, et de 1 mètre, à 4 ans, avec une vitesse, de croissance, qui est, de 25 centimètres, la 1ère, année, et de 5 centimètres, par an, après, 4 ans, et <b>périmètre, crânien,</b> qui est, de 35 centimètres, à la naissance, de 47 centimètres, à 1 an, et de 50 centimètres, à 4 ans, avec une croissance, qui reflète, la croissance, du cerveau, qui double, en 1 an, et qui triple, en 3 ans.</p>
+<p>Le <b>retard de croissance</b> est défini, par une taille, inférieure, au 3ème, percentile, ou une cassure, de la courbe, qui s'infléchit, vers, le bas, avec 3 causes, <b>nutritionnelle,</b> dénutrition, avec un poids, qui baisse, en 1er, puis une taille, qui baisse, <b>endocrinienne,</b> hypothyroïdie, et déficit, en hormone, de croissance, avec une taille, qui baisse, et un poids, qui augmente, et <b>génétique,</b> syndrome, de Turner, déjà vu, avec une petite, taille, et une dysmorphie, avec un bilan, qui cherche, la cause, avec un ionogramme, une TSH, et un caryotype, si besoin, et un traitement, qui cible, la cause, avec une réalimentation, et une hormone, de croissance, si déficit.</p>
+
+<h2>2. DÉVELOPPEMENT PSYCHOMOTEUR</h2>
+<p>Le développement suit, 4 domaines, avec des jalons, à connaître, par coeur. <b>Motricité, globale,</b> avec un sourire, social, à 2 mois, une tenue, de tête, à 3 mois, une position, assise, à 6 mois, une marche, à 4 pattes, à 9 mois, et une marche, seule, à 12 à 18 mois, <b>motricité, fine,</b> avec une préhension, à 4 mois, une pince, pouce-index, à 9 mois, et un gribouillage, à 18 mois, <b>langage,</b> avec un babillage, à 6 mois, un 1er, mot, à 12 mois, et 10 mots, à 18 mois, avec des phrases, de 2 mots, à 2 ans, et <b>social,</b> avec un jeu, de cache-cache, à 9 mois, un jeu, symbolique, à 2 ans, et une propreté, diurne, à 2 à 3 ans, avec une propreté, nocturne, à 3 à 4 ans.</p>
+<p>Les <b>signes d'alarme</b> sont, une absence, de sourire, social, à 3 mois, une absence, de tenue, de tête, à 4 mois, une absence, de position, assise, à 9 mois, une absence, de marche, à 18 mois, une absence, de 1er, mot, à 18 mois, et une régression, des acquisitions, qui signe, une maladie, neurodégénérative, avec une consultation, en urgence, et un bilan, neurologique, et génétique, déjà vu.</p>
+
+<h2>3. CALENDRIER VACCINAL</h2>
+<p>Le calendrier, vaccinal, en Tunisie, est, en 5 temps, avec des vaccins, gratuits, et obligatoires. <b>Naissance,</b> BCG, contre, la tuberculose, et hépatite, B, 1ère, dose, <b>2 mois,</b> DTC, diphtérie, tétanos, coqueluche, polio, Hib, et pneumocoque, 1ère, dose, <b>3 mois,</b> DTC, polio, Hib, et pneumocoque, 2ème, dose, <b>4 mois,</b> DTC, polio, Hib, et pneumocoque, 3ème, dose, <b>12 mois,</b> ROR, rougeole, oreillons, rubéole, 1ère, dose, et <b>18 mois,</b> ROR, 2ème, dose, et DTC, rappel, avec un carnet, de vaccination, qui doit, être, vérifié, à chaque, consultation, et un rattrapage, qui est, possible, à tout, âge, avec un schéma, adapté, à l'âge, et aux vaccins, déjà, reçus.</p>
+<p>Les <b>effets secondaires</b> sont, une fièvre, modérée, et une douleur, locale, dans les 48 heures, avec un traitement, par paracétamol, et une surveillance, de 15 minutes, après, la vaccination, pour une anaphylaxie, qui est, exceptionnelle, avec 1 cas, sur 1 million, de doses, et une contre-indication, des vaccins, vivants, BCG, et ROR, chez l'immunodéprimé, et pendant, la grossesse, déjà vue, en immunologie.</p>
+
+<h2>4. NOUVEAU-NÉ - SIGNES D'ALARME</h2>
+<p>Le <b>nouveau-né</b> est, de 0 à 28 jours, avec une adaptation, à la vie, extra-utérine, qui est, fragile, avec des signes, d'alarme, qui doivent, faire, consulter, en urgence. <b>Fièvre,</b> supérieure, à 38, ou hypothermie, inférieure, à 36, avec une infection, néonatale, qui est, une urgence, avec des antibiotiques, en urgence, <b>ictère,</b> qui apparaît, avant, 24 heures, ou qui persiste, après, 2 semaines, avec une incompatibilité, Rh, ou une infection, <b>refus, de téter,</b> avec une somnolence, et une hypotonie, qui signent, une infection, ou une hypoglycémie, et <b>convulsions,</b> avec des mouvements, anormaux, et une apnée, qui signent, une souffrance, cérébrale, avec une hospitalisation, en néonatologie, en urgence.</p>
+<p>L'<b>examen du nouveau-né</b> est, systématique, avec un score, d'Apgar, à 1, 5, et 10 minutes, qui note, la couleur, le pouls, la réactivité, l'activité, et la respiration, avec un score, de 10, qui est, normal, et un score, inférieur, à 7, qui nécessite, une réanimation, avec un examen, des hanches, pour une luxation, congénitale, avec un signe, du ressaut, et un dépistage, néonatal, par le test, de Guthrie, à J3, pour la phénylcétonurie, l'hypothyroïdie, et la mucoviscidose, déjà vu, en génétique.</p>
+
+<h2>5. ALLAITEMENT ET DIVERSIFICATION</h2>
+<p>L'<b>allaitement, maternel, exclusif</b> est, recommandé, jusqu'à, 6 mois, avec un lait, maternel, qui est, le meilleur, aliment, pour le nourrisson, avec des anticorps, IgA, qui protègent, contre, les infections, et des nutriments, qui s'adaptent, aux besoins, du nourrisson, avec une tétée, à la demande, 8 à 12 fois, par jour, et une durée, de 20 minutes, par sein, avec une position, qui évite, les crevasses, et un soutien, de la mère, qui est, essentiel, pour la réussite, de l'allaitement, avec une reprise, du travail, qui doit, être, aménagée, pour poursuivre, l'allaitement.</p>
+<p>La <b>diversification</b> commence, à 6 mois, avec des légumes, et des fruits, mixés, puis des protéines, viande, poisson, et oeuf, à 6 à 8 mois, avec des morceaux, à 9 mois, pour apprendre, à mâcher, et des aliments, allergènes, arachide, et oeuf, qui doivent, être, introduits, tôt, pour prévenir, l'allergie, avec une éviction, du sel, et du sucre, avant, 1 an, et du miel, avant, 1 an, car il peut, donner, un botulisme, infantile, avec une prévention, par une information, des parents, qui doivent, être, rassurés, sur la diversification, qui est, progressive, et qui ne, doit, pas, être, précipitée.</p>
+
+<h2>6. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un garçon de 2 ans a un poids, à moins, 3 déviations, standards, une taille, à moins, 2 déviations, standards, et un périmètre, crânien, normal. Il mange, peu, avec des repas, qui durent, 1 heure, et des refus, alimentaires, et il a des diarrhées, à répétition, avec des selles, grasses, et une toux, grasse. Sa mère, dit, qu'il a, une sueur, salée.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ?</p>
+<p>Q2 : Explique les signes et le bilan.</p>
+<p>Q3 : Quelle est la prise en charge ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Retard, de croissance, avec une dénutrition, secondaire, à une mucoviscidose, avec une malabsorption, et des infections, respiratoires, à répétition, qui donnent, un retard, de croissance, avec un poids, qui baisse, en 1er, et une taille, qui baisse, en 2ème, avec un périmètre, crânien, qui est, conservé, car le cerveau, est, protégé, en priorité, dans la dénutrition.</b> La mucoviscidose, est, la 1ère, cause, à évoquer, devant, un retard, de croissance, avec des selles, grasses, une toux, grasse, et une sueur, salée, avec un test, de la sueur, qui confirme, le diagnostic, déjà vu, en biologie, cellulaire, avec une mutation, F508del, qui donne, une protéine, CFTR, qui ne fonctionne, pas.</p>
+<p><b>R2 : La malabsorption, est, due, à l'obstruction, des canaux, pancréatiques, par un mucus, épais, qui empêche, les enzymes, pancréatiques, d'arriver, dans l'intestin, avec une maldigestion, des graisses, qui donne, des selles, grasses, volumineuses, et nauséabondes, et une carence, en vitamines, A, D, E, et K, qui donne, un retard, de croissance, et une immunité, qui baisse, avec des infections, à répétition.</b> La toux, grasse, est, due, à l'obstruction, des bronches, par un mucus, épais, qui donne, des infections, à Pseudomonas, et Staphylococcus, qui détruisent, le poumon, avec une insuffisance, respiratoire, qui s'aggrave, avec le temps, et une sueur, salée, qui est, due, à une réabsorption, défectueuse, du chlore, dans les glandes, sudoripares, avec un chlore, à 95, qui confirme, le diagnostic, avec un bilan, qui doit, être, complété, par une génétique, une spirométrie, et un bilan, nutritionnel, avec un dosage, des vitamines, et du fer.</p>
+<p><b>R3 : Prise, en charge, multidisciplinaire, en CRCM, avec 3 axes, respiratoire, nutritionnel, et génétique, avec une kinésithérapie, respiratoire, quotidienne, pour drainer, le mucus, avec des aérosols, et des antibiotiques, pour les infections, avec des extraits, pancréatiques, avec chaque, repas, pour remplacer, les enzymes, avec des vitamines, A, D, E, et K, et un régime, hypercalorique, hyperlipidique, pour compenser, la malabsorption, avec un suivi, mensuel, du poids, et de la taille, sur les courbes, avec un objectif, de rattrapage, de la croissance, en 6 mois, et des modulateurs, de CFTR, qui corrigent, la protéine, et qui améliorent, la croissance, et la fonction, respiratoire, avec un soutien, psychologique, pour l'enfant, et la famille, car c'est, une maladie, chronique, qui nécessite, un suivi, à vie, mais avec une espérance, de vie, qui est, passée, de 20 ans, à plus, de 50 ans, grâce, aux modulateurs.</b></p>
+
+<h2>7. POINTS CLÉS À RETENIR</h2>
+<p>✅ Croissance, poids, double, à 5 mois, triple, à 1 an, quadruple, à 2 ans, taille, 50 centimètres, à la naissance, 75, à 1 an, 1 mètre, à 4 ans, périmètre, crânien, 35, à la naissance, 47, à 1 an, retard, taille, inférieure, au 3ème, percentile, ou cassure, de la courbe.</p>
+<p>✅ Développement, sourire, social, 2 mois, tenue, de tête, 3 mois, assise, 6 mois, 4 pattes, 9 mois, marche, 12 à 18 mois, pince, 9 mois, 1er, mot, 12 mois, 10 mots, 18 mois, phrases, 2 mots, 2 ans, propreté, diurne, 2 à 3 ans.</p>
+<p>✅ Vaccins, naissance, BCG, hépatite, B, 2, 3, 4 mois, DTC, polio, Hib, pneumocoque, 12 mois, ROR, 1ère, dose, 18 mois, ROR, 2ème, dose, DTC, rappel, effets, fièvre, douleur, locale, 48 heures, anaphylaxie, 1 sur 1 million.</p>
+<p>✅ Nouveau-né, 0 à 28 jours, Apgar, 1, 5, 10 minutes, 10, normal, inférieur, à 7, réanimation, signes, d'alarme, fièvre, supérieure, à 38, hypothermie, inférieure, à 36, ictère, avant, 24 heures, refus, de téter, convulsions, Guthrie, J3.</p>
+<p>✅ Allaitement, exclusif, 6 mois, IgA, 8 à 12 tétées, par jour, diversification, 6 mois, légumes, fruits, protéines, 6 à 8 mois, morceaux, 9 mois, allergènes, tôt, sel, sucre, miel, avant, 1 an, non.</p>
+<p>✅ Retard, de croissance, mucoviscidose, selles, grasses, toux, grasse, sueur, salée, test, de la sueur, chlore, plus, de 60, enzymes, pancréatiques, kinésithérapie, modulateurs.</p>
+
+<h2>8. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le poids double à : A) 2 mois B) 5 mois C) 1 an. Réponse : B</p>
+<p><b>Q2 :</b> La marche seule est à : A) 6 mois B) 9 mois C) 12 à 18 mois. Réponse : C</p>
+<p><b>Q3 :</b> Le ROR 1ère dose est à : A) 6 mois B) 12 mois C) 18 mois. Réponse : B</p>
+<p><b>Q4 :</b> L'allaitement exclusif est recommandé jusqu'à : A) 3 mois B) 6 mois C) 1 an. Réponse : B</p>
+<p><b>Q5 :</b> Le miel est contre-indiqué avant : A) 6 mois B) 1 an C) 2 ans. Réponse : B</p>
+</div>
 </div>
 
 
