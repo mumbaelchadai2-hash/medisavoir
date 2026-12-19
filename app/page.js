@@ -5372,6 +5372,90 @@ return (
 <p><b>Q4 :</b> Le corpuscule de Hassall est dans : A) La rate B) Le thymus C) Le ganglion. Réponse : B</p>
 <p><b>Q5 :</b> Le cancer du col naît le plus souvent dans : A) L'endomètre B) La zone de jonction, par HPV C) L'ovaire. Réponse : B</p>
 </div>
+  {/* ============ EMBRYOLOGIE MODULE 1 : FÉCONDATION GASTRULATION ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🥚 EMBRYOLOGIE - MODULE 1 : DE LA FÉCONDATION À LA GASTRULATION</h1>
+<p style={{ textAlign: "center" }}>Module : Embryologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire la fécondation, la segmentation, la morula, le blastocyste</p>
+<p>2. Expliquer l'implantation et la formation des annexes</p>
+<p>3. Décrire la gastrulation et les 3 feuillets embryonnaires</p>
+<p>4. Lister les dérivés de chaque feuillet</p>
+<p>5. Expliquer les grossesses gémellaires et les malformations précoces</p>
+<p>6. Répondre à un cas clinique de grossesse extra-utérine et de môle</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>L'embryologie raconte les 8 premières semaines de ta vie, de 1 cellule à un embryon de 3 centimètres, avec tous ses organes déjà formés. C'est la période la plus dangereuse, 15 pour cent des grossesses s'arrêtent par fausse couche, le plus souvent par une anomalie chromosomique, et la période la plus sensible aux médicaments, aux virus, à l'alcool, tératogènes.</p>
+<p>Comprendre la gastrulation, c'est comprendre d'où vient chaque organe, et pourquoi certaines malformations touchent plusieurs organes à la fois.</p>
+
+<h2>1. FÉCONDATION</h2>
+<p>La fécondation a lieu dans la trompe, ampoule, dans les 24 heures après l'ovulation. Un seul spermatozoïde féconde l'ovocyte, grâce à 3 blocages : réaction acrosomique, qui perce la zone pellucide, réaction corticale, qui durcit la zone pellucide et empêche les autres spermatozoïdes, polyspermie, et fusion des pronuclei, mâle et femelle, qui donnent un zygote à 46 chromosomes.</p>
+<p>Le sexe est déterminé à la fécondation, XX fille, XY garçon, par le spermatozoïde. Le zygote est totipotent, il peut donner un embryon entier et les annexes, placenta.</p>
+<p>La fécondation in vitro, FIV, reproduit ce processus en laboratoire, avec une ponction d'ovocytes, une fécondation, une culture de 3 à 5 jours, et un transfert de 1 à 2 embryons dans l'utérus. L'ICSI, injection d'un seul spermatozoïde dans l'ovocyte, est utilisée en cas d'infertilité masculine sévère.</p>
+
+<h2>2. SEGMENTATION, MORULA, BLASTOCYSTE</h2>
+<p>Le zygote se divise, segmentation, en 2, 4, 8, 16 cellules, blastomères, en descendant dans la trompe, sans augmenter de taille, car il est toujours dans la zone pellucide. À 16 cellules, jour 3, on a la <b>morula</b>, en forme de mûre, avec des cellules externes, qui donneront le placenta, et internes, qui donneront l'embryon.</p>
+<p>À jour 5, la morula devient le <b>blastocyste</b>, avec une cavité, blastocèle, une couche externe, trophoblaste, qui donnera le placenta, et un bouton embryonnaire, masse cellulaire interne, qui donnera l'embryon. La zone pellucide se rompt, éclosion, hatching, et le blastocyste peut s'implanter.</p>
+<p>La compaction, à 8 cellules, est le moment où les blastomères se serrent, avec des jonctions, et deviennent polarisés. Si la division se fait en 2 blastocystes séparés, on aura des jumeaux monozygotes, identiques.</p>
+
+<h2>3. IMPLANTATION</h2>
+<p>L'implantation a lieu à jour 6 à 7, dans l'endomètre, en phase sécrétoire, sous l'action de la progestérone, avec une fenêtre d'implantation, jours 20 à 24 du cycle. Le trophoblaste s'accroche, il envahit l'endomètre, il détruit les vaisseaux maternels, pour se nourrir, avec une réaction déciduale, l'endomètre devient la décidue.</p>
+<p>Le trophoblaste se divise en 2 couches : <b>cytotrophoblaste</b>, interne, avec des cellules qui se divisent, et <b>syncytiotrophoblaste</b>, externe, sans limites cellulaires, qui envahit, qui sécrète l'hCG, hormone chorionique gonadotrope, qui maintient le corps jaune, qui fabrique la progestérone, et qui est dosée dans les tests de grossesse, urinaires et sanguins. L'hCG double toutes les 48 heures en début de grossesse normale, si elle ne monte pas, il faut penser à une grossesse extra-utérine ou à une fausse couche.</p>
+<p>Les annexes se forment : <b>amnios</b>, qui entoure l'embryon, avec du liquide amniotique, qui protège, qui permet les mouvements, et qui est avalé par le foetus, <b>vésicule vitelline</b>, qui nourrit au début, qui fabrique les premières cellules sanguines, et les cellules germinales primordiales, qui migreront vers les gonades, <b>allantoïde</b>, qui donnera les vaisseaux ombilicaux, et <b>chorion</b>, qui donnera le placenta.</p>
+<p>Le <b>placenta</b> se forme à partir du trophoblaste et de l'endomètre, avec des villosités choriales, qui baignent dans le sang maternel, dans la chambre intervilleuse, sans mélange du sang maternel et foetal, avec une barrière placentaire, qui laisse passer l'oxygène, les nutriments, les anticorps, IgG, et malheureusement, certains virus, médicaments, alcool, toxoplasme. Le placenta fabrique aussi des hormones, hCG, progestérone, oestrogènes, lactogène placentaire, qui préparent le sein.</p>
+
+<h2>4. GASTRULATION - LES 3 FEUILLETS</h2>
+<p>La gastrulation, semaine 3, est l'événement le plus important de l'embryologie. Le disque embryonnaire, à 2 feuillets, épiblaste et hypoblaste, devient un embryon à 3 feuillets, par la ligne primitive, qui apparaît dans l'épiblaste, à l'extrémité caudale, et qui donne la ligne médiane, l'axe de l'embryon.</p>
+<p>Les cellules de l'épiblaste migrent vers la ligne primitive, elles s'invaginent, elles se délaminent, et elles forment 3 feuillets.</p>
+<p><b>Ectoderme :</b> Le feuillet externe, qui donnera la peau, l'épiderme, les poils, les ongles, le système nerveux, cerveau, moelle, nerfs, la rétine, le cristallin, l'oreille interne, les dents, émail, et les crêtes neurales, qui donneront les mélanocytes, les ganglions sensitifs, les surrénales médullaires, les cellules de Schwann.</p>
+<p><b>Mésoderme :</b> Le feuillet moyen, qui donnera le muscle, squelettique, cardiaque, lisse, l'os, le cartilage, le tissu conjonctif, le sang, la moelle, les vaisseaux, le coeur, le rein, les gonades, les conduits génitaux, le derme, la dentine, le péritoine.</p>
+<p><b>Endoderme :</b> Le feuillet interne, qui donnera le revêtement du tube digestif, de la bouche à l'anus, les glandes digestives, foie, pancréas, les voies respiratoires, poumon, et la thyroïde, les parathyroïdes, le thymus, la vessie, l'urètre.</p>
+<p>Un moyen mnémotechnique : Ecto, c'est dehors, peau et nerfs, Endo, c'est dedans, tube et glandes, Méso, c'est au milieu, tout le reste, muscle, os, sang, coeur, rein.</p>
+<p>La <b>notochorde</b>, ou chorde, est une tige, qui se forme à partir de la ligne primitive, qui induit la formation du tube neural, et qui deviendra le noyau pulpeux des disques intervertébraux. Si la ligne primitive persiste, après la naissance, elle donne un tératome sacro-coccygien, tumeur avec des tissus des 3 feuillets, cheveux, dents, os, dans le sacrum, chez le nouveau-né.</p>
+
+<h2>5. NEURULATION ET PLICATURE</h2>
+<p>La <b>neurulation</b>, semaine 3 à 4, est la formation du tube neural, à partir de l'ectoderme, sous l'action de la notochorde. La plaque neurale s'épaissit, elle se creuse en gouttière, elle se ferme en tube, du milieu vers les extrémités, avec un neuropore antérieur, qui se ferme à jour 25, et postérieur, à jour 27. Si le tube ne se ferme pas, on a une <b>anencéphalie</b>, absence de cerveau, incompatible avec la vie, ou un <b>spina bifida</b>, défaut de fermeture postérieur, avec une moelle exposée, myéloméningocèle, ou cachée, spina bifida occulta, avec une touffe de poils, un lipome, dans le bas du dos. L'acide folique, vitamine B9, pris avant la conception et pendant le 1er mois, réduit de 70 pour cent le risque de défaut de fermeture du tube neural, d'où la supplémentation systématique chez toutes les femmes en âge de procréer.</p>
+<p>La <b>plicature</b>, semaine 4, est le repliement de l'embryon, dans les 2 sens, longitudinal, tête et queue se replient, et transversal, les bords se replient, qui transforme le disque plat en un embryon cylindrique, avec un tube digestif à l'intérieur, un coeur en avant, et un cordon ombilical, qui relie l'embryon au placenta. Si la plicature est incomplète, on a une gastroschisis, intestin dehors, à côté du cordon, ou un omphalocèle, intestin dans le cordon, avec une membrane, avec un risque de trisomie.</p>
+
+<h2>6. GROSSESSES GÉMELLAIRES</h2>
+<p><b>Jumeaux dizygotes, faux jumeaux :</b> 2 ovocytes, 2 spermatozoïdes, 2 placentas, 2 poches, dichoriaux, diamniotiques, frère et soeur, qui se ressemblent comme des frères et soeurs, avec 50 pour cent de gènes en commun. Ils sont plus fréquents avec l'âge, la stimulation ovarienne, la FIV.</p>
+<p><b>Jumeaux monozygotes, vrais jumeaux :</b> 1 ovocyte, 1 spermatozoïde, 1 zygote qui se divise. Si la division est à jour 1 à 3, 2 placentas, 2 poches, si à jour 4 à 8, 1 placenta, 2 poches, monochoriaux, diamniotiques, le plus fréquent, avec un risque de syndrome transfuseur-transfusé, un jumeau donne son sang à l'autre, par des anastomoses placentaires, un devient gros, l'autre petit, si à jour 9 à 12, 1 placenta, 1 poche, monochoriaux, monoamniotiques, avec un risque de noeud de cordon, si après jour 13, jumeaux siamois, conjoints, qui partagent un organe, avec une chirurgie très difficile.</p>
+<p>La détermination du chorion, nombre de placentas, se fait par échographie, à 11 à 13 semaines, c'est le plus important pour le suivi, car les grossesses monochoriales sont à haut risque.</p>
+
+<h2>7. EXAMENS</h2>
+<p><b>Dosage bêta-hCG sanguin :</b> Pour confirmer la grossesse, suivre son évolution, diagnostiquer une grossesse extra-utérine, une môle, avec une hCG très élevée.</p>
+<p><b>Échographie :</b> Pour voir le sac gestationnel, à 5 semaines, l'embryon, l'activité cardiaque, à 6 semaines, la clarté nucale, à 12 semaines, pour le dépistage de la trisomie 21, et la morphologie, à 22 semaines.</p>
+<p><b>Dépistage prénatal :</b> Test sanguin, marqueurs sériques, et ADN foetal circulant, DPNI, pour la trisomie 21, 18, 13, avec confirmation par amniocentèse ou biopsie du trophoblaste, qui prélèvent des cellules foetales pour le caryotype.</p>
+<p><b>Acide folique :</b> 0,4 milligramme par jour, avant la conception et pendant les 3 premiers mois, pour toutes les femmes, 5 milligrammes si antécédent de défaut du tube neural.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une femme de 28 ans, avec 6 semaines d'aménorrhée, a des douleurs pelviennes, des saignements vaginaux, et un malaise. Le test de grossesse est positif, avec une bêta-hCG à 1500, qui ne double pas en 48 heures. L'échographie ne montre pas de sac dans l'utérus, mais une masse dans la trompe droite, avec du liquide dans le péritoine. Elle a un antécédent de salpingite, infection de la trompe, par Chlamydia.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ?</p>
+<p>Q2 : Explique pourquoi l'implantation a eu lieu dans la trompe.</p>
+<p>Q3 : Quel est le traitement en urgence ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Grossesse extra-utérine, GEU, tubaire droite, rompue, avec hémopéritoine, urgence vitale.</b> L'implantation a eu lieu dans la trompe, et non dans l'utérus, l'embryon ne peut pas se développer, la trompe se rompt, avec une hémorragie interne, qui donne le malaise, la douleur, et le liquide dans le péritoine. La bêta-hCG ne double pas, car la grossesse n'évolue pas normalement, et l'échographie ne montre pas de sac dans l'utérus, avec une masse annexielle, ce qui confirme la GEU.</p>
+<p><b>R2 : La trompe est abîmée par la salpingite, à Chlamydia, qui détruit les cils de l'épithélium tubaire, et qui donne des adhérences, qui bloquent la progression de l'embryon, qui reste dans la trompe et s'implante là.</b> Les autres facteurs de risque sont le tabac, qui paralyse les cils, le stérilet, qui empêche l'implantation utérine mais pas tubaire, la chirurgie tubaire, la FIV, et un antécédent de GEU. L'embryon s'implante à jour 6 à 7, quel que soit l'endroit, car le trophoblaste est invasif, il envahit la trompe, qui n'est pas faite pour s'étirer comme l'utérus, d'où la rupture, vers 6 à 8 semaines.</p>
+<p><b>R3 : Urgence, hospitalisation, avec 2 voies veineuses, bilan sanguin, groupe, et réanimation si choc.</b> Si la patiente est stable, avec une hCG basse et une masse petite, méthotrexate, qui bloque la division des cellules trophoblastiques, en injection, avec surveillance de l'hCG, qui doit baisser. Si elle est instable, avec une rupture et un hémopéritoine, chirurgie en urgence, coelioscopie, salpingectomie, ablation de la trompe, ou salpingotomie, ouverture et aspiration, si la patiente veut encore des enfants et si l'autre trompe est abîmée, avec transfusion si besoin. Après une GEU, le risque de récidive est de 10 pour cent, avec un suivi, une échographie précoce à 6 semaines à la prochaine grossesse, et un traitement des infections génitales, dépistage Chlamydia, pour protéger l'autre trompe. La patiente doit comprendre que la grossesse n'est pas viable, et qu'il faut agir vite, pour sauver sa vie et sa fertilité.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Fécondation dans la trompe, ampoule, 1 spermatozoïde, réaction corticale, zygote 46 chromosomes. Segmentation, morula jour 3, blastocyste jour 5, implantation jour 6 à 7.</p>
+<p>✅ Trophoblaste placenta, masse cellulaire interne embryon. Syncytiotrophoblaste sécrète hCG, qui maintient le corps jaune. Barrière placentaire, pas de mélange des sangs.</p>
+<p>✅ Gastrulation semaine 3, ligne primitive, 3 feuillets. Ecto peau et nerfs, Méso muscle, os, sang, coeur, rein, Endo tube et glandes. Notochorde induit le tube neural.</p>
+<p>✅ Neurulation, fermeture du tube neural jour 25 et 27, acide folique prévient le spina bifida et l'anencéphalie. Plicature, embryon cylindrique, gastroschisis et omphalocèle si incomplète.</p>
+<p>✅ Jumeaux monozygotes selon le jour de division, dichoriaux, monochoriaux, siamois après jour 13. Dizygotes 2 ovocytes, 2 placentas.</p>
+<p>✅ GEU tubaire, salpingite, Chlamydia, hCG qui ne double pas, pas de sac dans l'utérus, rupture, hémopéritoine, urgence, méthotrexate ou chirurgie.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La fécondation a lieu dans : A) L'utérus B) L'ampoule tubaire C) L'ovaire. Réponse : B</p>
+<p><b>Q2 :</b> L'hCG est sécrétée par : A) Le corps jaune B) Le syncytiotrophoblaste C) L'hypophyse. Réponse : B</p>
+<p><b>Q3 :</b> Le coeur dérive de : A) Ectoderme B) Mésoderme C) Endoderme. Réponse : B</p>
+<p><b>Q4 :</b> Le tube neural se ferme à : A) Jour 10 B) Jour 25 et 27 C) Semaine 10. Réponse : B</p>
+<p><b>Q5 :</b> L'acide folique prévient : A) La trisomie 21 B) Les défauts de fermeture du tube neural C) La GEU. Réponse : B</p>
+</div>
 </div>
 
 
