@@ -5030,6 +5030,91 @@ return (
 <p><b>Q4 :</b> Le cartilage ne cicatrise presque pas car : A) Il a trop de cellules B) Il n'a pas de vaisseaux C) Il a trop de collagène. Réponse : B</p>
 <p><b>Q5 :</b> Le plasmocyte fabrique : A) Le collagène B) Les anticorps C) L'histamine. Réponse : B</p>
 </div> 
+{/* ============ HISTOLOGIE MODULE 4 : SANG ET MUSCLE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🩸 HISTOLOGIE - MODULE 4 : LE SANG, LA MOELLE ET LE MUSCLE</h1>
+<p style={{ textAlign: "center" }}>Module : Histologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire les cellules du sang : globules rouges, blancs, plaquettes</p>
+<p>2. Expliquer l'hématopoïèse dans la moelle osseuse</p>
+<p>3. Différencier muscle squelettique, cardiaque et lisse</p>
+<p>4. Décrire la fibre musculaire, le sarcomère, la contraction</p>
+<p>5. Reconnaître les anomalies sur un frottis sanguin</p>
+<p>6. Répondre à un cas clinique de leucémie et de myopathie</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le sang est un tissu conjonctif liquide, avec des cellules qui circulent. Le muscle est un tissu qui se contracte. Ensemble, ils permettent l'oxygénation, la défense, et le mouvement. Leur histologie est la base de l'hématologie et de la myologie, avec le frottis sanguin, le myélogramme, et la biopsie musculaire, qui font le diagnostic des leucémies, des anémies, des myopathies.</p>
+<p>Ce module te donne les images à reconnaître sur une lame, et les chiffres à connaître par coeur.</p>
+
+<h2>1. LE SANG - COMPOSITION</h2>
+<p>Le sang est composé de plasma, 55 pour cent, liquide, avec de l'eau, des protéines, albumine, immunoglobulines, facteurs de coagulation, des nutriments, des déchets, et d'éléments figurés, 45 pour cent, hématocrite, globules rouges, globules blancs, plaquettes.</p>
+<p><b>Globules rouges, hématies :</b> 4,5 à 5,5 millions par microlitre, disques biconcaves, sans noyau, sans organites, avec de l'hémoglobine, qui transporte l'oxygène. Leur forme biconcave augmente la surface d'échange et leur permet de se déformer pour passer dans les capillaires. Ils vivent 120 jours, ils sont détruits dans la rate. Sur un frottis, ils sont roses, avec une pâleur centrale, qui représente un tiers du diamètre. Une anisocytose, taille inégale, une poïkilocytose, forme anormale, ou une pâleur centrale augmentée, hypochromie, orientent vers une anémie.</p>
+<p><b>Globules blancs, leucocytes :</b> 4000 à 10 000 par microlitre, avec un noyau, pour la défense. <b>Polynucléaires neutrophiles :</b> 50 à 70 pour cent, noyau polylobé, 2 à 5 lobes, cytoplasme granuleux, ils mangent les bactéries, première ligne, ils augmentent dans les infections bactériennes. <b>Polynucléaires éosinophiles :</b> 1 à 3 pour cent, noyau bilobé, en lunettes, grains oranges, ils combattent les parasites et l'allergie, ils augmentent dans l'asthme, les allergies, les parasitoses. <b>Polynucléaires basophiles :</b> Moins de 1 pour cent, noyau masqué par des grains violets, ils libèrent l'histamine, comme les mastocytes. <b>Lymphocytes :</b> 20 à 40 pour cent, noyau rond, dense, cytoplasme fin, bleu, ils font l'immunité spécifique, B pour les anticorps, T pour la cytotoxicité, ils augmentent dans les infections virales, les leucémies lymphoïdes. <b>Monocytes :</b> 2 à 8 pour cent, les plus gros, noyau en rein, cytoplasme gris, ils deviennent des macrophages dans les tissus, ils augmentent dans les infections chroniques, la tuberculose.</p>
+<p><b>Plaquettes, thrombocytes :</b> 150 000 à 400 000 par microlitre, petits fragments de cytoplasme, sans noyau, venus des mégacaryocytes de la moelle, qui font la première partie de la coagulation, le clou plaquettaire. Elles vivent 7 à 10 jours. Une thrombopénie donne des saignements, purpura, une thrombocytose donne des thromboses.</p>
+
+<h2>2. HÉMATOPOÏÈSE - LA MOELLE OSSEUSE</h2>
+<p>L'hématopoïèse est la fabrication des cellules du sang, dans la moelle osseuse rouge, chez l'adulte, dans les os plats, vertèbres, sternum, côtes, bassin, crâne, et dans les épiphyses des os longs. Chez l'enfant, toute la moelle est rouge, chez l'adulte, une partie devient jaune, graisseuse, mais elle peut redevenir rouge en cas de besoin, anémie, hémorragie.</p>
+<p>La moelle a un stroma, tissu conjonctif avec des adipocytes, des fibroblastes, des vaisseaux sinusoïdes, et des îlots d'hématopoïèse, autour des vaisseaux. Les cellules souches hématopoïétiques, rares, se divisent et se différencient en 2 lignées : myéloïde, qui donne globules rouges, plaquettes, polynucléaires, monocytes, et lymphoïde, qui donne lymphocytes B et T, qui finissent leur maturation dans les ganglions et le thymus.</p>
+<p>L'érythropoïèse, fabrication des globules rouges, est stimulée par l'érythropoïétine, EPO, fabriquée par le rein quand l'oxygène baisse, altitude, anémie, hémorragie. Elle dure 5 à 7 jours, avec perte du noyau, et libération de réticulocytes, jeunes globules rouges, qui gardent des restes d'ARN, et qui deviennent des hématies en 1 à 2 jours. Un taux élevé de réticulocytes signifie que la moelle répond, anémie hémolytique, hémorragie, un taux bas signifie que la moelle ne répond pas, aplasie, carence en fer, B12, folates.</p>
+<p>La thrombopoïèse, fabrication des plaquettes, est stimulée par la thrombopoïétine, TPO, fabriquée par le foie, à partir des mégacaryocytes, cellules géantes, avec un noyau polylobé, qui fragmentent leur cytoplasme en plaquettes. La leucopoïèse, fabrication des blancs, est stimulée par les facteurs de croissance, G-CSF, GM-CSF, qui sont aussi utilisés en médicaments, pour sortir d'une neutropénie après chimiothérapie.</p>
+<p>Le <b>myélogramme</b> est l'examen de la moelle, par ponction sternale ou iliaque, avec un frottis, pour compter les cellules, chercher des blastes, cellules immatures, dans les leucémies, des plasmocytes dans le myélome, des métastases. La <b>biopsie ostéo-médullaire</b>, BOM, prélève un fragment d'os et de moelle, pour l'architecture, la fibrose, l'envahissement.</p>
+
+<h2>3. LE MUSCLE SQUELETTIQUE</h2>
+<p>Le muscle squelettique est formé de fibres musculaires, cellules géantes, multinucléées, avec des noyaux périphériques, juste sous la membrane, et un cytoplasme, sarcoplasme, rempli de myofibrilles, qui sont des faisceaux de myofilaments, actine et myosine, organisés en sarcomères, l'unité de contraction.</p>
+<p>Au microscope optique, en coupe longitudinale, on voit des striations transversales, d'où le nom muscle strié, avec des bandes claires, bande I, actine seule, et des bandes sombres, bande A, actine plus myosine, et une ligne Z, qui délimite le sarcomère. En coupe transversale, on voit des fibres polygonales, avec des noyaux périphériques, entourées d'endomysium, tissu conjonctif fin, regroupées en faisceaux, entourés de périmysium, et le muscle entier entouré d'épimysium.</p>
+<p>Le <b>sarcomère</b> est entre 2 lignes Z, avec des filaments fins d'actine, attachés aux lignes Z, et des filaments épais de myosine, au centre, avec des têtes qui se lient à l'actine, qui tirent, qui glissent, avec de l'ATP et du calcium, c'est le glissement des filaments, déjà vu en physiologie. Au microscope électronique, on voit les ponts actine-myosine, les lignes Z, M, et les bandes H.</p>
+<p>Les fibres musculaires sont de 2 types : <b>type I, lentes, rouges</b>, riches en mitochondries et en myoglobine, pour l'endurance, posture, et <b>type II, rapides, blanches</b>, riches en glycogène, pour la force et la vitesse, sprint. L'entraînement modifie la proportion et la taille, hypertrophie, mais pas le nombre de fibres.</p>
+<p>La jonction neuromusculaire est la synapse entre le nerf moteur et la fibre, avec une plaque motrice, où l'acétylcholine libérée par le nerf ouvre des canaux sodiques, dépolarise la fibre, libère le calcium du réticulum sarcoplasmique, et déclenche la contraction. Dans la myasthénie, des anticorps bloquent les récepteurs à l'acétylcholine, fatigabilité, et dans le botulisme, la toxine bloque la libération d'acétylcholine, paralysie.</p>
+
+<h2>4. MUSCLE CARDIAQUE ET MUSCLE LISSE</h2>
+<p><b>Muscle cardiaque :</b> Fibres plus courtes, ramifiées, avec un seul noyau central, des striations moins nettes, et des disques intercalaires, jonctions qui relient les cellules, avec des desmosomes, pour la cohésion, et des gap junctions, pour la synchronisation, tout le coeur se contracte ensemble. Il est involontaire, automatique, avec des cellules pacemaker, qui se dépolarisent seules. En histologie, un infarctus donne une nécrose de coagulation, avec perte des striations, puis une cicatrice fibreuse, qui ne se contracte plus, d'où l'insuffisance cardiaque.</p>
+<p><b>Muscle lisse :</b> Cellules fusiformes, avec un seul noyau central, allongé, sans striations, car l'actine et la myosine ne sont pas organisées en sarcomères, mais en réseaux, avec des corps denses. Il est dans les parois des organes creux, intestin, vaisseaux, utérus, bronches, vessie, involontaire, lent, soutenu, avec des contractions péristaltiques, contrôlé par le système nerveux autonome, les hormones, et les facteurs locaux. Dans l'utérus, il s'hypertrophie pendant la grossesse, et dans les vaisseaux, il régule la tension.</p>
+<p>Les tumeurs musculaires : rhabdomyosarcome, cancer du muscle strié chez l'enfant, léiomyome, tumeur bénigne du muscle lisse de l'utérus, fibrome, très fréquente, et léiomyosarcome, malin, rare.</p>
+
+<h2>5. FROTTIS SANGUIN - ANOMALIES À RECONNAÎTRE</h2>
+<p><b>Anémie ferriprive :</b> Globules rouges petits, microcytes, pâles, hypochromes, avec une pâleur centrale augmentée, anisocytose.</p>
+<p><b>Anémie mégaloblastique, B12 et folates :</b> Globules rouges grands, macrocytes, avec des polynucléaires hypersegmentés, plus de 5 lobes.</p>
+<p><b>Drépanocytose :</b> Globules rouges en faucille, drépanocytes, déjà vu en biochimie.</p>
+<p><b>Thalassémie :</b> Globules rouges petits, en cible, target cells, avec une pâleur centrale et un point central.</p>
+<p><b>Leucémie aiguë :</b> Blastes, cellules immatures, avec un noyau large, un nucléole, un cytoplasme basophile, qui envahissent le sang et la moelle, avec une anémie, une thrombopénie, et des infections, par envahissement de la moelle.</p>
+<p><b>Paludisme :</b> Parasites dans les globules rouges, anneaux, trophozoïtes, avec des points, en goutte épaisse et frottis.</p>
+<p><b>Thrombopénie :</b> Peu de plaquettes, avec des saignements, purpura, pétéchies.</p>
+
+<h2>6. EXAMENS</h2>
+<p><b>Hémogramme, NFS :</b> Numération des globules rouges, blancs, plaquettes, hémoglobine, hématocrite, VGM, volume globulaire moyen, pour typer l'anémie, microcytaire, macrocytaire, normocytaire.</p>
+<p><b>Frottis sanguin :</b> Pour la morphologie, les blastes, les parasites.</p>
+<p><b>Myélogramme et biopsie ostéo-médullaire :</b> Pour les leucémies, les myélomes, les aplasies.</p>
+<p><b>Biopsie musculaire :</b> Pour les myopathies, avec des colorations spéciales, et de l'immunohistochimie, dystrophine dans la myopathie de Duchenne.</p>
+<p><b>CK, CPK, créatine kinase :</b> Enzyme musculaire, élevée dans les myopathies, les rhabdomyolyses, l'infarctus.</p>
+
+<h2>7. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un garçon de 6 ans a depuis quelques mois des bleus à répétition, des saignements de nez, de la fièvre, une fatigue, et des douleurs osseuses. À l'examen, il est pâle, il a des ganglions, un foie et une rate gros. L'hémogramme montre une anémie, une thrombopénie, des globules blancs à 50 000, avec 80 pour cent de blastes. Le myélogramme montre une moelle envahie par des blastes lymphoïdes.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ?</p>
+<p>Q2 : Explique les signes par l'envahissement de la moelle.</p>
+<p>Q3 : Quel est le traitement et le pronostic ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Leucémie aiguë lymphoblastique, LAL, la leucémie la plus fréquente chez l'enfant.</b> Prolifération clonale de lymphoblastes, cellules immatures, qui envahissent la moelle et le sang, avec un pic entre 2 et 5 ans. Le diagnostic repose sur le myélogramme, plus de 20 pour cent de blastes, et l'immunophénotypage, qui précise B ou T, et la génétique, qui précise le pronostic.</p>
+<p><b>R2 : Les blastes envahissent la moelle et empêchent la fabrication des cellules normales.</b> Anémie, par manque de globules rouges, pâleur, fatigue, essoufflement. Thrombopénie, par manque de plaquettes, bleus, saignements de nez, pétéchies. Neutropénie, par manque de polynucléaires, fièvre, infections. Douleurs osseuses, par distension de la moelle et infiltration du périoste. Ganglions, foie, rate gros, par infiltration par les blastes. Les blastes peuvent aussi infiltrer le système nerveux central, méninges, et les testicules, d'où les ponctions lombaires et le traitement préventif.</p>
+<p><b>R3 : Urgence hématologique, hospitalisation en centre spécialisé, avec un protocole de chimiothérapie en plusieurs phases, induction, pour détruire les blastes, consolidation, pour éliminer les résidus, entretien, pendant 2 ans, avec des ponctions lombaires et des injections intrathécales pour prévenir l'atteinte méningée, et parfois greffe de moelle dans les formes à haut risque.</b> Le pronostic chez l'enfant est bon, avec plus de 85 pour cent de guérison, grâce aux protocoles modernes et au support, transfusions, antibiotiques, facteurs de croissance. Le suivi est long, avec surveillance des effets secondaires, infections, infertilité, cancers secondaires, troubles de la croissance, et soutien psychologique de l'enfant et de la famille, avec scolarité adaptée. La prévention n'existe pas, car la cause est le plus souvent inconnue, avec des facteurs génétiques et environnementaux.</p>
+
+<h2>8. POINTS CLÉS À RETENIR</h2>
+<p>✅ Sang : plasma 55 pour cent, hématocrite 45 pour cent. Globules rouges sans noyau, 120 jours, rate. Blancs : neutrophiles bactéries, éosinophiles parasites et allergie, basophiles histamine, lymphocytes virus, monocytes macrophages. Plaquettes 150 000 à 400 000, 7 à 10 jours.</p>
+<p>✅ Moelle rouge, os plats, cellules souches, 2 lignées, myéloïde et lymphoïde. EPO rein pour les rouges, TPO foie pour les plaquettes, G-CSF pour les blancs. Réticulocytes, moelle qui répond.</p>
+<p>✅ Muscle squelettique : fibres multinucléées, noyaux périphériques, strié, sarcomère entre 2 lignes Z, actine et myosine, glissement. Muscle cardiaque : 1 noyau central, disques intercalaires, gap junctions, synchronisé. Muscle lisse : fusiforme, 1 noyau central, sans striation, péristaltisme.</p>
+<p>✅ Frottis : microcytes et hypochromie pour le fer, macrocytes et hypersegmentation pour B12 et folates, faucilles pour la drépanocytose, blastes pour la leucémie.</p>
+<p>✅ Leucémie aiguë : blastes plus de 20 pour cent, moelle envahie, anémie, thrombopénie, neutropénie, LAL chez l'enfant, bon pronostic avec chimiothérapie.</p>
+<p>✅ Myasthénie : anticorps anti-récepteurs à l'acétylcholine, fatigabilité. Botulisme : toxine bloque la libération d'acétylcholine, paralysie.</p>
+
+<h2>9. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le globule blanc qui augmente dans les parasitoses est : A) Neutrophile B) Éosinophile C) Lymphocyte. Réponse : B</p>
+<p><b>Q2 :</b> La moelle osseuse rouge chez l'adulte est dans : A) Les os longs B) Les os plats, vertèbres, bassin, sternum C) Les doigts. Réponse : B</p>
+<p><b>Q3 :</b> Le muscle cardiaque a : A) Plusieurs noyaux périphériques B) Un noyau central, des disques intercalaires C) Pas de noyau. Réponse : B</p>
+<p><b>Q4 :</b> Le sarcomère est entre : A) 2 bandes A B) 2 lignes Z C) 2 bandes I. Réponse : B</p>
+<p><b>Q5 :</b> Un taux élevé de réticulocytes signifie : A) Moelle qui ne répond pas B) Moelle qui répond, hémolyse ou hémorragie C) Leucémie. Réponse : B</p>
+</div>
 </div>
 
 
