@@ -3948,6 +3948,92 @@ return (
 <p><b>Q4 :</b> La carence en folates pendant la grossesse donne : A) Rachitisme B) Anomalie de fermeture du tube neural C) Goitre. Réponse : B</p>
 <p><b>Q5 :</b> La vitamine D est activée dans : A) La peau puis le foie puis le rein B) Le muscle C) L'intestin seul. Réponse : A</p>
 </div> 
+ {/* ============ PHARMACOLOGIE MODULE 1 : PHARMACOCINETIQUE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>💊 PHARMACOLOGIE - MODULE 1 : PHARMACOCINETIQUE - ADME</h1>
+<p style={{ textAlign: "center" }}>Module : Pharmacologie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Définir pharmacocinétique, pharmacodynamie, et ADME</p>
+<p>2. Expliquer absorption, biodisponibilité, premier passage hépatique</p>
+<p>3. Expliquer distribution, liaison aux protéines, volume de distribution</p>
+<p>4. Expliquer métabolisme hépatique, cytochromes P450, et induction</p>
+<p>5. Expliquer élimination rénale, demi-vie, clairance</p>
+<p>6. Répondre à un cas clinique d'interaction médicamenteuse et de surdosage</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Un médicament, c'est une molécule qui doit arriver au bon endroit, à la bonne concentration, au bon moment, et repartir sans s'accumuler. La pharmacocinétique, c'est ce que le corps fait au médicament : Absorption, Distribution, Métabolisme, Élimination, ADME. La pharmacodynamie, c'est ce que le médicament fait au corps : il se lie à une cible, récepteur, enzyme, canal, et produit un effet.</p>
+<p>Comprendre ADME, c'est comprendre pourquoi un médicament se donne par voie orale ou en perfusion, pourquoi on le donne 1 fois ou 3 fois par jour, pourquoi la dose change chez la personne âgée ou l'insuffisant rénal, et pourquoi 2 médicaments se gênent.</p>
+
+<h2>1. ABSORPTION</h2>
+<p>L'absorption est le passage du médicament de son site d'administration vers le sang. Elle dépend de la voie, de la forme, et des propriétés du médicament, surtout sa liposolubilité et son ionisation.</p>
+<p><b>Voie orale :</b> La plus utilisée, simple, mais lente et variable. Le médicament doit résister à l'acidité gastrique, traverser la muqueuse intestinale, passer par la veine porte vers le foie, où une partie est déjà métabolisée avant d'atteindre la circulation générale, c'est le premier passage hépatique. Résultat, la quantité qui arrive réellement dans le sang est plus faible que la dose avalée. La nourriture peut accélérer, ralentir ou diminuer l'absorption, certains médicaments se prennent à jeun, d'autres pendant le repas.</p>
+<p><b>Voie sublinguale :</b> Sous la langue, absorption directe dans les veines de la langue, sans premier passage hépatique, effet très rapide, trinitrine pour l'angine de poitrine, buprénorphine.</p>
+<p><b>Voie intraveineuse :</b> Directement dans le sang, biodisponibilité 100 pour cent, effet immédiat, mais risque d'infection, de réaction, et pas de retour en arrière si on s'est trompé de dose. Réservée aux urgences et à l'hôpital.</p>
+<p><b>Voie intramusculaire et sous-cutanée :</b> Absorption plus lente, dépôt, insuline sous-cutanée, vaccins, certains antibiotiques. La perfusion sous-cutanée ou le débit sanguin local modifient l'absorption, le froid et le massage la ralentissent, la chaleur l'accélère.</p>
+<p><b>Autres voies :</b> Rectale, suppositoires, utile chez l'enfant qui vomit, transdermique, patch, qui diffuse lentement à travers la peau, inhalée, aérosols pour l'asthme, effet local rapide et peu de passage systémique, topique, crèmes, collyres, qui doivent rester locaux.</p>
+<p>La <b>biodisponibilité</b> est la fraction de la dose qui atteint la circulation générale sous forme inchangée, et la vitesse à laquelle elle y arrive. Elle est de 100 pour cent en intraveineux, et de 5 à 100 pour cent en oral selon le médicament. Deux médicaments avec le même principe actif peuvent avoir des biodisponibilités différentes selon la formulation, d'où l'importance des génériques bioéquivalents, même principe actif, même biodisponibilité.</p>
+
+<h2>2. DISTRIBUTION</h2>
+<p>Une fois dans le sang, le médicament se distribue dans les tissus. Il est d'abord dans le plasma, où il se lie en partie aux protéines plasmatiques, surtout l'albumine pour les médicaments acides, et l'alpha-1-glycoprotéine pour les basiques. Seule la fraction libre, non liée, peut sortir des vaisseaux, agir sur sa cible, et être éliminée. La fraction liée est une réserve inactive.</p>
+<p>Si 2 médicaments se lient à la même protéine, l'un peut chasser l'autre, la fraction libre de l'autre monte brutalement, effet toxique. Exemple : un anti-inflammatoire qui chasse la warfarine de l'albumine, la warfarine libre augmente, risque d'hémorragie. En pratique, les interactions par déplacement sont moins importantes que les interactions métaboliques, car le corps s'adapte, mais elles comptent pour les médicaments très liés et à marge étroite.</p>
+<p>Le <b>volume de distribution</b> est un volume théorique dans lequel le médicament se serait réparti pour donner la concentration mesurée dans le sang. Volume petit, le médicament reste dans le sang, volume grand, il se stocke dans les tissus, graisses, os, cerveau. Il permet de calculer la dose de charge, dose initiale pour atteindre vite la concentration cible.</p>
+<p>Certaines barrières limitent la distribution. La <b>barrière hémato-encéphalique</b>, avec des jonctions serrées et des pompes d'efflux, protège le cerveau, seuls les médicaments liposolubles ou transportés la traversent. La barrière placentaire laisse passer la plupart des médicaments, d'où le risque tératogène pendant la grossesse. Le lait maternel contient aussi des médicaments, en petite quantité, d'où la prudence pendant l'allaitement.</p>
+<p>La distribution change avec l'âge et l'état : le nouveau-né a plus d'eau et moins de protéines, la personne âgée a plus de graisses et moins d'eau, l'oedème, l'obésité, la dénutrition modifient les volumes.</p>
+
+<h2>3. MÉTABOLISME - LE FOIE</h2>
+<p>Le métabolisme transforme le médicament, le plus souvent dans le foie, en métabolites plus hydrosolubles, plus faciles à éliminer par le rein. Il rend en général le médicament inactif, mais parfois il l'active, c'est une prodrogue, ou il fabrique un métabolite toxique.</p>
+<p>Exemples de prodrogues : la codéine, transformée par le foie en morphine, active, le clopidogrel, transformé en métabolite actif antiplaquettaire, l'énalapril, transformé en énalaprilate. Chez les métaboliseurs lents ou ultra-rapides, l'effet change : un métaboliseur ultra-rapide de la codéine fabrique trop de morphine, risque de dépression respiratoire, surtout chez l'enfant, un métaboliseur lent n'aura pas d'effet.</p>
+<p>Les réactions de phase 1, oxydation, réduction, hydrolyse, sont faites surtout par les <b>cytochromes P450</b>, CYP, famille d'enzymes dans le réticulum endoplasmique hépatique. Les plus importants : CYP3A4, qui métabolise environ 50 pour cent des médicaments, CYP2D6, CYP2C9, CYP1A2, CYP2C19. Les réactions de phase 2, conjugaison, ajoutent un groupe, glucuronide, sulfate, glycine, qui rend le métabolite très hydrosoluble.</p>
+<p>Les CYP sont la source principale des interactions médicamenteuses. Un <b>inducteur</b> augmente la quantité de CYP, le médicament est métabolisé plus vite, sa concentration baisse, il perd son effet. Exemples : la rifampicine, antituberculeux, le millepertuis, plante, l'alcool chronique, certains antiépileptiques, carbamazépine, phénytoïne. Un inducteur peut annuler l'effet d'une pilule contraceptive, d'un anticoagulant, d'un antirétroviral, d'un immunosuppresseur, conséquences graves.</p>
+<p>Un <b>inhibiteur</b> bloque les CYP, le médicament est métabolisé plus lentement, sa concentration monte, risque de toxicité. Exemples : le jus de pamplemousse, qui inhibe le CYP3A4 intestinal, le kétoconazole, antifongique, la clarithromycine, antibiotique, le ritonavir, antirétroviral. Un patient qui boit du jus de pamplemousse avec une statine ou un inhibiteur calcique peut avoir 5 à 10 fois plus de médicament dans le sang.</p>
+<p>Le métabolisme hépatique dépend de la génétique, polymorphisme des CYP, de l'âge, du sexe, de l'alimentation, de l'alcool, des maladies du foie, et des autres médicaments. C'est la pharmacogénétique, qui explique pourquoi la même dose ne donne pas le même effet chez 2 patients.</p>
+
+<h2>4. ÉLIMINATION</h2>
+<p>L'élimination, c'est la sortie définitive du médicament et de ses métabolites, surtout par le rein, et aussi par la bile, les selles, le poumon pour les gaz, la sueur, le lait.</p>
+<p>Le rein filtre le médicament libre dans le glomérule, réabsorbe en partie les formes liposolubles dans le tubule, et sécrète activement certains médicaments dans le tubule proximal. Seules les formes hydrosolubles restent dans l'urine. L'acidité de l'urine modifie la réabsorption : un médicament acide est mieux éliminé si l'urine est alcaline, et inversement, principe utilisé dans certaines intoxications, alcalinisation des urines pour l'aspirine.</p>
+<p>La <b>clairance</b> est le volume de plasma totalement débarrassé du médicament par unité de temps, en millilitres par minute. Elle reflète la capacité d'élimination du foie et du rein. La clairance de la créatinine estime la filtration glomérulaire, et guide l'adaptation des doses des médicaments éliminés par le rein.</p>
+<p>La <b>demi-vie</b> est le temps nécessaire pour que la concentration plasmatique diminue de moitié. Elle détermine la fréquence des prises : demi-vie courte, plusieurs prises par jour, demi-vie longue, une prise par jour ou par semaine, et le temps pour atteindre l'état d'équilibre, environ 4 à 5 demi-vies, et pour éliminer le médicament après l'arrêt, aussi 4 à 5 demi-vies. En cas d'insuffisance rénale ou hépatique, la demi-vie s'allonge, le médicament s'accumule, il faut réduire la dose ou espacer les prises.</p>
+<p>Le cycle entéro-hépatique : certains médicaments sont excrétés dans la bile, puis réabsorbés dans l'intestin, ils recirculent, leur demi-vie s'allonge, comme la morphine, les oestrogènes.</p>
+
+<h2>5. PHARMACOCINÉTIQUE EN PRATIQUE</h2>
+<p><b>Dose de charge :</b> Dose initiale plus forte pour atteindre vite la concentration efficace, utile quand la demi-vie est longue, digoxine, amiodarone. <b>Dose d'entretien :</b> Dose répétée pour maintenir la concentration, elle compense l'élimination.</p>
+<p><b>Concentration à l'équilibre :</b> Après 4 à 5 demi-vies de prises régulières, la quantité qui entre égale la quantité qui sort, la concentration oscille entre un pic après la prise et une vallée avant la prise suivante. Si la marge thérapeutique est étroite, on surveille la concentration résiduelle, avant la prise, pour la digoxine, le lithium, les antiépileptiques, les antibiotiques aminoglycosides, les immunosuppresseurs.</p>
+<p><b>Populations particulières :</b> Nouveau-né, foie et rein immatures, doses adaptées au poids et à l'âge, risque d'accumulation. Enfant, métabolisme plus rapide, doses par kilo souvent plus élevées. Personne âgée, moins d'eau, plus de graisses, moins de protéines, foie et rein moins efficaces, plus de médicaments, risque d'interactions et de chutes, toujours revoir l'ordonnance. Grossesse, augmentation du volume sanguin, induction des CYP, passage placentaire. Insuffisance rénale, réduire les doses des médicaments éliminés par le rein. Insuffisance hépatique, réduire les doses des médicaments métabolisés par le foie, et attention aux médicaments qui aggravent le foie.</p>
+
+<h2>6. EXAMENS ET SURVEILLANCE</h2>
+<p><b>Dosage plasmatique :</b> Pour les médicaments à marge étroite, digoxine, lithium, phénytoïne, vancomycine, ciclosporine, pour vérifier la concentration et adapter la dose.</p>
+<p><b>Clairance de la créatinine, bilan hépatique :</b> Avant de prescrire, et en suivi.</p>
+<p><b>Pharmacogénétique :</b> Test des CYP2D6, CYP2C19, pour certains médicaments, clopidogrel, codéine, antidépresseurs, en développement.</p>
+<p><b>Revue d'ordonnance :</b> Liste complète des médicaments, y compris automédication, plantes, compléments, pour chercher les interactions.</p>
+
+<h2>7. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une femme de 72 ans, sous warfarine pour une fibrillation atriale, avec un INR stable à 2,5 depuis des mois, développe une infection urinaire. On lui prescrit de la clarithromycine, un antibiotique, et elle prend aussi du millepertuis pour son moral, sans en parler. Une semaine plus tard, elle a un saignement de nez qui ne s'arrête pas, des bleus partout, des urines rouges. Son INR est à 8.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quels sont les 2 mécanismes d'interaction qui ont fait monter l'INR ?</p>
+<p>Q2 : Explique la pharmacocinétique de la warfarine et son suivi.</p>
+<p>Q3 : Quelle est la conduite urgente et la prévention ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Deux interactions opposées en théorie, mais ici l'inhibition l'emporte.</b> La clarithromycine inhibe le CYP3A4 et le CYP1A2, qui métabolisent la warfarine, donc la warfarine est moins éliminée, sa concentration monte, son effet anticoagulant augmente, INR à 8, saignements. Le millepertuis est un inducteur des CYP, il aurait dû faire baisser la warfarine, mais il a été pris de façon irrégulière, et son effet inducteur est plus lent, il a aussi perturbé l'équilibre. En plus, l'infection elle-même, la fièvre, la baisse d'appétit, la diminution de la vitamine K alimentaire, augmentent l'effet de la warfarine. C'est un exemple typique d'interaction multiple chez la personne âgée polymédiquée.</p>
+<p><b>R2 : La warfarine est un anticoagulant oral, à marge thérapeutique étroite, cible INR 2 à 3.</b> Elle est absorbée par voie orale, très liée à l'albumine, métabolisée par le foie par les CYP, surtout CYP2C9, éliminée après métabolisme. Elle bloque le recyclage de la vitamine K, donc la fabrication des facteurs de coagulation II, VII, IX, X. Son effet ne commence qu'après 2 à 3 jours, le temps que les facteurs déjà fabriqués disparaissent, et il persiste plusieurs jours après l'arrêt, car il faut refabriquer les facteurs. Elle est suivie par l'INR, International Normalized Ratio, qui mesure le temps de coagulation. Tout ce qui change sa concentration, son métabolisme, ou l'apport en vitamine K, change l'INR. Elle traverse le placenta, elle est tératogène, contre-indiquée pendant la grossesse, et elle passe dans le lait en petite quantité.</p>
+<p><b>R3 : Urgence, arrêter la clarithromycine et le millepertuis, arrêter la warfarine temporairement, bilan, hémoglobine, INR, recherche d'hémorragie interne, surtout digestive et cérébrale, compression du saignement de nez, vitamine K en perfusion lente si saignement grave ou INR très élevé, et concentré de complexe prothrombique, PCC, qui apporte directement les facteurs de coagulation, si hémorragie menaçante.</b> Surveillance en milieu hospitalier, reprise de l'anticoagulation après stabilisation, avec un antibiotique qui n'interagit pas, par exemple fosfomycine pour une cystite simple selon l'antibiogramme, et sans millepertuis. Prévention : toujours demander les plantes, l'automédication, les compléments, vérifier les interactions avant toute nouvelle prescription, surtout chez la personne âgée, contrôler l'INR 2 à 3 jours après tout changement de traitement, éduquer le patient à signaler tout nouveau médicament, même en vente libre, et à maintenir un apport régulier en vitamine K, légumes verts, sans excès ni arrêt brutal.</p>
+
+<h2>8. POINTS CLÉS À RETENIR</h2>
+<p>✅ Pharmacocinétique ADME : ce que le corps fait au médicament. Pharmacodynamie : ce que le médicament fait au corps.</p>
+<p>✅ Absorption orale, premier passage hépatique, biodisponibilité. Seule la fraction libre agit. Volume de distribution, dose de charge.</p>
+<p>✅ Métabolisme hépatique par les CYP, phase 1 et 2. Prodrogues activées par le foie, codéine en morphine. Inducteurs baissent l'effet, rifampicine, millepertuis. Inhibiteurs montent la concentration, pamplemousse, kétoconazole, clarithromycine.</p>
+<p>✅ Élimination rénale surtout, clairance, demi-vie, équilibre après 4 à 5 demi-vies, adaptation en insuffisance rénale et hépatique.</p>
+<p>✅ Warfarine marge étroite, INR, interactions par les CYP et la vitamine K, vitamine K et PCC comme antidotes.</p>
+<p>✅ Toujours revoir l'ordonnance, plantes, automédication, chez la personne âgée.</p>
+
+<h2>9. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La biodisponibilité en intraveineux est : A) 50 pour cent B) 100 pour cent C) 0 pour cent. Réponse : B</p>
+<p><b>Q2 :</b> Un inducteur des CYP : A) Augmente la concentration du médicament B) Diminue la concentration du médicament C) Ne change rien. Réponse : B</p>
+<p><b>Q3 :</b> La demi-vie est le temps pour : A) Absorber le médicament B) Diviser la concentration par 2 C) Atteindre l'effet maximal. Réponse : B</p>
+<p><b>Q4 :</b> Le jus de pamplemousse est un : A) Inducteur B) Inhibiteur du CYP3A4 C) Substrat. Réponse : B</p>
+<p><b>Q5 :</b> Seule la fraction du médicament qui agit est : A) Liée à l'albumine B) Libre C) Stockée dans les graisses. Réponse : B</p>
+</div> 
 </div>
 
 
