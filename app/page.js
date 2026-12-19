@@ -5456,6 +5456,85 @@ return (
 <p><b>Q4 :</b> Le tube neural se ferme à : A) Jour 10 B) Jour 25 et 27 C) Semaine 10. Réponse : B</p>
 <p><b>Q5 :</b> L'acide folique prévient : A) La trisomie 21 B) Les défauts de fermeture du tube neural C) La GEU. Réponse : B</p>
 </div>
+{/* ============ EMBRYOLOGIE MODULE 2 : ORGANOGENÈSE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🫀 EMBRYOLOGIE - MODULE 2 : L'ORGANOGENÈSE - COEUR, POUMON, TUBE DIGESTIF</h1>
+<p style={{ textAlign: "center" }}>Module : Embryologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire le développement du coeur, de tube à 4 cavités</p>
+<p>2. Expliquer la circulation foetale et les 3 shunts</p>
+<p>3. Décrire le développement du poumon et du tube digestif</p>
+<p>4. Expliquer les malformations : cardiopathies, hernie diaphragmatique, atrésie</p>
+<p>5. Décrire le développement du système urinaire et génital</p>
+<p>6. Répondre à un cas clinique de cardiopathie congénitale et de hernie diaphragmatique</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>L'organogenèse, semaines 4 à 8, est la fabrication des organes, à partir des 3 feuillets. C'est la période la plus sensible aux tératogènes, médicaments, virus, alcool, car une agression à ce moment peut donner une malformation majeure, alors que la même agression plus tard ne donnera qu'un retard de croissance.</p>
+<p>Le coeur est le premier organe à fonctionner, à jour 22, car l'embryon a besoin de sang pour grandir, et le poumon est le dernier à mûrir, à 35 semaines, avec le surfactant, d'où la prématurité.</p>
+
+<h2>1. DÉVELOPPEMENT DU COEUR</h2>
+<p>Le coeur naît de 2 tubes, qui fusionnent en 1 tube cardiaque, à jour 22, qui commence à battre, avec une circulation dans un seul sens, oreillette, ventricule, bulbe, tronc artériel. Le tube se replie, boucle cardiaque, à droite, et se cloisonne, en 4 cavités, par des septa, des coussins endocardiques, et des valves.</p>
+<p><b>Cloisonnement des oreillettes :</b> Le septum primum descend, il laisse un ostium primum, puis un ostium secundum, et le septum secundum descend, il laisse le foramen ovale, qui permet au sang de passer de l'oreillette droite à gauche, chez le foetus, pour court-circuiter le poumon. À la naissance, le foramen ovale se ferme, par augmentation de la pression gauche.</p>
+<p><b>Cloisonnement des ventricules :</b> Le septum interventriculaire monte, il laisse un foramen interventriculaire, qui se ferme par les coussins endocardiques, à semaine 7. Si le foramen ne se ferme pas, on a une <b>communication interventriculaire, CIV</b>, la cardiopathie congénitale la plus fréquente, avec un souffle, une insuffisance cardiaque, et un shunt gauche-droite, qui envoie trop de sang au poumon.</p>
+<p><b>Cloisonnement du tronc artériel :</b> Le septum aortico-pulmonaire, en spirale, sépare l'aorte et l'artère pulmonaire, en tournant, pour que l'aorte soit en arrière et à droite, et la pulmonaire en avant et à gauche. Si le septum ne tourne pas, on a une <b>transposition des gros vaisseaux</b>, l'aorte naît du ventricule droit, et la pulmonaire du ventricule gauche, incompatible avec la vie sans mélange, avec une cyanose dès la naissance, urgence, prostaglandines pour garder le canal artériel ouvert, et chirurgie, switch artériel.</p>
+<p><b>Tétralogie de Fallot :</b> 4 anomalies, par déplacement antérieur du septum, CIV, sténose pulmonaire, aorte à cheval sur la CIV, hypertrophie du ventricule droit, avec une cyanose, des malaises, des crises, enfant qui s'accroupit pour augmenter les résistances et diminuer le shunt, et une chirurgie, correction complète, à 6 à 12 mois.</p>
+
+<h2>2. CIRCULATION FOETALE</h2>
+<p>Chez le foetus, le poumon ne fonctionne pas, il est rempli de liquide, et le placenta fait les échanges. Le sang oxygéné vient du placenta, par la veine ombilicale, il passe par le <b>canal veineux d'Arantius</b>, qui court-circuite le foie, il va dans la veine cave inférieure, puis dans l'oreillette droite, puis par le <b>foramen ovale</b>, il passe dans l'oreillette gauche, puis le ventricule gauche, puis l'aorte, vers le cerveau et le corps. Le sang peu oxygéné, qui revient du corps, va dans l'oreillette droite, puis le ventricule droit, puis l'artère pulmonaire, puis par le <b>canal artériel</b>, de Botal, il passe dans l'aorte descendante, pour retourner au placenta, par les artères ombilicales.</p>
+<p>À la naissance, 3 changements : le cordon est clampé, le placenta ne fonctionne plus, le poumon se déploie, la résistance pulmonaire chute, la pression gauche augmente, le foramen ovale se ferme, le canal artériel se ferme, par la baisse des prostaglandines et l'augmentation de l'oxygène, et le canal veineux se ferme, il devient le ligament rond du foie.</p>
+<p>Si le canal artériel reste ouvert, <b>persistance du canal artériel, PCA</b>, surtout chez le prématuré, avec un souffle, une insuffisance cardiaque, et un traitement par indométhacine, qui bloque les prostaglandines, ou par fermeture par cathétérisme ou chirurgie. Si le foramen ovale reste ouvert, foramen ovale perméable, FOP, il est le plus souvent asymptomatique, mais il peut laisser passer un caillot, AVC paradoxal, chez le jeune.</p>
+
+<h2>3. DÉVELOPPEMENT DU POUMON ET DU DIAPHRAGME</h2>
+<p>Le poumon naît d'un bourgeon, diverticule laryngo-trachéal, à semaine 4, qui se divise en 2 bronches souches, droite avec 3 lobes, gauche avec 2 lobes, puis en bronches, bronchioles, et alvéoles, jusqu'à 23 divisions. Le poumon droit a 3 lobes, le gauche 2, avec un espace pour le coeur.</p>
+<p>Le poumon mûrit en 4 phases, avec une phase sacculaire, à 24 à 36 semaines, où les alvéoles se forment, et une phase alvéolaire, de 36 semaines à 8 ans, où les alvéoles se multiplient, de 50 millions à 300 millions. Le surfactant est fabriqué par les pneumocytes de type II, à partir de 24 semaines, et en quantité suffisante à 35 semaines, d'où la détresse respiratoire du prématuré avant 35 semaines, avec des membranes hyalines, traitée par surfactant exogène et corticoïdes anténataux, qui accélèrent la maturation.</p>
+<p>Le <b>diaphragme</b> se forme à partir de 4 éléments, septum transversum, membranes pleuro-péricardiques, mésentère oesophagien, et paroi, qui fusionnent à semaine 8, et qui ferment le canal pleuro-péritonéal. Si le canal ne se ferme pas, à gauche, le plus souvent, on a une <b>hernie diaphragmatique congénitale</b>, avec l'intestin et l'estomac qui montent dans le thorax, qui compriment le poumon, hypoplasie pulmonaire, avec une détresse respiratoire dès la naissance, un ventre creux, et un thorax bombé, urgence, intubation, chirurgie après stabilisation, avec un pronostic qui dépend de la taille de la hernie et de l'hypoplasie pulmonaire.</p>
+
+<h2>4. DÉVELOPPEMENT DU TUBE DIGESTIF</h2>
+<p>Le tube digestif naît de l'endoderme, avec 3 parties : intestin antérieur, qui donnera pharynx, oesophage, estomac, duodénum, foie, pancréas, voies biliaires, intestin moyen, qui donnera intestin grêle, caecum, côlon ascendant, avec l'artère mésentérique supérieure, et intestin postérieur, qui donnera côlon descendant, sigmoïde, rectum, avec l'artère mésentérique inférieure.</p>
+<p>Le foie naît d'un bourgeon, à semaine 4, qui envahit le septum transversum, qui donnera le diaphragme, et qui forme les hépatocytes et les voies biliaires. Le pancréas naît de 2 bourgeons, dorsal et ventral, qui fusionnent, à semaine 7, et qui donnent le pancréas, avec le canal de Wirsung. Si les bourgeons ne fusionnent pas, pancréas divisum, avec des pancréatites à répétition.</p>
+<p>L'intestin moyen fait une <b>hernie physiologique</b>, à semaine 6, il sort dans le cordon, car l'abdomen est trop petit, il tourne de 270 degrés, rotation, et il rentre à semaine 10. Si la rotation est incomplète, malrotation, avec un risque de volvulus, torsion de l'intestin sur son mésentère, qui coupe les vaisseaux, nécrose, urgence chirurgicale, avec des vomissements bilieux, verts, chez le nouveau-né, à ne jamais manquer.</p>
+<p>Les malformations digestives : <b>atrésie de l'oesophage</b>, l'oesophage se termine en cul-de-sac, avec une fistule vers la trachée, le nouveau-né salive beaucoup, il tousse quand il boit, avec un risque de pneumonie d'inhalation, <b>atrésie duodénale</b>, avec des vomissements bilieux, et une image en double bulle, à la radiographie, associée à la trisomie 21, <b>maladie de Hirschsprung</b>, absence de ganglions nerveux dans le côlon, mégacôlon, constipation sévère dès la naissance, retard d'élimination du méconium, avec une chirurgie, ablation du segment sans ganglions.</p>
+
+<h2>5. DÉVELOPPEMENT URINAIRE ET GÉNITAL</h2>
+<p>Le rein définitif, métanéphros, naît de 2 éléments, le bourgeon urétéral, qui donnera l'uretère, le bassinet, les calices, et les tubes collecteurs, et le blastème métanéphrique, qui donnera les glomérules et les tubules. Ils s'induisent mutuellement, si l'un manque, l'autre ne se développe pas, agénésie rénale. Le rein monte de la région pelvienne vers la région lombaire, à semaine 6 à 9, en tournant, si les 2 reins fusionnent en bas, rein en fer à cheval, avec un risque de calculs et d'infections.</p>
+<p>Les gonades sont indifférenciées, à semaine 6, avec des crêtes génitales, qui peuvent donner un testicule ou un ovaire, selon le chromosome Y, avec le gène SRY, qui déclenche la différenciation testiculaire, avec des cellules de Sertoli, qui fabriquent l'AMH, hormone anti-müllérienne, qui fait régresser les canaux de Müller, et des cellules de Leydig, qui fabriquent la testostérone, qui développe les canaux de Wolff, en épididyme, canal déférent, vésicules séminales, et les organes génitaux externes masculins. Sans testostérone, sans AMH, l'embryon se développe en fille, avec des canaux de Müller, qui donnent les trompes, l'utérus, le vagin supérieur, et des organes génitaux externes féminins.</p>
+<p>Les anomalies de la différenciation sexuelle, DSD, sont des urgences diagnostiques, avec un nouveau-né avec des organes génitaux ambigus, il faut déterminer le sexe chromosomique, hormonal, et anatomique, avec une équipe multidisciplinaire, et ne jamais annoncer un sexe trop vite, sans bilan.</p>
+<p>Les malformations urinaires : <b>hypospadias</b>, l'urètre s'ouvre en dessous du pénis, avec une courbure, <b>cryptorchidie</b>, testicule non descendu, déjà vu, <b>extrophie vésicale</b>, la vessie est dehors, avec une paroi abdominale ouverte, et <b>reflux vésico-urétéral</b>, l'urine remonte vers le rein, infections à répétition, cicatrices rénales.</p>
+
+<h2>6. EXAMENS</h2>
+<p><b>Échographie morphologique, 22 semaines :</b> Pour dépister les cardiopathies, les hernies diaphragmatiques, les malformations digestives, urinaires.</p>
+<p><b>Échocardiographie foetale :</b> Pour préciser une cardiopathie, avec un cardiopédiatre.</p>
+<p><b>IRM foetale :</b> Pour le poumon, le cerveau, en complément de l'échographie.</p>
+<p><b>Amniocentèse, biopsie du trophoblaste :</b> Pour le caryotype, en cas de malformation associée.</p>
+
+<h2>7. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un nouveau-né, à terme, a dès la naissance une détresse respiratoire, avec une cyanose, un thorax bombé à gauche, un ventre creux, et des bruits de l'intestin dans le thorax, à l'auscultation. La radiographie montre des anses intestinales dans le thorax gauche, avec un coeur dévié à droite. La mère n'a pas eu d'échographie morphologique.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Explique la malformation et ses conséquences.</p>
+<p>Q3 : Quelle est la prise en charge en urgence ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Hernie diaphragmatique congénitale, gauche, avec hypoplasie pulmonaire.</b> Le canal pleuro-péritonéal ne s'est pas fermé à gauche, à semaine 8, l'intestin et l'estomac sont montés dans le thorax, ils ont comprimé le poumon gauche, qui n'a pas pu grandir, hypoplasie, et ils ont dévié le coeur à droite. Le diagnostic se fait normalement à l'échographie morphologique, à 22 semaines, avec un suivi en centre spécialisé, et un accouchement en centre avec réanimation néonatale.</p>
+<p><b>R2 : Le diaphragme ne se ferme pas, l'intestin monte, le poumon ne se développe pas, avec une hypoplasie, et une hypertension pulmonaire, qui empêche le sang d'aller dans le poumon, avec un shunt droite-gauche, qui maintient la cyanose, même avec de l'oxygène.</b> Le ventre est creux, car l'intestin est dans le thorax, le thorax est bombé, avec des bruits intestinaux, et le coeur est dévié. La détresse respiratoire est immédiate, avec une cyanose, qui ne répond pas bien à l'oxygène, car le poumon est hypoplasique et hypertendu.</p>
+<p><b>R3 : Urgence, intubation immédiate, avec une ventilation douce, pour ne pas barotraumatiser le poumon hypoplasique, avec un tube orotrachéal, pas de ventilation au masque, qui gonfle l'estomac et comprime encore plus le poumon, avec une sonde gastrique, qui vide l'estomac et décomprime le thorax.</b> Pas de chirurgie en urgence, d'abord stabiliser, en réanimation néonatale, avec de l'oxygène, du monoxyde d'azote inhalé, pour dilater les vaisseaux pulmonaires, et parfois ECMO, oxygénation par membrane extracorporelle, qui remplace le poumon, le temps que l'hypertension pulmonaire baisse. Chirurgie, fermeture du diaphragme, avec une prothèse si la hernie est grande, après 24 à 48 heures de stabilisation, avec un pronostic qui dépend de la taille de la hernie, de l'hypoplasie pulmonaire, et des malformations associées, coeur, trisomie. Suivi long, avec surveillance du reflux, des troubles respiratoires, et du développement.</p>
+
+<h2>8. POINTS CLÉS À RETENIR</h2>
+<p>✅ Coeur : tube à jour 22, boucle, cloisonnement, septum primum et secundum, foramen ovale, septum interventriculaire, septum aortico-pulmonaire en spirale. CIV la plus fréquente, tétralogie de Fallot 4 anomalies, transposition urgence.</p>
+<p>✅ Circulation foetale : 3 shunts, canal veineux, foramen ovale, canal artériel, pour court-circuiter le foie et le poumon. À la naissance, fermeture des 3 shunts. PCA prématuré, indométhacine.</p>
+<p>✅ Poumon : bourgeon à semaine 4, surfactant à 35 semaines, prématurité, membranes hyalines. Diaphragme 4 éléments, hernie gauche, hypoplasie pulmonaire, intubation, pas de masque.</p>
+<p>✅ Tube digestif : intestin antérieur, moyen, postérieur, hernie physiologique semaine 6 à 10, rotation 270 degrés, malrotation, volvulus, vomissements bilieux, urgence. Hirschsprung, pas de ganglions, mégacôlon.</p>
+<p>✅ Urinaire et génital : rein métanéphros, bourgeon urétéral et blastème, montée, SRY, testicule, AMH, testostérone, Müller et Wolff, sans testostérone, fille.</p>
+<p>✅ Organogenèse semaines 4 à 8, période la plus sensible aux tératogènes, médicaments, virus, alcool.</p>
+
+<h2>9. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La cardiopathie congénitale la plus fréquente est : A) Tétralogie de Fallot B) Communication interventriculaire C) Transposition. Réponse : B</p>
+<p><b>Q2 :</b> Le canal artériel relie : A) Aorte et artère pulmonaire B) Veine ombilicale et veine cave C) Oreillette droite et gauche. Réponse : A</p>
+<p><b>Q3 :</b> Le surfactant est suffisant à : A) 24 semaines B) 35 semaines C) 40 semaines. Réponse : B</p>
+<p><b>Q4 :</b> Un vomissement bilieux chez un nouveau-né doit faire penser à : A) Reflux B) Malrotation avec volvulus C) Colique. Réponse : B</p>
+<p><b>Q5 :</b> Le gène SRY est sur : A) Chromosome X B) Chromosome Y C) Chromosome 21. Réponse : B</p>
+</div>
 </div>
 
 
