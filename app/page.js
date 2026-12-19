@@ -4941,6 +4941,95 @@ return (
 <p><b>Q4 :</b> Un carcinome in situ : A) A traversé la membrane basale B) N'a pas traversé la membrane basale C) A métastasé. Réponse : B</p>
 <p><b>Q5 :</b> L'urothélium est : A) Un épithélium de transition B) Un épithélium pavimenteux C) Un épithélium cylindrique simple. Réponse : A</p>
 </div>
+ {/* ============ HISTOLOGIE MODULE 3 : TISSU CONJONCTIF ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🕸️ HISTOLOGIE - MODULE 3 : LE TISSU CONJONCTIF</h1>
+<p style={{ textAlign: "center" }}>Module : Histologie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Définir un tissu conjonctif, ses 3 composants</p>
+<p>2. Décrire les cellules conjonctives : fibroblastes, macrophages, mastocytes</p>
+<p>3. Décrire les fibres : collagène, élastiques, réticuline</p>
+<p>4. Décrire la substance fondamentale et les protéoglycanes</p>
+<p>5. Classer les tissus conjonctifs : lâche, dense, adipeux, cartilagineux, osseux</p>
+<p>6. Répondre à un cas clinique de cicatrisation et de maladie du collagène</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le tissu conjonctif est le tissu le plus répandu, il relie, il soutient, il protège, il nourrit, il défend. C'est le derme sous la peau, les tendons qui relient le muscle à l'os, les ligaments qui relient les os entre eux, les capsules des organes, le stroma qui soutient les glandes, le tissu adipeux qui stocke les graisses, le cartilage et l'os qui forment le squelette.</p>
+<p>Contrairement à l'épithélium, il a peu de cellules, beaucoup de matrice extracellulaire, fibres et substance fondamentale, et il est vascularisé et innervé. Ses maladies, maladies du collagène, maladies auto-immunes, fibroses, sont parmi les plus fréquentes.</p>
+
+<h2>1. LES 3 COMPOSANTS DU TISSU CONJONCTIF</h2>
+<p>Un tissu conjonctif a 3 composants : des <b>cellules</b>, des <b>fibres</b>, et une <b>substance fondamentale</b>, qui remplit l'espace entre les cellules et les fibres, et qui est formée d'eau, de protéoglycanes, et de glycoprotéines d'adhésion, fibronectine, laminine.</p>
+<p>La substance fondamentale est un gel hydraté, qui permet la diffusion des nutriments et des déchets, la migration des cellules, et qui résiste à la compression, grâce aux protéoglycanes, qui retiennent l'eau. Dans le cartilage, elle est très abondante et ferme, dans le tissu conjonctif lâche, elle est plus liquide.</p>
+<p>La matrice extracellulaire n'est pas inerte, elle est fabriquée et dégradée en permanence par les cellules, elle guide la migration, la différenciation, la cicatrisation, et elle stocke des facteurs de croissance, qui sont libérés lors d'une lésion.</p>
+
+<h2>2. LES CELLULES CONJONCTIVES</h2>
+<p><b>Fibroblaste :</b> La cellule principale du tissu conjonctif, fusiforme, avec un noyau ovale, un RER très développé, car elle fabrique les fibres et la substance fondamentale, collagène, élastine, protéoglycanes. Au repos, on l'appelle fibrocyte, plus petit, moins actif. Dans la cicatrisation, il se multiplie, il fabrique du collagène, et il se transforme en myofibroblaste, avec de l'actine, qui contracte la plaie. Dans la fibrose, il fabrique trop de collagène, le tissu devient dur et ne fonctionne plus, cirrhose, fibrose pulmonaire.</p>
+<p><b>Macrophage :</b> Grande cellule, avec un noyau en rein, des lysosomes, qui vient des monocytes du sang, et qui reste dans le tissu, histiocyte. Il mange les débris, les microbes, les cellules mortes, phagocytose, il présente les antigènes aux lymphocytes, il libère des cytokines, qui déclenchent l'inflammation et la cicatrisation. Dans le foie, on l'appelle cellule de Kupffer, dans le poumon, macrophage alvéolaire, dans le cerveau, microglie, dans l'os, ostéoclaste, qui résorbe l'os.</p>
+<p><b>Mastocyte :</b> Cellule ronde, avec des grains basophiles, violets, qui contiennent de l'histamine, de l'héparine, des cytokines. Il est présent dans la peau, les muqueuses, autour des vaisseaux, il déclenche l'allergie et l'inflammation, en libérant l'histamine, qui dilate les vaisseaux, augmente la perméabilité, et donne prurit, oedème, bronchospasme. Dans la mastocytose, il prolifère et donne des bouffées, des diarrhées, des chocs anaphylactiques.</p>
+<p><b>Plasmocyte :</b> Cellule qui fabrique les anticorps, dérivée du lymphocyte B, avec un noyau excentré, en roue de charrette, et un cytoplasme très basophile, bleu, car le RER est énorme. Il est présent dans les muqueuses, l'intestin, les ganglions, et il prolifère dans le myélome, cancer des plasmocytes, qui fabrique un anticorps monoclonal en excès.</p>
+<p><b>Adipocyte :</b> Cellule qui stocke les triglycérides, en une grosse gouttelette, uniloculaire, dans le tissu adipeux blanc, avec un noyau périphérique, aplati, ou en plusieurs petites gouttelettes, multiloculaire, dans le tissu adipeux brun, avec beaucoup de mitochondries, pour fabriquer de la chaleur. Déjà vu en biochimie, tissu adipeux organe endocrine, leptine, adiponectine.</p>
+<p><b>Autres cellules :</b> Lymphocytes, qui surveillent, polynucléaires, qui arrivent en cas d'infection, cellules mésenchymateuses, cellules souches du conjonctif, qui peuvent donner des fibroblastes, des adipocytes, des chondrocytes, des ostéoblastes.</p>
+
+<h2>3. LES FIBRES</h2>
+<p><b>Fibres de collagène :</b> Les plus abondantes, les plus résistantes à la traction, 1 gramme de collagène supporte 10 kilos. Elles sont formées de molécules de collagène, triple hélice, avec beaucoup de glycine et de proline, et de la vitamine C pour leur fabrication, d'où le scorbut sans vitamine C. Il existe 28 types de collagène, les plus importants : type I, le plus abondant, peau, os, tendon, dentine, type II, cartilage, type III, réticuline, tissu conjonctif lâche, vaisseaux, organes, type IV, membrane basale, en réseau, pas en fibres. En HE, le collagène est éosinophile, rose, en faisceaux ondulés. En trichrome de Masson, il est bleu ou vert. Au microscope électronique, il a une striation périodique, de 67 nanomètres, très caractéristique.</p>
+<p><b>Fibres élastiques :</b> Formées d'élastine, avec des microfibrilles de fibrilline, elles s'étirent et reviennent, comme un élastique, dans la peau, les artères, les poumons, les ligaments jaunes de la colonne. En HE, elles sont pâles, difficiles à voir, en orcéine, elles sont brunes. Dans le syndrome de Marfan, la fibrilline est mutée, les fibres élastiques sont fragiles, anévrisme de l'aorte, luxation du cristallin, grande taille, doigts longs. Dans l'emphysème, l'élastine des poumons est détruite par les protéases, les alvéoles se distendent et ne reviennent plus.</p>
+<p><b>Fibres de réticuline :</b> Collagène de type III, très fines, en réseau, qui soutiennent les organes, foie, rate, moelle, ganglions, et les vaisseaux. Elles sont visibles en coloration argentique, en noir, d'où le nom réticuline. Dans la fibrose hépatique, elles augmentent, puis le collagène de type I prend le dessus.</p>
+
+<h2>4. CLASSIFICATION DES TISSUS CONJONCTIFS</h2>
+<p><b>Tissu conjonctif lâche :</b> Le plus répandu, avec beaucoup de substance fondamentale, des fibres lâches, des cellules variées, dans le derme superficiel, autour des vaisseaux, des nerfs, des glandes, sous les muqueuses, chorion. Il permet la diffusion, la migration des cellules immunitaires, et l'oedème, car il retient l'eau.</p>
+<p><b>Tissu conjonctif dense :</b> Avec beaucoup de fibres de collagène, peu de substance fondamentale, pour résister à la traction. <b>Dense régulier :</b> Fibres parallèles, dans les tendons, qui relient le muscle à l'os, et les ligaments, qui relient les os entre eux, et les aponévroses. <b>Dense irrégulier :</b> Fibres dans toutes les directions, dans le derme profond, les capsules des organes, la sclère de l'oeil, pour résister dans toutes les directions.</p>
+<p><b>Tissu adipeux :</b> Tissu conjonctif spécialisé dans le stockage des graisses, blanc, uniloculaire, pour l'énergie et l'isolation, et brun, multiloculaire, pour la chaleur, chez le nouveau-né, avec la protéine UCP1, déjà vu en biochimie. L'obésité est une hypertrophie et une hyperplasie des adipocytes, avec inflammation, qui donne le syndrome métabolique.</p>
+<p><b>Tissu cartilagineux :</b> Tissu conjonctif spécialisé, avec des chondrocytes, dans des logettes, et une matrice très hydratée, avec du collagène de type II et des protéoglycanes, qui résiste à la compression, sans vaisseaux, nourri par diffusion à partir du périchondre, membrane qui l'entoure. 3 types : hyalin, le plus répandu, cartilage articulaire, trachée, nez, bleu translucide, élastique, pavillon de l'oreille, épiglotte, avec des fibres élastiques, et fibreux, disques intervertébraux, ménisques, symphyse pubienne, avec beaucoup de collagène de type I, qui résiste à la traction et à la compression. Le cartilage ne cicatrise presque pas, car il n'a pas de vaisseaux, d'où l'arthrose, usure du cartilage articulaire, irréversible.</p>
+<p><b>Tissu osseux :</b> Tissu conjonctif minéralisé, avec des ostéocytes, dans des ostéoplastes, et une matrice de collagène de type I et de sels de calcium, hydroxyapatite, qui résiste à la compression et à la traction. Il sera détaillé dans le module suivant, avec le sang.</p>
+
+<h2>5. CICATRISATION</h2>
+<p>La cicatrisation est la réparation d'un tissu conjonctif après une lésion, en 4 phases, qui se chevauchent.</p>
+<p><b>Hémostase :</b> En minutes, caillot de fibrine, qui bouche la plaie et sert de matrice provisoire.</p>
+<p><b>Inflammation :</b> Jours 1 à 3, afflux de polynucléaires, puis de macrophages, qui nettoient les débris et les microbes, et libèrent des facteurs de croissance, qui appellent les fibroblastes.</p>
+<p><b>Prolifération :</b> Jours 3 à 21, angiogenèse, nouveaux vaisseaux, tissu de granulation, rouge, bourgeonnant, avec des fibroblastes, des macrophages, des vaisseaux, et du collagène de type III, puis contraction par les myofibroblastes, et réépithélialisation, l'épithélium recouvre la plaie.</p>
+<p><b>Remodelage :</b> Mois 3 à 12, le collagène de type III est remplacé par du collagène de type I, plus résistant, les fibres se réorientent selon les contraintes, la cicatrice blanchit, mais elle ne retrouve jamais plus de 80 pour cent de la résistance initiale, et elle n'a ni poils, ni glandes sudoripares, ni élasticité normale.</p>
+<p>Les troubles de la cicatrisation : retard, par dénutrition, diabète, corticoïdes, infection, tabac, qui diminue l'oxygénation, cicatrice hypertrophique, en relief, qui régresse, et chéloïde, qui dépasse la plaie, qui ne régresse pas, plus fréquente sur les peaux foncées, avec un traitement difficile, corticoïdes, chirurgie, laser.</p>
+
+<h2>6. MALADIES DU TISSU CONJONCTIF</h2>
+<p><b>Maladies génétiques du collagène :</b> Syndrome d'Ehlers-Danlos, hyperlaxité articulaire, peau extensible, fragilité vasculaire, par mutation du collagène, ostéogenèse imparfaite, maladie des os de verre, fractures à répétition, par mutation du collagène de type I, syndrome de Marfan, déjà vu, par mutation de la fibrilline.</p>
+<p><b>Maladies auto-immunes du conjonctif, connectivites :</b> Lupus, polyarthrite rhumatoïde, sclérodermie, qui durcit la peau et les organes par fibrose, syndrome de Sjögren, qui assèche les yeux et la bouche, par destruction des glandes salivaires et lacrymales. Elles sont diagnostiquées par les anticorps antinucléaires, ANA, et traitées par corticoïdes et immunosuppresseurs.</p>
+<p><b>Fibroses :</b> Excès de collagène, cirrhose du foie, fibrose pulmonaire, fibrose rénale, qui détruisent l'architecture et la fonction, irréversibles, avec des traitements qui ralentissent mais ne guérissent pas, sauf la greffe.</p>
+
+<h2>7. EXAMENS</h2>
+<p><b>Biopsie cutanée, musculaire, hépatique :</b> Pour la fibrose, les connectivites, les tumeurs conjonctives, sarcomes.</p>
+<p><b>Immunohistochimie :</b> Vimentine, filament intermédiaire du conjonctif, pour prouver qu'une tumeur est un sarcome, par opposition à un carcinome, qui exprime les cytokératines.</p>
+<p><b>Dosage des anticorps antinucléaires, ANA, anti-ADN, anti-CCP :</b> Pour les connectivites.</p>
+<p><b>Génétique :</b> Pour les syndromes d'Ehlers-Danlos, Marfan, ostéogenèse imparfaite.</p>
+<p><b>Élastographie :</b> Échographie qui mesure la dureté du foie, pour la fibrose, sans biopsie.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un homme de 45 ans, avec une cirrhose alcoolique, a une plaie de la jambe après un traumatisme, qui ne cicatrise pas depuis 2 mois, avec des bords décollés, un fond pâle, peu de tissu de granulation, et une infection à répétition. Il est dénutri, avec une albumine basse, une anémie, et il fume 1 paquet par jour. Il prend de la prednisone pour une hépatite alcoolique.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quelles sont les causes du retard de cicatrisation ?</p>
+<p>Q2 : Explique les phases de la cicatrisation et ce qui bloque ici.</p>
+<p>Q3 : Quelle est la prise en charge ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Retard de cicatrisation multifactoriel.</b> Dénutrition protéique, albumine basse, pas de substrat pour fabriquer du collagène. Cirrhose, le foie ne fabrique plus les protéines, les facteurs de coagulation, et l'immunité est diminuée. Corticoïdes, prednisone, qui bloquent les fibroblastes, la fabrication de collagène, et l'inflammation utile. Tabac, qui vasoconstricte, diminue l'oxygénation, et bloque les fibroblastes. Infection à répétition, qui maintient l'inflammation et détruit le collagène. Anémie, qui diminue l'oxygénation. Âge, 45 ans, moins de régénération.</p>
+<p><b>R2 : La cicatrisation est bloquée en phase inflammatoire et en début de prolifération.</b> L'hémostase est perturbée par la cirrhose, le caillot est fragile. L'inflammation est prolongée par l'infection, les macrophages ne nettoient pas bien, car la dénutrition et les corticoïdes les freinent. La prolifération est bloquée, les fibroblastes ne se multiplient pas, car ils manquent de protéines, d'oxygène, et sont bloqués par les corticoïdes, le tissu de granulation est pâle, peu vascularisé, le collagène de type III n'est pas fabriqué, la plaie ne se contracte pas, et l'épithélium ne recouvre pas, car il n'a pas de support. Le remodelage ne peut pas commencer.</p>
+<p><b>R3 : Prise en charge multidisciplinaire, en centre de cicatrisation.</b> Arrêter le tabac, le plus important, sevrage avec substituts nicotiniques. Renutrition, protéines, 1,5 gramme par kilo par jour, vitamines C, qui est indispensable pour le collagène, A, zinc, avec un diététicien. Diminuer la prednisone si possible, avec l'hépatologue, sans arrêter brutalement, déjà vu. Traiter l'infection, prélèvements, antibiotiques adaptés, pansements adaptés, débridement, enlèvement des tissus morts, pour relancer la cicatrisation. Contrôler la glycémie, l'oedème, avec compression si insuffisance veineuse, et protéger la plaie, avec des pansements humides, qui favorisent la cicatrisation, pas secs. Éducation : hygiène, éviter les traumatismes, vaccination tétanos, et suivi régulier, avec des photos pour mesurer la plaie. Si la plaie ne cicatrise pas malgré tout, greffe de peau, ou thérapie par pression négative, VAC, qui aspire l'exsudat et stimule la granulation, en milieu spécialisé.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Tissu conjonctif : peu de cellules, beaucoup de matrice, vascularisé, 3 composants, cellules, fibres, substance fondamentale.</p>
+<p>✅ Fibroblaste fabrique le collagène, macrophage mange et présente, mastocyte histamine et allergie, plasmocyte anticorps, adipocyte graisse.</p>
+<p>✅ Collagène type I peau, os, tendon, type II cartilage, type III réticuline, type IV membrane basale. Vitamine C indispensable, scorbut sans elle. Élastine, élasticité, Marfan fibrilline mutée.</p>
+<p>✅ Conjonctif lâche diffusion, dense régulier tendon, dense irrégulier derme, adipeux stockage, cartilage sans vaisseaux, os minéralisé.</p>
+<p>✅ Cicatrisation : hémostase, inflammation, prolifération, remodelage. Retard par dénutrition, diabète, corticoïdes, tabac, infection.</p>
+<p>✅ Connectivites : lupus, polyarthrite, sclérodermie, auto-immunes, ANA positifs. Fibrose : excès de collagène, irréversible.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La cellule qui fabrique le collagène est : A) Le macrophage B) Le fibroblaste C) Le mastocyte. Réponse : B</p>
+<p><b>Q2 :</b> Le collagène de type II est dans : A) La peau B) Le cartilage C) La membrane basale. Réponse : B</p>
+<p><b>Q3 :</b> Le syndrome de Marfan est une mutation de : A) Collagène type I B) Fibrilline C) Kératine. Réponse : B</p>
+<p><b>Q4 :</b> Le cartilage ne cicatrise presque pas car : A) Il a trop de cellules B) Il n'a pas de vaisseaux C) Il a trop de collagène. Réponse : B</p>
+<p><b>Q5 :</b> Le plasmocyte fabrique : A) Le collagène B) Les anticorps C) L'histamine. Réponse : B</p>
+</div> 
 </div>
 
 
