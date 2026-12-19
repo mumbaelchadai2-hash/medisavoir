@@ -4033,7 +4033,102 @@ return (
 <p><b>Q3 :</b> La demi-vie est le temps pour : A) Absorber le médicament B) Diviser la concentration par 2 C) Atteindre l'effet maximal. Réponse : B</p>
 <p><b>Q4 :</b> Le jus de pamplemousse est un : A) Inducteur B) Inhibiteur du CYP3A4 C) Substrat. Réponse : B</p>
 <p><b>Q5 :</b> Seule la fraction du médicament qui agit est : A) Liée à l'albumine B) Libre C) Stockée dans les graisses. Réponse : B</p>
-</div> 
+</div>
+  {/* ============ PHARMACOLOGIE MODULE 2 : PHARMACODYNAMIE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🎯 PHARMACOLOGIE - MODULE 2 : PHARMACODYNAMIE ET RECEPTEURS</h1>
+<p style={{ textAlign: "center" }}>Module : Pharmacologie | Niveau : 1ère Année | Durée : 55 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Définir agoniste, antagoniste, agoniste partiel, agoniste inverse</p>
+<p>2. Décrire les 4 types de cibles des médicaments</p>
+<p>3. Interpréter une courbe dose-réponse, CE50, Emax, efficacité et puissance</p>
+<p>4. Expliquer la marge thérapeutique et l'index thérapeutique</p>
+<p>5. Expliquer désensibilisation, tolérance, tachyphylaxie, dépendance</p>
+<p>6. Répondre à un cas clinique de surdosage aux bêta-bloquants et aux opioïdes</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>La pharmacodynamie, c'est ce que le médicament fait au corps. La plupart des médicaments ne créent pas une fonction nouvelle, ils modifient une fonction qui existe déjà, en se liant à une cible, récepteur, enzyme, canal ionique, transporteur, ou en agissant par un mécanisme physico-chimique.</p>
+<p>Comprendre agoniste et antagoniste, puissance et efficacité, c'est comprendre pourquoi 2 médicaments qui agissent sur le même récepteur n'ont pas le même effet, et pourquoi la dose fait le poison.</p>
+
+<h2>1. LES CIBLES DES MÉDICAMENTS</h2>
+<p><b>Les récepteurs :</b> La cible la plus fréquente. Un récepteur est une protéine, dans la membrane ou dans le noyau, qui lie un ligand, hormone, neurotransmetteur, et déclenche une réponse cellulaire. Le médicament qui se lie au récepteur imite ou bloque le ligand naturel.</p>
+<p><b>Les enzymes :</b> Le médicament bloque l'enzyme, inhibiteur, comme l'aspirine qui bloque la cyclooxygénase, les statines qui bloquent la HMG-CoA réductase, les inhibiteurs de l'enzyme de conversion, IEC, qui bloquent la fabrication de l'angiotensine II, ou il imite un substrat, faux substrat.</p>
+<p><b>Les canaux ioniques :</b> Le médicament bloque ou ouvre un canal, les inhibiteurs calciques qui bloquent les canaux calciques des vaisseaux et du coeur, les anesthésiques locaux qui bloquent les canaux sodiques des nerfs, les diurétiques qui bloquent des transporteurs.</p>
+<p><b>Les transporteurs :</b> Le médicament bloque la recapture d'un neurotransmetteur, les antidépresseurs ISRS qui bloquent la recapture de la sérotonine, ou bloque un transporteur rénal, les diurétiques, ou un transporteur de glucose, les inhibiteurs du SGLT2.</p>
+<p><b>Les mécanismes physico-chimiques :</b> Sans récepteur, les antiacides qui neutralisent l'acide gastrique, les laxatifs osmotiques qui retiennent l'eau, les chélateurs qui captent un métal, les antiseptiques qui dénaturent les protéines bactériennes.</p>
+
+<h2>2. AGONISTE ET ANTAGONISTE</h2>
+<p>Un <b>agoniste</b> se lie au récepteur et l'active, il imite le ligand naturel, il produit un effet. Exemple : le salbutamol, agoniste des récepteurs bêta-2, qui dilate les bronches dans l'asthme. La morphine, agoniste des récepteurs mu aux opioïdes, qui soulage la douleur.</p>
+<p>Un <b>antagoniste</b> se lie au récepteur mais ne l'active pas, il bloque le récepteur et empêche le ligand naturel d'agir. Exemple : le propranolol, antagoniste des récepteurs bêta, qui ralentit le coeur. La naloxone, antagoniste des récepteurs aux opioïdes, qui réveille en minutes d'un surdosage à la morphine ou à l'héroïne.</p>
+<p>Un antagoniste peut être <b>compétitif</b>, il se lie au même site que l'agoniste, on peut le déplacer en augmentant la dose d'agoniste, la courbe dose-réponse se déplace vers la droite, l'efficacité maximale reste la même. Ou <b>non compétitif</b>, il se lie ailleurs, ou de façon irréversible, il diminue l'efficacité maximale, augmenter l'agoniste ne suffit pas.</p>
+<p>Un <b>agoniste partiel</b> se lie et active faiblement le récepteur, il a une efficacité moindre que l'agoniste complet. Seul, il produit un petit effet, mais en présence d'un agoniste complet, il le gêne et agit comme un antagoniste partiel. Exemple : la buprénorphine, agoniste partiel des récepteurs mu, utilisée dans la dépendance aux opioïdes, elle soulage le manque sans donner le même effet euphorisant, et elle bloque l'héroïne. La varénicline, agoniste partiel nicotinique, pour l'arrêt du tabac.</p>
+<p>Un <b>agoniste inverse</b> se lie au récepteur et produit l'effet inverse de l'agoniste, car certains récepteurs ont une activité de base même sans ligand. Exemple : la rimonabant, ancien anti-obésité, agoniste inverse des récepteurs cannabinoïdes, retiré pour dépression.</p>
+<p>La <b>sélectivité</b> est la capacité d'un médicament à agir sur une cible plutôt que sur une autre. Un médicament sélectif a moins d'effets secondaires. Le salbutamol est sélectif bêta-2, bronches, mais à forte dose, il agit aussi sur les bêta-1, coeur, tremblements, palpitations. Aucun médicament n'est totalement sélectif.</p>
+
+<h2>3. COURBE DOSE-RÉPONSE</h2>
+<p>Si on augmente la dose d'un médicament, l'effet augmente d'abord vite, puis de moins en moins, jusqu'à un plafond, l'<b>Emax</b>, efficacité maximale, quand tous les récepteurs sont occupés. La <b>CE50</b>, ou DE50, est la concentration ou la dose qui donne la moitié de l'effet maximal, elle reflète la puissance : plus la CE50 est basse, plus le médicament est puissant, il faut une petite dose pour avoir l'effet.</p>
+<p>Puissance et efficacité sont différentes. Un médicament peut être très puissant, il agit à très faible dose, mais peu efficace, son plafond est bas, comme un agoniste partiel. Un autre peut être moins puissant, il faut une forte dose, mais très efficace, son plafond est haut. En clinique, c'est l'efficacité qui compte le plus, pas la puissance.</p>
+<p>La courbe dose-réponse explique aussi les effets secondaires : à faible dose, effet thérapeutique, à forte dose, effets toxiques, car on active d'autres cibles, ou on sature les systèmes d'élimination. La <b>marge thérapeutique</b> est l'écart entre la dose efficace et la dose toxique. L'<b>index thérapeutique</b> est le rapport dose toxique 50 pour cent divisée par dose efficace 50 pour cent. Plus il est grand, plus le médicament est sûr. La warfarine, la digoxine, le lithium, l'insuline, les antiépileptiques ont un index thérapeutique étroit, il faut les surveiller.</p>
+<p>La variabilité interindividuelle est énorme : âge, génétique, maladies, interactions, poids, sexe, font que la même dose ne donne pas le même effet chez 2 patients. C'est pour ça qu'on titre la dose, on commence bas et on augmente progressivement selon l'effet et la tolérance.</p>
+
+<h2>4. RÉGULATION DES RÉCEPTEURS</h2>
+<p>Le nombre et la sensibilité des récepteurs changent avec le temps et l'exposition.</p>
+<p><b>Désensibilisation :</b> Après une stimulation prolongée, le récepteur devient moins sensible, il est phosphorylé, internalisé, puis dégradé, le médicament perd de son effet. Exemple : les agonistes bêta-2 en continu dans l'asthme, les nitrés dans l'angor.</p>
+<p><b>Up-regulation et down-regulation :</b> Un antagoniste prolongé fait augmenter le nombre de récepteurs, up-regulation, car la cellule essaie de compenser le blocage. Un agoniste prolongé fait diminuer le nombre de récepteurs, down-regulation. C'est pour ça qu'il ne faut jamais arrêter brutalement un bêta-bloquant : les récepteurs bêta ont augmenté, l'adrénaline naturelle les stimule en excès, rebond, tachycardie, crise d'angor, infarctus. On diminue progressivement.</p>
+<p><b>Tolérance :</b> Il faut une dose de plus en plus forte pour avoir le même effet, par désensibilisation, par induction des enzymes qui éliminent le médicament, tolérance métabolique, ou par adaptation du système nerveux, tolérance pharmacodynamique, comme pour les opioïdes, les benzodiazépines, l'alcool.</p>
+<p><b>Tachyphylaxie :</b> Tolérance très rapide, en quelques doses, par épuisement du médiateur, comme l'éphédrine qui vide les réserves de noradrénaline.</p>
+<p><b>Dépendance :</b> Besoin de continuer le médicament pour éviter un syndrome de sevrage, physique, tremblements, sueurs, anxiété, convulsions pour les benzodiazépines et l'alcool, et psychique, envie irrépressible, craving. L'addiction associe dépendance, perte de contrôle, et poursuite malgré les conséquences négatives.</p>
+
+<h2>5. EFFETS INDÉSIRABLES - CLASSIFICATION</h2>
+<p><b>Effets de type A, augmentés :</b> Prédictibles, liés à la dose et au mécanisme du médicament, les plus fréquents, 80 pour cent. Exemple : saignement sous anticoagulant, hypoglycémie sous insuline, hypotension sous antihypertenseur. On les réduit en diminuant la dose.</p>
+<p><b>Effets de type B, bizarres :</b> Imprévisibles, non liés à la dose, souvent immunologiques, allergie, anaphylaxie, ou idiosyncrasiques, génétiques. Exemple : allergie à la pénicilline, urticaire, oedème de Quincke, choc anaphylactique. Ils imposent l'arrêt définitif du médicament.</p>
+<p><b>Effets de type C, chroniques :</b> Après un traitement prolongé, ostéoporose sous corticoïdes, dyskinésies tardives sous neuroleptiques.</p>
+<p><b>Effets de type D, différés :</b> Tératogénicité, malformations foetales, cancérogénicité, après des mois ou des années.</p>
+<p><b>Effets de type E, sevrage :</b> À l'arrêt brutal, rebond d'hypertension après arrêt des bêta-bloquants, insomnie rebond après benzodiazépines.</p>
+<p><b>Effets de type F, échec :</b> Le médicament ne marche pas, résistance bactérienne aux antibiotiques, résistance tumorale aux anticancéreux.</p>
+<p>La <b>pharmacovigilance</b> est la surveillance des effets indésirables après la mise sur le marché, par la déclaration des médecins, pharmaciens et patients. Un médicament peut être retiré si un effet grave apparaît, même après des années.</p>
+
+<h2>6. SYSTÈME NERVEUX AUTONOME - RAPPEL UTILE</h2>
+<p>Beaucoup de médicaments agissent sur le système nerveux autonome, à revoir en physiologie.</p>
+<p><b>Sympathique :</b> Noradrénaline et adrénaline, récepteurs alpha et bêta. Alpha-1, vasoconstriction, mydriase, contraction des sphincters. Bêta-1, coeur, tachycardie, force de contraction. Bêta-2, bronchodilatation, vasodilatation, tremblements. Alpha-2, frein présynaptique, baisse de la libération de noradrénaline.</p>
+<p><b>Parasympathique :</b> Acétylcholine, récepteurs muscariniques M1 à M5, et nicotiniques à la jonction neuromusculaire et dans les ganglions. Muscariniques, bradycardie, bronchoconstriction, sécrétions, contraction digestive, myosis, miction.</p>
+<p>Les médicaments sympathomimétiques imitent le sympathique, adrénaline, noradrénaline, salbutamol, éphédrine. Les sympatholytiques le bloquent, bêta-bloquants, alpha-bloquants. Les parasympathomimétiques imitent le parasympathique, pilocarpine, néostigmine. Les parasympatholytiques le bloquent, atropine, scopolamine.</p>
+<p>Les effets anticholinergiques, atropiniques, sont fréquents : bouche sèche, constipation, rétention urinaire, vision floue, confusion, surtout chez la personne âgée, avec les antidépresseurs tricycliques, les antihistaminiques, les neuroleptiques, les antiparkinsoniens.</p>
+
+<h2>7. EXAMENS ET SURVEILLANCE</h2>
+<p><b>Dosage plasmatique :</b> Pour les médicaments à marge étroite, déjà vu.</p>
+<p><b>Évaluation de l'effet :</b> Tension, glycémie, INR, fréquence cardiaque, échelle de douleur, selon le médicament.</p>
+<p><b>Recherche d'effets indésirables :</b> Interrogatoire systématique, bilan biologique, ECG.</p>
+<p><b>Test d'allergie :</b> Jamais de réintroduction si allergie grave, sauf en milieu spécialisé, désensibilisation.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un homme de 55 ans, sous propranolol pour une hypertension, avale par erreur toute sa boîte, 20 comprimés, dans un contexte dépressif. Il arrive aux urgences avec un pouls à 35, une tension à 70 sur 40, une respiration lente, il est confus, ses mains sont froides, sa glycémie est à 0,45. Sa femme dit qu'il a aussi pris de l'alcool.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Explique les signes par le blocage des récepteurs bêta.</p>
+<p>Q2 : Quel est le traitement, et son principe pharmacodynamique ?</p>
+<p>Q3 : Quelle est la conduite psychiatrique et la prévention ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Surdosage aux bêta-bloquants, antagonistes compétitifs des récepteurs bêta.</b> Blocage des bêta-1 cardiaques : bradycardie sévère à 35, baisse de la force de contraction, hypotension à 70 sur 40, choc cardiogénique, mains froides, confusion par hypoperfusion cérébrale. Blocage des bêta-2 : bronchospasme possible, surtout chez l'asthmatique, et blocage de la glycogénolyse et de la néoglucogenèse hépatique, hypoglycémie à 0,45, aggravée par l'alcool qui bloque aussi la néoglucogenèse. Le propranolol est liposoluble, il traverse la barrière hémato-encéphalique, d'où la confusion et les convulsions possibles. La bradycardie ne répond pas bien à l'atropine seule, car le problème n'est pas un excès de parasympathique, mais un blocage du sympathique.</p>
+<p><b>R2 : Urgence, réanimation, monitorage, oxygène, perfusion, ECG continu.</b> Charbon activé si ingestion récente, moins d'une heure, et patient conscient ou protégé, pour diminuer l'absorption. Atropine en première intention pour la bradycardie, elle bloque le parasympathique et laisse le peu de sympathique restant agir. Glucagon en perfusion, c'est l'antidote spécifique : il agit sur un récepteur différent, qui augmente l'AMP cyclique dans le coeur, il contourne le récepteur bêta bloqué, il augmente la fréquence et la force cardiaque, et il mobilise le glycogène hépatique, il corrige aussi l'hypoglycémie. Glucose en perfusion pour l'hypoglycémie, avec surveillance, car l'hypoglycémie peut récidiver. Calcium, insuline à forte dose avec glucose, insuline-glucose, qui améliore le métabolisme cardiaque, et en dernier recours, stimulation cardiaque, assistance circulatoire, en centre spécialisé. Surveillance prolongée, car la demi-vie du propranolol est prolongée en surdosage.</p>
+<p><b>R3 : Évaluation psychiatrique en urgence, après stabilisation, pour évaluer le risque suicidaire, hospitalisation si nécessaire, suivi psychiatrique et psychologique.</b> Prévention : ne pas laisser de grandes quantités de médicaments à risque à domicile, délivrance en petites quantités, boîte à pharmacie sécurisée, soutien de l'entourage, traitement de la dépression, éducation du patient et de la famille sur les signes d'alarme. Le propranolol, comme tous les bêta-bloquants, ne doit jamais être arrêté brutalement chez un patient traité au long cours, mais ici, en surdosage, on ne le reprend pas sans avis cardiologique.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Cibles : récepteurs, enzymes, canaux, transporteurs. Agoniste active, antagoniste bloque, agoniste partiel active faiblement, agoniste inverse fait l'inverse.</p>
+<p>✅ Emax efficacité maximale, CE50 puissance, dose pour moitié de l'effet. Puissance différente de l'efficacité. Index thérapeutique, rapport dose toxique sur dose efficace, étroit pour warfarine, digoxine, lithium, insuline.</p>
+<p>✅ Antagoniste compétitif déplace la courbe à droite, Emax inchangée. Non compétitif baisse Emax.</p>
+<p>✅ Désensibilisation, tolérance, up-regulation après antagoniste prolongé, jamais d'arrêt brutal des bêta-bloquants.</p>
+<p>✅ Effets indésirables type A prédictibles liés à la dose, type B imprévisibles allergiques, type C chroniques, type D différés, type E sevrage.</p>
+<p>✅ Surdosage aux bêta-bloquants : bradycardie, hypotension, hypoglycémie, antidote glucagon qui contourne le récepteur bêta.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Un agoniste partiel : A) Bloque sans activer B) Active faiblement, plafond bas C) Détruit le récepteur. Réponse : B</p>
+<p><b>Q2 :</b> Un antagoniste compétitif : A) Baisse Emax B) Déplace la courbe à droite, Emax inchangée C) Augmente la puissance. Réponse : B</p>
+<p><b>Q3 :</b> L'antidote du surdosage aux opioïdes est : A) Glucagon B) Naloxone C) Atropine. Réponse : B</p>
+<p><b>Q4 :</b> La CE50 reflète : A) L'efficacité B) La puissance C) La toxicité. Réponse : B</p>
+<p><b>Q5 :</b> L'arrêt brutal d'un bêta-bloquant donne : A) Un rebond par up-regulation B) Rien C) Une bradycardie. Réponse : A</p>
+</div>
 </div>
 
 
