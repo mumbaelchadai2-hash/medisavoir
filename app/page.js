@@ -6100,6 +6100,80 @@ return (
 <p><b>Q4 :</b> L'onde QRS correspond à : A) Dépolarisation des oreillettes B) Dépolarisation des ventricules C) Repolarisation des ventricules. Réponse : B</p>
 <p><b>Q5 :</b> Le daltonisme est le plus souvent lié à : A) L'autosome B) L'X, rouge et vert C) L'Y. Réponse : B</p>
 </div>
+{/* ============ GÉNÉTIQUE MODULE 1 : HÉRÉDITÉ MENDELIENNE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧬 GÉNÉTIQUE - MODULE 1 : HÉRÉDITÉ MENDELIENNE ET MODES DE TRANSMISSION</h1>
+<p style={{ textAlign: "center" }}>Module : Génétique | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire les lois de Mendel</p>
+<p>2. Expliquer les modes de transmission : autosomique dominant, récessif, lié à l'X</p>
+<p>3. Construire et analyser un arbre généalogique</p>
+<p>4. Calculer un risque de récurrence</p>
+<p>5. Reconnaître les maladies : mucoviscidose, drépanocytose, myopathie de Duchenne</p>
+<p>6. Répondre à un cas clinique de conseil génétique</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>La génétique, c'est l'histoire de ta famille, écrite dans ton ADN. Un gène, 2 allèles, un du père, un de la mère, avec un mode de transmission, qui détermine si tu seras malade, porteur sain, ou indemne.</p>
+<p>Ce module te donne les 3 modes qui tombent à chaque examen, avec les calculs de risque, qui font peur, mais qui sont simples, une fois qu'on a la méthode.</p>
+
+<h2>1. LOIS DE MENDEL</h2>
+<p>Mendel, moine, 1865, avec des pois, a découvert 3 lois. <b>Loi d'uniformité,</b> si on croise 2 lignées pures, qui diffèrent par 1 caractère, la 1ère génération, F1, est uniforme, avec le caractère dominant. <b>Loi de ségrégation,</b> les 2 allèles d'un gène se séparent, en méiose, chaque gamète reçoit 1 allèle, avec un croisement, entre un hétérozygote, Aa, et un hétérozygote, Aa, qui donne 25 pour cent AA, 50 pour cent Aa, 25 pour cent aa, avec un rapport génotypique, 1, 2, 1, et un rapport phénotypique, 3 dominants, 1 récessif, si le gène est dominant. <b>Loi d'indépendance,</b> les gènes sur des chromosomes différents se transmettent indépendamment, avec un croisement, qui donne 9, 3, 3, 1, pour 2 caractères.</p>
+<p>Les termes : <b>gène,</b> portion d'ADN, qui code pour une protéine, <b>allèle,</b> version d'un gène, <b>génotype,</b> les allèles, AA, Aa, aa, <b>phénotype,</b> ce qu'on voit, malade ou sain, <b>homozygote,</b> 2 allèles identiques, AA ou aa, <b>hétérozygote,</b> 2 allèles différents, Aa, <b>dominant,</b> qui s'exprime, même avec 1 seul allèle, <b>récessif,</b> qui ne s'exprime que si les 2 allèles sont mutés, <b>pénétrance,</b> la probabilité qu'un génotype donne un phénotype, avec une pénétrance incomplète, si certains porteurs ne sont pas malades, et <b>expressivité,</b> la gravité variable, d'un même génotype, avec des symptômes différents, dans la même famille.</p>
+
+<h2>2. AUTOSOMIQUE DOMINANT</h2>
+<p>Un gène sur un autosome, chromosome 1 à 22, avec un allèle muté, qui suffit à donner la maladie. Caractéristiques : <b>transmission verticale,</b> à chaque génération, un parent malade, <b>les 2 sexes atteints,</b> de façon égale, <b>risque de 50 pour cent</b>, à chaque grossesse, si un parent est malade, hétérozygote, et l'autre est sain, avec 50 pour cent d'enfants malades, et 50 pour cent sains, et <b>pas de porteur sain,</b> si on a le gène, on est malade, sauf pénétrance incomplète.</p>
+<p>Exemples : <b>maladie de Huntington,</b> avec une chorée, des mouvements involontaires, et une démence, qui apparaît à 40 ans, par une expansion de triplets, CAG, qui s'aggrave à chaque génération, anticipation, avec un test présymptomatique, qui pose des questions éthiques, car il n'y a pas de traitement, <b>maladie de Marfan,</b> déjà vue, avec une fibrilline mutée, grande taille, anévrisme de l'aorte, luxation du cristallin, <b>achondroplasie,</b> nanisme, avec des membres courts, et un tronc normal, avec 80 pour cent de mutations de novo, les parents sont normaux, <b>polykystose rénale autosomique dominante,</b> avec des kystes dans les reins, qui grossissent, avec une insuffisance rénale, à 50 ans, et <b>neurofibromatose de type 1,</b> avec des taches café au lait, des neurofibromes, des nodules de Lisch, dans l'iris.</p>
+
+<h2>3. AUTOSOMIQUE RÉCESSIF</h2>
+<p>Un gène sur un autosome, avec 2 allèles mutés, qui sont nécessaires, pour donner la maladie. Caractéristiques : <b>transmission horizontale,</b> dans la fratrie, avec des parents sains, porteurs, <b>les 2 sexes atteints,</b> de façon égale, <b>risque de 25 pour cent</b>, à chaque grossesse, si les 2 parents sont porteurs, avec 25 pour cent d'enfants malades, 50 pour cent porteurs sains, et 25 pour cent sains, non porteurs, et <b>consanguinité,</b> qui augmente le risque, car les parents ont un ancêtre commun, qui porte la même mutation, avec un risque multiplié par 2, si les parents sont cousins germains.</p>
+<p>Exemples : <b>mucoviscidose,</b> déjà vue, 1 sur 2500, avec un porteur sur 25, en Europe, <b>drépanocytose,</b> déjà vue, <b>thalassémie,</b> avec une anémie, une splénomégalie, et des transfusions, <b>phénylcétonurie,</b> avec un déficit en phénylalanine hydroxylase, qui transforme la phénylalanine en tyrosine, avec une accumulation, qui donne un retard mental, si on ne fait pas un régime, avec un dépistage néonatal, par le test de Guthrie, et un régime, pauvre en phénylalanine, à vie, <b>maladie de Gaucher,</b> avec un déficit en glucocérébrosidase, lysosomale, avec une rate qui grossit, et des douleurs osseuses, et <b>surdité congénitale,</b> la plus fréquente, avec une mutation de la connexine 26, GJB2, qui donne une surdité de perception, bilatérale, avec un appareillage précoce, et un implant cochléaire.</p>
+
+<h2>4. LIÉ À L'X</h2>
+<p>Un gène sur le chromosome X, avec une transmission qui dépend du sexe, car les hommes ont 1 X, XY, et les femmes ont 2 X, XX.</p>
+<p><b>Récessif lié à l'X :</b> Les hommes sont malades, si leur seul X est muté, les femmes sont porteuses, si 1 X est muté, et malades, si les 2 X sont mutés, ce qui est rare. Caractéristiques : <b>les hommes atteints,</b> presque uniquement, <b>transmission par les femmes porteuses,</b> qui transmettent à 50 pour cent de leurs fils, malades, et à 50 pour cent de leurs filles, porteuses, <b>pas de transmission père-fils,</b> car le père donne son Y à son fils, et son X à sa fille, et <b>sauts de génération,</b> avec des oncles maternels malades.</p>
+<p>Exemples : <b>myopathie de Duchenne,</b> avec une dystrophine absente, qui donne une faiblesse musculaire, qui commence à 3 ans, avec un signe de Gowers, l'enfant se lève en s'aidant de ses mains, sur ses jambes, avec une pseudohypertrophie des mollets, et un décès, à 20 ans, par insuffisance cardiaque ou respiratoire, avec un traitement, par corticoïdes, et une thérapie génique, en développement, <b>hémophilie A et B,</b> avec un déficit en facteur VIII et IX, qui donne des saignements, dans les articulations, hémarthroses, et les muscles, avec un traitement, par facteurs recombinants, et une thérapie génique, <b>daltonisme,</b> déjà vu, avec une vision des couleurs anormale, et <b>syndrome de l'X fragile,</b> avec un retard mental, une dysmorphie, et une expansion de triplets, CGG, avec une anticipation.</p>
+<p><b>Dominant lié à l'X :</b> Rare, avec une maladie, chez les hommes et les femmes, mais plus grave, chez les hommes, car ils n'ont qu'un X, avec une transmission, d'un père malade, à toutes ses filles, et à aucun de ses fils, et d'une mère malade, à 50 pour cent de ses enfants, garçons et filles. Exemple : rachitisme hypophosphatémique, avec un rachitisme, qui ne répond pas à la vitamine D, et une hypophosphatémie, par perte de phosphate, dans les urines.</p>
+
+<h2>5. ARBRE GÉNÉALOGIQUE</h2>
+<p>L'arbre généalogique, ou pedigree, est un schéma, avec des symboles. Carré, homme, rond, femme, losange, sexe inconnu, symbole plein, malade, vide, sain, point au centre, porteur, flèche, proposant, le patient qui consulte, trait horizontal, mariage, trait vertical, filiation, avec des chiffres romains, pour les générations, I, II, III, et des chiffres arabes, pour les individus.</p>
+<p>Pour analyser un arbre : <b>si la maladie est à chaque génération, avec les 2 sexes, c'est dominant,</b> si elle est dans la fratrie, avec des parents sains, c'est récessif, si elle touche surtout les hommes, avec des femmes porteuses, c'est lié à l'X récessif, si elle est transmise par la mère, à tous ses enfants, c'est mitochondrial, avec une transmission maternelle, car les mitochondries viennent de l'ovocyte, déjà vue.</p>
+<p>Le calcul de risque : <b>si un parent est malade, dominant, hétérozygote, le risque est de 50 pour cent,</b> si les 2 parents sont porteurs, récessif, le risque est de 25 pour cent, si la mère est porteuse, lié à l'X, le risque est de 50 pour cent pour les fils, malades, et de 50 pour cent pour les filles, porteuses. Pour un couple avec un enfant malade, récessif, le risque est de 25 pour cent, à chaque grossesse, indépendamment des grossesses précédentes, avec une probabilité, qui ne change pas, car chaque grossesse est indépendante.</p>
+
+<h2>6. EXAMENS</h2>
+<p><b>Caryotype :</b> Pour les anomalies de nombre et de structure, avec une résolution de 5 à 10 mégabases.</p>
+<p><b>Test de dépistage néonatal, Guthrie :</b> Pour la phénylcétonurie, l'hypothyroïdie, la mucoviscidose, la drépanocytose, avec une goutte de sang, au talon, à J3.</p>
+<p><b>Séquençage :</b> Pour les mutations ponctuelles, avec un panel, ou un exome, qui lit tous les exons, avec une interprétation, en 5 classes, de bénin à pathogène.</p>
+<p><b>Test présymptomatique :</b> Pour Huntington, avec un consentement, un accompagnement psychologique, et une réflexion éthique, car il n'y a pas de traitement.</p>
+<p><b>Diagnostic prénatal :</b> Amniocentèse, biopsie du trophoblaste, avec un caryotype, ou un séquençage, si le couple est à risque.</p>
+
+<h2>7. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un couple, avec un enfant de 4 ans, qui a une mucoviscidose, vient en conseil génétique, car la femme est enceinte de 8 semaines. Ils sont tous les 2 porteurs sains, avec une mutation F508del. Ils demandent quel est le risque pour ce bébé, et ce qu'il faut faire.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Explique le mode de transmission et le risque.</p>
+<p>Q2 : Quels sont les examens proposés pendant la grossesse ?</p>
+<p>Q3 : Quelle est la prise en charge, et le soutien ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Mucoviscidose, autosomique récessive, avec 2 parents porteurs, Aa, qui ont un risque de 25 pour cent, à chaque grossesse, d'avoir un enfant malade, aa, 50 pour cent d'avoir un enfant porteur, Aa, comme eux, et 25 pour cent d'avoir un enfant sain, non porteur, AA.</b> Le risque ne change pas, même si le 1er enfant est malade, car chaque grossesse est indépendante, avec une probabilité de 25 pour cent, à chaque fois, comme un lancer de dé. Le fait d'avoir un enfant malade ne protège pas, ni n'augmente le risque, pour le suivant, sauf si un parent est porteur d'une translocation, ce qui n'est pas le cas ici.</p>
+<p><b>R2 : Diagnostic prénatal, avec un consentement éclairé, du couple, après une information, sur les bénéfices et les risques.</b> Biopsie du trophoblaste, à 11 à 13 semaines, avec un prélèvement de villosités choriales, qui donne le génotype, avec un risque de fausse couche, de 1 pour cent, ou amniocentèse, à 15 à 18 semaines, avec un prélèvement de liquide amniotique, qui donne le génotype, avec un risque de fausse couche, de 0,5 pour cent. Le couple a le choix, de faire le diagnostic, pour savoir, et pour préparer, ou de ne pas le faire, et d'attendre la naissance, avec un dépistage néonatal, par le test de Guthrie, à J3, qui donne le diagnostic, avec une confirmation, par la génétique. Il n'y a pas de traitement in utero, pour la mucoviscidose, le diagnostic ne change pas la grossesse, sauf si le couple envisage une interruption médicale de grossesse, IMG, si le foetus est malade, avec une décision, qui est libre, et qui doit être accompagnée, sans jugement, avec un soutien psychologique, et un délai, pour réfléchir.</p>
+<p><b>R3 : Accompagnement, avec un généticien, un pédiatre, et un psychologue, avec une information, sur la mucoviscidose, qui a changé, avec les modulateurs, qui améliorent la vie, et l'espérance de vie, qui est de plus de 50 ans, avec un suivi, en centre spécialisé, CRCM, avec une kinésithérapie, des enzymes, et des modulateurs.</b> Dépistage des apparentés, frères et soeurs du couple, qui ont un risque de 50 pour cent d'être porteurs, avec un test, avant une grossesse, et un conseil génétique, pour les futurs couples, avec une information, sur le dépistage, et le diagnostic préimplantatoire, DPI, qui permet de sélectionner un embryon sain, en FIV, pour les couples qui ne veulent pas d'IMG, avec un coût, et une démarche, en centre spécialisé. Le couple doit comprendre que le risque est de 25 pour cent, et non de 100 pour cent, et que 75 pour cent des enfants seront sains, porteurs ou non, avec un soutien, pour ne pas culpabiliser, car ils ne sont pas responsables, ils sont porteurs, sans le savoir, comme 1 personne sur 25, en Europe.</p>
+
+<h2>8. POINTS CLÉS À RETENIR</h2>
+<p>✅ Mendel, uniformité, ségrégation, indépendance, 1, 2, 1, et 3, 1, pour 1 caractère. Génotype AA, Aa, aa, phénotype malade ou sain, dominant s'exprime avec 1 allèle, récessif avec 2.</p>
+<p>✅ Autosomique dominant, verticale, à chaque génération, 2 sexes, 50 pour cent, pas de porteur sain, Huntington, Marfan, achondroplasie, polykystose rénale, neurofibromatose.</p>
+<p>✅ Autosomique récessif, horizontale, fratrie, parents sains, porteurs, 2 sexes, 25 pour cent, consanguinité, mucoviscidose, drépanocytose, phénylcétonurie, Gaucher, surdité GJB2.</p>
+<p>✅ Lié à l'X récessif, hommes malades, femmes porteuses, pas de père-fils, oncles maternels, 50 pour cent des fils malades, 50 pour cent des filles porteuses, Duchenne, hémophilie, daltonisme, X fragile.</p>
+<p>✅ Arbre, carré homme, rond femme, plein malade, point porteur, flèche proposant, analyser, dominante, récessive, liée à l'X, mitochondriale maternelle.</p>
+<p>✅ Risque indépendant à chaque grossesse, 50 pour cent dominant, 25 pour cent récessif, 50 pour cent fils malades si mère porteuse X. Guthrie J3, dépistage néonatal.</p>
+
+<h2>9. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Un couple porteur, récessif, a un risque d'enfant malade de : A) 50 pour cent B) 25 pour cent C) 100 pour cent. Réponse : B</p>
+<p><b>Q2 :</b> La myopathie de Duchenne est : A) Autosomique dominante B) Autosomique récessive C) Liée à l'X récessive. Réponse : C</p>
+<p><b>Q3 :</b> La maladie de Huntington est : A) Autosomique dominante B) Autosomique récessive C) Liée à l'X. Réponse : A</p>
+<p><b>Q4 :</b> Un père malade, lié à l'X, transmet à : A) Tous ses fils B) Toutes ses filles C) Aucun enfant. Réponse : B</p>
+<p><b>Q5 :</b> La phénylcétonurie se dépiste par : A) Le test de Guthrie, à J3 B) L'échographie C) Le scanner. Réponse : A</p>
+</div>
 </div>
 
 
