@@ -4571,6 +4571,99 @@ return (
 <p><b>Q4 :</b> La lévothyroxine se prend : A) Avec le calcium B) Le matin à jeun, seule C) Le soir avec le repas. Réponse : B</p>
 <p><b>Q5 :</b> Le signe que l'asthme est mal contrôlé est : A) Utilisation du salbutamol plus de 2 fois par semaine B) Utilisation des CSI tous les jours C) Une crise par an. Réponse : A</p>
 </div>
+{/* ============ PHARMACOLOGIE MODULE 8 : ANTIVIRAUX ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🦠 PHARMACOLOGIE - MODULE 8 : ANTIVIRAUX, ANTIFONGIQUES, ANTIPARASITAIRES ET VACCINS</h1>
+<p style={{ textAlign: "center" }}>Module : Pharmacologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Expliquer pourquoi les antiviraux sont plus difficiles que les antibiotiques</p>
+<p>2. Citer les antiviraux du VIH, de l'hépatite B et C, de l'herpès et de la grippe</p>
+<p>3. Citer les antifongiques et leurs toxicités</p>
+<p>4. Citer les antiparasitaires : paludisme, amibiase, helminthiases</p>
+<p>5. Expliquer le principe des vaccins et leurs types</p>
+<p>6. Répondre à un cas clinique de paludisme et d'exposition au VIH</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Les virus, les champignons et les parasites sont plus proches de nos cellules que les bactéries, ils utilisent nos machines pour se multiplier, il est donc plus difficile de les tuer sans nous tuer. Les traitements sont souvent plus toxiques, plus longs, et les résistances apparaissent vite, d'où l'importance des associations et de l'observance.</p>
+<p>Le paludisme tue encore 600 000 personnes par an, surtout des enfants en Afrique, le VIH tue 600 000 personnes par an, les hépatites B et C tuent 1 million de personnes par an. Les médicaments de ce module ont transformé ces maladies, de mortelles en chroniques, ou en guérissables.</p>
+
+<h2>1. ANTIVIRAUX - PRINCIPES</h2>
+<p>Un virus n'a pas de métabolisme propre, il entre dans nos cellules, il utilise nos ribosomes, nos enzymes, pour fabriquer ses copies. Pour le bloquer, on doit bloquer une étape spécifique du virus, entrée, réplication, assemblage, sortie, sans bloquer nos propres cellules.</p>
+<p>Les antiviraux sont souvent des analogues de nucléosides, faux nucléotides, qui bloquent la polymérase virale, ou des inhibiteurs d'enzymes virales, protéase, intégrase, neuraminidase. Ils sont souvent virostatiques, ils bloquent la multiplication, mais c'est le système immunitaire qui élimine le virus, d'où l'importance d'un système immunitaire intact.</p>
+<p>La résistance virale apparaît vite, car les virus mutent beaucoup, surtout le VIH et l'hépatite C, d'où l'utilisation d'associations de 3 médicaments, trithérapie, qui bloquent 3 cibles différentes, pour éviter qu'un seul mutant résistant survive.</p>
+
+<h2>2. VIH - TRAITEMENT ANTIRÉTROVIRAL</h2>
+<p>Le VIH est un rétrovirus, il transforme son ARN en ADN, par la transcriptase inverse, il intègre cet ADN dans notre ADN, par l'intégrase, et il fabrique ses protéines par la protéase. Il détruit les lymphocytes CD4, d'où l'immunodépression, le SIDA, infections opportunistes, cancers.</p>
+<p>Le traitement antirétroviral, TAR, associe en général 3 médicaments : 2 inhibiteurs nucléosidiques de la transcriptase inverse, INTI, ténofovir, emtricitabine, lamivudine, abacavir, zidovudine, plus 1 inhibiteur d'intégrase, dolutégravir, raltégravir, ou 1 inhibiteur non nucléosidique, éfavirenz, névirapine, ou 1 inhibiteur de protéase, lopinavir, darunavir, boosté par le ritonavir.</p>
+<p>Les INTI sont des faux nucléotides, ils bloquent la transcriptase inverse, mais ils peuvent aussi bloquer notre ADN polymérase mitochondriale, d'où toxicité mitochondriale, acidose lactique, stéatose hépatique, neuropathie, surtout avec les anciens, stavudine, didanosine. Le ténofovir peut donner une insuffisance rénale et une ostéoporose, à surveiller. L'abacavir peut donner une réaction d'hypersensibilité grave, liée au gène HLA-B57, on teste avant de le prescrire.</p>
+<p>Les inhibiteurs d'intégrase, dolutégravir, sont maintenant le premier choix, très efficaces, bonne tolérance, peu d'interactions, mais prise de poids et troubles neuropsychiques, insomnie, dépression, à surveiller. Les inhibiteurs de protéase donnent des troubles métaboliques, hyperlipidémie, diabète, lipodystrophie, et beaucoup d'interactions par le CYP3A4, car ils sont boostés par le ritonavir, inhibiteur puissant.</p>
+<p>Le traitement ne guérit pas le VIH, car le virus reste intégré dans les réservoirs, mais il rend la charge virale indétectable, il restaure les CD4, il prévient le SIDA, et il empêche la transmission, indétectable égale intransmissible, U égale U. Il doit être pris à vie, sans interruption, avec une observance parfaite, sinon le virus redevient détectable et résistant.</p>
+<p>La <b>prophylaxie pré-exposition, PrEP</b>, ténofovir plus emtricitabine, en comprimés, pour les personnes à haut risque, réduit le risque d'infection de plus de 90 pour cent si elle est bien prise. La <b>prophylaxie post-exposition, PPE</b>, doit être commencée le plus tôt possible, dans les 72 heures, après un rapport non protégé, une piqûre d'aiguille, une agression, pendant 28 jours, avec suivi.</p>
+
+<h2>3. HÉPATITES VIRALES, HERPÈS, GRIPPE</h2>
+<p><b>Hépatite B :</b> Traitement par ténofovir ou entécavir, en comprimés, à vie ou au long cours, qui bloquent la polymérase virale, ils contrôlent le virus mais ne l'éliminent pas, car l'ADN viral reste dans le noyau. Vaccination, le meilleur traitement, très efficace, obligatoire chez le nourrisson dans la plupart des pays. L'interféron, ancien, avec beaucoup d'effets secondaires, dépression, syndrome grippal, est rarement utilisé.</p>
+<p><b>Hépatite C :</b> Révolution, les antiviraux à action directe, sofosbuvir, velpatasvir, glecaprévir, en comprimés, pendant 8 à 12 semaines, guérissent plus de 95 pour cent des patients, sans interféron, avec peu d'effets secondaires. C'est l'une des plus grandes avancées de la médecine moderne. Il faut dépister, car l'hépatite C est souvent silencieuse, et traiter avant la cirrhose et le cancer du foie.</p>
+<p><b>Herpès :</b> Aciclovir, valaciclovir, en comprimés ou en perfusion, pour l'herpès génital, labial, l'encéphalite herpétique, le zona, la varicelle grave. Ils sont activés par une enzyme virale, la thymidine kinase, d'où leur sélectivité, ils bloquent l'ADN polymérase virale. Effets : insuffisance rénale si déshydratation et perfusion trop rapide, il faut bien hydrater, troubles neurologiques à forte dose. Le traitement de l'encéphalite herpétique est une urgence, aciclovir en perfusion dans les heures, sans attendre la confirmation, sinon séquelles neurologiques ou mort.</p>
+<p><b>Grippe :</b> Oseltamivir, Tamiflu, inhibiteur de la neuraminidase, qui bloque la sortie du virus de la cellule, efficace si commencé dans les 48 premières heures, surtout chez les patients à risque, personnes âgées, femmes enceintes, immunodéprimés. Il ne remplace pas la vaccination, qui reste le meilleur moyen de prévention. Les autres antiviraux de la grippe, zanamivir en inhalation, baloxavir, sont réservés.</p>
+<p><b>Autres :</b> Le remdésivir, pour le Covid grave, en perfusion, le nirmatrelvir plus ritonavir, Paxlovid, pour le Covid précoce chez les patients à risque, avec beaucoup d'interactions par le ritonavir, le ganciclovir pour le cytomégalovirus, CMV, chez l'immunodéprimé, avec un risque de myélosuppression, anémie, leucopénie.</p>
+
+<h2>4. ANTIFONGIQUES</h2>
+<p>Les champignons sont des eucaryotes, comme nous, avec des membranes et des noyaux, il est difficile de les tuer sans nous tuer. Les antifongiques ciblent l'ergostérol, un lipide de la membrane fongique, absent chez nous, ou la paroi fongique, bêta-glucane, absente chez nous.</p>
+<p><b>Azolés :</b> Fluconazole, itraconazole, voriconazole, posaconazole, en comprimés ou en perfusion. Ils bloquent la synthèse de l'ergostérol, par le CYP fongique. Indications : candidoses, mycoses cutanées, aspergilloses. Effets : hépatotoxicité, allongement du QT, interactions majeures, car ils inhibent le CYP3A4, comme le kétoconazole, déjà vu. Le fluconazole est tératogène à forte dose, contre-indiqué pendant la grossesse.</p>
+<p><b>Polyènes :</b> Amphotéricine B, en perfusion, elle se lie à l'ergostérol et crée des pores dans la membrane, le champignon meurt, mais elle se lie aussi un peu à notre cholestérol, d'où toxicité rénale, fièvre, frissons, hypokaliémie. Réservée aux mycoses systémiques graves, cryptococcose, mucormycose, en milieu hospitalier, avec hydratation et surveillance rénale. La forme liposomale est moins toxique.</p>
+<p><b>Échinocandines :</b> Caspofongine, micafongine, en perfusion, elles bloquent la synthèse du bêta-glucane de la paroi, très sélectives, bonne tolérance, pour les candidoses invasives et l'aspergillose. C'est le premier choix pour les candidoses graves en réanimation.</p>
+<p><b>Autres :</b> Terbinafine, en comprimés, pour les mycoses des ongles, onychomycoses, pendant 3 mois, avec surveillance hépatique, griséofulvine, ancienne, pour les teignes, flucytosine, en association, pour la cryptococcose.</p>
+
+<h2>5. ANTIPARASITAIRES - PALUDISME</h2>
+<p><b>Paludisme :</b> Parasite Plasmodium, transmis par le moustique Anophèle, qui détruit les globules rouges, fièvre, frissons, sueurs, anémie, splénomégalie, et dans les formes graves, coma, convulsions, insuffisance rénale, détresse respiratoire, surtout à Plasmodium falciparum, chez l'enfant et la femme enceinte. Diagnostic par goutte épaisse, frottis, test rapide, TDR, qui détecte l'antigène.</p>
+<p>Traitement de l'accès simple : combinaisons à base d'artémisinine, ACT, artéméther plus luméfantrine, ou artésunate plus amodiaquine, pendant 3 jours, très efficaces, avec des effets secondaires digestifs. Traitement de l'accès grave : artésunate en perfusion, en urgence, puis relais par ACT, plus réanimation, pour le coma, l'hypoglycémie, l'anémie, l'acidose. La chloroquine, ancienne, n'est plus efficace dans la plupart des régions, par résistance, sauf pour Plasmodium vivax dans certaines régions. La primaquine, pour éliminer les formes dormantes de vivax et ovale dans le foie, hypnozoïtes, qui donnent des rechutes, mais elle donne une hémolyse en cas de déficit en G6PD, il faut tester avant.</p>
+<p>Prévention : moustiquaires imprégnées, répulsifs, vêtements longs, chimioprophylaxie pour les voyageurs, atovaquone plus proguanil, Malarone, ou doxycycline, ou méfloquine, avec des effets secondaires neuropsychiques pour la méfloquine, à commencer avant le départ et à poursuivre après le retour. Vaccins antipaludiques, RTS,S et R21, pour les enfants en zone d'endémie, efficacité modérée, mais qui sauvent des vies en association avec les autres mesures.</p>
+<p><b>Amibiase :</b> Métronidazole, pour la dysenterie amibienne et l'abcès hépatique, plus un amebicide de contact, tiliquinol, pour éliminer les kystes. <b>Giardiase :</b> Métronidazole. <b>Trichomonase :</b> Métronidazole, traitement du partenaire.</p>
+<p><b>Helminthiases, vers :</b> Albendazole, mébendazole, pour les oxyures, ascaris, ankylostomes, trichocéphales, en dose unique, avec des effets digestifs. Praziquantel, pour la bilharziose, schistosomiase, et les ténias, en dose unique. Ivermectine, pour l'onchocercose, cécité des rivières, et la gale, avec des effets neurologiques si la charge parasitaire est élevée.</p>
+<p><b>Leishmaniose, trypanosomiase, maladie de Chagas :</b> Traitements spécialisés, en milieu hospitalier, avec des médicaments toxiques, amphotéricine B, antimoine, benznidazole, à discuter en centre de référence.</p>
+
+<h2>6. VACCINS</h2>
+<p>Un vaccin entraîne le système immunitaire à reconnaître un microbe, sans donner la maladie, pour qu'il réponde plus vite et plus fort lors d'une vraie infection. C'est l'intervention de santé publique la plus efficace après l'eau potable, avec des millions de vies sauvées par an.</p>
+<p><b>Types de vaccins :</b> Vivants atténués, ROR, fièvre jaune, BCG, varicelle, très efficaces, mais contre-indiqués chez l'immunodéprimé et la femme enceinte, car le microbe atténué peut redevenir pathogène. Inactivés, polio injectable, hépatite A, grippe, coqueluche, avec un microbe tué, plus sûrs, mais moins durables, avec des rappels. Sous-unitaires, hépatite B, HPV, avec une partie du microbe, protéine, très sûrs. Anatoxines, tétanos, diphtérie, avec une toxine inactivée. ARN messager, Covid, avec un ARNm qui fait fabriquer la protéine du virus par nos cellules, sans intégration dans l'ADN, très efficaces et rapides à fabriquer.</p>
+<p>Les vaccins contiennent un adjuvant, aluminium, qui renforce la réponse immunitaire, et parfois un conservateur, pour éviter la contamination. Ils ne contiennent pas de mercure à dose toxique, ni de puces, ni de virus vivants du Covid, ce sont des idées fausses qui tuent.</p>
+<p>Effets secondaires : locaux, douleur, rougeur, fièvre, fatigue, pendant 1 à 2 jours, c'est le signe que le système immunitaire répond. Réactions graves, anaphylaxie, 1 sur 1 million, d'où la surveillance de 15 minutes après la vaccination, avec de l'adrénaline disponible. Les vaccins ne donnent pas l'autisme, des dizaines d'études avec des millions d'enfants l'ont prouvé.</p>
+<p>Calendrier vaccinal : nourrisson, diphtérie, tétanos, coqueluche, polio, Hib, hépatite B, pneumocoque, ROR, méningocoque, puis rappels, adolescent, HPV, pour prévenir le cancer du col, et adulte, tétanos tous les 10 ans, grippe chaque année chez les personnes à risque, pneumocoque, zona, Covid.</p>
+
+<h2>7. EXAMENS ET SURVEILLANCE</h2>
+<p><b>Charge virale, CD4 :</b> Pour le VIH, tous les 3 à 6 mois.</p>
+<p><b>Fonction rénale, hépatique, bilan lipidique :</b> Sous antirétroviraux.</p>
+<p><b>Goutte épaisse, frottis, TDR :</b> Pour le paludisme, avant et après traitement.</p>
+<p><b>Test de G6PD :</b> Avant la primaquine et certains antipaludiques.</p>
+<p><b>Test de grossesse :</b> Avant certains antifongiques et antiparasitaires.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un homme de 30 ans, infirmier, se pique avec une aiguille souillée par le sang d'un patient VIH positif, avec une charge virale élevée, non traité. Il arrive aux urgences 2 heures après l'accident. Il n'est pas vacciné contre l'hépatite B. Il est anxieux, il demande ce qu'on peut faire.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le risque, et que faut-il faire en urgence ?</p>
+<p>Q2 : Quel est le traitement de la prophylaxie post-exposition au VIH ?</p>
+<p>Q3 : Quelle est la prévention des accidents d'exposition au sang ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Accident d'exposition au sang, AES, avec un risque de transmission du VIH, de l'hépatite B et de l'hépatite C.</b> Le risque de transmission du VIH après une piqûre avec une aiguille creuse est d'environ 0,3 pour cent, il augmente si la plaie est profonde, si l'aiguille est visiblement souillée de sang, si le patient source a une charge virale élevée, si l'aiguille a été dans une veine. Le risque d'hépatite B est beaucoup plus élevé, jusqu'à 30 pour cent si le patient source est Ag HBs positif et que la victime n'est pas vaccinée. Le risque d'hépatite C est d'environ 3 pour cent. En urgence, laver la plaie à l'eau et au savon, ne pas faire saigner, ne pas mettre de désinfectant agressif, déclarer l'accident, faire un bilan, sérologies VIH, VHB, VHC, du patient source avec son consentement, et de la victime, test de grossesse, et commencer la prophylaxie sans attendre les résultats si le risque est élevé, car chaque heure compte.</p>
+<p><b>R2 : Prophylaxie post-exposition au VIH, PPE, à commencer le plus tôt possible, idéalement dans les 4 premières heures, et au maximum dans les 72 heures, pendant 28 jours.</b> Trithérapie, ténofovir plus emtricitabine plus dolutégravir, ou raltégravir, avec une bonne tolérance, à prendre sans interruption, avec un suivi, bilan rénal, hépatique, charge virale, sérologies à 6 semaines, 3 mois, 6 mois. Pour l'hépatite B, comme il n'est pas vacciné, immunoglobulines anti-HBs en urgence, plus vaccination contre l'hépatite B, en 3 doses, avec un contrôle des anticorps. Pour l'hépatite C, pas de prophylaxie, mais surveillance, avec un test ARN à 4 semaines, et traitement par antiviraux à action directe si infection confirmée, qui guérit plus de 95 pour cent.</p>
+<p><b>R3 : Prévention des AES : ne jamais recapuchonner une aiguille, utiliser des dispositifs de sécurité, aiguilles rétractables, conteneurs à objets piquants à portée de main, gants, lunettes si projection, vaccination obligatoire contre l'hépatite B pour tous les soignants, formation, et déclaration systématique de tout AES, pour la prise en charge et pour améliorer les pratiques.</b> Le patient source doit être informé et testé avec son consentement, et la victime doit bénéficier d'un soutien psychologique, car l'attente des résultats est très angoissante. L'observance de la PPE est critique, il faut expliquer les effets secondaires, nausées, fatigue, et encourager à terminer les 28 jours.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Antiviraux bloquent une enzyme virale, souvent en association de 3 pour éviter la résistance. VIH, TAR à vie, indétectable égale intransmissible, PrEP et PPE.</p>
+<p>✅ Hépatite C guérissable en 8 à 12 semaines par antiviraux à action directe, plus de 95 pour cent. Hépatite B contrôlée par ténofovir, vaccinée. Herpès, aciclovir, urgence pour l'encéphalite. Grippe, oseltamivir dans les 48 heures.</p>
+<p>✅ Antifongiques : azolés ergostérol, interactions CYP3A4, amphotéricine B toxique rénale, échinocandines paroi, bonne tolérance.</p>
+<p>✅ Paludisme : ACT 3 jours pour l'accès simple, artésunate en perfusion pour l'accès grave, primaquine pour vivax, test G6PD avant. Prévention, moustiquaires, chimioprophylaxie.</p>
+<p>✅ Vaccins : vivants atténués contre-indiqués chez l'immunodéprimé, inactivés, sous-unitaires, ARN messager, sans intégration dans l'ADN. Effets locaux bénins, anaphylaxie 1 sur 1 million, surveillance 15 minutes.</p>
+<p>✅ AES : laver, déclarer, PPE VIH dans les 72 heures, 28 jours, immunoglobulines et vaccin pour l'hépatite B, surveillance pour l'hépatite C.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le traitement du VIH associe en général : A) 1 médicament B) 3 médicaments C) 5 médicaments. Réponse : B</p>
+<p><b>Q2 :</b> L'hépatite C se guérit en : A) 1 jour B) 8 à 12 semaines par antiviraux à action directe C) Jamais. Réponse : B</p>
+<p><b>Q3 :</b> Le traitement de l'accès grave au paludisme est : A) Chloroquine B) Artésunate en perfusion C) Métronidazole. Réponse : B</p>
+<p><b>Q4 :</b> Avant la primaquine, on teste : A) La glycémie B) Le G6PD C) La TSH. Réponse : B</p>
+<p><b>Q5 :</b> La PPE au VIH doit commencer : A) Dans les 72 heures, idéalement 4 heures B) Après 1 semaine C) Après 1 mois. Réponse : A</p>
+</div>
 </div>
 
 
