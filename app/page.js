@@ -6416,6 +6416,80 @@ return (
 <p><b>Q4 :</b> L'eczéma de contact est une hypersensibilité de type : A) I B) II C) III D) IV. Réponse : D</p>
 <p><b>Q5 :</b> Le rejet hyperaigu survient en : A) Minutes B) Jours C) Mois. Réponse : A</p>
 </div>
+{/* ============ MICROBIOLOGIE MODULE 1 : BACTÉRIES ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🦠 MICROBIOLOGIE - MODULE 1 : BACTÉRIES, STRUCTURE ET INFECTIONS</h1>
+<p style={{ textAlign: "center" }}>Module : Microbiologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire la structure d'une bactérie</p>
+<p>2. Expliquer la coloration de Gram, Gram plus et Gram moins</p>
+<p>3. Décrire les facteurs de virulence et la transmission</p>
+<p>4. Reconnaître les grandes bactéries : staphylocoque, streptocoque, E. coli</p>
+<p>5. Expliquer l'antibiogramme et la résistance</p>
+<p>6. Répondre à un cas clinique d'infection urinaire</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Les bactéries, ce sont des cellules procaryotes, sans noyau, avec une paroi, qui vivent partout, sur ta peau, dans ton intestin, dans ton nez. La plupart sont utiles, le microbiote, mais certaines sont pathogènes, et donnent des infections, de la simple cystite à la méningite.</p>
+<p>Ce module te donne la base pour comprendre toutes les infections, et les antibiotiques, déjà vus en pharmacologie.</p>
+
+<h2>1. STRUCTURE D'UNE BACTÉRIE</h2>
+<p>Une bactérie mesure 1 à 2 micromètres, avec un <b>cytoplasme</b>, avec un ADN, circulaire, en chromosome, et des plasmides, petits cercles, qui portent la résistance, aux antibiotiques, et qui se transmettent, entre bactéries, par conjugaison, avec une dissémination, rapide, de la résistance, <b>une membrane</b>, avec des protéines, <b>une paroi</b>, qui donne la forme, coque, ronde, ou bacille, en bâtonnet, et qui est la cible, des pénicillines, <b>une capsule</b>, qui protège, contre la phagocytose, avec une virulence, augmentée, et <b>des flagelles</b>, qui permettent, de bouger, et <b>des pili</b>, qui permettent, de s'accrocher, aux cellules, et de se conjuguer.</p>
+<p>Les <b>spores</b> sont des formes, de résistance, qui survivent, à la chaleur, au froid, aux désinfectants, avec 2 exemples, Clostridium tetani, qui donne le tétanos, et Clostridium botulinum, qui donne le botulisme, avec une prévention, par la vaccination, et l'hygiène.</p>
+
+<h2>2. COLORATION DE GRAM</h2>
+<p>La <b>coloration de Gram</b> est le 1er examen, en microbiologie, avec 4 étapes, violet de gentiane, lugol, alcool, et fuchsine, qui donne 2 résultats. <b>Gram plus,</b> violet, avec une paroi, épaisse, en peptidoglycane, sans membrane, externe, et <b>Gram moins,</b> rose, avec une paroi, fine, en peptidoglycane, et une membrane, externe, avec du lipopolysaccharide, LPS, ou endotoxine, qui donne un choc, septique, si elle passe, dans le sang.</p>
+<p>Exemples : <b>Gram plus,</b> staphylocoque, streptocoque, pneumocoque, Clostridium, et <b>Gram moins,</b> E. coli, Klebsiella, Salmonella, Neisseria, méningocoque, gonocoque, et Pseudomonas, qui est résistant, et qui donne des infections, nosocomiales, à l'hôpital.</p>
+<p>La Gram oriente l'antibiotique, en urgence, avant l'antibiogramme, avec un traitement, probabiliste, qui doit couvrir, les bactéries, les plus probables, selon le site, avec une réévaluation, à 48 heures, quand l'antibiogramme, arrive.</p>
+
+<h2>3. FACTEURS DE VIRULENCE ET TRANSMISSION</h2>
+<p>Les bactéries ont des <b>facteurs de virulence</b>, qui les rendent pathogènes. <b>Adhésines,</b> qui les accrochent, <b>toxines,</b> qui tuent, avec des exotoxines, qui sont sécrétées, tétanos, botulisme, diphtérie, et des endotoxines, LPS, qui donnent un choc, <b>enzymes,</b> qui détruisent, coagulase, pour le staphylocoque, qui coagule, le plasma, et streptolysine, pour le streptocoque, qui détruit, les globules rouges, et <b>évasion,</b> capsule, qui évite, la phagocytose, et variation, antigénique, qui change, les antigènes, pour échapper, à l'immunité, déjà vue.</p>
+<p>La <b>transmission</b> est de 4 types. <b>Directe,</b> par contact, avec la peau, ou les muqueuses, <b>indirecte,</b> par les mains, les objets, les surfaces, avec une prévention, par le lavage, des mains, <b>aérienne,</b> par des gouttelettes, ou des aérosols, tuberculose, méningite, et <b>vectorielle,</b> par un moustique, un tique, paludisme, borréliose, avec une prévention, par les moustiquaires, et les répulsifs.</p>
+
+<h2>4. GRANDES BACTÉRIES</h2>
+<p><b>Staphylococcus aureus :</b> Coque, Gram plus, en grappes, avec une coagulase, positive, qui donne des furoncles, des abcès, des impétigos, des pneumonies, des septicémies, et des intoxications, alimentaires, avec des toxines, qui donnent des vomissements, en 2 heures, après un repas, avec un traitement, par oxacilline, ou vancomycine, si SARM, résistant, à la méticilline, avec une hygiène, pour éviter, la dissémination, à l'hôpital.</p>
+<p><b>Streptococcus pyogenes :</b> Coque, Gram plus, en chaînettes, bêta-hémolytique, qui donne des angines, des scarlatines, des érysipèles, des cellulites, et des complications, post-streptococciques, rhumatisme, articulaire, aigu, et glomérulonéphrite, avec un traitement, par pénicilline, qui reste, sensible, avec une prévention, par le traitement, des angines.</p>
+<p><b>Streptococcus pneumoniae, pneumocoque :</b> Coque, Gram plus, en diplocoques, avec une capsule, qui donne des pneumonies, des méningites, des otites, et des sinusites, avec une vaccination, chez l'enfant et la personne, âgée, avec une prévention, des méningites.</p>
+<p><b>Escherichia coli, E. coli :</b> Bacille, Gram moins, dans l'intestin, qui donne des infections, urinaires, 80 pour cent, des cystites, des pyélonéphrites, des septicémies, et des diarrhées, avec des souches, pathogènes, EHEC, qui donnent des diarrhées, sanglantes, et un syndrome, hémolytique et urémique, SHU, avec un traitement, par antibiotiques, adaptés, à l'antibiogramme, et une prévention, par l'hygiène, et l'hydratation.</p>
+
+<h2>5. ANTIBIOGRAMME ET RÉSISTANCE</h2>
+<p>L'<b>antibiogramme</b> teste la sensibilité, d'une bactérie, à des antibiotiques, avec une culture, et des disques, qui donnent des zones, d'inhibition, avec un résultat, sensible, S, intermédiaire, I, ou résistant, R, avec une CMI, concentration, minimale, inhibitrice, qui donne la plus petite, concentration, qui inhibe, la bactérie.</p>
+<p>La <b>résistance</b> est naturelle, ou acquise, par mutation, ou par plasmide, avec 3 mécanismes, inactivation, de l'antibiotique, par des bêta-lactamases, qui détruisent, les pénicillines, modification, de la cible, avec une PBP, modifiée, pour le SARM, et efflux, qui fait sortir, l'antibiotique, avec une pompe. La résistance est une urgence, mondiale, avec 1,2 million, de décès, par an, par des bactéries, résistantes, avec une prévention, par un bon usage, des antibiotiques, ne pas en donner, pour un virus, ne pas arrêter, trop tôt, et une hygiène, pour éviter, la transmission.</p>
+
+<h2>6. EXAMENS</h2>
+<p><b>Coloration de Gram :</b> En urgence, pour orienter, l'antibiotique.</p>
+<p><b>Culture et antibiogramme :</b> Pour identifier, la bactérie, et tester, la sensibilité, avec un résultat, en 48 heures.</p>
+<p><b>ECBU :</b> Examen, cytobactériologique, des urines, pour les infections, urinaires, avec une leucocyturie, et une bactériurie.</p>
+<p><b>Hémocultures :</b> Pour les septicémies, avec du sang, en flacon, qui se positive, en 24 à 48 heures, avec une fièvre, à prélever, avant les antibiotiques.</p>
+<p><b>PCR :</b> Pour les bactéries, difficiles, à cultiver, tuberculose, Chlamydia, avec une détection, de l'ADN, en quelques, heures.</p>
+
+<h2>7. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une femme de 25 ans a depuis 2 jours des brûlures, en urinant, des envies, fréquentes, d'uriner, avec des petites, quantités, et une douleur, au bas, du ventre. Elle n'a pas de fièvre, ni de douleur, lombaire. L'ECBU montre une leucocyturie, à 100 000 par millilitre, et une bactériurie, à E. coli, à 100 000, avec un antibiogramme, qui montre une sensibilité, à la fosfomycine.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Explique les signes et l'ECBU.</p>
+<p>Q3 : Quel est le traitement, et la prévention ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Cystite aiguë, simple, chez une femme, jeune, sans fièvre, sans douleur, lombaire, avec un ECBU, positif, à E. coli.</b> La cystite est l'infection, urinaire, la plus, fréquente, chez la femme, avec 1 femme, sur 2, qui en aura, une, dans sa vie, par la proximité, de l'urètre, et de l'anus, avec une contamination, par E. coli, de l'intestin, qui monte, dans la vessie, avec des facteurs, favorisants, rapports, sexuels, constipation, et hydratation, insuffisante.</p>
+<p><b>R2 : Les brûlures, et les envies, fréquentes, sont dues, à l'inflammation, de la vessie, avec des leucocytes, qui arrivent, pour tuer, les bactéries, avec une leucocyturie, et une bactériurie, qui signent, l'infection, avec un seuil, à 100 000, pour une cystite, et à 1000, pour une pyélonéphrite, avec une bactérie, qui est E. coli, dans 80 pour cent, des cas.</b> L'absence, de fièvre, et de douleur, lombaire, élimine, une pyélonéphrite, qui est une infection, du rein, avec de la fièvre, des frissons, et une douleur, lombaire, qui est une urgence, avec un traitement, plus long, et une échographie, rénale, si récidive, ou si anomalie, anatomique.</p>
+<p><b>R3 : Traitement, par fosfomycine, en dose, unique, 3 grammes, en 1 sachet, le soir, avec une hydratation, de 1,5 litre, par jour, et une miction, après les rapports, pour éviter, la récidive, avec une amélioration, en 24 à 48 heures, et un contrôle, par ECBU, si récidive, ou si persistance, des symptômes, après 3 jours.</b> Prévention, avec une hydratation, suffisante, ne pas se retenir, d'uriner, une hygiène, intime, d'avant, en arrière, pour ne pas ramener, les bactéries, de l'anus, vers l'urètre, et une miction, après les rapports, avec une consultation, si fièvre, douleur, lombaire, ou vomissements, qui signent, une pyélonéphrite, avec un traitement, en urgence, et un bilan, urologique, si cystites, à répétition, plus de 3 par an, avec une échographie, et une cystoscopie, si besoin. Pas d'antibiotique, systématique, pour une bactériurie, asymptomatique, sauf pendant, la grossesse, car elle donne, une pyélonéphrite, et un accouchement, prématuré, avec un dépistage, par ECBU, à chaque, trimestre, et un traitement, si positive.</p>
+
+<h2>8. POINTS CLÉS À RETENIR</h2>
+<p>✅ Bactérie procaryote, sans noyau, ADN circulaire, plasmides, paroi, capsule, flagelles, pili, spores, Clostridium, tétanos, botulisme.</p>
+<p>✅ Gram plus violet, paroi épaisse, Gram moins rose, paroi fine, membrane externe, LPS, endotoxine, choc septique. Gram plus, staphylocoque, streptocoque, pneumocoque, Gram moins, E. coli, Klebsiella, Pseudomonas, méningocoque.</p>
+<p>✅ Virulence, adhésines, toxines, exotoxines, endotoxines, enzymes, coagulase, capsule, évasion. Transmission, directe, indirecte, mains, aérienne, vectorielle, moustique, tique.</p>
+<p>✅ S. aureus, furoncle, abcès, SARM, S. pyogenes, angine, scarlatine, érysipèle, pénicilline, pneumocoque, pneumonie, méningite, vaccin, E. coli, cystite, 80 pour cent, pyélonéphrite, SHU.</p>
+<p>✅ Antibiogramme, S, I, R, CMI, résistance, bêta-lactamases, PBP, efflux, plasmide, 1,2 million de décès par an, bon usage, pas pour un virus.</p>
+<p>✅ Cystite, brûlures, envies fréquentes, ECBU, leucocyturie, bactériurie, 100 000, E. coli, fosfomycine, dose unique, hydratation, miction après rapports.</p>
+
+<h2>9. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La coloration de Gram plus est : A) Rose B) Violette C) Verte. Réponse : B</p>
+<p><b>Q2 :</b> L'endotoxine est : A) LPS, Gram moins B) Exotoxine, Gram plus C) Capsule. Réponse : A</p>
+<p><b>Q3 :</b> La cystite est le plus souvent due à : A) Staphylocoque B) E. coli C) Streptocoque. Réponse : B</p>
+<p><b>Q4 :</b> Le SARM est résistant à : A) La pénicilline, par PBP modifiée B) La vancomycine C) Tous les antibiotiques. Réponse : A</p>
+<p><b>Q5 :</b> La prévention de la transmission se fait par : A) Le lavage des mains B) Les antibiotiques C) Les vaccins seuls. Réponse : A</p>
+</div>
 </div>
 
 
