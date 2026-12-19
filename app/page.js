@@ -6259,6 +6259,80 @@ return (
 <p><b>Q4 :</b> BRCA1 donne un risque de cancer du sein de : A) 12 pour cent B) 40 pour cent C) 70 pour cent. Réponse : C</p>
 <p><b>Q5 :</b> Le syndrome de Lynch est dû à une mutation des gènes de : A) Réparation de l'ADN B) Oncogènes C) Suppresseurs. Réponse : A</p>
 </div>
+{/* ============ IMMUNOLOGIE MODULE 1 : INNÉE ADAPTATIVE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🛡️ IMMUNOLOGIE - MODULE 1 : IMMUNITÉ INNÉE ET ADAPTATIVE</h1>
+<p style={{ textAlign: "center" }}>Module : Immunologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Différencier immunité innée et adaptative</p>
+<p>2. Décrire les barrières, les cellules innées, le complément, l'inflammation</p>
+<p>3. Décrire les lymphocytes B et T, les anticorps, le CMH</p>
+<p>4. Expliquer la mémoire immunitaire et la vaccination</p>
+<p>5. Reconnaître les déficits immunitaires</p>
+<p>6. Répondre à un cas clinique d'infection à répétition chez l'enfant</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Ton système immunitaire, c'est une armée, avec une 1ère ligne, qui réagit en minutes, sans mémoire, l'immunité innée, et une 2ème ligne, qui réagit en jours, avec une mémoire, l'immunité adaptative, qui te protège à vie, après une infection ou un vaccin.</p>
+<p>Comprendre l'immunité, c'est comprendre les infections, les allergies, les maladies auto-immunes, les cancers, et les vaccins.</p>
+
+<h2>1. IMMUNITÉ INNÉE - LA 1ÈRE LIGNE</h2>
+<p>L'immunité innée est présente dès la naissance, elle réagit en minutes, elle n'a pas de mémoire, elle ne distingue pas les microbes, elle reconnaît des motifs, PAMP, qui sont communs aux microbes, avec des récepteurs, TLR, Toll-like receptors, qui déclenchent l'inflammation.</p>
+<p><b>Barrières :</b> Peau, avec une couche cornée, qui bloque, et un pH acide, qui tue, muqueuses, avec du mucus, qui piège, et des cils, qui évacuent, et des sécrétions, larmes, avec du lysozyme, qui détruit les bactéries, salive, suc gastrique, avec un pH à 2, qui tue la plupart des microbes, et microbiote, qui occupe la place, et qui empêche les pathogènes de s'installer.</p>
+<p><b>Cellules innées :</b> <b>Polynucléaires neutrophiles,</b> les plus nombreux, qui arrivent en 1ère ligne, qui mangent, phagocytose, et qui tuent, avec des enzymes, et des radicaux libres, et qui meurent, avec du pus, <b>macrophages,</b> qui mangent, qui présentent les antigènes, et qui libèrent des cytokines, <b>cellules NK, Natural Killer,</b> qui tuent les cellules infectées par un virus, et les cellules cancéreuses, sans avoir besoin d'être sensibilisées, avec une surveillance, <b>cellules dendritiques,</b> qui captent les antigènes, dans les tissus, et qui les présentent, dans les ganglions, pour activer les lymphocytes, c'est le pont entre l'inné et l'adaptatif.</p>
+<p><b>Complément :</b> Système de protéines, dans le sang, qui se cascade, avec 3 voies, classique, alterne, et lectine, qui aboutissent à la formation d'un complexe d'attaque membranaire, qui perce la membrane des bactéries, avec une opsonisation, qui marque les bactéries, pour les faire manger, et une chimiotaxie, qui attire les neutrophiles, avec un déficit, en C3, qui donne des infections, à répétition, et un déficit, en C1 inhibiteur, qui donne un angioedème, avec un gonflement, des lèvres, de la langue, qui peut étouffer, avec un traitement, par C1 inhibiteur, en urgence.</p>
+<p><b>Inflammation :</b> Réponse innée, avec 4 signes, rougeur, chaleur, gonflement, douleur, et une perte de fonction, avec une vasodilatation, qui amène le sang, une perméabilité, qui laisse sortir le plasma et les cellules, et une migration, des neutrophiles, puis des macrophages, qui nettoient, avec des cytokines, IL-1, IL-6, TNF-alpha, qui donnent la fièvre, la fatigue, et la CRP, qui augmente, dans le sang, avec un marqueur, de l'inflammation.</p>
+
+<h2>2. IMMUNITÉ ADAPTATIVE - LA 2ÈME LIGNE</h2>
+<p>L'immunité adaptative est spécifique, elle reconnaît un antigène, précis, avec un récepteur, qui est unique, pour chaque lymphocyte, avec une mémoire, qui permet une réponse plus rapide, et plus forte, à la 2ème rencontre, et une tolérance, qui évite d'attaquer le soi.</p>
+<p><b>Lymphocytes B :</b> Ils fabriquent les anticorps, immunoglobulines, avec un récepteur, BCR, qui reconnaît l'antigène, et qui se différencie, en <b>plasmocytes,</b> qui fabriquent des anticorps, en grande quantité, et en <b>cellules mémoires B,</b> qui attendent la 2ème infection, avec une réponse, plus rapide, et plus forte.</p>
+<p><b>Anticorps :</b> Protéines, en Y, avec 2 bras, qui se lient à l'antigène, et 1 pied, Fc, qui se lie aux cellules, avec 5 classes. <b>IgG,</b> les plus abondantes, qui passent le placenta, qui protègent le nouveau-né, <b>IgM,</b> les 1ères, en cas d'infection, avec une réponse primaire, qui signe une infection récente, <b>IgA,</b> dans les muqueuses, salive, lait, qui protègent les muqueuses, <b>IgE,</b> dans l'allergie, qui se lient aux mastocytes, et qui libèrent l'histamine, et <b>IgD,</b> sur les B, qui activent.</p>
+<p><b>Lymphocytes T :</b> Ils tuent, ou ils aident, avec un récepteur, TCR, qui reconnaît l'antigène, présenté par le CMH. <b>T CD4, helpers,</b> qui aident les B, à fabriquer des anticorps, et les macrophages, à tuer, avec des cytokines, Th1, pour les infections intracellulaires, et Th2, pour les parasites et l'allergie, <b>T CD8, cytotoxiques,</b> qui tuent les cellules infectées par un virus, et les cellules cancéreuses, avec de la perforine, qui perce, et du granzyme, qui tue, et <b>T régulateurs, Treg,</b> qui freinent, pour éviter l'auto-immunité, avec une tolérance.</p>
+<p><b>CMH, complexe majeur d'histocompatibilité, HLA, chez l'homme :</b> Protéines, sur toutes les cellules, qui présentent les antigènes. <b>CMH de classe I,</b> sur toutes les cellules, qui présentent les antigènes, endogènes, virus, cancer, aux T CD8, avec une surveillance, et <b>CMH de classe II,</b> sur les cellules présentatrices, macrophages, dendritiques, B, qui présentent les antigènes, exogènes, bactéries, aux T CD4, avec une activation. Le CMH est très polymorphe, chaque individu a un CMH différent, d'où le rejet de greffe, si le CMH du donneur est différent, avec un typage HLA, avant une greffe, pour choisir un donneur, compatible, avec un risque, de rejet, et de réaction du greffon contre l'hôte, GVH, où les lymphocytes du greffon attaquent le receveur.</p>
+
+<h2>3. MÉMOIRE ET VACCINATION</h2>
+<p>La <b>réponse primaire</b> est lente, en 7 à 10 jours, avec des IgM, puis des IgG, en faible quantité, avec une mémoire, qui reste. La <b>réponse secondaire</b> est rapide, en 2 à 3 jours, avec des IgG, en grande quantité, avec une affinité, plus forte, grâce à la maturation, dans les centres germinatifs, déjà vus en histologie.</p>
+<p>La <b>vaccination</b> utilise la mémoire, avec 4 types de vaccins. <b>Vaccins vivants atténués,</b> ROR, BCG, fièvre jaune, avec un microbe affaibli, qui donne une immunité, forte, à vie, mais qui est contre-indiqué, chez l'immunodéprimé, et pendant la grossesse, car il peut donner la maladie, <b>vaccins inactivés,</b> grippe, polio injectable, avec un microbe tué, qui donne une immunité, plus faible, avec des rappels, <b>vaccins sous-unitaires,</b> hépatite B, HPV, avec une protéine, qui donne une immunité, sans risque, et <b>vaccins à ARNm,</b> Covid, avec un ARNm, qui fabrique la protéine, dans la cellule, qui déclenche une immunité, avec une technologie, qui a sauvé des millions de vies.</p>
+<p>L'<b>immunité collective,</b> ou de groupe, est atteinte, si 95 pour cent de la population est vaccinée, pour la rougeole, avec une protection, des nourrissons, qui ne peuvent pas être vaccinés, et des immunodéprimés, qui ne peuvent pas être vaccinés, avec une baisse de la couverture, qui fait revenir la rougeole, avec des épidémies, et des décès, évitables, par la vaccination.</p>
+
+<h2>4. DÉFICITS IMMUNITAIRES</h2>
+<p><b>Déficits primitifs, congénitaux :</b> <b>Agammaglobulinémie de Bruton,</b> liée à l'X, avec des B qui ne se développent pas, sans anticorps, avec des infections, bactériennes, à répétition, dès 6 mois, quand les IgG maternelles disparaissent, avec un traitement, par immunoglobulines, à vie, <b>déficit immunitaire combiné sévère, DICS,</b> avec des B et des T qui ne fonctionnent pas, avec des infections, graves, dès la naissance, avec un traitement, par greffe de moelle, en urgence, <b>déficit en IgA,</b> le plus fréquent, avec des infections, des muqueuses, et des allergies, le plus souvent asymptomatique, et <b>déficit en complément,</b> avec des infections, à méningocoque, si le déficit est en C5 à C9, avec une vaccination, méningocoque, et une antibioprophylaxie.</p>
+<p><b>Déficits secondaires, acquis :</b> <b>VIH,</b> qui détruit les T CD4, avec un SIDA, si les CD4 sont inférieurs à 200, avec des infections, opportunistes, pneumocystose, toxoplasmose, tuberculose, et des cancers, Kaposi, lymphome, avec un traitement, par antirétroviraux, qui bloque le virus, avec une charge virale, indétectable, et une transmission, nulle, <b>chimiothérapie,</b> qui détruit les neutrophiles, avec une neutropénie, et des infections, <b>corticoïdes,</b> qui bloquent l'immunité, avec des infections, et <b>dénutrition,</b> qui diminue l'immunité, avec des infections, à répétition.</p>
+
+<h2>5. EXAMENS</h2>
+<p><b>Hémogramme :</b> Pour les lymphocytes, les neutrophiles, avec une lymphopénie, si VIH, ou une neutropénie, si chimiothérapie.</p>
+<p><b>Dosage des immunoglobulines :</b> IgG, IgM, IgA, IgE, pour les déficits, et les allergies.</p>
+<p><b>Typage lymphocytaire :</b> CD4 et CD8, pour le VIH, avec un suivi, de la charge virale, et des CD4.</p>
+<p><b>CRP et VS :</b> Pour l'inflammation, avec une CRP qui augmente, en 6 heures, et qui baisse, en 24 heures, si le traitement est efficace.</p>
+<p><b>Sérologies :</b> IgM, infection récente, IgG, infection ancienne, ou vaccination, avec une interprétation, selon le contexte.</p>
+
+<h2>6. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un garçon de 8 mois a depuis 2 mois des otites, des pneumonies, et des diarrhées, à répétition, avec un retard de croissance. Il a eu un BCG à la naissance, qui a donné un abcès, qui ne guérit pas. Ses parents sont cousins. Le bilan montre une absence de lymphocytes B, des IgG très basses, des IgM et IgA absentes, et des T normaux. Le caryotype est normal.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic le plus probable ?</p>
+<p>Q2 : Explique les signes et le bilan.</p>
+<p>Q3 : Quel est le traitement, et la prévention ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Agammaglobulinémie, avec un déficit en lymphocytes B, et en anticorps, probablement liée à l'X, de Bruton, ou autosomique récessive, avec une consanguinité, qui augmente le risque.</b> Les infections commencent à 6 mois, quand les IgG maternelles, qui ont protégé le nourrisson, disparaissent, avec des infections, bactériennes, à répétition, otites, pneumonies, diarrhées, et un abcès, au BCG, qui est un vaccin vivant, qui est contre-indiqué, chez l'immunodéprimé, car il peut donner une infection, disséminée, par le BCG, avec une tuberculose, vaccinale, qui ne guérit pas.</p>
+<p><b>R2 : Les B ne se développent pas, car une tyrosine kinase, BTK, est mutée, dans la forme liée à l'X, qui bloque la maturation, des B, dans la moelle, avec une absence de B, dans le sang, et une absence d'anticorps, IgG, IgM, IgA, avec des T normaux, car les T se développent, dans le thymus, et ne dépendent pas de BTK.</b> Sans anticorps, les bactéries ne sont pas opsonisées, elles ne sont pas mangées, elles se multiplient, avec des infections, à répétition, des poumons, des oreilles, de l'intestin, avec un retard de croissance, par malabsorption, et par infections, à répétition. Le BCG, qui est un vaccin vivant, atténué, donne une infection, car il n'y a pas d'anticorps, pour le contrôler, avec un abcès, qui ne guérit pas, et un risque, de dissémination, avec une tuberculose, généralisée.</p>
+<p><b>R3 : Traitement à vie, par immunoglobulines, IV ou sous-cutanées, toutes les 3 à 4 semaines, qui remplacent les anticorps, avec une diminution, des infections, et une croissance, normale, avec des antibiotiques, en cas d'infection, et une vaccination, avec des vaccins inactivés, qui sont autorisés, et une contre-indication, des vaccins vivants, ROR, BCG, fièvre jaune, varicelle, qui peuvent donner la maladie.</b> Dépistage, des frères et soeurs, avec un dosage, des immunoglobulines, et un typage, des B, et un conseil génétique, pour les parents, avec un risque de 25 pour cent, si autosomique récessif, et de 50 pour cent, pour les fils, si lié à l'X, avec une mère porteuse, et un diagnostic prénatal, possible, à la prochaine grossesse, avec une amniocentèse, et un séquençage. Suivi, en centre spécialisé, avec un bilan, annuel, des poumons, avec une spirométrie, et un scanner, pour chercher une dilatation des bronches, bronchiectasies, par infections, à répétition, avec une kinésithérapie, respiratoire, et un soutien, psychologique, pour l'enfant et la famille, car c'est une maladie chronique, avec des perfusions, à vie, mais avec une vie, normale, si le traitement est suivi.</p>
+
+<h2>7. POINTS CLÉS À RETENIR</h2>
+<p>✅ Innée, dès la naissance, minutes, sans mémoire, barrières, neutrophiles, macrophages, NK, dendritiques, complément, inflammation, rougeur, chaleur, gonflement, douleur, CRP.</p>
+<p>✅ Adaptative, spécifique, avec mémoire, B anticorps, T CD4 aide, T CD8 tue, Treg freine, CMH I toutes les cellules, aux CD8, CMH II présentatrices, aux CD4, HLA, greffe, rejet, GVH.</p>
+<p>✅ Anticorps, IgG placenta, IgM récente, IgA muqueuses, IgE allergie, IgD B. Réponse primaire lente, IgM, secondaire rapide, IgG, mémoire.</p>
+<p>✅ Vaccins vivants atténués, ROR, BCG, contre-indiqués, chez l'immunodéprimé, et pendant la grossesse, inactivés, sous-unitaires, ARNm, immunité collective 95 pour cent, pour la rougeole.</p>
+<p>✅ Déficits primitifs, Bruton, B absents, DICS, B et T, IgA le plus fréquent, complément méningocoque, déficits secondaires, VIH CD4 inférieurs à 200, SIDA, chimiothérapie neutropénie, corticoïdes, dénutrition.</p>
+<p>✅ BCG abcès qui ne guérit pas, penser à un déficit immunitaire, ne pas revacciner, avec un vaccin vivant, avant un bilan.</p>
+
+<h2>8. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> L'immunité innée est : A) Spécifique, avec mémoire B) Non spécifique, sans mémoire, en minutes C) Avec des anticorps. Réponse : B</p>
+<p><b>Q2 :</b> L'IgG passe : A) Le placenta B) Les muqueuses C) La peau. Réponse : A</p>
+<p><b>Q3 :</b> Le CMH de classe I présente aux : A) T CD4 B) T CD8 C) B. Réponse : B</p>
+<p><b>Q4 :</b> Un vaccin vivant est contre-indiqué chez : A) L'adulte sain B) L'immunodéprimé C) L'enfant de 1 an. Réponse : B</p>
+<p><b>Q5 :</b> Le SIDA est défini par des CD4 inférieurs à : A) 500 B) 350 C) 200. Réponse : C</p>
+</div>
 </div>
 
 
