@@ -5115,6 +5115,95 @@ return (
 <p><b>Q4 :</b> Le sarcomère est entre : A) 2 bandes A B) 2 lignes Z C) 2 bandes I. Réponse : B</p>
 <p><b>Q5 :</b> Un taux élevé de réticulocytes signifie : A) Moelle qui ne répond pas B) Moelle qui répond, hémolyse ou hémorragie C) Leucémie. Réponse : B</p>
 </div>
+{/* ============ HISTOLOGIE MODULE 5 : TUBE DIGESTIF ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🍽️ HISTOLOGIE - MODULE 5 : LE TUBE DIGESTIF</h1>
+<p style={{ textAlign: "center" }}>Module : Histologie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire le plan d'organisation général du tube digestif en 4 couches</p>
+<p>2. Décrire l'oesophage, l'estomac, l'intestin grêle, le côlon</p>
+<p>3. Expliquer les villosités, les cryptes, les glandes digestives</p>
+<p>4. Décrire le foie, le pancréas, les glandes salivaires</p>
+<p>5. Reconnaître les lésions : gastrite, ulcère, maladie coeliaque, cancer colorectal</p>
+<p>6. Répondre à un cas clinique de maladie coeliaque et de cancer du côlon</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Le tube digestif est un tube de 8 mètres, de la bouche à l'anus, avec la même architecture de base, mais avec des adaptations à chaque étage : l'oesophage transporte, l'estomac digère, l'intestin absorbe, le côlon récupère l'eau. Les glandes annexes, foie, pancréas, salivaires, fabriquent les enzymes et la bile.</p>
+<p>Son histologie explique les maladies les plus fréquentes : reflux, gastrite, ulcère, maladie coeliaque, maladie de Crohn, cancer colorectal, 2ème cancer le plus fréquent.</p>
+
+<h2>1. PLAN GÉNÉRAL EN 4 COUCHES</h2>
+<p>De l'intérieur vers l'extérieur, le tube digestif a 4 couches, tuniques.</p>
+<p><b>Muqueuse :</b> La plus interne, en contact avec le contenu, avec un épithélium, un chorion, tissu conjonctif lâche avec des vaisseaux et des cellules immunitaires, et une muscularis mucosae, fine couche de muscle lisse, qui fait bouger la muqueuse. Elle sécrète, absorbe, défend.</p>
+<p><b>Sous-muqueuse :</b> Tissu conjonctif dense, avec des vaisseaux, des nerfs, plexus de Meissner, et des glandes dans l'oesophage et le duodénum, qui soutient la muqueuse et la relie à la musculeuse.</p>
+<p><b>Musculeuse :</b> 2 couches de muscle lisse, circulaire interne et longitudinale externe, avec entre les deux le plexus d'Auerbach, qui coordonne le péristaltisme. Dans l'estomac, il y a une 3ème couche, oblique, pour broyer.</p>
+<p><b>Séreuse ou adventice :</b> La plus externe, séreuse, avec un mésothélium et du conjonctif, dans la cavité péritonéale, qui permet le glissement, ou adventice, tissu conjonctif, dans le thorax et le rétropéritoine, qui fixe l'organe.</p>
+<p>Les variations de ce plan font le diagnostic : l'oesophage a un épithélium pavimenteux stratifié, l'estomac a des glandes, l'intestin a des villosités, le côlon a des cryptes sans villosités, l'appendice a beaucoup de tissu lymphoïde.</p>
+
+<h2>2. OESOPHAGE ET ESTOMAC</h2>
+<p><b>Oesophage :</b> Épithélium pavimenteux stratifié non kératinisé, pour résister au bol alimentaire, avec un chorion, des glandes muqueuses dans la sous-muqueuse, et une musculeuse avec du muscle strié dans le tiers supérieur, volontaire, et du muscle lisse dans les deux tiers inférieurs. Le sphincter inférieur, cardia, empêche le reflux. Dans le reflux chronique, l'épithélium pavimenteux est remplacé par un épithélium cylindrique, oesophage de Barrett, déjà vu, avec un risque d'adénocarcinome.</p>
+<p><b>Estomac :</b> Épithélium cylindrique simple, avec des cryptes, fossettes, qui s'enfoncent dans le chorion, et des glandes gastriques, qui sécrètent. 3 types de cellules : <b>cellules à mucus</b>, qui protègent la muqueuse de l'acide, <b>cellules pariétales</b>, qui sécrètent l'acide chlorhydrique et le facteur intrinsèque pour la B12, avec beaucoup de mitochondries, éosinophiles, <b>cellules principales</b>, qui sécrètent le pepsinogène, précurseur de la pepsine, basophiles, avec un RER développé, et <b>cellules endocrines</b>, qui sécrètent la gastrine, dans l'antre, qui stimule l'acide.</p>
+<p>La muqueuse gastrique est protégée par la barrière muco-bicarbonate, mucus alcalin, et par les prostaglandines, qui augmentent le flux sanguin et le mucus. Les AINS bloquent les prostaglandines, l'alcool et Helicobacter pylori détruisent la barrière, d'où la gastrite, l'ulcère, avec une perte de substance qui atteint la sous-muqueuse, et le cancer gastrique, si l'infection chronique persiste.</p>
+
+<h2>3. INTESTIN GRÊLE - L'ABSORPTION</h2>
+<p>L'intestin grêle, duodénum, jéjunum, iléon, est l'organe de l'absorption, avec 3 niveaux d'amplification de la surface, pour atteindre 200 mètres carrés, l'équivalent d'un court de tennis.</p>
+<p><b>Plis circulaires, valvules conniventes :</b> Plis de la muqueuse et de la sous-muqueuse, visibles à l'oeil nu, qui ralentissent le bol et augmentent la surface.</p>
+<p><b>Villosités :</b> Petites expansions de la muqueuse, de 0,5 à 1 millimètre, avec un épithélium cylindrique simple, avec des entérocytes, qui absorbent, avec une bordure en brosse, des microvillosités, et des cellules caliciformes, qui sécrètent du mucus, et un axe conjonctif, avec un capillaire sanguin et un chylifère, vaisseau lymphatique, qui absorbe les graisses. Les villosités sont hautes et fines dans le jéjunum, plus courtes dans l'iléon.</p>
+<p><b>Cryptes de Lieberkühn :</b> Glandes tubuleuses, entre les villosités, qui s'enfoncent dans le chorion, avec des cellules souches, en bas, qui se divisent et migrent vers le haut, des cellules de Paneth, en bas, qui sécrètent des défensines, antibiotiques naturels, et des cellules endocrines, qui sécrètent des hormones digestives, sécrétine, cholécystokinine.</p>
+<p>Le duodénum a des glandes de Brunner, dans la sous-muqueuse, qui sécrètent un mucus alcalin, pour neutraliser l'acide gastrique. L'iléon a des plaques de Peyer, amas lymphoïdes, qui surveillent les microbes, et qui sont la porte d'entrée de la fièvre typhoïde et de la tuberculose intestinale.</p>
+<p>Dans la <b>maladie coeliaque</b>, le gluten, protéine du blé, déclenche une réaction immunitaire, qui détruit les villosités, atrophie villositaire, avec des cryptes hyperplasiques, la surface d'absorption s'effondre, malabsorption, diarrhée, amaigrissement, anémie, retard de croissance, et le diagnostic repose sur la biopsie duodénale, avec la sérologie, anticorps anti-transglutaminase, et le traitement est le régime sans gluten à vie, qui fait repousser les villosités.</p>
+
+<h2>4. CÔLON, RECTUM, APPENDICE</h2>
+<p><b>Côlon :</b> Pas de villosités, muqueuse lisse, avec des cryptes profondes, droites, avec beaucoup de cellules caliciformes, qui sécrètent du mucus pour lubrifier les selles, et des entérocytes qui absorbent l'eau et les électrolytes. La musculeuse a une couche longitudinale discontinue, en 3 bandelettes, taeniae coli, qui forment des haustrations, bosselures. Le côlon abrite le microbiote, qui fermente les fibres, fabrique des vitamines K et B, et des acides gras à chaîne courte, butyrate, qui nourrissent les cellules coliques.</p>
+<p><b>Rectum :</b> Comme le côlon, mais avec des plis transversaux, et un plexus veineux, qui donne les hémorroïdes. <b>Canal anal :</b> Épithélium pavimenteux stratifié, avec un sphincter interne lisse, et externe strié, volontaire.</p>
+<p><b>Appendice :</b> Petit diverticule du caecum, avec une lumière étroite, une muqueuse avec peu de cryptes, et un chorion avec beaucoup de follicules lymphoïdes, qui peuvent boucher la lumière, d'où l'appendicite, inflammation, douleur en fosse iliaque droite, fièvre, avec un risque de perforation et de péritonite.</p>
+<p>Le <b>cancer colorectal</b> naît presque toujours d'un polype adénomateux, tumeur bénigne, qui dégénère en 5 à 10 ans, d'où l'intérêt de la coloscopie et de l'ablation des polypes, pour prévenir le cancer. L'adénocarcinome, cancer glandulaire, envahit la paroi en profondeur, puis les ganglions, puis le foie, par la veine porte, et le poumon. Le dépistage par test immunologique des selles, FIT, et coloscopie, à partir de 50 ans, sauve des vies.</p>
+
+<h2>5. FOIE</h2>
+<p>Le foie est la plus grosse glande du corps, avec une architecture unique, en lobules hexagonaux, avec une veine centrolobulaire au centre, et des espaces portes aux angles, avec une artère hépatique, une veine porte, et un canal biliaire, triade portale.</p>
+<p>Les <b>hépatocytes</b> sont des cellules polygonales, avec un noyau central, un cytoplasme éosinophile, avec des organites, RER, REL, mitochondries, peroxysomes, et des inclusions de glycogène et de lipides. Ils sont disposés en travées, en rayons, autour de la veine centrolobulaire, avec des sinusoïdes, capillaires fenêtrés, entre les travées, où le sang de la veine porte, riche en nutriments, et de l'artère hépatique, riche en oxygène, se mélange, et où les hépatocytes échangent, absorption, sécrétion, détoxification.</p>
+<p>Les <b>cellules de Kupffer</b>, macrophages, dans les sinusoïdes, mangent les bactéries et les globules rouges usés. Les <b>cellules étoilées, de Ito</b>, dans l'espace de Disse, entre les hépatocytes et les sinusoïdes, stockent la vitamine A, et en cas de lésion, elles fabriquent du collagène, fibrose, cirrhose. Les <b>canalicules biliaires</b>, entre les hépatocytes, collectent la bile, qui va vers les canaux biliaires, puis le canal hépatique, la vésicule biliaire, qui la concentre, puis le cholédoque, puis le duodénum.</p>
+<p>Dans l'hépatite, les hépatocytes sont détruits, avec un infiltrat inflammatoire, dans la stéatose, ils sont remplis de graisses, vacuoles claires, dans la cirrhose, l'architecture est détruite, avec des nodules de régénération entourés de fibrose, et une hypertension portale, varices oesophagiennes, ascite, encéphalopathie.</p>
+
+<h2>6. PANCRÉAS ET GLANDES SALIVAIRES</h2>
+<p><b>Pancréas :</b> Glande mixte, exocrine, 98 pour cent, avec des acini, en grappes, qui fabriquent les enzymes digestives, trypsine, lipase, amylase, avec des cellules à RER très développé, basophiles, et des grains de zymogène, éosinophiles, et endocrine, 2 pour cent, îlots de Langerhans, avec des cellules bêta, insuline, au centre, et alpha, glucagon, en périphérie, déjà vu en biochimie. Dans la pancréatite, les enzymes sont activées dans le pancréas, autodigestion, nécrose, et dans le cancer du pancréas, adénocarcinome, très agressif, diagnostiqué tard, car il ne donne pas de symptômes précoces.</p>
+<p><b>Glandes salivaires :</b> Parotide, sous-maxillaire, sublinguale, avec des acini séreux, qui fabriquent une salive fluide, avec de l'amylase, et muqueux, qui fabriquent une salive visqueuse, avec du mucus, et des canaux excréteurs, qui modifient la salive. Dans le syndrome de Sjögren, les glandes sont détruites par l'immunité, bouche et yeux secs, et dans les oreillons, la parotide est inflammée par le virus.</p>
+
+<h2>7. EXAMENS</h2>
+<p><b>Endoscopie avec biopsies :</b> Pour la gastrite, l'ulcère, la maladie coeliaque, le cancer, l'oesophage de Barrett.</p>
+<p><b>Coloscopie avec polypectomie :</b> Pour le dépistage et le traitement du cancer colorectal.</p>
+<p><b>Test immunologique des selles, FIT :</b> Pour le sang occulte, dépistage du cancer colorectal.</p>
+<p><b>Sérologie anti-transglutaminase :</b> Pour la maladie coeliaque, confirmée par biopsie.</p>
+<p><b>Biopsie hépatique, élastographie :</b> Pour la fibrose, la cirrhose.</p>
+<p><b>Échographie, scanner, IRM :</b> Pour le pancréas, le foie, les voies biliaires.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une fille de 8 ans a depuis 1 an des douleurs abdominales, des diarrhées, un ventre ballonné, un retard de croissance, avec une courbe qui stagne, et une anémie ferriprive qui ne répond pas au fer. Sa mère a une thyroïdite auto-immune. La sérologie anti-transglutaminase est très positive. La biopsie duodénale montre une atrophie villositaire totale, avec des cryptes hyperplasiques et une infiltration lymphocytaire.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic, et son mécanisme ?</p>
+<p>Q2 : Explique les symptômes par l'atrophie villositaire.</p>
+<p>Q3 : Quel est le traitement, et le suivi ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Maladie coeliaque, entéropathie auto-immune au gluten.</b> Le gluten, protéine du blé, de l'orge, du seigle, est modifié par la transglutaminase, il est présenté aux lymphocytes T, chez les personnes génétiquement prédisposées, HLA-DQ2 ou DQ8, qui déclenchent une réaction immunitaire, qui détruit les villosités, avec une infiltration lymphocytaire, et une hyperplasie des cryptes, qui essaient de compenser. C'est une maladie auto-immune, associée à d'autres maladies auto-immunes, thyroïdite, diabète de type 1, dermatite herpétiforme, éruption cutanée avec des bulles, qui répond aussi au régime sans gluten.</p>
+<p><b>R2 : Les villosités sont la surface d'absorption, sans elles, la surface s'effondre, malabsorption généralisée.</b> Diarrhées, par malabsorption des graisses et des glucides, qui attirent l'eau, ventre ballonné, par fermentation, douleurs, par distension, retard de croissance, par manque de calories, de protéines, de vitamines, anémie ferriprive, par défaut d'absorption du fer dans le duodénum, qui ne répond pas au fer oral, car il n'est pas absorbé, ostéoporose, par défaut d'absorption du calcium et de la vitamine D, et troubles neurologiques, par carence en vitamines B. L'enfant peut aussi avoir une irritabilité, un retard pubertaire, et une petite taille.</p>
+<p><b>R3 : Régime sans gluten strict, à vie, sans blé, orge, seigle, avec des farines de riz, maïs, sarrasin, et attention aux traces, aux sauces, aux médicaments, avec une diététicienne, et un soutien à l'école, avec un PAI, projet d'accueil individualisé.</b> Les villosités repoussent en 6 à 12 mois, les symptômes disparaissent en quelques semaines, la croissance reprend, l'anémie se corrige. Suivi : sérologie anti-transglutaminase, qui se normalise, bilan nutritionnel, fer, calcium, vitamine D, folates, B12, densité osseuse, et dépistage des maladies associées, thyroïde, diabète, et des apparentés au premier degré, qui ont un risque élevé, avec une sérologie. Si le régime n'est pas suivi, risque de complications, ostéoporose, infertilité, lymphome intestinal, très rare mais grave, et de cancers digestifs. Le patient doit comprendre que le régime n'est pas un choix, mais un traitement, à vie.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ Tube digestif en 4 couches : muqueuse, sous-muqueuse, musculeuse, séreuse ou adventice. Plexus de Meissner dans la sous-muqueuse, d'Auerbach entre les 2 couches musculaires.</p>
+<p>✅ Estomac : cellules pariétales acide et facteur intrinsèque, principales pepsinogène, à mucus protection. Ulcère par Helicobacter et AINS.</p>
+<p>✅ Intestin : plis, villosités, microvillosités, 200 mètres carrés. Cryptes, cellules souches, Paneth défensines. Duodénum glandes de Brunner, iléon plaques de Peyer.</p>
+<p>✅ Côlon : pas de villosités, cryptes avec cellules caliciformes, taeniae coli. Cancer colorectal à partir d'un polype adénomateux, dépistage FIT et coloscopie.</p>
+<p>✅ Foie : lobule hexagonal, veine centrolobulaire, triade portale, hépatocytes en travées, sinusoïdes, Kupffer macrophages, Ito vitamine A et fibrose, canalicules biliaires.</p>
+<p>✅ Maladie coeliaque : gluten, atrophie villositaire, malabsorption, régime sans gluten à vie, villosités repoussent.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La cellule pariétale gastrique sécrète : A) Pepsinogène B) Acide et facteur intrinsèque C) Mucus. Réponse : B</p>
+<p><b>Q2 :</b> La surface d'absorption de l'intestin est d'environ : A) 2 mètres carrés B) 200 mètres carrés C) 2000 mètres carrés. Réponse : B</p>
+<p><b>Q3 :</b> Le côlon a : A) Des villosités B) Pas de villosités, des cryptes avec cellules caliciformes C) Des glandes de Brunner. Réponse : B</p>
+<p><b>Q4 :</b> La maladie coeliaque se traite par : A) Antibiotiques B) Régime sans gluten à vie C) Corticoïdes. Réponse : B</p>
+<p><b>Q5 :</b> La cellule de Kupffer est : A) Un hépatocyte B) Un macrophage du foie C) Une cellule de la bile. Réponse : B</p>
+</div>
 </div>
 
 
