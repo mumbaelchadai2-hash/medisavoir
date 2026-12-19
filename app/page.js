@@ -6565,6 +6565,77 @@ return (
 <p><b>Q4 :</b> Le HPV donne : A) Un cancer du col B) Une hépatite C) Une pneumonie. Réponse : A</p>
 <p><b>Q5 :</b> Candida albicans donne : A) Un muguet B) Une teigne C) Un paludisme. Réponse : A</p>
 </div>
+{/* ============ ANATOMIE PATHOLOGIQUE MODULE 1 : LÉSION INFLAMMATION ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🔬 ANATOMIE PATHOLOGIQUE - MODULE 1 : LÉSION CELLULAIRE, INFLAMMATION ET RÉPARATION</h1>
+<p style={{ textAlign: "center" }}>Module : Anatomie Pathologique | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire les lésions cellulaires réversibles et irréversibles</p>
+<p>2. Expliquer la nécrose et l'apoptose</p>
+<p>3. Décrire l'inflammation aiguë et chronique</p>
+<p>4. Expliquer la réparation, la cicatrisation et la fibrose</p>
+<p>5. Reconnaître les adaptations cellulaires</p>
+<p>6. Répondre à un cas clinique d'infarctus et d'abcès</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>L'anatomie pathologique, c'est l'étude des lésions, ce que le microscope voit, quand un tissu est malade. Une cellule qui gonfle, qui meurt, qui s'adapte, un tissu qui s'enflamme, qui se répare, ou qui se fibrose, tout ça, c'est la base de toutes les maladies.</p>
+<p>Ce module te donne les 3 mécanismes qui expliquent tout : la lésion, l'inflammation, et la réparation.</p>
+
+<h2>1. LÉSIONS CELLULAIRES</h2>
+<p>Une cellule agressée, par l'ischémie, les toxiques, les microbes, ou le traumatisme, passe par 2 stades. <b>Réversible,</b> la cellule gonfle, avec une tuméfaction, turbide, et une stéatose, avec des graisses, qui s'accumulent, dans le foie, avec une régression, si l'agression, s'arrête, et <b>irréversible,</b> la cellule meurt, avec une nécrose, ou une apoptose, avec une destruction, définitive.</p>
+<p><b>Adaptations :</b> La cellule s'adapte, pour survivre. <b>Atrophie,</b> elle diminue, de taille, et de nombre, avec une dénutrition, ou une immobilisation, muscle, qui fond, <b>hypertrophie,</b> elle augmente, de taille, avec une surcharge, coeur, qui grossit, en cas, d'hypertension, <b>hyperplasie,</b> elle augmente, de nombre, avec une stimulation, hormonale, sein, pendant, la grossesse, ou une irritation, <b>métaplasie,</b> elle change, de type, avec une adaptation, à une agression, chronique, oesophage, de Barrett, où l'épithélium, pavimenteux, devient, cylindrique, avec un risque, de cancer, et <b>dysplasie,</b> elle devient, anormale, avec une désorganisation, qui précède, le cancer, avec un dépistage, par frottis, pour le col, déjà vu.</p>
+
+<h2>2. NÉCROSE ET APOPTOSE</h2>
+<p><b>Nécrose :</b> Mort, accidentelle, pathologique, avec un gonflement, une rupture, de la membrane, et une libération, du contenu, qui donne, une inflammation, avec 5 types. <b>Nécrose de coagulation,</b> la plus, fréquente, dans l'infarctus, avec un tissu, qui garde, son architecture, mais qui est mort, <b>nécrose de liquéfaction,</b> dans le cerveau, avec un tissu, qui devient, liquide, car le cerveau, n'a pas, de collagène, <b>nécrose caséeuse,</b> dans la tuberculose, avec un tissu, qui ressemble, à du fromage, <b>nécrose graisseuse,</b> dans la pancréatite, avec des graisses, qui se saponifient, avec du calcium, et <b>nécrose gangréneuse,</b> dans les membres, avec un tissu, noir, et sec, ou humide, et infecté, avec une amputation, si gangrène.</p>
+<p><b>Apoptose :</b> Mort, programmée, physiologique, avec un rétrécissement, une condensation, de la chromatine, et une fragmentation, en corps, apoptotiques, qui sont mangés, par les macrophages, sans inflammation, avec une régulation, par les caspases, qui coupent, les protéines, et une inhibition, par BCL-2, et une activation, par p53, déjà vu, en génétique. L'apoptose est utile, pour éliminer, les cellules, en excès, pendant, l'embryogenèse, les doigts, qui se séparent, les cellules, infectées, par un virus, et les cellules, cancéreuses, qui doivent, mourir, et elle est pathologique, si elle est, en excès, dans les maladies, neurodégénératives, ou si elle est, insuffisante, dans les cancers, où les cellules, ne meurent, plus.</p>
+
+<h2>3. INFLAMMATION AIGUË</h2>
+<p>L'inflammation aiguë est une réponse, innée, immédiate, avec 3 phases, déjà vues, en immunologie, mais ici, au microscope. <b>Phase vasculaire,</b> vasodilatation, et perméabilité, avec un oedème, et des leucocytes, qui roulent, qui adhèrent, et qui migrent, avec des sélectines, et des intégrines, <b>phase cellulaire,</b> avec des neutrophiles, en 1ère ligne, qui mangent, et qui tuent, avec des enzymes, et des radicaux, libres, et <b>phase de résolution,</b> avec des macrophages, qui nettoient, et qui libèrent, des facteurs, de croissance, pour réparer.</p>
+<p>Les <b>formes</b> sont, <b>séreuse,</b> avec un liquide, clair, dans une brûlure, <b>fibrineuse,</b> avec de la fibrine, dans la péricardite, <b>purulente,</b> avec du pus, dans un abcès, avec des neutrophiles, morts, et des bactéries, et <b>hémorragique,</b> avec du sang, dans une pneumonie, virale, grave, avec un exsudat, qui est riche, en protéines, et en cellules, et qui se distingue, du transsudat, qui est pauvre, en protéines, et qui est dû, à une pression, hydrostatique, ou oncotique, déjà vue, en biophysique.</p>
+
+<h2>4. INFLAMMATION CHRONIQUE ET GRANULOME</h2>
+<p>L'inflammation chronique dure, des semaines, à des mois, avec des macrophages, des lymphocytes, et des plasmocytes, avec une destruction, et une réparation, en même, temps, avec une fibrose, qui remplace, le tissu, normal, avec une perte, de fonction.</p>
+<p>Le <b>granulome</b> est une inflammation, chronique, spécifique, avec des macrophages, qui se transforment, en cellules, épithélioïdes, et en cellules, géantes, de Langhans, avec des noyaux, en fer, à cheval, et des lymphocytes, autour, avec une nécrose, caséeuse, au centre, dans la tuberculose, et sans nécrose, dans la sarcoïdose, avec un diagnostic, par biopsie, et un traitement, qui cible, la cause, antituberculeux, pour la tuberculose, et corticoïdes, pour la sarcoïdose.</p>
+
+<h2>5. RÉPARATION ET CICATRISATION</h2>
+<p>La réparation se fait par 2 mécanismes, <b>régénération,</b> avec des cellules, identiques, qui remplacent, les cellules, mortes, dans le foie, et la peau, avec une restitution, ad integrum, et <b>cicatrisation,</b> avec du tissu, conjonctif, qui remplace, les cellules, mortes, dans le coeur, et le cerveau, qui ne se régénèrent, pas, avec une cicatrice, fibreuse, qui ne fonctionne, pas, comme le tissu, normal.</p>
+<p>La <b>cicatrisation</b> est en 3 phases. <b>Inflammation,</b> en 1 à 3 jours, avec des neutrophiles, et des macrophages, qui nettoient, <b>prolifération,</b> en 3 à 21 jours, avec des fibroblastes, qui fabriquent, du collagène, et des vaisseaux, qui bourgeonnent, avec un tissu, de granulation, rouge, et <b>maturation,</b> en 3 semaines, à 1 an, avec un remodelage, du collagène, qui devient, plus résistant, mais qui n'atteint, jamais, 100 pour cent, de la résistance, initiale, avec 80 pour cent, au maximum.</p>
+<p>Les <b>complications</b> sont, une cicatrisation, insuffisante, avec une désunion, de la plaie, et une éventration, une cicatrisation, excessive, avec une chéloïde, qui dépasse, la plaie, et qui est plus, fréquente, chez les peaux, noires, et une cicatrice, hypertrophique, qui reste, dans la plaie, et une infection, de la plaie, qui retarde, la cicatrisation, avec une prévention, par l'hygiène, et les antibiotiques, si besoin.</p>
+
+<h2>6. EXAMENS</h2>
+<p><b>Biopsie :</b> Prélèvement, d'un fragment, de tissu, pour un diagnostic, histologique, avec une fixation, au formol, et une coloration, à l'hématoxyline, et à l'éosine, HES, qui colore, les noyaux, en bleu, et le cytoplasme, en rose.</p>
+<p><b>Cytologie :</b> Étude, des cellules, isolées, frottis, ponction, avec un diagnostic, plus, rapide, mais moins, précis, que la biopsie.</p>
+<p><b>Immunohistochimie :</b> Pour typer, les tumeurs, avec des anticorps, qui marquent, les protéines, cytokératines, pour les carcinomes, déjà vues.</p>
+<p><b>CRP et VS :</b> Pour l'inflammation, déjà vues.</p>
+
+<h2>7. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un homme de 60 ans a depuis 2 heures une douleur, thoracique, constrictive, qui irradie, dans le bras, gauche, avec des sueurs, et une dyspnée. L'ECG montre un sus-décalage, du ST, et la troponine, est élevée. L'échographie, montre une akinésie, de la paroi, antérieure. Il est hospitalisé, en cardiologie, pour un infarctus, du myocarde.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le mécanisme de la nécrose ?</p>
+<p>Q2 : Explique les signes et le bilan.</p>
+<p>Q3 : Quelle est l'évolution histologique, et la prise en charge ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Infarctus, du myocarde, avec une nécrose, de coagulation, par ischémie, due, à une occlusion, d'une artère, coronaire, par un thrombus, sur une plaque, d'athérosclérose, déjà vue, en histologie.</b> L'ischémie, donne une privation, d'oxygène, et de glucose, avec une déplétion, en ATP, une défaillance, des pompes, un gonflement, cellulaire, et une rupture, de la membrane, avec une nécrose, en 20 à 30 minutes, si l'ischémie, est totale, avec une zone, de nécrose, qui est irréversible, et une zone, de pénombre, qui peut, être sauvée, si on revascularise, vite, avec une angioplastie, dans les 90 minutes, pour sauver, le myocarde.</p>
+<p><b>R2 : La douleur, constrictive, qui irradie, dans le bras, gauche, est typique, de l'ischémie, myocardique, avec des sueurs, et une dyspnée, par l'insuffisance, cardiaque, avec un sus-décalage, du ST, qui signe, une occlusion, totale, avec une troponine, élevée, qui signe, une nécrose, des cardiomyocytes, qui libèrent, la troponine, dans le sang, avec un pic, à 12 heures, et une persistance, de 7 à 10 jours, et une akinésie, à l'échographie, qui signe, une paroi, qui ne se contracte, plus, car elle est, nécrosée.</b> La nécrose, de coagulation, donne une inflammation, avec des neutrophiles, qui arrivent, en 24 heures, et qui nettoient, les débris, avec une fièvre, et une CRP, qui augmentent, et des macrophages, qui arrivent, en 3 à 7 jours, et qui phagocytent, les débris, avec une réparation, par cicatrisation, qui commence, à 1 semaine, et qui donne, une cicatrice, fibreuse, en 6 semaines, qui ne se contracte, pas, avec une insuffisance, cardiaque, si la cicatrice, est grande, et un risque, de rupture, de la paroi, en 3 à 7 jours, quand la paroi, est fragile, avant, la cicatrisation, avec une mort, subite, par tamponnade.</p>
+<p><b>R3 : Urgence, revascularisation, par angioplastie, avec un stent, dans les 90 minutes, pour sauver, le myocarde, avec des antiagrégants, aspirine, et clopidogrel, et de l'héparine, pour éviter, la thrombose, et un traitement, par bêtabloquants, IEC, et statines, pour prévenir, la récidive, et le remodelage, avec une surveillance, en soins, intensifs, cardiologiques, avec un ECG, continu, et un bilan, troponine, et échographie, pour suivre, la fonction, cardiaque.</b> Suivi, à long, terme, avec une réadaptation, cardiaque, une activité, physique, un régime, un arrêt, du tabac, et un contrôle, de la tension, du diabète, et du cholestérol, avec une éducation, pour reconnaître, les signes, d'infarctus, douleur, thoracique, qui dure, plus, de 15 minutes, et pour appeler, le SAMU, en urgence, car le temps, c'est du muscle, chaque, minute, compte, pour sauver, le myocarde, avec un pronostic, qui dépend, de la rapidité, de la revascularisation, et de la taille, de l'infarctus, avec une mortalité, de 10 pour cent, à 1 an, si le traitement, est optimal.</p>
+
+<h2>8. POINTS CLÉS À RETENIR</h2>
+<p>✅ Lésion réversible, gonflement, stéatose, irréversible, nécrose, apoptose. Adaptations, atrophie, hypertrophie, hyperplasie, métaplasie, dysplasie, Barrett, cancer.</p>
+<p>✅ Nécrose, accidentelle, gonflement, rupture, inflammation, coagulation, infarctus, liquéfaction, cerveau, caséeuse, tuberculose, graisseuse, pancréatite, gangréneuse, membres. Apoptose, programmée, rétrécissement, sans inflammation, caspases, p53, BCL-2.</p>
+<p>✅ Inflammation aiguë, vasculaire, cellulaire, neutrophiles, résolution, macrophages, formes, séreuse, fibrineuse, purulente, abcès, hémorragique, exsudat, riche, transsudat, pauvre.</p>
+<p>✅ Inflammation chronique, macrophages, lymphocytes, plasmocytes, fibrose, granulome, épithélioïdes, Langhans, fer à cheval, caséeuse, tuberculose, sans nécrose, sarcoïdose.</p>
+<p>✅ Réparation, régénération, foie, peau, cicatrisation, coeur, cerveau, 3 phases, inflammation, prolifération, maturation, 80 pour cent, de résistance, chéloïde, dépasse, hypertrophique, reste.</p>
+<p>✅ Infarctus, nécrose, de coagulation, ischémie, 20 à 30 minutes, troponine, ST, revascularisation, 90 minutes, cicatrice, 6 semaines, rupture, 3 à 7 jours.</p>
+
+<h2>9. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La nécrose caséeuse est typique de : A) L'infarctus B) La tuberculose C) La pancréatite. Réponse : B</p>
+<p><b>Q2 :</b> L'apoptose est : A) Avec inflammation B) Sans inflammation, programmée C) Accidentelle. Réponse : B</p>
+<p><b>Q3 :</b> Le granulome avec des cellules de Langhans est : A) Tuberculose B) Infarctus C) Abcès. Réponse : A</p>
+<p><b>Q4 :</b> La métaplasie de Barrett est : A) Un cancer B) Un changement d'épithélium, avec risque de cancer C) Une atrophie. Réponse : B</p>
+<p><b>Q5 :</b> La cicatrice atteint au maximum : A) 100 pour cent B) 80 pour cent C) 50 pour cent. Réponse : B</p>
+</div>
 </div>
 
 
