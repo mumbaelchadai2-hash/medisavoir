@@ -3652,6 +3652,109 @@ return (
 <p><b>Q4 :</b> L'ammoniac est surtout toxique pour : A) L'os B) Le cerveau C) La peau. Réponse : B</p>
 <p><b>Q5 :</b> Les transaminases ont besoin de vitamine : A) C B) B6 C) D. Réponse : B</p>
 </div>
+{/* ============ BIOCHIMIE MODULE 7 : ADN ARN ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧬 BIOCHIMIE - MODULE 7 : ADN, ARN, REPLICATION ET TRADUCTION</h1>
+<p style={{ textAlign: "center" }}>Module : Biochimie | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire la structure de l'ADN et de l'ARN, et leurs différences</p>
+<p>2. Expliquer la réplication de l'ADN, enzymes et relecture</p>
+<p>3. Expliquer la transcription et l'épissage</p>
+<p>4. Expliquer le code génétique et la traduction</p>
+<p>5. Différencier les types de mutations et leurs conséquences</p>
+<p>6. Répondre à un cas clinique de syndrome de Down et de mucoviscidose</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Toute l'information pour fabriquer un être humain, environ 2 mètres d'ADN par cellule, 20 000 gènes, tient dans un noyau de quelques micromètres. Ce module explique comment cette information est stockée, copiée à chaque division, lue pour fabriquer des protéines, et ce qui se passe quand elle est abîmée.</p>
+<p>Le dogme central : ADN copié en ADN par la réplication, ADN transcrit en ARN par la transcription, ARN traduit en protéines par la traduction. La protéine, à son tour, fait le travail de la cellule. Une erreur à une étape peut changer la protéine, et donc la maladie.</p>
+
+<h2>1. STRUCTURE DES ACIDES NUCLÉIQUES</h2>
+<p>Un nucléotide a 3 parties : une base azotée, un sucre, pentose, et un ou plusieurs phosphates. Pour l'ADN, le sucre est le désoxyribose, pour l'ARN, le ribose, avec un oxygène de plus en 2 prime, ce qui rend l'ARN moins stable, plus facile à couper.</p>
+<p>Les bases : purines à 2 anneaux, adénine A et guanine G, pyrimidines à 1 anneau, cytosine C et thymine T dans l'ADN, uracile U dans l'ARN à la place de la thymine. La règle d'appariement de Chargaff : A avec T, 2 liaisons hydrogène, G avec C, 3 liaisons hydrogène, plus fortes. Dans l'ARN, A avec U.</p>
+<p>L'ADN est une double hélice antiparallèle : un brin va dans le sens 5 prime vers 3 prime, l'autre dans le sens inverse, les bases se font face à l'intérieur, les squelettes sucre-phosphate à l'extérieur. Les 2 brins sont complémentaires, si on connaît l'un, on connaît l'autre. C'est la clé de la réplication et de la transcription.</p>
+<p>Dans le noyau, l'ADN est enroulé autour de protéines, les histones, pour former des nucléosomes, comme un fil sur des perles, puis des fibres, puis des chromosomes. Cette compaction permet de ranger 2 mètres d'ADN dans 6 micromètres, et elle régule l'accès aux gènes : un gène très enroulé, hétérochromatine, est silencieux, un gène relâché, euchromatine, est lisible. Les modifications des histones, acétylation, méthylation, sans changer la séquence, régulent l'expression, c'est l'épigénétique, qui explique en partie comment l'environnement, l'alimentation, le stress, modulent les gènes.</p>
+<p>Le génome humain a 46 chromosomes, 23 paires, 22 paires d'autosomes et une paire de chromosomes sexuels, XX femme, XY homme. Un gène est une portion d'ADN qui code pour un ARN ou une protéine, avec des régions régulatrices, promoteur, qui commandent son expression. Seuls environ 1 à 2 pour cent du génome codent directement pour des protéines, le reste régule, protège, ou est sans fonction connue.</p>
+
+<h2>2. LA RÉPLICATION DE L'ADN</h2>
+<p>Avant chaque division cellulaire, la cellule doit copier son ADN, pour que chaque cellule fille reçoive un génome complet. C'est la réplication, semi-conservative : chaque double hélice fille a un brin ancien, conservé, et un brin nouveau, complémentaire, ce qui garantit la fidélité.</p>
+<p>Les étapes : une hélicase ouvre la double hélice, casse les liaisons hydrogène, et crée une fourche de réplication. Des protéines stabilisent les brins simples. Une topoisomérase relâche les torsions en amont. Une primase fabrique une courte amorce d'ARN, car l'ADN polymérase ne peut pas démarrer de zéro, elle ne peut qu'allonger une amorce existante.</p>
+<p>L'<b>ADN polymérase</b> lit le brin matrice dans le sens 3 prime vers 5 prime, et fabrique le brin nouveau dans le sens 5 prime vers 3 prime, en ajoutant les nucléotides complémentaires, A avec T, G avec C, avec de l'énergie venue des triphosphates. Elle a une fonction de relecture, elle vérifie le dernier nucléotide ajouté et le corrige s'il est faux, ce qui rend la copie très fidèle, environ une erreur pour 100 millions de nucléotides, avant les systèmes de réparation.</p>
+<p>Comme les 2 brins sont antiparallèles, un brin est copié en continu, le brin continu, l'autre en morceaux discontinus, les fragments d'Okazaki, qui sont ensuite reliés par une ligase, le brin discontinu. Les amorces d'ARN sont enlevées et remplacées par de l'ADN.</p>
+<p>Aux extrémités des chromosomes, les télomères, séquences répétées TTAGGG, protègent l'ADN. À chaque division, la copie s'arrête avant la fin, les télomères raccourcissent, limite de Hayflick, la cellule vieillit et finit par s'arrêter, sénescence. La télomérase, une enzyme avec son propre ARN matrice, rallonge les télomères dans les cellules souches, les cellules germinales et, malheureusement, dans la plupart des cellules cancéreuses, qui deviennent immortelles.</p>
+
+<h2>3. RÉPARATION DE L'ADN ET MUTATIONS</h2>
+<p>L'ADN est abîmé en permanence, environ 10 000 lésions par cellule et par jour, rayons ultraviolets, radicaux libres, erreurs de copie, substances chimiques. Des systèmes de réparation repèrent et corrigent les erreurs, par excision, réappariement, recombinaison.</p>
+<p>La <b>mutation</b> est un changement permanent de la séquence, qui n'a pas été réparé. Elle peut être silencieuse, sans changement d'acide aminé, car le code est redondant, ou faux sens, changement d'un acide aminé, comme dans la drépanocytose, ou non sens, création d'un codon stop, protéine tronquée, ou délétion ou insertion qui décale le cadre de lecture, frameshift, avec une protéine complètement différente après le point de mutation.</p>
+<p>Les mutations dans les cellules somatiques, non germinales, ne se transmettent pas aux enfants, elles peuvent donner un cancer. Les mutations dans les cellules germinales se transmettent à la descendance, maladies héréditaires. La plupart des mutations sont neutres ou délétères, très rarement avantageuses pour l'évolution.</p>
+<p>Le xeroderma pigmentosum est un déficit de réparation de l'ADN après les ultraviolets, peau très sensible au soleil, cancers cutanés dès l'enfance. Le syndrome de Lynch est un déficit de réparation des erreurs de copie, cancers colorectaux et autres, familiaux, dépistage génétique et surveillance.</p>
+
+<h2>4. LA TRANSCRIPTION</h2>
+<p>La transcription fabrique un ARN messager, ARNm, copie complémentaire d'un gène, dans le noyau, dans le sens 5 prime vers 3 prime, par l'<b>ARN polymérase</b>, qui lit le brin matrice de l'ADN. Elle ne copie pas tout le génome à chaque fois, mais les gènes nécessaires dans cette cellule, à ce moment, selon des signaux, hormones, facteurs de transcription qui se lient au promoteur du gène.</p>
+<p>L'ARNm primaire, pré-ARNm, contient des régions codantes, les exons, et des régions non codantes, les introns, qui sont coupés par un complexe, le spliceosome, c'est l'<b>épissage</b>, puis les exons sont recollés. Un même gène peut être épissé de différentes façons, épissage alternatif, et donner plusieurs protéines différentes, ce qui multiplie la diversité.</p>
+<p>Avant de quitter le noyau, l'ARNm reçoit une coiffe en 5 prime, qui le protège et aide à démarrer la traduction, et une queue de poly-A en 3 prime, qui le stabilise et règle sa durée de vie. C'est un ARNm mature qui part dans le cytosol.</p>
+<p>Les autres ARN : l'ARN ribosomique, ARNr, structure du ribosome, l'ARN de transfert, ARNt, qui transporte les acides aminés, les petits ARN régulateurs, microARN, qui bloquent ou détruisent certains ARNm, et les ARN longs non codants, qui régulent les gènes.</p>
+
+<h2>5. LE CODE GÉNÉTIQUE ET LA TRADUCTION</h2>
+<p>Le code génétique se lit par triplets de bases, les codons, 64 codons possibles. 61 codent pour les 20 acides aminés, 3 sont des codons stop, UAA, UAG, UGA, qui arrêtent la traduction, et AUG est le codon start, qui code pour la méthionine de départ et lance la traduction. Le code est presque universel, le même dans presque tous les organismes, redondant, dégénéré, plusieurs codons pour un même acide aminé, et sans chevauchement.</p>
+<p>L'ARNt est un adaptateur, en forme de trèfle : à une extrémité, il porte son acide aminé, grâce à une enzyme spécifique, l'aminoacyl-ARNt synthétase, qui vérifie deux fois, à l'autre extrémité, son anticodon, complémentaire du codon de l'ARNm.</p>
+<p>La traduction se fait sur le <b>ribosome</b>, usine composée d'ARNr et de protéines, avec 2 sous-unités, petite et grande, qui se rejoignent sur l'ARNm. La petite sous-unité repère le codon start, la grande apporte les ARNt chargés. Chaque ARNt entre, son acide aminé est lié au précédent par une liaison peptidique, l'ARNt vide sort, le ribosome avance d'un codon, il avance le long de l'ARNm dans le sens 5 prime vers 3 prime. Plusieurs ribosomes peuvent traduire le même ARNm en même temps, polysome.</p>
+<p>Au codon stop, un facteur de terminaison libère la protéine, qui se replie, avec l'aide de chaperonnes, et peut être modifiée après traduction, glycosylation, phosphorylation, coupure, pour devenir fonctionnelle. Les protéines destinées à être sécrétées, exportées ou mises dans une membrane, commencent à être traduites sur le réticulum endoplasmique rugueux, grâce à un peptide signal, et transitent par l'appareil de Golgi.</p>
+<p>Les antibiotiques qui bloquent la traduction bactérienne sans toucher la traduction humaine, ou peu, sont parmi les plus utilisés : les aminosides et tétracyclines se lient à la petite sous-unité ribosomique bactérienne, les macrolides à la grande, d'où leur sélectivité, car nos ribosomes sont différents, 80S contre 70S bactériens.</p>
+
+<h2>6. RÉGULATION DE L'EXPRESSION DES GÈNES</h2>
+<p>Toutes nos cellules ont le même ADN, mais une cellule de muscle ne fabrique pas les mêmes protéines qu'un neurone ou une cellule du foie. La différence vient de la régulation de l'expression, quels gènes sont allumés, quand, et à quelle intensité.</p>
+<p>La régulation se fait à tous les niveaux : accessibilité de l'ADN, compaction, méthylation, transcription, par les facteurs de transcription et les hormones qui agissent sur des récepteurs nucléaires, épissage, stabilité de l'ARNm, traduction, et dégradation de la protéine.</p>
+<p>Les hormones stéroïdes, cortisol, oestrogènes, testostérone, vitamine D, traversent la membrane, se lient à un récepteur dans le cytoplasme ou le noyau, et ce complexe se lie à l'ADN et active ou réprime des gènes, effet lent, en heures, mais durable.</p>
+<p>Les gènes de ménage, housekeeping, sont exprimés partout, tout le temps, pour les fonctions de base. Les gènes spécifiques sont exprimés selon le tissu et le moment.</p>
+
+<h2>7. LES TECHNIQUES DE BIOLOGIE MOLÉCULAIRE</h2>
+<p>La <b>PCR</b>, réaction en chaîne par polymérase, amplifie un fragment d'ADN précis, à partir de quelques molécules, en cycles de chauffage et refroidissement, avec une ADN polymérase résistante à la chaleur, Taq polymérase. C'est la base du diagnostic du Covid, des tests génétiques, de la médecine légale.</p>
+<p>Le <b>séquençage</b> lit la séquence complète de l'ADN, génome, exome, partie codante, ou panel de gènes, pour chercher une mutation. La <b>RT-PCR</b> transforme l'ARN en ADN pour le mesurer. Les <b>enzymes de restriction</b> coupent l'ADN à des sites précis, pour le cloner, le manipuler, faire des empreintes génétiques. Le <b>CRISPR-Cas9</b>, ciseaux moléculaires guidés par un ARN guide, coupe un gène précis pour le corriger ou l'inactiver, espoir pour la drépanocytose, la bêta-thalassémie, et de nombreuses maladies génétiques, déjà en essais cliniques.</p>
+<p>Les <b>tests génétiques</b> doivent être encadrés : consentement, information, conseil génétique avant et après, car le résultat a des conséquences pour le patient et sa famille, et peut révéler des risques pour des maladies non demandées, données sensibles, à protéger.</p>
+
+<h2>8. MALADIES GÉNÉTIQUES - EXEMPLES</h2>
+<p><b>Mucoviscidose :</b> Maladie autosomique récessive, la plus fréquente en Europe, déficit de la protéine CFTR, canal chlorure dans les membranes. La mutation la plus fréquente, F508del, délétion d'une phénylalanine en position 508, fait que la protéine est mal repliée et dégradée avant d'arriver à la membrane. Le mucus devient épais et collant, infections pulmonaires chroniques, insuffisance respiratoire, malabsorption, selles grasses, sueur salée. Dépistage néonatal, traitement symptomatique, et maintenant modulateurs de CFTR qui aident la protéine à se replier et à s'ouvrir, qui transforment le pronostic.</p>
+<p><b>Trisomie 21, syndrome de Down :</b> 3 copies du chromosome 21, par non-disjonction lors de la méiose, risque augmenté avec l'âge maternel. Retard de développement variable, dysmorphie, cardiopathies congénitales, hypothyroïdie, risque de leucémie, espérance de vie très augmentée avec les soins. Dépistage prénatal par échographie et marqueurs sanguins, puis diagnostic par amniocentèse ou test ADN foetal dans le sang maternel.</p>
+<p><b>Drépanocytose et thalassémies :</b> Mutations des gènes des globines, déjà vues.</p>
+<p><b>Hémophilie :</b> Liée à l'X, déficit en facteur VIII ou IX de coagulation, saignements, femmes transmettrices, hommes atteints.</p>
+<p><b>Dystrophie musculaire de Duchenne :</b> Liée à l'X, déficit en dystrophine, protéine qui ancre la fibre musculaire, faiblesse progressive, mort par atteinte cardiaque et respiratoire, thérapies géniques en développement.</p>
+<p><b>Cancers :</b> Maladies génétiques somatiques, accumulation de mutations dans des oncogènes, qui poussent à diviser, et des gènes suppresseurs de tumeur, qui freinent, comme p53, le gardien du génome, qui déclenche la réparation ou la mort cellulaire si l'ADN est trop abîmé. Quand p53 est muté, les cellules abîmées survivent et se divisent.</p>
+
+<h2>9. EXAMENS</h2>
+<p><b>Caryotype :</b> Nombre et forme des chromosomes, pour les trisomies et grandes anomalies.</p>
+<p><b>PCR et séquençage :</b> Pour les mutations ponctuelles, panels et exome.</p>
+<p><b>Test de la sueur :</b> Pour la mucoviscidose, sueur très salée.</p>
+<p><b>Dépistage néonatal :</b> Papier buvard, déjà vu.</p>
+<p><b>Diagnostic prénatal :</b> Échographie, ADN foetal dans le sang maternel, amniocentèse, biopsie du trophoblaste, avec conseil génétique.</p>
+
+<h2>10. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un couple vient en consultation de génétique. Leur fils de 3 ans a une toux chronique, des infections pulmonaires répétées, des selles grasses et volumineuses, et ne grandit pas bien, malgré un bon appétit. Le test de la sueur est très salé. Le séquençage montre 2 mutations du gène CFTR, l'une est F508del. Les parents veulent savoir si leur prochain enfant sera atteint, et ce qu'on peut faire.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic, et le mode de transmission ?</p>
+<p>Q2 : Explique la mutation F508del et les symptômes.</p>
+<p>Q3 : Quel est le conseil génétique et le traitement ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Mucoviscidose, maladie autosomique récessive.</b> Il faut 2 copies mutées du gène CFTR pour être malade, une de chaque parent. Les parents sont porteurs sains, hétérozygotes, un gène normal suffit à fonctionner. À chaque grossesse, risque de 25 pour cent d'enfant malade, 50 pour cent de porteur sain, 25 pour cent de non porteur non malade. Ce risque est le même à chaque grossesse, indépendant des précédentes.</p>
+<p><b>R2 : F508del est une délétion de 3 nucléotides, qui enlève la phénylalanine en position 508 de la protéine CFTR.</b> La protéine est mal repliée, reconnue comme anormale dans le réticulum endoplasmique, et dégradée avant d'arriver à la membrane, il n'y a donc presque pas de canal chlorure fonctionnel. Sans sécrétion de chlorure et d'eau qui suit, le mucus des voies respiratoires, des voies digestives, des canaux pancréatiques et des voies biliaires devient très épais et collant, il bouche les bronches, infections et inflammation chronique, il bouche les canaux pancréatiques, les enzymes digestives n'arrivent pas dans l'intestin, malabsorption des graisses, selles grasses, carence en vitamines liposolubles, retard de croissance, et le sel n'est pas réabsorbé dans la sueur, sueur salée, test diagnostique.</p>
+<p><b>R3 : Prise en charge multidisciplinaire en centre spécialisé : kinésithérapie respiratoire quotidienne, aérosols, antibiotiques pour les infections, enzymes pancréatiques à chaque repas, régime hypercalorique, vitamines, vaccination.</b> Et maintenant, selon la mutation, modulateurs de CFTR, médicaments qui aident la protéine F508del à se replier et à arriver à la membrane et à s'ouvrir, correcteur plus potentialisateur, qui améliorent la fonction respiratoire, la nutrition et la qualité de vie. Conseil génétique : tester les apparentés, proposer un diagnostic prénatal ou préimplantatoire pour les grossesses futures, expliquer que le porteur sain n'est pas malade, et que le risque est de 25 pour cent à chaque grossesse, avec accompagnement psychologique. Le pronostic s'est beaucoup amélioré, avec une espérance de vie qui dépasse maintenant 40 à 50 ans dans les pays avec accès aux traitements.</p>
+
+<h2>11. POINTS CLÉS À RETENIR</h2>
+<p>✅ ADN double hélice antiparallèle, A avec T, G avec C, ARN ribose, U à la place de T, simple brin. Histones et compaction régulent l'accès aux gènes.</p>
+<p>✅ Réplication semi-conservative, ADN polymérase 5 vers 3, amorce d'ARN, brin continu et brin discontinu, relecture, télomères raccourcissent, télomérase dans cellules souches et cancers.</p>
+<p>✅ Transcription ADN en ARNm dans le noyau, épissage introns enlevés, coiffe et queue poly-A. Traduction ARNm en protéines sur le ribosome, codons par 3, AUG start, 3 stop.</p>
+<p>✅ Mutations : silencieuse, faux sens, non sens, décalage du cadre. Somatiques non transmises, germinales transmises. Réparation déficiente égale cancers et maladies génétiques.</p>
+<p>✅ Mucoviscidose CFTR F508del, protéine mal repliée dégradée, mucus épais, autosomique récessive, 25 pour cent. Trisomie 21, 3 copies du chromosome 21.</p>
+<p>✅ PCR amplifie l'ADN, séquençage lit la séquence, CRISPR coupe un gène précis pour le corriger.</p>
+
+<h2>12. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le brin nouveau d'ADN est fabriqué dans le sens : A) 3 vers 5 B) 5 vers 3 C) Les deux selon le brin. Réponse : B</p>
+<p><b>Q2 :</b> Le codon start est : A) UAA B) AUG C) UGA. Réponse : B</p>
+<p><b>Q3 :</b> L'ARN a comme base, à la place de la thymine : A) Adénine B) Uracile C) Cytosine. Réponse : B</p>
+<p><b>Q4 :</b> F508del dans la mucoviscidose est : A) Une délétion d'un acide aminé B) Un codon stop C) Une trisomie. Réponse : A</p>
+<p><b>Q5 :</b> La réplication est : A) Conservative B) Semi-conservative C) Dispersive. Réponse : B</p>
+</div>  
 </div>
 
 
