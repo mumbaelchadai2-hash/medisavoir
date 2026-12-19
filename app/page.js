@@ -5785,6 +5785,90 @@ return (
 <p><b>Q4 :</b> L'apoptose est : A) Une mort sale, avec inflammation B) Une mort propre, programmée, sans inflammation C) Une division. Réponse : B</p>
 <p><b>Q5 :</b> La trisomie 21 est le plus souvent due à : A) Une non-disjonction en méiose I maternelle B) Une mutation C) Un virus. Réponse : A</p>
 </div>
+ {/* ============ BIOLOGIE CELLULAIRE MODULE 3 : ADN ARN PROTÉINES ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🧬 BIOLOGIE CELLULAIRE - MODULE 3 : ADN, ARN ET SYNTHÈSE DES PROTÉINES</h1>
+<p style={{ textAlign: "center" }}>Module : Biologie Cellulaire | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire la structure de l'ADN et de l'ARN</p>
+<p>2. Expliquer la réplication de l'ADN</p>
+<p>3. Expliquer la transcription et la traduction</p>
+<p>4. Décrire les mutations et leurs conséquences</p>
+<p>5. Expliquer la régulation de l'expression des gènes</p>
+<p>6. Répondre à un cas clinique de drépanocytose et de mucoviscidose</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Ton ADN, c'est 2 mètres d'ADN dans chaque cellule, avec 3 milliards de lettres, A, T, C, G, qui codent pour 20 000 gènes, qui fabriquent des protéines. Une seule lettre qui change, et tu as une drépanocytose, une mucoviscidose, ou un cancer.</p>
+<p>Ce module, c'est le dogme central, ADN vers ARN vers protéine, qui tombe à chaque examen.</p>
+
+<h2>1. STRUCTURE DE L'ADN</h2>
+<p>L'ADN est une double hélice, avec 2 brins antiparallèles, 5 prime vers 3 prime, et 3 prime vers 5 prime, avec des bases complémentaires, A avec T, avec 2 liaisons hydrogène, C avec G, avec 3 liaisons, d'où la règle de Chargaff, A égale T, C égale G. Le squelette est en sucre, désoxyribose, et phosphate, avec des bases, purines, A et G, avec 2 cycles, et pyrimidines, T et C, avec 1 cycle.</p>
+<p>L'ADN est enroulé autour d'histones, pour former des nucléosomes, qui forment la chromatine, qui se condense en chromosomes, pendant la mitose. Un chromosome a un centromère, qui relie les 2 chromatides, et des télomères, aux extrémités, qui protègent, déjà vu. Un gène est une portion d'ADN, avec un promoteur, qui démarre, des exons, qui codent, et des introns, qui ne codent pas, et qui sont coupés, épissage, et un terminateur, qui arrête.</p>
+<p>L'ARN est simple brin, avec du ribose, et de l'uracile, U, à la place de la thymine, T, avec 3 types, <b>ARN messager, ARNm</b>, qui porte l'information, <b>ARN de transfert, ARNt</b>, qui apporte les acides aminés, avec un anticodon, et <b>ARN ribosomal, ARNr</b>, qui forme le ribosome, avec des protéines.</p>
+
+<h2>2. RÉPLICATION DE L'ADN</h2>
+<p>La réplication a lieu en phase S, avec une copie semi-conservative, chaque brin sert de modèle pour un nouveau brin, avec une fidélité, 1 erreur sur 1 milliard, grâce à la correction, proofreading, et à la réparation, qui corrige les erreurs.</p>
+<p>Les étapes : <b>ouverture</b>, par l'hélicase, qui sépare les 2 brins, avec une fourche de réplication, <b>amorce</b>, par la primase, qui fabrique une amorce d'ARN, <b>élongation</b>, par l'ADN polymérase, qui ajoute les nucléotides, dans le sens 5 prime vers 3 prime, en continu, sur le brin précoce, et en morceaux, fragments d'Okazaki, sur le brin tardif, car il est antiparallèle, <b>ligature</b>, par la ligase, qui colle les fragments, et <b>correction</b>, par la réparation, qui enlève les erreurs.</p>
+<p>La réplication commence en plusieurs origines, chez l'homme, pour aller plus vite, et elle se termine par les télomères, qui raccourcissent, car la polymérase ne peut pas copier l'extrémité, d'où la limite de Hayflick, déjà vue, et la télomérase, qui rallonge, dans les cellules souches et les cancers.</p>
+
+<h2>3. TRANSCRIPTION - ADN VERS ARN</h2>
+<p>La transcription a lieu dans le noyau, avec l'ARN polymérase, qui copie un gène, en ARNm, avec un brin codant, qui a la même séquence que l'ARNm, sauf T à la place de U, et un brin matrice, qui sert de modèle.</p>
+<p>Les étapes : <b>initiation</b>, l'ARN polymérase se fixe sur le promoteur, avec des facteurs de transcription, <b>élongation</b>, elle lit le brin matrice, 3 prime vers 5 prime, et elle fabrique l'ARNm, 5 prime vers 3 prime, avec U à la place de T, <b>terminaison</b>, elle s'arrête au terminateur, et elle libère l'ARNm, qui est un pré-ARNm, avec des introns.</p>
+<p>L'ARNm est <b>maturé</b>, avec une coiffe, en 5 prime, qui le protège et permet la traduction, une queue poly-A, en 3 prime, qui le stabilise, et un <b>épissage</b>, qui enlève les introns, et qui colle les exons, avec un spliceosome, qui reconnaît les jonctions. L'épissage alternatif permet, avec un seul gène, de fabriquer plusieurs protéines, en gardant ou en enlevant des exons, c'est la diversité, 20 000 gènes pour 100 000 protéines.</p>
+<p>Les antibiotiques, rifampicine, pour la tuberculose, bloquent l'ARN polymérase des bactéries, mais pas celle de l'homme, car elle est différente.</p>
+
+<h2>4. TRADUCTION - ARN VERS PROTÉINE</h2>
+<p>La traduction a lieu dans le cytoplasme, sur les ribosomes, avec le code génétique, qui lit l'ARNm, par triplets, codons, de 3 lettres, avec 64 codons, pour 20 acides aminés, avec un codon start, AUG, qui code pour la méthionine, et 3 codons stop, UAA, UAG, UGA, qui arrêtent. Le code est redondant, plusieurs codons pour un acide aminé, et universel, le même chez tous les êtres vivants.</p>
+<p>Les étapes : <b>initiation</b>, le ribosome se fixe sur l'ARNm, avec l'ARNt initiateur, qui apporte la méthionine, <b>élongation</b>, l'ARNt apporte l'acide aminé, qui correspond au codon, par son anticodon, le ribosome forme une liaison peptidique, et il avance, d'un codon, <b>terminaison</b>, le ribosome arrive sur un codon stop, il libère la protéine, et il se sépare.</p>
+<p>La protéine naissante se replie, avec des chaperons, qui l'aident, et elle est modifiée, glycosylation, phosphorylation, qui l'activent, et elle est envoyée, vers sa destination, noyau, membrane, lysosome, ou sécrétion, grâce à une séquence signal, en début, qui est reconnue par le RER. Si elle se replie mal, elle est dégradée, par le protéasome, ou elle s'accumule, avec des maladies, Alzheimer, avec le bêta-amyloïde, Parkinson, avec l'alpha-synucléine, prion, avec une protéine mal repliée, qui contamine les autres.</p>
+
+<h2>5. MUTATIONS</h2>
+<p>Une mutation est un changement dans l'ADN, qui peut être spontané, par erreur de réplication, ou induit, par des mutagènes, UV, tabac, virus, radiations.</p>
+<p><b>Mutation ponctuelle :</b> 1 base qui change, substitution, avec 3 conséquences, silencieuse, le codon change mais l'acide aminé est le même, car le code est redondant, faux-sens, missense, l'acide aminé change, drépanocytose, avec un glutamate qui devient une valine, en position 6, de la bêta-globine, et non-sens, nonsense, un codon stop apparaît, la protéine est tronquée, plus courte, et souvent détruite.</p>
+<p><b>Insertion et délétion :</b> Ajout ou perte de bases, avec un décalage du cadre de lecture, frameshift, si le nombre n'est pas multiple de 3, qui change tous les acides aminés en aval, avec une protéine anormale, mucoviscidose, avec une délétion de 3 bases, F508del, qui enlève une phénylalanine, sans décalage, mais avec une protéine qui ne va pas à la membrane.</p>
+<p><b>Mutation chromosomique :</b> Délétion, duplication, inversion, translocation, avec un échange de fragments entre 2 chromosomes, translocation 9-22, Philadelphie, qui donne le chromosome de Philadelphie, avec un gène BCR-ABL, qui fabrique une tyrosine kinase, qui stimule la division, leucémie myéloïde chronique, LMC, traitée par imatinib, qui bloque BCR-ABL, déjà vu en pharmacologie.</p>
+<p>Les mutations peuvent être germinales, dans les gamètes, héréditaires, transmises aux enfants, ou somatiques, dans une cellule du corps, non héréditaires, qui donnent un cancer, si elles touchent un oncogène ou un gène suppresseur.</p>
+
+<h2>6. RÉGULATION DE L'EXPRESSION</h2>
+<p>Toutes les cellules ont le même ADN, mais elles n'expriment pas les mêmes gènes, c'est la régulation, avec 3 niveaux.</p>
+<p><b>Épigénétique :</b> Modifications qui ne changent pas la séquence, mais qui activent ou éteignent les gènes, méthylation de l'ADN, qui éteint, et acétylation des histones, qui active, en ouvrant la chromatine. L'empreinte parentale, imprinting, est une méthylation, selon le parent, qui éteint un gène, avec des maladies, Prader-Willi, avec une délétion paternelle, et Angelman, avec une délétion maternelle, sur le même chromosome 15, avec des symptômes différents, selon le parent.</p>
+<p><b>Facteurs de transcription :</b> Protéines, qui se lient au promoteur, et qui activent ou répriment, avec des hormones, des signaux, des facteurs de croissance. Les facteurs de transcription sont souvent mutés dans les cancers, avec une expression anormale.</p>
+<p><b>ARN non codants :</b> Micro-ARN, miARN, qui bloquent la traduction, et ARN longs non codants, qui régulent, avec des applications en diagnostic et en thérapie, déjà en recherche.</p>
+
+<h2>7. EXAMENS</h2>
+<p><b>PCR :</b> Amplification de l'ADN, pour détecter un virus, une mutation, avec une sensibilité élevée, utilisée pour le Covid, le VIH, la tuberculose.</p>
+<p><b>Séquençage :</b> Pour lire l'ADN, avec le séquençage de nouvelle génération, NGS, qui lit des millions de fragments, pour les maladies génétiques, les cancers, avec une médecine personnalisée.</p>
+<p><b>Électrophorèse de l'hémoglobine :</b> Pour la drépanocytose, la thalassémie, avec une hémoglobine S, qui migre différemment.</p>
+<p><b>FISH :</b> Hybridation in situ, avec des sondes fluorescentes, pour voir une translocation, une délétion, en microscopie.</p>
+
+<h2>8. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un garçon de 5 ans, d'origine africaine, a depuis 1 an des crises douloureuses, dans les os, les mains, les pieds, avec une pâleur, une fatigue, et une rate grosse. Il a déjà eu une pneumonie, et une ostéomyélite. L'hémogramme montre une anémie, avec des globules rouges en faucille, au frottis, et l'électrophorèse montre 85 pour cent d'hémoglobine S, et 0 pour cent d'hémoglobine A.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Quel est le diagnostic ?</p>
+<p>Q2 : Explique la mutation et ses conséquences.</p>
+<p>Q3 : Quel est le traitement, et la prévention ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Drépanocytose, maladie génétique autosomique récessive, la plus fréquente dans le monde, par mutation du gène de la bêta-globine, sur le chromosome 11, avec une hémoglobine S, qui remplace l'hémoglobine A.</b> Les parents sont porteurs sains, AS, avec un risque de 25 pour cent d'avoir un enfant SS, malade, 50 pour cent AS, porteur, et 25 pour cent AA, normal, à chaque grossesse, avec un dépistage néonatal, et un conseil génétique.</p>
+<p><b>R2 : Mutation ponctuelle, faux-sens, en position 6, de la bêta-globine, un glutamate, hydrophile, devient une valine, hydrophobe.</b> En cas de manque d'oxygène, déshydratation, froid, infection, l'hémoglobine S polymérise, elle forme des fibres, qui déforment le globule rouge, en faucille, qui devient rigide, qui bouche les capillaires, vaso-occlusion, avec des douleurs, des infarctus, dans les os, la rate, le poumon, le cerveau, et qui est détruit, hémolyse, avec une anémie, une jaunisse, une rate qui grossit, puis qui s'atrophie, par infarctus, avec une asplénie fonctionnelle, qui donne une sensibilité aux infections, pneumocoque, Haemophilus, avec un risque de septicémie, d'où la vaccination et la pénicilline prophylactique.</p>
+<p><b>R3 : Prise en charge à vie, en centre spécialisé, avec un traitement de fond, hydroxyurée, qui augmente l'hémoglobine foetale, HbF, qui empêche la polymérisation, avec une diminution des crises et des transfusions, et des transfusions, en cas d'anémie sévère, de syndrome thoracique aigu, ou d'AVC, avec un programme d'échanges transfusionnels, pour baisser l'hémoglobine S, et une greffe de moelle, qui guérit, si le donneur est compatible, frère ou soeur, avec des risques, et une thérapie génique, en développement, qui corrige la mutation.</b> Prévention des crises, hydratation, éviter le froid, les infections, avec une vaccination, grippe, pneumocoque, méningocoque, Haemophilus, et une pénicilline, de 2 mois à 5 ans, et une éducation, avec un carnet, un bracelet, et une prise en charge de la douleur, avec des antalgiques, des AINS, et des morphiniques, en cas de crise, avec une hospitalisation, si la crise est sévère. Suivi, avec un bilan annuel, échographie Doppler transcrânien, pour le risque d'AVC, ophtalmologie, pour la rétinopathie, et un soutien psychologique, car c'est une maladie chronique, avec des crises imprévisibles, qui perturbent la scolarité et la vie.</p>
+
+<h2>9. POINTS CLÉS À RETENIR</h2>
+<p>✅ ADN double hélice, A-T, C-G, antiparallèle, 5 prime vers 3 prime, ARN simple brin, U à la place de T, 3 types, ARNm, ARNt, ARNr.</p>
+<p>✅ Dogme central, ADN vers ARN vers protéine, réplication semi-conservative, en phase S, transcription dans le noyau, traduction sur les ribosomes, code génétique 64 codons, 20 acides aminés, AUG start, UAA, UAG, UGA stop.</p>
+<p>✅ Épissage, enlève les introns, colle les exons, épissage alternatif, 1 gène, plusieurs protéines. Maturation, coiffe et queue poly-A.</p>
+<p>✅ Mutations : silencieuse, faux-sens, non-sens, frameshift, translocation 9-22, BCR-ABL, LMC, imatinib. Germinale héréditaire, somatique cancer.</p>
+<p>✅ Régulation : épigénétique, méthylation éteint, acétylation active, empreinte parentale, Prader-Willi et Angelman, chromosome 15.</p>
+<p>✅ Drépanocytose : glutamate en valine, position 6, bêta-globine, hémoglobine S, faucille, vaso-occlusion, hémolyse, hydroxyurée, greffe, thérapie génique.</p>
+
+<h2>10. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La réplication est : A) Conservative B) Semi-conservative C) Dispersive. Réponse : B</p>
+<p><b>Q2 :</b> Le codon start est : A) UAA B) AUG C) UGA. Réponse : B</p>
+<p><b>Q3 :</b> L'épissage enlève : A) Les exons B) Les introns C) Le promoteur. Réponse : B</p>
+<p><b>Q4 :</b> La drépanocytose est due à : A) Une délétion B) Un faux-sens, glutamate en valine C) Une translocation. Réponse : B</p>
+<p><b>Q5 :</b> La translocation 9-22 donne : A) BCR-ABL, LMC B) CFTR C) Hémoglobine S. Réponse : A</p>
+</div> 
 </div>
 
 
