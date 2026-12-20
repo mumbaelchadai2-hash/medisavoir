@@ -7552,6 +7552,69 @@ return (
 <p><b>Q4 :</b> La rigidité cadavérique est complète à : A) 1 heure B) 6 à 12 heures C) 48 heures. Réponse : B</p>
 <p><b>Q5 :</b> L'autopsie médico-légale est ordonnée par : A) La famille B) Le procureur C) Le médecin traitant. Réponse : B</p>
 </div>
+{/* ============ ANGLAIS MÉDICAL MODULE 1 : CONSULTATION CORPS URGENCE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🇬🇧 ANGLAIS MÉDICAL - MODULE 1 : CONSULTATION, CORPS ET URGENCE</h1>
+<p style={{ textAlign: "center" }}>Module : Anglais Médical | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Mener une consultation en anglais</p>
+<p>2. Décrire le corps et les symptômes en anglais</p>
+<p>3. Poser les questions OPPQRST en anglais</p>
+<p>4. Expliquer un diagnostic et un traitement en anglais</p>
+<p>5. Gérer une urgence en anglais</p>
+<p>6. Répondre à un cas clinique en anglais</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>90 pour cent, des articles, médicaux, sont, en anglais. Un patient, étranger, aux urgences, ne, parle, pas, français. Si tu ne, parles, pas, anglais, médical, tu rates, ton diagnostic, et ton article, pour ton mémoire.</p>
+<p>Ce module te donne les phrases, qui servent, vraiment, en stage, pas, la grammaire, du lycée.</p>
+
+<h2>1. CONSULTATION EN ANGLAIS</h2>
+<p><b>Accueil :</b> Hello, I am Doctor, name, What brings you in today, Qu'est-ce, qui vous, amène, aujourd'hui, How can I help you, Comment, puis-je, vous, aider, <b>Interrogatoire :</b> What is your main complaint, Quelle, est, votre, plainte, principale, When did it start, Quand, cela, a-t-il, commencé, Have you ever had this before, Avez-vous, déjà, eu, cela, avant, Do you take any medication, Prenez-vous, des médicaments, Are you allergic to anything, Avez-vous, des allergies, Do you smoke, Do you drink alcohol, Fumez-vous, Buvez-vous, de l'alcool, avec une écoute, qui laisse, le patient, parler, sans, couper, déjà vu, en psychologie, médicale.</p>
+<p><b>Examen :</b> I am going to examine you now, Je, vais, vous, examiner, maintenant, Can you lie down, please, Pouvez-vous, vous, allonger, s'il, vous, plaît, Take a deep breath, Prenez, une grande, inspiration, Does it hurt here, Est-ce, que cela, fait, mal, ici, I am going to listen to your heart and lungs, Je, vais, écouter, votre, coeur, et vos, poumons, avec un examen, qui doit, être, expliqué, avant, d'être, fait, pour rassurer, le patient, et obtenir, son, consentement, déjà vu, en médecine, légale.</p>
+
+<h2>2. CORPS ET SYMPTÔMES EN ANGLAIS</h2>
+<p><b>Corps :</b> Head, tête, Neck, cou, Chest, poitrine, Abdomen, belly, ventre, Back, dos, Arm, bras, Leg, jambe, Hand, main, Foot, pied, Heart, coeur, Lungs, poumons, Liver, foie, Kidney, rein, Brain, cerveau, Skin, peau, Bone, os, Muscle, muscle, Joint, articulation, Blood, sang, Urine, urine, Stool, selles, avec une anatomie, qui doit, être, connue, en anglais, pour lire, un scanner, ou un article, qui sont, en anglais.</p>
+<p><b>Symptômes :</b> Pain, douleur, Fever, fièvre, Cough, toux, Shortness of breath, dyspnea, essoufflement, Nausea, nausée, Vomiting, vomissement, Diarrhea, diarrhée, Constipation, constipation, Dizziness, vertige, Headache, mal, de tête, Chest pain, douleur, thoracique, Abdominal pain, douleur, abdominale, Rash, éruption, Swelling, oedème, Fatigue, fatigue, Loss of appetite, perte, d'appétit, Weight loss, perte, de poids, avec une description, qui doit, être, précise, pour le diagnostic, avec une douleur, qui est, décrite, en anglais, comme, en français, par OPPQRST, déjà vu, en sémiologie.</p>
+
+<h2>3. OPPQRST EN ANGLAIS</h2>
+<p><b>Onset :</b> When did the pain start, Quand, la douleur, a-t-elle, commencé, Did it start suddenly or gradually, A-t-elle, commencé, brutalement, ou progressivement, <b>Provocation, Palliation :</b> What makes it worse, What makes it better, Qu'est-ce, qui l'aggrave, Qu'est-ce, qui l'améliore, <b>Quality :</b> Can you describe the pain, Pouvez-vous, décrire, la douleur, Is it sharp, dull, burning, or crushing, Est-elle, piquante, sourde, brûlante, ou constrictive, <b>Radiation :</b> Does the pain go anywhere else, La douleur, irradie-t-elle, ailleurs, Does it go to your arm, your jaw, or your back, Va-t-elle, vers, votre, bras, votre, mâchoire, ou votre, dos, <b>Severity :</b> On a scale from 0 to 10, how bad is the pain, Sur, une échelle, de 0 à 10, à combien, est, la douleur, et <b>Time :</b> How long does it last, Combien, de temps, dure-t-elle, Is it constant or does it come and go, Est-elle, constante, ou va-t-elle, et vient-elle, avec une douleur, thoracique, qui irradie, vers, le bras, gauche, et la mâchoire, qui signe, un infarctus, déjà vu, en sémiologie.</p>
+
+<h2>4. DIAGNOSTIC ET TRAITEMENT EN ANGLAIS</h2>
+<p><b>Diagnostic :</b> Based on your symptoms and examination, I think you have, D'après, vos, symptômes, et l'examen, je, pense, que vous, avez, You have pneumonia, Vous, avez, une pneumonie, We need to do some tests, Nous, devons, faire, des examens, We need a blood test, an X-ray, and an ECG, Nous, avons, besoin, d'une prise, de sang, d'une radiographie, et d'un ECG, avec une explication, qui doit, être, simple, et sans, jargon, pour que le patient, comprenne, son, diagnostic, et son, traitement.</p>
+<p><b>Traitement :</b> I am going to prescribe you antibiotics, Je, vais, vous, prescrire, des antibiotiques, Take one tablet twice a day for 7 days, Prenez, un comprimé, 2 fois, par jour, pendant, 7 jours, Drink plenty of water, Buvez, beaucoup, d'eau, Rest at home, Reposez-vous, à la maison, If you have fever, take paracetamol, Si vous, avez, de la fièvre, prenez, du paracétamol, Come back if it gets worse, Revenez, si cela, s'aggrave, Call an ambulance if you have chest pain or difficulty breathing, Appelez, une ambulance, si vous, avez, une douleur, thoracique, ou une difficulté, à respirer, avec une ordonnance, qui doit, être, expliquée, en anglais, pour un patient, étranger, qui ne, parle, pas, français.</p>
+
+<h2>5. URGENCE EN ANGLAIS</h2>
+<p><b>Urgence :</b> Call an ambulance, Appelez, une ambulance, I need help, J'ai, besoin, d'aide, He is not breathing, Il, ne, respire, pas, He has collapsed, Il, s'est, effondré, He is bleeding heavily, Il, saigne, beaucoup, Apply pressure to stop the bleeding, Appuyez, pour arrêter, le saignement, He is having a seizure, Il, fait, une crise, convulsive, Do not put anything in his mouth, Ne, mettez, rien, dans sa, bouche, Lay him on his side, Mettez-le, sur le côté, en PLS, déjà vu, en urgences, avec des phrases, qui doivent, être, connues, par coeur, pour agir, vite, en urgence, sans, chercher, ses, mots.</p>
+<p><b>Signes vitaux en anglais :</b> Blood pressure, tension, artérielle, Heart rate, pulse, pouls, Respiratory rate, fréquence, respiratoire, Temperature, température, Oxygen saturation, saturation, en oxygène, Blood sugar, glycémie, Consciousness, conscience, Glasgow Coma Scale, score, de Glasgow, déjà vu, en sémiologie, avec un dossier, médical, qui est, en anglais, dans les hôpitaux, internationaux, et les articles, qui sont, en anglais.</p>
+
+<h2>6. CAS CLINIQUE COMPLET EN ANGLAIS</h2>
+<p><b>Histoire :</b> A 55-year-old man comes to the emergency department with chest pain. He says, Doctor, I have a crushing chest pain for 1 hour, going to my left arm and jaw. I feel nauseous and sweaty. He is a smoker, with hypertension and diabetes.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : What is the most likely diagnosis, in English ?</p>
+<p>Q2 : What questions would you ask, in English ?</p>
+<p>Q3 : What is the management, in English ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Myocardial infarction, MI, heart attack, with crushing chest pain, radiating to the left arm and jaw, with nausea and sweating, in a 55-year-old man, smoker, with hypertension and diabetes, who has 3 cardiovascular risk factors.</b> Chest pain, douleur, thoracique, crushing, constrictive, radiating, irradiant, to the left arm and jaw, vers, le bras, gauche, et la mâchoire, nausea, nausée, sweaty, en sueur, smoker, fumeur, hypertension, hypertension, diabetes, diabète, with risk factors, facteurs, de risque, who need an ECG, and troponin, in emergency, already seen, in sémiologie.</p>
+<p><b>R2 : When did the pain start, When, did it start, suddenly or gradually, What makes it worse, What makes it better, Can you describe the pain, Is it sharp, dull, burning, or crushing, Does the pain go anywhere else, On a scale from 0 to 10, how bad is the pain, How long does it last, Do you take any medication, Are you allergic to anything, Do you smoke, Do you drink alcohol, with OPPQRST, already seen, and past medical history, antécédents, medications, médicaments, and allergies, allergies, who must be asked, in every, consultation, in English, or in French.</b></p>
+<p><b>R3 : Call for help, call an ambulance, do an ECG within 10 minutes, give aspirin, oxygen if saturation is low, and morphine if pain is severe, with hospitalisation in cardiology, coronary angiography, and angioplasty if ST elevation, STEMI, with monitoring of heart rate, blood pressure, and oxygen saturation, and education, stop smoking, control blood pressure and diabetes, and healthy diet, with follow-up in cardiology in 1 month, and cardiac rehabilitation, with a patient, who must understand, in English, his disease, his treatment, and his follow-up, with simple words, and a written document, in English, who summarises, the diagnosis, and the next steps.</b></p>
+
+<h2>7. POINTS CLÉS À RETENIR</h2>
+<p>✅ Consultation, What brings you in today, What is your main complaint, When did it start, Have you ever had this before, Do you take any medication, Are you allergic to anything, Do you smoke, Do you drink alcohol, I am going to examine you now, Can you lie down, please, Take a deep breath, Does it hurt here.</p>
+<p>✅ Corps, Head, Neck, Chest, Abdomen, Back, Arm, Leg, Hand, Foot, Heart, Lungs, Liver, Kidney, Brain, Skin, Bone, Muscle, Joint, Blood, Urine, Stool, Symptômes, Pain, Fever, Cough, Shortness of breath, Nausea, Vomiting, Diarrhea, Constipation, Dizziness, Headache, Chest pain, Abdominal pain, Rash, Swelling, Fatigue, Loss of appetite, Weight loss.</p>
+<p>✅ OPPQRST, Onset, When did it start, Provocation, What makes it worse, better, Quality, sharp, dull, burning, crushing, Radiation, Does it go anywhere else, Severity, 0 to 10, Time, How long does it last, constant or come and go.</p>
+<p>✅ Diagnostic, Based on your symptoms, I think you have, We need to do some tests, blood test, X-ray, ECG, Traitement, I am going to prescribe you, Take one tablet twice a day for 7 days, Drink plenty of water, Rest at home, Come back if it gets worse, Call an ambulance if chest pain or difficulty breathing.</p>
+<p>✅ Urgence, Call an ambulance, I need help, He is not breathing, He has collapsed, He is bleeding heavily, Apply pressure, He is having a seizure, Do not put anything in his mouth, Lay him on his side, Signes, vitaux, Blood pressure, Heart rate, Respiratory rate, Temperature, Oxygen saturation, Blood sugar, Consciousness, Glasgow.</p>
+<p>✅ Infarctus, Myocardial infarction, MI, heart attack, crushing chest pain, radiating to left arm and jaw, nausea, sweaty, smoker, hypertension, diabetes, ECG within 10 minutes, aspirin, oxygen, morphine, angiography, angioplasty, STEMI, stop smoking.</p>
+
+<h2>8. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Shortness of breath signifie : A) Douleur B) Essoufflement, dyspnée C) Fièvre. Réponse : B</p>
+<p><b>Q2 :</b> What brings you in today signifie : A) Quel âge avez-vous B) Qu'est-ce qui vous amène aujourd'hui C) Où habitez-vous. Réponse : B</p>
+<p><b>Q3 :</b> Crushing chest pain signifie : A) Douleur thoracique constrictive B) Douleur abdominale C) Mal de tête. Réponse : A</p>
+<p><b>Q4 :</b> Take one tablet twice a day signifie : A) Un comprimé une fois par jour B) Un comprimé deux fois par jour C) Deux comprimés une fois par jour. Réponse : B</p>
+<p><b>Q5 :</b> He is not breathing signifie : A) Il dort B) Il ne respire pas C) Il a faim. Réponse : B</p>
+</div>
 </div>
 
 
