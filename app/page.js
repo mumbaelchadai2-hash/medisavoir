@@ -7362,6 +7362,68 @@ return (
 <p><b>Q4 :</b> Pour comparer 2 moyennes, on utilise : A) Chi2 B) t de Student C) Fisher. Réponse : B</p>
 <p><b>Q5 :</b> La VPP dépend de : A) La prévalence B) La couleur du test C) L'âge du médecin. Réponse : A</p>
 </div>
+{/* ============ BIOSTATISTIQUES MODULE 2 : RR OR LECTURE ARTICLE ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>📊 BIOSTATISTIQUES - MODULE 2 : RISQUE RELATIF, ODDS RATIO ET LECTURE D'ARTICLE</h1>
+<p style={{ textAlign: "center" }}>Module : Biostatistiques | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Calculer un risque relatif, RR, et un odds ratio, OR</p>
+<p>2. Expliquer la différence entre RR et OR</p>
+<p>3. Décrire les types d'études : cohorte, cas-témoins, essai</p>
+<p>4. Lire un article : titre, méthode, résultats, discussion</p>
+<p>5. Reconnaître un biais et un facteur de confusion</p>
+<p>6. Répondre à un cas clinique de tabac et cancer</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Dans le Module 1, tu as vu, sensibilité, spécificité, p-valeur. Ici, tu vas voir, comment, on mesure, un risque. Est-ce, que fumer, multiplie, par 10, le risque, de cancer ? Comment, on le prouve, avec des chiffres, et pas, avec des opinions ?</p>
+<p>Ce module te donne RR, et OR, qui tombent, à chaque examen, de santé, publique, et de biostats.</p>
+
+<h2>1. RISQUE RELATIF, RR</h2>
+<p>Le <b>risque relatif, RR,</b> se calcule, dans une étude, de cohorte, et un essai, randomisé, où on suit, des exposés, et des non, exposés, avec une formule, risque, chez les exposés, divisé, par risque, chez les non, exposés, avec un exemple, si 20 fumeurs, sur 100, ont, un cancer, le risque, est, de 20 pour cent, et si 2 non, fumeurs, sur 100, ont, un cancer, le risque, est, de 2 pour cent, avec un RR, de 20, divisé, par 2, soit 10, qui veut, dire, que les fumeurs, ont, 10 fois, plus, de risque, de cancer, que les non, fumeurs, avec un RR, supérieur, à 1, qui veut, dire, que l'exposition, augmente, le risque, un RR, égal, à 1, qui veut, dire, qu'elle, ne, change, rien, et un RR, inférieur, à 1, qui veut, dire, qu'elle, protège, avec un vaccin, qui a, un RR, de 0,2, qui veut, dire, qu'il, divise, le risque, par 5.</p>
+<p>Le <b>RR, doit, être, lu, avec son IC95,</b> déjà vu, en Module 1, avec un RR, de 2, avec un IC95, de 1,5 à 2,5, qui est, significatif, car il, ne, contient, pas, 1, et un RR, de 2, avec un IC95, de 0,8 à 4, qui est, non, significatif, car il, contient, 1, avec une règle, simple, si l'IC95, du RR, contient, 1, le résultat, est, non, significatif, et si il, ne, contient, pas, 1, il, est, significatif, avec une p-valeur, inférieure, à 0,05, qui confirme, la significativité.</p>
+
+<h2>2. ODDS RATIO, OR</h2>
+<p>Le <b>odds ratio, OR,</b> se calcule, dans une étude, cas-témoins, où on ne, peut, pas, calculer, un risque, car on part, des malades, et non, des exposés, avec une formule, odds, d'exposition, chez les cas, divisé, par odds, d'exposition, chez les témoins, avec un exemple, si parmi, 100, cancéreux, 80, sont, fumeurs, et 20, sont, non, fumeurs, l'odds, est, de 80, divisé, par 20, soit 4, et si parmi, 100, témoins, sains, 20, sont, fumeurs, et 80, sont, non, fumeurs, l'odds, est, de 20, divisé, par 80, soit 0,25, avec un OR, de 4, divisé, par 0,25, soit 16, qui veut, dire, que les cancéreux, ont, 16 fois, plus, d'odds, d'être, fumeurs, que les témoins, avec une interprétation, qui est, proche, du RR, si la maladie, est, rare, avec un OR, qui surestime, le RR, si la maladie, est, fréquente, d'où l'importance, de ne pas, confondre, OR, et RR, dans une maladie, fréquente, comme l'obésité.</p>
+<p>Le <b>tableau, 2 fois, 2,</b> est, la base, pour RR, et OR, avec 4 cases, a, exposés, malades, b, exposés, sains, c, non, exposés, malades, et d, non, exposés, sains, avec un RR, qui est, a, divisé, par a, plus, b, divisé, par c, divisé, par c, plus, d, et un OR, qui est, a, fois, d, divisé, par b, fois, c, avec un calcul, qui doit, être, fait, avec un tableau, et non, de tête, pour éviter, les erreurs, avec un exercice, qui tombe, à chaque, examen, où on te, donne, un tableau, et on te, demande, de calculer, RR, ou OR, et de conclure.</p>
+
+<h2>3. TYPES D'ÉTUDES - RAPPEL RAPIDE</h2>
+<p><b>Cohorte :</b> On suit, des exposés, et des non, exposés, pendant, des années, avec une mesure, de l'incidence, et un RR, avec un coût, élevé, et une durée, longue, mais sans, biais, de mémoire, déjà vu, en santé, publique, <b>cas-témoins :</b> On compare, des malades, et des sains, avec une recherche, rétrospective, de l'exposition, et un OR, avec un coût, faible, et une rapidité, mais avec un biais, de mémoire, <b>transversale :</b> Photo, à un instant, avec une prévalence, et sans, causalité, et <b>essai, randomisé,</b> gold, standard, avec une randomisation, et un double, aveugle, qui donnent, une preuve, de causalité, avec une hiérarchie, des preuves, qui classe, l'essai, randomisé, en haut, et l'avis, d'expert, en bas, avec une médecine, basée, sur les preuves, EBM, qui demande, de décider, selon, les meilleures, preuves, et non, selon, les habitudes.</p>
+
+<h2>4. LECTURE D'ARTICLE - IMRAD</h2>
+<p>Un article, se lit, en 4 parties, <b>Introduction,</b> avec la question, et l'hypothèse, <b>Méthodes,</b> avec le type, d'étude, la population, les critères, d'inclusion, et d'exclusion, et les tests, statistiques, <b>Résultats,</b> avec les tableaux, et les figures, qui donnent, les chiffres, et <b>Discussion,</b> avec l'interprétation, les limites, et la comparaison, avec les autres, études, avec une lecture, qui doit, commencer, par le titre, et le résumé, abstract, pour savoir, si l'article, répond, à ta question, puis par les méthodes, pour savoir, si l'étude, est, fiable, et enfin, par les résultats, pour savoir, si l'effet, est, cliniquement, intéressant, avec une p-valeur, qui ne, suffit, pas, il, faut, regarder, la taille, de l'effet, et son IC95, déjà vu.</p>
+<p>Les <b>questions, à poser,</b> sont, en 3 temps, <b>les résultats, sont-ils, valides,</b> avec une randomisation, un double, aveugle, et un suivi, complet, <b>les résultats, sont-ils, importants,</b> avec un RR, et un IC95, qui montrent, un effet, cliniquement, intéressant, et <b>les résultats, sont-ils, applicables, à mon, patient,</b> avec une population, qui ressemble, à ton, patient, et un traitement, qui est, disponible, et acceptable, avec une lecture, critique, qui évite, de croire, un article, parce, qu'il, est, publié, dans une revue, prestigieuse, car même, les grandes, revues, publient, des articles, biaisés, si le financement, vient, d'un laboratoire, avec un conflit, d'intérêt, qui doit, être, déclaré, en fin, d'article.</p>
+
+<h2>5. BIAIS ET CONFUSION</h2>
+<p><b>Biais, de sélection :</b> Les groupes, ne, sont, pas, comparables, avec des patients, plus, graves, dans un groupe, qui faussent, la comparaison, avec une randomisation, qui l'évite, <b>biais, de mesure,</b> la mesure, est, fausse, car l'observateur, connaît, le groupe, avec un double, aveugle, qui l'évite, et <b>biais, de mémoire,</b> les malades, se, souviennent, mieux, de leur, exposition, que les sains, dans une étude, cas-témoins, avec un questionnaire, qui doit, être, standardisé, et <b>facteur, de confusion,</b> un 3ème, facteur, qui est, lié, à l'exposition, et à la maladie, comme l'âge, qui est, lié, au tabac, et au cancer, avec une confusion, qui se, contrôle, par stratification, ou par ajustement, avec un modèle, multivarié, qui donne, un RR, ajusté, qui est, plus, juste, que le RR, brut, qui ne, tient, pas, compte, de la confusion.</p>
+
+<h2>6. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Une étude, cas-témoins, compare, 200, patients, avec un cancer, du poumon, et 200, témoins, sans, cancer. Parmi, les cas, 160, sont, fumeurs, et 40, sont, non, fumeurs. Parmi, les témoins, 60, sont, fumeurs, et 140, sont, non, fumeurs. L'étude, donne, un OR, avec un IC95, de 6 à 14, et une p, inférieure, à 0,001.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Calcule l'OR.</p>
+<p>Q2 : Interprète l'OR, l'IC95, et la p-valeur.</p>
+<p>Q3 : Quelles sont les limites et la conclusion ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : OR, égal, a, fois, d, divisé, par b, fois, c, soit 160, fois, 140, divisé, par 40, fois, 60, soit 22400, divisé, par 2400, soit 9,3, qui veut, dire, que les cancéreux, ont, 9,3 fois, plus, d'odds, d'être, fumeurs, que les témoins.</b> Le tableau, est, en 2 fois, 2, avec a, 160, b, 40, c, 60, et d, 140, selon, la convention, cas, exposés, cas, non, exposés, témoins, exposés, et témoins, non, exposés, avec un calcul, qui doit, être, vérifié, 2 fois, pour éviter, une inversion, des cases, qui inverse, l'OR, avec un OR, de 0,1, au lieu, de 9,3, si on, inverse, les cases, qui est, l'erreur, classique, à l'examen.</p>
+<p><b>R2 : OR, de 9,3, avec un IC95, de 6 à 14, qui ne, contient, pas, 1, et une p, inférieure, à 0,001, qui sont, significatifs, avec une association, forte, entre, tabac, et cancer, du poumon, qui est, probablement, réelle, et non, due, au hasard, avec un IC95, étroit, qui montre, une estimation, précise, et un effet, qui est, cliniquement, majeur, avec un risque, multiplié, par 9, qui justifie, une prévention, par le sevrage, tabagique, déjà vu, en santé, publique, avec une association, qui ne, prouve, pas, seule, la causalité, mais qui, avec les autres, critères, de Bradford, Hill, force, de l'association, dose-effet, et temporalité, qui montrent, que le tabac, précède, le cancer, permet, de conclure, à une causalité, avec une relation, dose-effet, qui montre, que plus, on fume, plus, le risque, augmente.</b></p>
+<p><b>R3 : Limites, avec un biais, de mémoire, car les cancéreux, se, souviennent, mieux, de leur, tabagisme, que les témoins, et un facteur, de confusion, comme l'âge, l'exposition, professionnelle, à l'amiante, et la pollution, qui peuvent, expliquer, une partie, de l'association, avec un OR, qui doit, être, ajusté, sur ces, facteurs, pour être, plus, juste, et une étude, cas-témoins, qui ne, donne, pas, un RR, mais un OR, qui surestime, le RR, si la maladie, est, fréquente, mais qui est, proche, du RR, si la maladie, est, rare, comme le cancer, du poumon, avec une conclusion, qui est, que le tabac, est, un facteur, de risque, majeur, du cancer, du poumon, avec une prévention, par le sevrage, qui diminue, le risque, de 50 pour cent, en 5 ans, et de 90 pour cent, en 15 ans, avec un message, qui doit, être, donné, à chaque, consultation, avec une aide, au sevrage, par substituts, nicotiniques, et soutien, psychologique, déjà vu.</b></p>
+
+<h2>7. POINTS CLÉS À RETENIR</h2>
+<p>✅ RR, cohorte, essai, risque, exposés, divisé, par risque, non, exposés, supérieur, à 1, augmente, égal, à 1, rien, inférieur, à 1, protège, IC95, contient, 1, non, significatif, ne, contient, pas, 1, significatif.</p>
+<p>✅ OR, cas-témoins, odds, cas, divisé, par odds, témoins, a, fois, d, divisé, par b, fois, c, proche, du RR, si maladie, rare, surestime, si fréquente, tableau, 2 fois, 2, vérifier, 2 fois.</p>
+<p>✅ Études, cohorte, RR, incidence, cas-témoins, OR, rétrospective, transversale, prévalence, essai, randomisé, gold, standard, EBM, preuves, hiérarchie.</p>
+<p>✅ IMRAD, Introduction, Méthodes, Résultats, Discussion, titre, résumé, méthodes, fiable, résultats, cliniquement, intéressant, 3 questions, valides, importants, applicables, conflit, d'intérêt.</p>
+<p>✅ Biais, sélection, groupes, non, comparables, randomisation, mesure, observateur, connaît, le groupe, double, aveugle, mémoire, malades, se, souviennent, mieux, confusion, 3ème, facteur, âge, amiante, ajusté, plus, juste, que brut.</p>
+<p>✅ Tabac, cancer, poumon, OR, 9,3, IC95, 6 à 14, p, inférieure, à 0,001, significatif, dose-effet, Bradford, Hill, sevrage, moins, 50 pour cent, en 5 ans, moins, 90 pour cent, en 15 ans.</p>
+
+<h2>8. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Le RR se calcule dans : A) Une étude cas-témoins B) Une cohorte, un essai C) Une étude transversale. Réponse : B</p>
+<p><b>Q2 :</b> L'OR se calcule par : A) a fois d divisé par b fois c B) a divisé par b C) a plus b. Réponse : A</p>
+<p><b>Q3 :</b> Un IC95 du RR qui contient 1 est : A) Significatif B) Non significatif C) Toujours vrai. Réponse : B</p>
+<p><b>Q4 :</b> IMRAD signifie : A) Introduction, Méthodes, Résultats, Discussion B) Introduction, Mesure, Résultats, Décision C) Incidence, Mortalité, Risque, Analyse. Réponse : A</p>
+<p><b>Q5 :</b> Un facteur de confusion est : A) Un 3ème facteur lié à l'exposition et à la maladie B) Un biais de mesure C) Un test statistique. Réponse : A</p>
+</div>
 </div>
 
 
