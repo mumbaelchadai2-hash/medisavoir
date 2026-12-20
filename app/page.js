@@ -7302,6 +7302,66 @@ return (
 <p><b>Q4 :</b> Le purpura qui ne s'efface pas signe : A) Une méningite à méningocoque B) Une bronchiolite C) Un asthme. Réponse : A</p>
 <p><b>Q5 :</b> Le virus de la bronchiolite est : A) Le rotavirus B) Le VRS C) Le ROR. Réponse : B</p>
 </div>
+{/* ============ BIOSTATISTIQUES MODULE 1 : STATISTIQUES TESTS ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>📊 BIOSTATISTIQUES - MODULE 1 : STATISTIQUES, TESTS ET P-VALEUR</h1>
+<p style={{ textAlign: "center" }}>Module : Biostatistiques | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Décrire moyenne, médiane, écart-type</p>
+<p>2. Expliquer sensibilité, spécificité, VPP, VPN</p>
+<p>3. Décrire la p-valeur et l'intervalle de confiance</p>
+<p>4. Choisir un test : t de Student, chi2</p>
+<p>5. Lire un article médical sans te faire avoir</p>
+<p>6. Répondre à un cas clinique de test diagnostique</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Les stats, ce n'est pas, des maths, pour embêter. C'est l'outil, qui te dit, si un médicament, marche, vraiment, ou si c'est, du hasard. Sans stats, tu crois, tout, ce qu'on, te vend.</p>
+<p>Ce module te donne les 4 chiffres, qui tombent, à chaque examen, sensibilité, spécificité, p-valeur, et intervalle.</p>
+
+<h2>1. MOYENNE, MÉDIANE, ÉCART-TYPE</h2>
+<p><b>Moyenne :</b> Somme, des valeurs, divisée, par le nombre, de valeurs, avec une moyenne, qui est, sensible, aux valeurs, extrêmes, avec un exemple, 1, 2, 3, 100, la moyenne, est, de 26,5, alors, que la plupart, des valeurs, sont, petites, <b>médiane,</b> valeur, du milieu, quand, on classe, les valeurs, avec une médiane, qui est, de 2,5, dans l'exemple, et qui est, plus, juste, si il, y a, des valeurs, extrêmes, et <b>mode,</b> valeur, la plus, fréquente, avec un mode, qui est, utile, pour les variables, qualitatives, comme le groupe, sanguin, le plus, fréquent, qui est, O, en Tunisie.</p>
+<p><b>Écart-type :</b> Mesure, de la dispersion, autour, de la moyenne, avec un écart-type, petit, qui veut, dire, que les valeurs, sont, proches, de la moyenne, et un écart-type, grand, qui veut, dire, que les valeurs, sont, dispersées, avec une distribution, normale, en cloche, de Gauss, où 68 pour cent, des valeurs, sont, dans moyenne, plus, ou moins, 1 écart-type, et 95 pour cent, dans moyenne, plus, ou moins, 2 écarts-types, avec des valeurs, normales, de laboratoire, qui sont, définies, par moyenne, plus, ou moins, 2 écarts-types, d'une population, saine, déjà vu, en biologie.</p>
+
+<h2>2. SENSIBILITÉ, SPÉCIFICITÉ, VPP, VPN</h2>
+<p><b>Sensibilité :</b> Capacité, d'un test, à détecter, les malades, avec une formule, vrais, positifs, divisé, par vrais, positifs, plus, faux, négatifs, avec une sensibilité, de 95 pour cent, qui veut, dire, que le test, détecte, 95 malades, sur 100, et qu'il, en rate, 5, avec un test, sensible, qui sert, à dépister, car il, rate, peu, de malades, avec un moyen, mnémotechnique, SNOUT, Sensitive, Negative, rules, OUT, un test, sensible, négatif, exclut, la maladie.</p>
+<p><b>Spécificité :</b> Capacité, d'un test, à identifier, les non, malades, avec une formule, vrais, négatifs, divisé, par vrais, négatifs, plus, faux, positifs, avec une spécificité, de 95 pour cent, qui veut, dire, que le test, identifie, 95 sains, sur 100, et qu'il, donne, 5 faux, positifs, avec un test, spécifique, qui sert, à confirmer, car il, donne, peu, de faux, positifs, avec un moyen, SPIN, Specific, Positive, rules, IN, un test, spécifique, positif, confirme, la maladie.</p>
+<p><b>VPP, valeur, prédictive, positive :</b> Probabilité, d'être, malade, si le test, est, positif, avec une formule, vrais, positifs, divisé, par vrais, positifs, plus, faux, positifs, et <b>VPN, valeur, prédictive, négative,</b> probabilité, d'être, sain, si le test, est, négatif, avec une formule, vrais, négatifs, divisé, par vrais, négatifs, plus, faux, négatifs, avec VPP, et VPN, qui dépendent, de la prévalence, avec un test, qui a, une VPP, basse, si la maladie, est, rare, même, si le test, est, bon, d'où l'importance, de ne pas, dépister, une maladie, rare, sans, raison.</p>
+
+<h2>3. P-VALEUR ET INTERVALLE DE CONFIANCE</h2>
+<p><b>P-valeur :</b> Probabilité, que le résultat, observé, soit, dû, au hasard, avec un seuil, classique, de 0,05, qui veut, dire, 5 pour cent, de risque, de se, tromper, en disant, qu'il, y a, une différence, alors, qu'il, n'y, en a, pas, avec une p, inférieure, à 0,05, qui veut, dire, que le résultat, est, significatif, et que la différence, est, probablement, réelle, et une p, supérieure, à 0,05, qui veut, dire, que le résultat, est, non, significatif, et que la différence, peut, être, due, au hasard, avec une p, qui ne, dit, pas, si l'effet, est, grand, ou petit, elle, dit, seulement, si il, est, probablement, réel.</p>
+<p><b>Intervalle, de confiance, à 95 pour cent, IC95 :</b> Intervalle, qui a, 95 pour cent, de chances, de contenir, la vraie, valeur, avec un IC95, étroit, qui veut, dire, que l'estimation, est, précise, et un IC95, large, qui veut, dire, que l'estimation, est, imprécise, avec un IC95, qui doit, être, regardé, avant, la p-valeur, car il, donne, la taille, de l'effet, et sa précision, avec un exemple, un médicament, qui baisse, la tension, de 10, avec un IC95, de 8 à 12, qui est, précis, et cliniquement, intéressant, et un médicament, qui baisse, la tension, de 10, avec un IC95, de moins, 5 à 25, qui est, imprécis, et qui peut, être, nul, ou nocif.</p>
+
+<h2>4. CHOISIR UN TEST</h2>
+<p><b>Test, t, de Student :</b> Pour comparer, 2 moyennes, avec des variables, quantitatives, qui suivent, une loi, normale, avec un exemple, comparer, la tension, moyenne, de 2 groupes, traités, et non, traités, par un médicament, avec un test, qui donne, une p-valeur, et un IC95, de la différence, des moyennes, <b>test, du chi2 :</b> Pour comparer, 2 pourcentages, avec des variables, qualitatives, avec un exemple, comparer, le pourcentage, de guérison, de 2 groupes, avec un tableau, de contingence, 2 fois, 2, qui donne, une p-valeur, et un risque, relatif, ou un odds, ratio, déjà vu, en santé, publique, avec un test, qui nécessite, un effectif, suffisant, plus, de 5, par case, sinon, on utilise, le test, de Fisher, exact.</p>
+<p><b>Biais :</b> Erreur, systématique, qui fausse, les résultats, avec 3 biais, classiques, <b>sélection,</b> les groupes, ne, sont, pas, comparables, car les patients, les plus, graves, sont, dans un groupe, <b>mesure,</b> la mesure, est, fausse, car l'appareil, est, mal, calibré, ou l'observateur, connaît, le groupe, et <b>confusion,</b> un 3ème, facteur, explique, l'association, comme l'âge, qui explique, que les fumeurs, ont, plus, de cancers, car ils, sont, plus, âgés, avec une randomisation, qui évite, les biais, de sélection, et un double, aveugle, qui évite, les biais, de mesure, déjà vu, en santé, publique.</p>
+
+<h2>5. CAS CLINIQUE COMPLET</h2>
+<p><b>Histoire :</b> Un nouveau test, pour la tuberculose, est testé, sur 1000 personnes, dont 100, sont, tuberculeuses, et 900, sont, saines. Le test, détecte, 90, des 100, tuberculeuses, et il, donne, 90, faux, positifs, chez les saines.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Calcule la sensibilité, la spécificité, la VPP, et la VPN.</p>
+<p>Q2 : Interprète les résultats.</p>
+<p>Q3 : Ce test est-il utile pour dépister ou confirmer ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : Sensibilité, 90, divisé, par 100, soit 90 pour cent, avec 10, faux, négatifs, qui sont, ratés, spécificité, 810, vrais, négatifs, divisé, par 900, soit 90 pour cent, avec 90, faux, positifs, VPP, 90, vrais, positifs, divisé, par 90, plus, 90, faux, positifs, soit 50 pour cent, et VPN, 810, divisé, par 810, plus, 10, faux, négatifs, soit 98,8 pour cent.</b> Le tableau, est, en 2 fois, 2, avec des lignes, test, positif, et test, négatif, et des colonnes, malade, et sain, qui permettent, de calculer, les 4 valeurs, avec une vérification, qui montre, que la sensibilité, et la spécificité, sont, bonnes, mais que la VPP, est, basse, car la prévalence, est, basse, 10 pour cent, avec 100, malades, sur 1000.</p>
+<p><b>R2 : Le test, est, bon, pour dépister, car il, est, sensible, à 90 pour cent, et sa VPN, est, excellente, à 98,8 pour cent, avec un test, négatif, qui exclut, presque, la maladie, SNOUT, déjà vu, mais il, est, mauvais, pour confirmer, car sa VPP, est, de 50 pour cent, avec 1 test, positif, sur 2, qui est, un faux, positif, qui doit, être, confirmé, par un 2ème, test, plus, spécifique, comme une culture, ou une PCR, avec un coût, qui augmente, si on, confirme, tous, les positifs, et une anxiété, des patients, qui ont, un faux, positif, et qui croient, être, malades, pour rien.</b> La VPP, basse, n'est, pas, due, à un mauvais, test, mais à une prévalence, basse, avec un test, qui aurait, une VPP, de 90 pour cent, si la prévalence, était, de 50 pour cent, avec 500, malades, sur 1000, d'où l'importance, de ne pas, interpréter, un test, sans, connaître, la prévalence, de la population, testée.</p>
+<p><b>R3 : Oui, pour dépister, avec un test, sensible, et une VPN, élevée, qui permet, de rassurer, les négatifs, et non, pour confirmer, avec un test, positif, qui doit, être, confirmé, par un test, spécifique, avec une stratégie, en 2 temps, dépistage, par un test, sensible, puis confirmation, par un test, spécifique, qui est, la stratégie, du VIH, avec un ELISA, sensible, puis un Western, blot, spécifique, déjà vu, en microbiologie, avec un coût, qui est, optimisé, et une fiabilité, qui est, maximale, avec une décision, qui doit, tenir, compte, du contexte, clinique, et de la prévalence, et non, du seul, résultat, du test.</b></p>
+
+<h2>6. POINTS CLÉS À RETENIR</h2>
+<p>✅ Moyenne, somme, divisée, par nombre, sensible, aux extrêmes, médiane, valeur, du milieu, robuste, mode, plus, fréquente, écart-type, dispersion, Gauss, 68 pour cent, 1 écart-type, 95 pour cent, 2 écarts-types, valeurs, normales, moyenne, plus, ou moins, 2 écarts-types.</p>
+<p>✅ Sensibilité, vrais, positifs, divisé, par malades, dépister, SNOUT, négatif, exclut, spécificité, vrais, négatifs, divisé, par sains, confirmer, SPIN, positif, confirme, VPP, probabilité, malade, si positif, VPN, probabilité, sain, si négatif, dépendent, de la prévalence.</p>
+<p>✅ P-valeur, probabilité, hasard, seuil, 0,05, inférieure, significatif, réelle, supérieure, non, significatif, hasard, ne, dit, pas, la taille, de l'effet, IC95, 95 pour cent, de contenir, la vraie, valeur, étroit, précis, large, imprécis, regarder, avant, la p-valeur.</p>
+<p>✅ Tests, t, de Student, 2 moyennes, quantitatives, normales, chi2, 2 pourcentages, qualitatives, Fisher, si effectif, inférieur, à 5, biais, sélection, mesure, confusion, randomisation, double, aveugle.</p>
+<p>✅ Tuberculose, sensibilité, 90 pour cent, spécificité, 90 pour cent, VPP, 50 pour cent, VPN, 98,8 pour cent, prévalence, 10 pour cent, dépistage, oui, confirmation, non, 2 temps, ELISA, Western, blot.</p>
+
+<h2>7. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> La sensibilité est : A) Vrais positifs divisé par malades B) Vrais négatifs divisé par sains C) Vrais positifs divisé par positifs. Réponse : A</p>
+<p><b>Q2 :</b> Un test sensible négatif : A) Confirme B) Exclut, SNOUT C) Ne sert à rien. Réponse : B</p>
+<p><b>Q3 :</b> Une p-valeur inférieure à 0,05 est : A) Non significative B) Significative C) Toujours fausse. Réponse : B</p>
+<p><b>Q4 :</b> Pour comparer 2 moyennes, on utilise : A) Chi2 B) t de Student C) Fisher. Réponse : B</p>
+<p><b>Q5 :</b> La VPP dépend de : A) La prévalence B) La couleur du test C) L'âge du médecin. Réponse : A</p>
+</div>
 </div>
 
 
