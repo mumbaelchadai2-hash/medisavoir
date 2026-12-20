@@ -7615,6 +7615,67 @@ return (
 <p><b>Q4 :</b> Take one tablet twice a day signifie : A) Un comprimé une fois par jour B) Un comprimé deux fois par jour C) Deux comprimés une fois par jour. Réponse : B</p>
 <p><b>Q5 :</b> He is not breathing signifie : A) Il dort B) Il ne respire pas C) Il a faim. Réponse : B</p>
 </div>
+{/* ============ ANGLAIS MÉDICAL MODULE 2 : ARTICLE PRÉSENTATION ============ */}
+<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
+<h1 style={{ textAlign: "center" }}>🇬🇧 ANGLAIS MÉDICAL - MODULE 2 : LIRE UN ARTICLE ET PRÉSENTER UN CAS</h1>
+<p style={{ textAlign: "center" }}>Module : Anglais Médical | Niveau : 1ère Année | Durée : 60 min</p>
+
+<h2>🎯 OBJECTIFS DU COURS</h2>
+<p>À la fin de ce cours, tu dois être capable de :</p>
+<p>1. Lire un abstract en anglais</p>
+<p>2. Décrire une étude en anglais : aim, methods, results</p>
+<p>3. Présenter un cas clinique en anglais</p>
+<p>4. Décrire un examen d'imagerie en anglais</p>
+<p>5. Expliquer un consentement en anglais</p>
+<p>6. Répondre à un cas clinique en anglais</p>
+
+<h2>📖 INTRODUCTION</h2>
+<p>Dans le Module 1, tu as vu, la consultation. Ici, tu vas voir, l'anglais, qui sert, pour ton mémoire, ton stage, et ton examen, lire, un abstract, en 2 minutes, et présenter, un cas, en 5 minutes, sans, paniquer.</p>
+<p>Ce module te donne les phrases, toutes, faites, qui font, pro.</p>
+
+<h2>1. LIRE UN ABSTRACT EN ANGLAIS</h2>
+<p>Un <b>abstract</b> est, en 4 parties, <b>Background,</b> contexte, avec This study aimed to, Cette, étude, visait, à, <b>Methods,</b> méthodes, avec We included 100 patients, Nous, avons, inclus, 100 patients, <b>Results,</b> résultats, avec We found a significant difference, Nous, avons, trouvé, une différence, significative, et <b>Conclusion,</b> conclusion, avec In conclusion, En, conclusion, avec un vocabulaire, qui revient, dans tous, les abstracts, aim, objectif, methods, méthodes, included, inclus, excluded, exclus, randomized, randomisé, double-blind, double, aveugle, placebo, placebo, significant, significatif, p-value, p-valeur, already seen, in biostatistiques, confidence interval, intervalle, de confiance, et outcome, critère, de jugement.</p>
+<p><b>Exemple :</b> Background, Diabetes is a major cause of blindness. Aim, This study aimed to evaluate the efficacy of a new drug. Methods, We included 200 patients with diabetes, randomized into 2 groups, drug and placebo, double-blind, for 6 months. Results, We found a significant reduction in blood sugar, p less than 0.05, with a confidence interval of 8 to 12. Conclusion, In conclusion, the drug is effective and safe. Avec une lecture, qui doit, être, rapide, avec un surlignage, du aim, du nombre, de patients, du résultat, principal, et de la conclusion, et une question, qui doit, être, posée, est-ce, que cette, étude, s'applique, à mon, patient, déjà vu, en biostatistiques.</p>
+
+<h2>2. DÉCRIRE UNE ÉTUDE EN ANGLAIS</h2>
+<p><b>Type d'étude :</b> Randomized controlled trial, essai, randomisé, contrôlé, Cohort study, étude, de cohorte, Case-control study, étude, cas-témoins, Cross-sectional study, étude, transversale, Systematic review, revue, systématique, Meta-analysis, méta-analyse, avec une hiérarchie, des preuves, déjà vu, en biostatistiques, <b>Population :</b> Adults, adultes, Children, enfants, Pregnant women, femmes, enceintes, Patients with diabetes, patients, diabétiques, Healthy volunteers, volontaires, sains, avec des critères, Inclusion criteria, critères, d'inclusion, Exclusion criteria, critères, d'exclusion, et <b>Intervention :</b> The intervention group received, Le, groupe, intervention, a, reçu, The control group received placebo, Le, groupe, contrôle, a, reçu, un placebo, avec un suivi, Follow-up, de 6 months, 6 mois, et un critère, Primary outcome, critère, principal, Secondary outcome, critère, secondaire, Adverse events, effets, indésirables, avec un vocabulaire, qui doit, être, connu, pour lire, un article, en 5 minutes, sans, dictionnaire.</p>
+
+<h2>3. PRÉSENTER UN CAS CLINIQUE EN ANGLAIS</h2>
+<p>La <b>présentation</b> est, en 5 temps, <b>Introduction :</b> This is a 55-year-old man, C'est, un homme, de 55 ans, with a past medical history of hypertension and diabetes, avec, des antécédents, d'hypertension, et de diabète, <b>Presenting complaint :</b> He presented with chest pain for 1 hour, Il, s'est, présenté, avec, une douleur, thoracique, depuis, 1 heure, <b>History :</b> He is a smoker, 20 cigarettes per day, for 20 years, Il, est, fumeur, 20 cigarettes, par jour, depuis, 20 ans, <b>Examination :</b> On examination, blood pressure was 140 over 90, heart rate was 100, À, l'examen, la tension, était, de 140, sur 90, le pouls, de 100, et <b>Investigations and Management :</b> ECG showed ST elevation, L'ECG, a, montré, un sus-décalage, ST, Troponin was elevated, La, troponine, était, élevée, He was treated with aspirin and angioplasty, Il, a, été, traité, par aspirine, et angioplastie, avec une présentation, qui doit, être, courte, claire, et chronologique, avec des phrases, courtes, et un vocabulaire, simple, qui est, compris, par tous.</p>
+<p><b>Phrases utiles :</b> He has no known allergies, Il, n'a, pas, d'allergies, connues, He denies fever, cough, or dyspnea, Il, nie, fièvre, toux, ou dyspnée, There is no history of, Il, n'y, a, pas, d'antécédent, de, The patient was discharged after 3 days, Le, patient, est, sorti, après, 3 jours, He is doing well, Il, va, bien, avec des phrases, qui reviennent, dans toutes, les présentations, et qui doivent, être, apprises, par coeur.</p>
+
+<h2>4. IMAGERIE EN ANGLAIS</h2>
+<p><b>Radiographie :</b> Chest X-ray showed pneumonia, La, radiographie, thoracique, a, montré, une pneumonie, <b>Scanner :</b> CT scan showed a brain hemorrhage, Le, scanner, a, montré, une hémorragie, cérébrale, <b>IRM :</b> MRI showed a tumor, L'IRM, a, montré, une tumeur, <b>Échographie :</b> Ultrasound showed gallstones, L'échographie, a, montré, des calculs, biliaires, avec un vocabulaire, qui est, en anglais, dans les comptes, rendus, d'imagerie, internationaux, avec des mots, comme, normal, normal, abnormal, anormal, enlarged, augmenté, de volume, decreased, diminué, present, présent, absent, absent, et consistent with, compatible, avec, qui décrivent, les lésions, avec une précision, qui doit, être, traduite, pour le patient, en langage, simple.</p>
+
+<h2>5. CONSENTEMENT EN ANGLAIS</h2>
+<p><b>Consentement :</b> I would like to do a blood test, Je, voudrais, faire, une prise, de sang, Do you agree, Êtes-vous, d'accord, This test will help us understand your disease, Ce, test, nous, aidera, à, comprendre, votre, maladie, The risks are pain, bleeding, and infection, Les, risques, sont, douleur, saignement, et infection, The benefits are a better diagnosis, Les, bénéfices, sont, un meilleur, diagnostic, You can refuse, Vous, pouvez, refuser, You can change your mind at any time, Vous, pouvez, changer, d'avis, à tout, moment, avec un consentement, qui doit, être, libre, et éclairé, déjà vu, en médecine, légale, et en psychologie, médicale, avec un patient, étranger, qui doit, comprendre, ce qu'on, va, lui, faire, avant, de dire, oui, avec un traducteur, si besoin, et un document, écrit, en anglais, qui résume, l'information.</p>
+
+<h2>6. CAS CLINIQUE COMPLET EN ANGLAIS</h2>
+<p><b>Histoire :</b> A 28-year-old woman presents with burning on urination, frequent urination, and lower abdominal pain for 2 days. She has no fever, no back pain. Urine test shows leukocytes and E. coli, sensitive to fosfomycin. She is not pregnant, she has no allergy.</p>
+<p><b>Questions :</b></p>
+<p>Q1 : Present this case in English.</p>
+<p>Q2 : What is the diagnosis, in English ?</p>
+<p>Q3 : What is the management, in English ?</p>
+<p><b>Correction détaillée :</b></p>
+<p><b>R1 : This is a 28-year-old woman, with no past medical history, no known allergies, who presented with burning on urination, frequent urination, and lower abdominal pain for 2 days. She denies fever, back pain, or vomiting. On examination, she is afebrile, with suprapubic tenderness. Urine test showed leukocytes and E. coli.</b> Presenting complaint, plainte, principale, burning on urination, brûlures, en urinant, frequent urination, pollakiurie, lower abdominal pain, douleur, abdominale, basse, denies, nie, afebrile, sans, fièvre, suprapubic tenderness, sensibilité, sus-pubienne, with a presentation, who is, short, and, chronological, already seen.</p>
+<p><b>R2 : Acute uncomplicated cystitis, cystite, aiguë, simple, in a young woman, without fever, without back pain, with urine test positive for E. coli, the most common cause, in 80 percent of cases.</b> Acute, aiguë, uncomplicated, simple, cystitis, cystite, young woman, femme, jeune, without fever, sans, fièvre, without back pain, sans, douleur, lombaire, urine test, ECBU, positive, positif, E. coli, E. coli, most common cause, cause, la plus, fréquente, with a diagnosis, who excludes, pyelonephritis, pyélonéphrite, who gives, fever, and back pain, already seen, in pharmacologie.</p>
+<p><b>R3 : I am going to prescribe fosfomycin, 3 grams, single dose, tonight, after urination. Take one sachet, one time. Drink 1.5 litres of water per day. Urinate after sexual intercourse. Come back if fever or back pain, or if symptoms persist after 3 days. We will do a urine test again if symptoms persist.</b> Prescribe, prescrire, fosfomycin, fosfomycine, 3 grams, 3 grammes, single dose, dose, unique, tonight, ce, soir, after urination, après, avoir, uriné, one sachet, un, sachet, one time, une, fois, drink, boire, 1.5 litres, 1,5 litre, water, eau, per day, par, jour, urinate after sexual intercourse, uriner, après, les, rapports, sexuels, come back if, revenez, si, fever, fièvre, back pain, douleur, lombaire, symptoms persist, symptômes, persistent, urine test again, ECBU, de, contrôle, with a management, who is, simple, and, clear, for a foreign, patient, who must, understand, his, treatment.</p>
+
+<h2>7. POINTS CLÉS À RETENIR</h2>
+<p>✅ Abstract, Background, Methods, Results, Conclusion, aim, included, excluded, randomized, double-blind, placebo, significant, p-value, confidence interval, outcome, This study aimed to, We included, We found, In conclusion.</p>
+<p>✅ Étude, Randomized controlled trial, Cohort study, Case-control study, Cross-sectional study, Systematic review, Meta-analysis, Adults, Children, Pregnant women, Inclusion criteria, Exclusion criteria, Intervention group, Control group, Follow-up, Primary outcome, Secondary outcome, Adverse events.</p>
+<p>✅ Présentation, This is a 55-year-old man, with a past medical history of, He presented with, He is a smoker, On examination, blood pressure was, ECG showed, Troponin was elevated, He was treated with, He has no known allergies, He denies, There is no history of, He was discharged after, He is doing well.</p>
+<p>✅ Imagerie, Chest X-ray showed, CT scan showed, MRI showed, Ultrasound showed, normal, abnormal, enlarged, decreased, present, absent, consistent with.</p>
+<p>✅ Consentement, I would like to do, Do you agree, This test will help us, The risks are, The benefits are, You can refuse, You can change your mind at any time.</p>
+<p>✅ Cystite, Acute uncomplicated cystitis, burning on urination, frequent urination, lower abdominal pain, denies fever, back pain, afebrile, suprapubic tenderness, E. coli, fosfomycin, 3 grams, single dose, tonight, drink 1.5 litres, urinate after sexual intercourse, come back if fever or back pain.</p>
+
+<h2>8. QCM D'ENTRAÎNEMENT</h2>
+<p><b>Q1 :</b> Abstract signifie : A) Résumé d'article B) Maladie C) Médicament. Réponse : A</p>
+<p><b>Q2 :</b> Randomized controlled trial signifie : A) Étude transversale B) Essai randomisé contrôlé C) Revue systématique. Réponse : B</p>
+<p><b>Q3 :</b> He denies fever signifie : A) Il a de la fièvre B) Il nie avoir de la fièvre C) Il a peur de la fièvre. Réponse : B</p>
+<p><b>Q4 :</b> CT scan showed signifie : A) Le scanner a montré B) Le scanner est normal C) Pas de scanner. Réponse : A</p>
+<p><b>Q5 :</b> You can change your mind signifie : A) Vous devez accepter B) Vous pouvez changer d'avis C) Vous devez payer. Réponse : B</p>
+</div>
 </div>
 
 
