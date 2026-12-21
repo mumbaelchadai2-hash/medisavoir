@@ -1,62 +1,48 @@
+"use client";
+import Link from "next/link";
+
+const modules = [
+  {
+    title: "Module 1 : Introduction à la Rhumatologie",
+    content: "La rhumatologie s'occupe des articulations, des os, des muscles et des tendons. Une douleur articulaire n'est pas toujours de l'arthrose. Il faut distinguer une douleur mécanique (elle augmente avec l'effort, diminue au repos) d'une douleur inflammatoire (elle réveille la nuit, raideur le matin > 30 min, amélioration avec le mouvement). Signes d'alerte : gonflement d'une articulation, fièvre + douleur articulaire, rougeur, blocage, perte de poids."
+  },
+  {
+    title: "Module 2 : Arthrose",
+    content: "C'est quoi ? Usure du cartilage qui protège l'articulation. Le plus fréquent : genou, hanche, mains, colonne. Symptômes : douleur à l'effort, raideur courte le matin (< 15 min), craquements, déformation progressive. Diagnostic : examen + radiographie. Traitement : perte de poids, renforcement musculaire, marche, kiné, antalgiques si besoin, infiltrations dans certains cas. Il n'y a pas de médicament qui refait le cartilage, mais on peut beaucoup ralentir la maladie."
+  },
+  {
+    title: "Module 3 : Polyarthrite Rhumatoïde",
+    content: "C'est quoi ? Maladie inflammatoire auto-immune : le corps attaque ses propres articulations. Symptômes : plusieurs petites articulations gonflées et douloureuses (mains, poignets, pieds), raideur matinale longue, fatigue. Diagnostic : prise de sang (anti-CCP, facteur rhumatoïde) + échographie / radio. Traitement : il faut consulter vite. Traitement de fond pour stopper la destruction. Plus on traite tôt, mieux c'est. Ne pas attendre."
+  },
+  {
+    title: "Module 4 : Mal de dos inflammatoire - Spondyloarthrite",
+    content: "Ce n'est pas un simple lumbago. Signes : mal de dos chez un jeune adulte < 40 ans, douleur qui dure > 3 mois, qui réveille la nuit, qui s'améliore avec le mouvement et pas avec le repos, raideur matinale. Peut toucher aussi les talons, les yeux (uvéite), l'intestin. Diagnostic : IRM + prise de sang HLA-B27. Traitement : activité physique régulière, anti-inflammatoires, traitement de fond si besoin."
+  },
+  {
+    title: "Module 5 : Goutte",
+    content: "C'est quoi ? Accumulation d'acide urique qui forme des cristaux dans l'articulation. Crise typique : gros orteil rouge, gonflé, très douloureux, qui arrive la nuit, après un repas riche, alcool, viande rouge. Diagnostic : dosage d'acide urique + ponction si besoin. Traitement crise : anti-inflammatoires, repos, glace, boire beaucoup d'eau. Prévention : moins d'alcool, moins de viande rouge et d'abats, boire 2L d'eau, traiter l'acide urique si crises répétées."
+  },
+  {
+    title: "Module 6 : Ostéoporose",
+    content: "C'est quoi ? Os fragiles qui se cassent facilement. Silencieuse, sans douleur jusqu'à la fracture. Plus fréquente chez les femmes après la ménopause. Facteurs : âge, ménopause, manque de calcium et vitamine D, manque d'activité, tabac, cortisone au long cours. Prévention : marche, musculation douce, calcium (laitages), vitamine D, éviter les chutes à la maison. Diagnostic : ostéodensitométrie (DXA). Traitement : à voir avec le médecin si risque élevé."
+  }
+];
+
 export default function Rhumatologie() {
-return (
-<div style={{ background: "white", padding: 20, borderRadius: 20, marginTop: 25 }}>
-<h1 style={{ textAlign: "center" }}>🦴 RHUMATOLOGIE - MODULE 1 : ARTHRITE, ARTHROSE ET LOMBALGIE</h1>
-<p style={{ textAlign: "center" }}>Module : Rhumatologie | Niveau : 1ère Année | Durée : 60 min</p>
-
-<h2>🎯 OBJECTIFS DU COURS</h2>
-<p>À la fin de ce cours, tu dois être capable de :</p>
-<p>1. Distinguer arthrite et arthrose</p>
-<p>2. Expliquer la polyarthrite rhumatoïde</p>
-<p>3. Décrire la goutte</p>
-<p>4. Expliquer la lombalgie</p>
-<p>5. Reconnaître une spondylarthrite</p>
-<p>6. Répondre à un cas clinique de goutte</p>
-
-<h2>📖 INTRODUCTION</h2>
-<p>Tes articulations, ce sont, des charnières, qui te, font, bouger. Quand, elles, s'enflamment, tu ne, peux, plus, te, lever. Quand, elles, s'usent, tu as, mal, à chaque, pas. La rhumato, c'est, la médecine, des articulations, qui font, mal.</p>
-<p>Ce module te donne l'articulation, qui est, la charnière, de ton corps.</p>
-
-<h2>1. ARTHRITE ET ARTHROSE</h2>
-<p>L'<b>arthrite</b> est, une inflammation, de l'articulation, avec une douleur, inflammatoire, qui apparaît, au repos, et la nuit, et qui est, calmée, par l'effort, avec une raideur, matinale, qui dure, plus, de 30 minutes, et un gonflement, chaud, et rouge, de l'articulation, avec une <b>arthrose,</b> qui est, une usure, du cartilage, avec une douleur, mécanique, qui apparaît, à l'effort, et qui disparaît, au repos, et qui est, calmée, par le repos, avec une raideur, matinale, qui dure, moins, de 30 minutes, et des craquements, articulaires, déjà vu, en orthopédie, avec un diagnostic, par la radiographie, qui montre, un pincement, articulaire, dans, l'arthrose, et une érosion, osseuse, dans, l'arthrite, et un bilan, biologique, qui cherche, une inflammation, avec une CRP, qui est, augmentée, dans, l'arthrite, et normale, dans, l'arthrose.</p>
-
-<h2>2. POLYARTHRITE RHUMATOÏDE</h2>
-<p>La <b>polyarthrite, rhumatoïde, PR,</b> est, une maladie, auto-immune, qui détruit, les articulations, avec des signes, qui sont, une atteinte, symétrique, des petites, articulations, des mains, et des pieds, qui sont, gonflées, et douloureuses, le matin, avec une raideur, matinale, qui dure, plus, de 1 heure, et une déformation, des doigts, en col, de cygne, si elle, n'est, pas, traitée, avec un diagnostic, par le facteur, rhumatoïde, et les anti-CCP, qui sont, des anticorps, qui signent, la PR, et une radiographie, des mains, qui montre, des érosions, osseuses, et un traitement, par méthotrexate, qui ralentit, la destruction, des articulations, en 1 mois, et des biothérapies, anti-TNF, qui bloquent, l'inflammation, en 2 semaines, et qui diminuent, les déformations, de 70 pour cent, avec une PR, qui doit, être, traitée, tôt, dans, les 3 mois, pour éviter, une destruction, définitive, des articulations, qui ne, se, répare, pas, si elle, est, détruite.</p>
-
-<h2>3. GOUTTE</h2>
-<p>La <b>goutte</b> est, une maladie, due, à un excès, d'acide, urique, dans, le sang, avec un acide, urique, qui se, dépose, dans, les articulations, et qui donne, une crise, de goutte, avec une douleur, brutale, intense, du gros, orteil, qui apparaît, la nuit, et qui est, rouge, chaud, et gonflé, et qui ne, supporte, pas, le contact, du drap, avec un diagnostic, par le dosage, de l'acide, urique, qui est, augmenté, et une ponction, articulaire, qui montre, des cristaux, d'urate, de sodium, qui sont, en aiguilles, et qui confirment, le diagnostic, de goutte, et un traitement, par colchicine, qui arrête, la crise, en 24 heures, et des AINS, qui diminuent, la douleur, en 1 heure, et un régime, pauvre, en purines, qui sont, dans, la viande, rouge, et les abats, et l'alcool, qui augmentent, l'acide, urique, de 50 pour cent, et un traitement, de fond, par allopurinol, qui baisse, l'acide, urique, et qui évite, les crises, de goutte, si il, est, pris, tous, les jours, à vie.</p>
-
-<h2>4. LOMBALGIE</h2>
-<p>La <b>lombalgie</b> est, une douleur, du bas, du dos, qui touche, 80 pour cent, des personnes, au moins, 1 fois, dans, leur, vie, avec une lombalgie, aiguë, qui dure, moins, de 6 semaines, et qui guérit, en 1 semaine, avec du repos, et des antalgiques, et une lombalgie, chronique, qui dure, plus, de 3 mois, et qui nécessite, une kinésithérapie, qui renforce, les muscles, du dos, et qui diminue, la douleur, de 50 pour cent, avec des signes, d'alarme, qui doivent, faire, consulter, en urgence, une fièvre, une perte, de poids, une incontinence, urinaire, et une paralysie, des jambes, qui signent, un syndrome, de la queue, de cheval, déjà vu, en orthopédie, et en neurologie, avec un diagnostic, qui est, clinique, et qui ne, nécessite, pas, d'IRM, en 1er, lieu, sauf, si il, y a, des signes, d'alarme, avec une IRM, qui doit, être, faite, si la lombalgie, dure, plus, de 6 semaines, ou si il, y a, un déficit, moteur.</p>
-
-<h2>5. SPONDYLARTHRITE</h2>
-<p>La <b>spondylarthrite</b> est, une maladie, inflammatoire, qui touche, la colonne, vertébrale, et qui donne, une douleur, du dos, qui apparaît, la nuit, et qui réveille, le patient, à 3 heures, du matin, et qui est, calmée, par l'effort, et aggravée, par le repos, contrairement, à la lombalgie, mécanique, qui est, calmée, par le repos, avec un diagnostic, par le HLA-B27, qui est, un gène, qui est, positif, dans, 90 pour cent, des spondylarthrites, et une IRM, du sacrum, qui montre, une sacro-iliite, qui est, une inflammation, des articulations, sacro-iliaques, et un traitement, par AINS, qui soulagent, la douleur, en 30 minutes, et des biothérapies, anti-TNF, qui bloquent, l'inflammation, et qui évitent, une ankylose, qui est, une soudure, de la colonne, qui donne, un dos, raide, comme, un bambou, si elle, n'est, pas, traitée, avec une spondylarthrite, qui touche, surtout, les hommes, jeunes, de 20 à 30 ans, avec une douleur, du dos, qui dure, plus, de 3 mois, et qui doit, faire, penser, à une spondylarthrite, et non, à une lombalgie, simple.</p>
-
-<h2>6. CAS CLINIQUE COMPLET</h2>
-<p><b>Histoire :</b> Un homme de 50 ans, sans, antécédent, a depuis, 2 heures, une douleur, brutale, intense, du gros, orteil, droit, qui est, rouge, chaud, et gonflé, et qui ne, supporte, pas, le contact, du drap. Il a, mangé, beaucoup, de viande, rouge, et bu, beaucoup, d'alcool, hier, soir. Le bilan, montre, un acide, urique, à 80, et une CRP, à 50.</p>
-<p><b>Questions :</b></p>
-<p>Q1 : Quel est le diagnostic ?</p>
-<p>Q2 : Explique les signes et le bilan.</p>
-<p>Q3 : Quelle est la prise en charge ?</p>
-<p><b>Correction détaillée :</b></p>
-<p><b>R1 : Crise, de goutte, du gros, orteil, droit, avec une douleur, brutale, intense, qui apparaît, la nuit, et un gros, orteil, rouge, chaud, et gonflé, qui ne, supporte, pas, le contact, du drap, chez un homme, de 50 ans, qui a, mangé, beaucoup, de viande, rouge, et bu, beaucoup, d'alcool, hier, soir, avec un acide, urique, à 80, qui est, augmenté, et qui confirme, le diagnostic, de goutte, avec une goutte, qui est, due, à un excès, d'acide, urique, qui se, dépose, dans, le gros, orteil, et qui donne, une crise, de goutte, qui est, une urgence, rhumatologique, qui doit, être, traitée, en 24 heures, pour éviter, une destruction, de l'articulation.</b></p>
-<p><b>R2 : La douleur, brutale, intense, du gros, orteil, droit, est, due, aux cristaux, d'urate, de sodium, qui se, déposent, dans, l'articulation, du gros, orteil, et qui déclenchent, une inflammation, intense, qui donne, une douleur, qui ne, supporte, pas, le contact, du drap, avec un gros, orteil, rouge, chaud, et gonflé, qui signe, une inflammation, aiguë, de l'articulation, et un acide, urique, à 80, qui est, augmenté, et qui signe, un excès, d'acide, urique, dans, le sang, qui est, dû, à la viande, rouge, et à l'alcool, qui augmentent, l'acide, urique, de 50 pour cent, avec une CRP, à 50, qui est, augmentée, et qui signe, une inflammation, aiguë, de l'articulation, avec un homme, de 50 ans, qui est, dans, l'âge, classique, de goutte, qui touche, surtout, les hommes, de 40 à 60 ans, qui mangent, beaucoup, de viande, rouge, et qui boivent, beaucoup, d'alcool, avec une crise, qui apparaît, la nuit, après, un repas, riche, en viande, et en alcool, et qui doit, être, distinguée, d'une cellulite, qui est, une infection, de la peau, qui donne, aussi, un orteil, rouge, et gonflé, mais, avec une fièvre, à 39, et qui se, traite, par antibiotiques, et non, par colchicine.</b></p>
-<p><b>R3 : Prise, en charge, avec 3 axes, arrêter, la crise, traiter, la cause, et prévenir, la récidive.</b> Arrêter, la crise, avec de la colchicine, qui arrête, la crise, en 24 heures, et des AINS, qui diminuent, la douleur, en 1 heure, avec un repos, et une glace, sur, le gros, orteil, qui diminuent, la douleur, en 1 heure, traiter, la cause, avec un régime, pauvre, en purines, qui sont, dans, la viande, rouge, et les abats, et un arrêt, de l'alcool, qui diminue, l'acide, urique, de 50 pour cent, et un traitement, de fond, par allopurinol, qui baisse, l'acide, urique, et qui évite, les crises, de goutte, si il, est, pris, tous, les jours, à vie, avec un allopurinol, qui ne, doit, pas, être, commencé, pendant, la crise, car il, aggrave, la crise, et qui doit, être, commencé, 1 mois, après, la crise, pour éviter, une nouvelle, crise, et prévenir, la récidive, avec une hydratation, de 2 litres, par jour, qui dilue, l'acide, urique, et qui évite, les calculs, rénaux, qui sont, dus, à l'acide, urique, qui se, dépose, aussi, dans, les reins, et qui donne, une colique, néphrétique, déjà vu, en urologie, avec un suivi, rhumatologique, tous, les 3 mois, pour vérifier, que l'acide, urique, baisse, et que les crises, ne, récidivent, pas, avec un patient, qui doit, être, éduqué, à éviter, la viande, rouge, et l'alcool, qui déclenchent, les crises, et à boire, 2 litres, par jour, pour diluer, l'acide, urique, et à consulter, en urgence, si il, a, une douleur, du gros, orteil, qui réapparaît, la nuit, après, un repas, riche, en viande, et en alcool.</p>
-
-<h2>7. POINTS CLÉS À RETENIR</h2>
-<p>✅ Arthrite, inflammation, articulation, douleur, inflammatoire, repos, nuit, calmée, effort, raideur, matinale, plus, de 30 minutes, gonflement, chaud, rouge, articulation, arthrose, usure, cartilage, douleur, mécanique, effort, disparaît, repos, calmée, repos, raideur, matinale, moins, de 30 minutes, craquements, articulaires, radiographie, pincement, articulaire, arthrose, érosion, osseuse, arthrite, CRP, augmentée, arthrite, normale, arthrose.</p>
-<p>✅ PR, auto-immune, détruit, articulations, symétrique, petites, articulations, mains, pieds, gonflées, douloureuses, matin, raideur, matinale, plus, de 1 heure, déformation, doigts, col, de cygne, non, traitée, facteur, rhumatoïde, anti-CCP, anticorps, signent, PR, radiographie, mains, érosions, osseuses, méthotrexate, ralentit, destruction, articulations, 1 mois, biothérapies, anti-TNF, bloquent, inflammation, 2 semaines, moins, 70 pour cent, déformations, traitée, tôt, 3 mois, éviter, destruction, définitive, articulations, ne, se, répare, pas, détruite.</p>
-<p>✅ Goutte, excès, acide, urique, sang, dépose, articulations, crise, goutte, douleur, brutale, intense, gros, orteil, apparaît, nuit, rouge, chaud, gonflé, ne, supporte, pas, contact, drap, acide, urique, augmenté, ponction, articulaire, cristaux, urate, sodium, aiguilles, confirment, diagnostic, goutte, colchicine, arrête, crise, 24 heures, AINS, diminuent, douleur, 1 heure, régime, pauvre, purines, viande, rouge, abats, alcool, augmentent, acide, urique, 50 pour cent, fond, allopurinol, baisse, acide, urique, évite, crises, goutte, pris, jours, vie.</p>
-<p>✅ Lombalgie, douleur, bas, dos, 80 pour cent, personnes, 1 fois, vie, aiguë, moins, de 6 semaines, guérit, 1 semaine, repos, antalgiques, chronique, plus, de 3 mois, kinésithérapie, renforce, muscles, dos, moins, 50 pour cent, douleur, signes, alarme, consulter, urgence, fièvre, perte, poids, incontinence, urinaire, paralysie, jambes, syndrome, queue, cheval, clinique, ne, nécessite, pas, IRM, 1er, lieu, signes, alarme, IRM, dure, plus, de 6 semaines, déficit, moteur.</p>
-<p>✅ Spondylarthrite, inflammatoire, colonne, vertébrale, douleur, dos, apparaît, nuit, réveille, patient, 3 heures, matin, calmée, effort, aggravée, repos, lombalgie, mécanique, calmée, repos, HLA-B27, gène, positif, 90 pour cent, spondylarthrites, IRM, sacrum, sacro-iliite, inflammation, articulations, sacro-iliaques, AINS, soulagent, douleur, 30 minutes, biothérapies, anti-TNF, bloquent, inflammation, évitent, ankylose, soudure, colonne, dos, raide, bambou, non, traitée, hommes, jeunes, 20 à 30 ans, douleur, dos, plus, de 3 mois, penser, spondylarthrite, non, lombalgie, simple.</p>
-<p>✅ Goutte, 50 ans, douleur, brutale, intense, gros, orteil, droit, 2 heures, rouge, chaud, gonflé, ne, supporte, pas, contact, drap, viande, rouge, alcool, hier, soir, acide, urique, 80, CRP, 50, colchicine, arrête, crise, 24 heures, AINS, diminuent, douleur, 1 heure, repos, glace, gros, orteil, diminuent, douleur, 1 heure, régime, pauvre, purines, viande, rouge, abats, arrêt, alcool, moins, 50 pour cent, acide, urique, fond, allopurinol, baisse, acide, urique, évite, crises, goutte, pris, jours, vie, ne, doit, pas, être, commencé, pendant, crise, aggrave, crise, commencé, 1 mois, après, crise, éviter, nouvelle, crise, hydratation, 2 litres, par jour, dilue, acide, urique, évite, calculs, rénaux, acide, urique, dépose, reins, colique, néphrétique, suivi, rhumatologique, 3 mois, acide, urique, baisse, crises, ne, récidivent, pas, éduqué, éviter, viande, rouge, alcool, déclenchent, crises, boire, 2 litres, par jour, diluer, acide, urique, consulter, urgence, douleur, gros, orteil, réapparaît, nuit, après, repas, riche, viande, alcool.</p>
-
-<h2>8. QCM D'ENTRAÎNEMENT</h2>
-<p><b>Q1 :</b> L'arthrite est une douleur : A) Mécanique, à l'effort B) Inflammatoire, au repos, la nuit, calmée par l'effort, raideur plus de 30 minutes C) Sans douleur. Réponse : B</p>
-<p><b>Q2 :</b> La PR touche : A) Les grosses articulations B) Les petites articulations des mains et pieds, symétrique, raideur plus de 1 heure, anti-CCP C) Le dos seul. Réponse : B</p>
-<p><b>Q3 :</b> La goutte donne une crise du : A) Genou B) Gros orteil, la nuit, rouge chaud gonflé, ne supporte pas le drap, colchicine 24 heures C) Coude. Réponse : B</p>
-<p><b>Q4 :</b> La spondylarthrite est : A) Douleur calmée par le repos B) Douleur du dos la nuit, réveille à 3h, calmée par l'effort, HLA-B27 positif 90 pour cent C) Sans douleur. Réponse : B</p>
-<p><b>Q5 :</b> L'allopurinol : A) Se commence pendant la crise B) Ne se commence pas pendant la crise, 1 mois après, baisse l'acide urique, évite les crises C) Ne sert à rien. Réponse : B</p>
-</div>
-);
+  return (
+    <div style={{ padding: "20px", maxWidth: "850px", margin: "0 auto", fontFamily: "sans-serif" }}>
+      <Link href="/" style={{ color: "#7c3aed", fontWeight: "bold", textDecoration: "none" }}>← Retour à l'accueil</Link>
+      <h1 style={{ fontSize: "28px", marginTop: "16px" }}>🦴 Rhumatologie - Cours Complet</h1>
+      <p style={{ color: "#555", lineHeight: "1.6" }}>6 modules complets pour comprendre tes articulations, tes os et tes douleurs. En langage simple.</p>
+      {modules.map((m, i) => (
+        <div key={i} style={{ background: "#f5f3ff", padding: "16px", borderRadius: "12px", marginTop: "16px" }}>
+          <h2 style={{ fontSize: "18px" }}>{m.title}</h2>
+          <p style={{ color: "#333", lineHeight: "1.7", fontSize: "15px", whiteSpace: "pre-line" }}>{m.content}</p>
+        </div>
+      ))}
+      <div style={{ background: "#fef3c7", padding: "14px", borderRadius: "12px", marginTop: "16px" }}>
+        <b>⚠️ Important :</b> Ce cours est éducatif. Il ne remplace pas un avis médical. Si tu as une articulation gonflée, de la fièvre + douleur, ou une douleur qui dure, consulte rapidement.
+      </div>
+    </div>
+  );
 }
